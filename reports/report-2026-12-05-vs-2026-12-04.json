@@ -7,10 +7,10 @@
   "cdash_url": "https://my.cdash.org",
   "cdash_project": "E3SM",
   "profile": "builtin:e3sm",
-  "generated": "2026-12-06T18:14:56+00:00",
+  "generated": "2026-12-06T18:25:16+00:00",
   "version": "0.10.0",
   "notes": [],
-  "api_calls": 837,
+  "api_calls": 874,
   "days": [
    "2026-11-28",
    "2026-11-29",
@@ -1774,7 +1774,7 @@
     "notrun": 0,
     "pass": 6,
     "revision": null,
-    "builddate": "18 hours ago",
+    "builddate": "19 hours ago",
     "start": 1796512622
    },
    "ref": {
@@ -1841,7 +1841,7 @@
     "fail": 1,
     "notrun": 0,
     "pass": 8,
-    "revision": null,
+    "revision": "041e001fb",
     "builddate": "Dec 04, 2026 - 03:38 EST",
     "start": 1796373499
    },
@@ -3276,7 +3276,7 @@
    "id": "maint-3.0@Dec 01, 2026 - 21:59 EST..Dec 04, 2026 - 03:38 EST",
    "branch": "maint-3.0",
    "base": null,
-   "head": null,
+   "head": "041e001fb",
    "method": "time-window",
    "approximate": true,
    "n_commits": 0,
@@ -3857,8 +3857,8 @@
    "n_files": 6,
    "areas": [
     "homme",
-    "eamxx",
-    "eam"
+    "eam",
+    "eamxx"
    ],
    "sample_files": [
     "components/homme/cmake/machineFiles/cech-bfb.cmake",
@@ -3888,8 +3888,8 @@
    "n_files": 1,
    "areas": [
     "homme",
-    "eamxx",
-    "eam"
+    "eam",
+    "eamxx"
    ],
    "sample_files": [
     "components/homme/src/share/cxx/utilities/Hash.cpp"
@@ -3917,8 +3917,8 @@
    "n_files": 5,
    "areas": [
     "homme",
-    "eamxx",
-    "eam"
+    "eam",
+    "eamxx"
    ],
    "sample_files": [
     "components/homme/cmake/HommeMacros.cmake",
@@ -4182,8 +4182,8 @@
    "n_files": 1,
    "areas": [
     "homme",
-    "eamxx",
-    "eam"
+    "eam",
+    "eamxx"
    ],
    "sample_files": [
     "components/homme/CMakeLists.txt"
@@ -4592,8 +4592,8 @@
    "n_files": 1,
    "areas": [
     "homme",
-    "eamxx",
-    "eam"
+    "eam",
+    "eamxx"
    ],
    "sample_files": [
     "components/homme/cmake/machineFiles/chrysalis.cmake"
@@ -4645,8 +4645,8 @@
    "n_files": 8,
    "areas": [
     "homme",
-    "eamxx",
-    "eam"
+    "eam",
+    "eamxx"
    ],
    "sample_files": [
     "components/homme/src/preqx/share/prim_state_mod.F90",
@@ -4680,8 +4680,8 @@
    "n_files": 7,
    "areas": [
     "homme",
-    "eamxx",
-    "eam"
+    "eam",
+    "eamxx"
    ],
    "sample_files": [
     "components/homme/src/share/compose/cedr_local.cpp",
@@ -5119,7 +5119,7 @@
    "btid": 631209834,
    "error": {
     "class": "timeout",
-    "line": "slurmstepd: error: *** STEP 1341371.0 ON chr-0493 CANCELLED AT 2026-12-05T09:43:29 DUE TO TIME LIMIT ***",
+    "line": "slurmstepd: error: *** STEP 1341371.0 ON chr-0493 CANCELLED AT 2026-12-05T09:43:29 DUE TO TIME LIMIT *** | srun: got SIGCONT",
     "phase": "RUN (no final status: the job was probably killed)",
     "others": {
      "run": "2026-12-05 09:43:30: ERROR: RUN FAIL: Command 'srun --mpi=pmi2 -l -n 64 -N 1 --kill-on-bad-exit --cpu_bind=cores -c 2 -m plane=64 /lcrc/group/e3sm/e3smtest/scratch/chrys/SMS_D_Ld40.ne4pg2_oQU480.F2010-EAMxx-MAM4xx-MPASSI.chrysalis_intel.eamxx-L72.JMasterEamxx_"
@@ -5154,7 +5154,7 @@
     "type": "suspected",
     "label": "Probably a code change (not pinned to one change)",
     "group": "one of #9177 tcclevenger, #9256 odiazib",
-    "why": "Failing since 2026-12-02 (last passed 2026-12-01). Candidates in the onset range: #9177 by tcclevenger (tcclevenger:tcclevenger/update_ekat_mdspan_view_compatible) [touches eamxx (12 files), changes shared infrastructure, edits machine configuration]; #9256 by odiazib (E3SM-Project:odiazib/eamxx/convproc_dz_bug) [changes shared infrastructure, changed paths mention mam4xx, label matches eamxx, branch name matches component]. Not named because 1 other change(s) score within 1.5 of it; for a crash or build failure, touching the component alone is not enough, and there is no log, diff or cross-site evidence. Test output: \"slurmstepd: error: *** STEP 1341371.0 ON chr-0493 CANCELLED AT 2026-12-05T09:43:29 DUE TO TIME LIMIT ***\" The full error is in /lcrc/group/e3sm/e3smtest/scratch/chrys/SMS_D_Ld40.ne4pg2_oQU480.F2010-EAMxx-MAM4xx-MPASSI.chrysalis_intel.eamxx-L72.JMasterEamxx_mam4xx_long_runtime20261205_075623/run/e3sm.log.1341371.261205-080507 on chrysalis.",
+    "why": "Failing since 2026-12-02 (last passed 2026-12-01). Candidates in the onset range: #9177 by tcclevenger (tcclevenger:tcclevenger/update_ekat_mdspan_view_compatible) [touches eamxx (12 files), changes shared infrastructure, edits machine configuration]; #9256 by odiazib (E3SM-Project:odiazib/eamxx/convproc_dz_bug) [changes shared infrastructure, changed paths mention mam4xx, label matches eamxx, branch name matches component]. Not named because 1 other change(s) score within 1.5 of it; for a crash or build failure, touching the component alone is not enough, and there is no log, diff or cross-site evidence. Test output: \"slurmstepd: error: *** STEP 1341371.0 ON chr-0493 CANCELLED AT 2026-12-05T09:43:29 DUE TO TIME LIMIT *** | srun: got SIGCONT\" The full error is in /lcrc/group/e3sm/e3smtest/scratch/chrys/SMS_D_Ld40.ne4pg2_oQU480.F2010-EAMxx-MAM4xx-MPASSI.chrysalis_intel.eamxx-L72.JMasterEamxx_mam4xx_long_runtime20261205_075623/run/e3sm.log.1341371.261205-080507 on chrysalis.",
     "action": "Bisect the onset range 30371d97a402..d5d5a0d7438a (5 changes) starting with the candidates, or rerun with each candidate reverted. Read /lcrc/group/e3sm/e3smtest/scratch/chrys/SMS_D_Ld40.ne4pg2_oQU480.F2010-EAMxx-MAM4xx-MPASSI.chrysalis_intel.eamxx-L72.JMasterEamxx_mam4xx_long_runtime20261205_075623/run/e3sm.log.1341371.261205-080507 on chrysalis first: the error message usually settles it."
    }
   },
@@ -26658,7 +26658,7 @@
    "btid": 630358297,
    "error": {
     "class": "timeout",
-    "line": "[2026-12-05T03:58:35.923] error: *** STEP 62589609.1 ON nid005458 CANCELLED AT 2026-12-05T03:58:35 DUE TO TIME LIMIT ***",
+    "line": "[2026-12-05T03:58:35.923] error: *** STEP 62589609.1 ON nid005458 CANCELLED AT 2026-12-05T03:58:35 DUE TO TIME LIMIT *** | srun: Job step aborted: Waiting up to 32 seconds for job step to finish.",
     "phase": "RUN (no final status: the job was probably killed)",
     "others": {
      "run": "2026-12-04 19:58:36: ERROR: RUN FAIL: Command 'srun --label -n 256 -N 2 --kill-on-bad-exit -c 2 --cpu-bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-prod.C.JMasterEamxx_v1_medres20"
@@ -26684,7 +26684,7 @@
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_eamxx_v1_medres_master_gnu",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"[2026-12-05T03:58:35.923] error: *** STEP 62589609.1 ON nid005458 CANCELLED AT 2026-12-05T03:58:35 DUE TO TIME LIMIT ***\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-prod.C.JMasterEamxx_v1_medres20261203_215421/run/e3sm.log.62589609.261204-194836 on pm-cpu.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"[2026-12-05T03:58:35.923] error: *** STEP 62589609.1 ON nid005458 CANCELLED AT 2026-12-05T03:58:35 DUE TO TIME LIMIT *** | srun: Job step aborted: Waiting up to 32 seconds for job step to finish.\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-prod.C.JMasterEamxx_v1_medres20261203_215421/run/e3sm.log.62589609.261204-194836 on pm-cpu.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -27211,7 +27211,7 @@
    "btid": 630358307,
    "error": {
     "class": "timeout",
-    "line": "[2026-12-04T18:17:29.019] error: *** STEP 62589615.1 ON nid006418 CANCELLED AT 2026-12-04T18:17:29 DUE TO TIME LIMIT ***",
+    "line": "[2026-12-04T18:17:29.019] error: *** STEP 62589615.1 ON nid006418 CANCELLED AT 2026-12-04T18:17:29 DUE TO TIME LIMIT *** | srun: Job step aborted: Waiting up to 32 seconds for job step to finish.",
     "phase": "RUN (no final status: the job was probably killed)",
     "others": {
      "run": "2026-12-04 10:17:29: ERROR: RUN FAIL: Command 'srun --label -n 256 -N 2 --kill-on-bad-exit -c 2 --cpu-bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/REP_Ld5.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-preset-6.C.JMasterEamxx_v1_"
@@ -27237,7 +27237,7 @@
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_eamxx_v1_medres_master_gnu",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"[2026-12-04T18:17:29.019] error: *** STEP 62589615.1 ON nid006418 CANCELLED AT 2026-12-04T18:17:29 DUE TO TIME LIMIT ***\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/REP_Ld5.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-preset-6.C.JMasterEamxx_v1_medres20261203_215421/run/case2run/e3sm.log.62589615.261204-100820 on pm-cpu.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"[2026-12-04T18:17:29.019] error: *** STEP 62589615.1 ON nid006418 CANCELLED AT 2026-12-04T18:17:29 DUE TO TIME LIMIT *** | srun: Job step aborted: Waiting up to 32 seconds for job step to finish.\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/REP_Ld5.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-preset-6.C.JMasterEamxx_v1_medres20261203_215421/run/case2run/e3sm.log.62589615.261204-100820 on pm-cpu.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -35423,7 +35423,7 @@
    "btid": 630285854,
    "error": {
     "class": "run",
-    "line": "ENDRUN:",
+    "line": "ENDRUN: | ERROR in BalanceCheckMod.F90 at line 794",
     "phase": "RUN (no final status: the job was probably killed)",
     "others": {},
     "from": "log archive"
@@ -35447,7 +35447,7 @@
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "aurora / e3sm_integration_next_intel",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"ENDRUN:\" The full error is in /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.aurora_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.JNextIntegration20261204_085648/run/e3sm.log.9159777.261204-090451 on aurora.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"ENDRUN: | ERROR in BalanceCheckMod.F90 at line 794\" The full error is in /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.aurora_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.JNextIntegration20261204_085648/run/e3sm.log.9159777.261204-090451 on aurora.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -35476,7 +35476,7 @@
    "btid": 630285855,
    "error": {
     "class": "run",
-    "line": "ENDRUN:",
+    "line": "ENDRUN: | ERROR in BalanceCheckMod.F90 at line 794",
     "phase": "RUN (no final status: the job was probably killed)",
     "others": {},
     "from": "log archive"
@@ -35500,7 +35500,7 @@
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "aurora / e3sm_integration_next_intel",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"ENDRUN:\" The full error is in /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.aurora_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.JNextIntegration20261204_085648/run/e3sm.log.9159786.261204-091328 on aurora.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"ENDRUN: | ERROR in BalanceCheckMod.F90 at line 794\" The full error is in /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.aurora_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.JNextIntegration20261204_085648/run/e3sm.log.9159786.261204-091328 on aurora.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -38563,7 +38563,7 @@
    "btid": 630367719,
    "error": {
     "class": "run",
-    "line": "ENDRUN:",
+    "line": "ENDRUN: | ERROR in /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_nvidia/E3SM/components/elm/src/biogeochem/EcosystemBalanceCheckMod.F90 at line 766",
     "phase": "RUN (no final status: the job was probably killed)",
     "others": {},
     "from": "log archive"
@@ -38591,8 +38591,8 @@
    "cause": {
     "type": "unknown",
     "label": "Unexplained",
-    "group": "pm-cpu: ENDRUN:",
-    "why": "Failing since 2026-12-05 (last passed 2026-12-04). No change in the onset range touches what this test exercises. Test output: \"ENDRUN:\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS.f19_g16.I1850CNECACTCBC.pm-cpu_nvidia.elm-eca.JNextDeveloper20261203_211614/run/e3sm.log.62594464.261204-191352 on pm-cpu.",
+    "group": "pm-cpu: ENDRUN: | ERROR in /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_nvidia/E3SM/components/elm/src/biogeochem/EcosystemBalanceCheckMod.F90 at line 766",
+    "why": "Failing since 2026-12-05 (last passed 2026-12-04). No change in the onset range touches what this test exercises. Test output: \"ENDRUN: | ERROR in /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_nvidia/E3SM/components/elm/src/biogeochem/EcosystemBalanceCheckMod.F90 at line 766\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS.f19_g16.I1850CNECACTCBC.pm-cpu_nvidia.elm-eca.JNextDeveloper20261203_211614/run/e3sm.log.62594464.261204-191352 on pm-cpu.",
     "action": "Read /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS.f19_g16.I1850CNECACTCBC.pm-cpu_nvidia.elm-eca.JNextDeveloper20261203_211614/run/e3sm.log.62594464.261204-191352 on pm-cpu. No change, system error or history explains this failure. Open the test on CDash and read its output."
    }
   },
@@ -39537,7 +39537,7 @@
    "btid": 631125110,
    "error": {
     "class": "run",
-    "line": "ENDRUN:ERROR in /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/elm/src/biogeophys/BalanceCheckMod.F90 at line 794",
+    "line": "ENDRUN:ERROR in /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/elm/src/biogeophys/BalanceCheckMod.F90 at line 794 | ERROR: Unknown error submitted to shr_abort_abort.",
     "phase": "RUN (no final status: the job was probably killed)",
     "others": {},
     "from": "log archive"
@@ -39561,7 +39561,7 @@
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "polaris / e3sm_integration_next_gnu",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"ENDRUN:ERROR in /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/elm/src/biogeophys/BalanceCheckMod.F90 at line 794\" The full error is in /eagle/E3SMinput/azamat/scratch/polaris/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.polaris_gnu.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.JNextIntegration20261204_070806/run/e3sm.log.7947792.261204-072415 on polaris.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"ENDRUN:ERROR in /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/elm/src/biogeophys/BalanceCheckMod.F90 at line 794 | ERROR: Unknown error submitted to shr_abort_abort.\" The full error is in /eagle/E3SMinput/azamat/scratch/polaris/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.polaris_gnu.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.JNextIntegration20261204_070806/run/e3sm.log.7947792.261204-072415 on polaris.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -39590,7 +39590,7 @@
    "btid": 631125111,
    "error": {
     "class": "run",
-    "line": "ENDRUN:ERROR in /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/elm/src/biogeophys/BalanceCheckMod.F90 at line 794",
+    "line": "ENDRUN:ERROR in /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/elm/src/biogeophys/BalanceCheckMod.F90 at line 794 | ERROR: Unknown error submitted to shr_abort_abort.",
     "phase": "RUN (no final status: the job was probably killed)",
     "others": {},
     "from": "log archive"
@@ -39614,7 +39614,7 @@
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "polaris / e3sm_integration_next_gnu",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"ENDRUN:ERROR in /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/elm/src/biogeophys/BalanceCheckMod.F90 at line 794\" The full error is in /eagle/E3SMinput/azamat/scratch/polaris/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.polaris_gnu.elm-elm_wc_I1850WCCNPPHSWFMCROP.JNextIntegration20261204_070806/run/e3sm.log.7947838.261204-075205 on polaris.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"ENDRUN:ERROR in /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/elm/src/biogeophys/BalanceCheckMod.F90 at line 794 | ERROR: Unknown error submitted to shr_abort_abort.\" The full error is in /eagle/E3SMinput/azamat/scratch/polaris/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.polaris_gnu.elm-elm_wc_I1850WCCNPPHSWFMCROP.JNextIntegration20261204_070806/run/e3sm.log.7947838.261204-075205 on polaris.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -40051,7 +40051,7 @@
    "btid": 620905589,
    "error": {
     "class": "timeout",
-    "line": "[2026-12-01T08:09:44.092] error: *** STEP 62309453.1 ON nid004701 CANCELLED AT 2026-12-01T08:09:44 DUE TO TIME LIMIT ***",
+    "line": "[2026-12-01T08:09:44.092] error: *** STEP 62309453.1 ON nid004701 CANCELLED AT 2026-12-01T08:09:44 DUE TO TIME LIMIT *** | srun: Job step aborted: Waiting up to 32 seconds for job step to finish.",
     "phase": "RUN (no final status: the job was probably killed)",
     "others": {
      "run": "2026-12-01 00:09:44: ERROR: RUN FAIL: Command 'srun --label -n 512 -N 4 --kill-on-bad-exit -c 2 --cpu-bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PEM_Ld3_D.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.pemod-omp1.JNextSuperbfb202611"
@@ -40077,7 +40077,7 @@
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_superbfb_next_intel",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"[2026-12-01T08:09:44.092] error: *** STEP 62309453.1 ON nid004701 CANCELLED AT 2026-12-01T08:09:44 DUE TO TIME LIMIT ***\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PEM_Ld3_D.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.pemod-omp1.JNextSuperbfb20261130_090010/run/case2run/e3sm.log.62309453.261130-233903 on pm-cpu.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"[2026-12-01T08:09:44.092] error: *** STEP 62309453.1 ON nid004701 CANCELLED AT 2026-12-01T08:09:44 DUE TO TIME LIMIT *** | srun: Job step aborted: Waiting up to 32 seconds for job step to finish.\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PEM_Ld3_D.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.pemod-omp1.JNextSuperbfb20261130_090010/run/case2run/e3sm.log.62309453.261130-233903 on pm-cpu.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -40106,7 +40106,7 @@
    "btid": 631050458,
    "error": {
     "class": "run",
-    "line": "ERROR: get_proc_bounds ERROR: Calling from inside a threaded region",
+    "line": "ERROR: get_proc_bounds ERROR: Calling from inside a threaded region | Image PC Routine Line Source",
     "phase": "RUN (no final status: the job was probably killed)",
     "others": {},
     "from": "log archive"
@@ -40130,7 +40130,7 @@
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "chrysalis / e3sm_integration_master_intel",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"ERROR: get_proc_bounds ERROR: Calling from inside a threaded region\" The full error is in /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.chrysalis_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.C.JMasterIntegration20261205_035614/run/e3sm.log.1341194.261205-044851 on chrysalis.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"ERROR: get_proc_bounds ERROR: Calling from inside a threaded region | Image PC Routine Line Source\" The full error is in /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.chrysalis_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.C.JMasterIntegration20261205_035614/run/e3sm.log.1341194.261205-044851 on chrysalis.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -40159,7 +40159,7 @@
    "btid": 631050459,
    "error": {
     "class": "run",
-    "line": "ERROR: get_proc_bounds ERROR: Calling from inside a threaded region",
+    "line": "ERROR: get_proc_bounds ERROR: Calling from inside a threaded region | Image PC Routine Line Source",
     "phase": "RUN (no final status: the job was probably killed)",
     "others": {},
     "from": "log archive"
@@ -40183,7 +40183,7 @@
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "chrysalis / e3sm_integration_master_intel",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"ERROR: get_proc_bounds ERROR: Calling from inside a threaded region\" The full error is in /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.chrysalis_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JMasterIntegration20261205_035614/run/e3sm.log.1341193.261205-044854 on chrysalis.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"ERROR: get_proc_bounds ERROR: Calling from inside a threaded region | Image PC Routine Line Source\" The full error is in /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.chrysalis_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JMasterIntegration20261205_035614/run/e3sm.log.1341193.261205-044854 on chrysalis.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -40422,7 +40422,7 @@
    "btid": 630957196,
    "error": {
     "class": "run",
-    "line": "ERROR: get_proc_bounds ERROR: Calling from inside a threaded region",
+    "line": "ERROR: get_proc_bounds ERROR: Calling from inside a threaded region | Image PC Routine Line Source",
     "phase": "RUN (no final status: the job was probably killed)",
     "others": {},
     "from": "log archive"
@@ -40446,7 +40446,7 @@
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "chrysalis / e3sm_integration_next_intel",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"ERROR: get_proc_bounds ERROR: Calling from inside a threaded region\" The full error is in /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.chrysalis_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.C.JNextIntegration20261204_233615/run/e3sm.log.1340970.261205-003056 on chrysalis.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"ERROR: get_proc_bounds ERROR: Calling from inside a threaded region | Image PC Routine Line Source\" The full error is in /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.chrysalis_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.C.JNextIntegration20261204_233615/run/e3sm.log.1340970.261205-003056 on chrysalis.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -40475,7 +40475,7 @@
    "btid": 630957197,
    "error": {
     "class": "run",
-    "line": "ERROR: get_proc_bounds ERROR: Calling from inside a threaded region",
+    "line": "ERROR: get_proc_bounds ERROR: Calling from inside a threaded region | Image PC Routine Line Source",
     "phase": "RUN (no final status: the job was probably killed)",
     "others": {},
     "from": "log archive"
@@ -40499,7 +40499,7 @@
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "chrysalis / e3sm_integration_next_intel",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"ERROR: get_proc_bounds ERROR: Calling from inside a threaded region\" The full error is in /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.chrysalis_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JNextIntegration20261204_233615/run/e3sm.log.1340966.261205-003058 on chrysalis.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"ERROR: get_proc_bounds ERROR: Calling from inside a threaded region | Image PC Routine Line Source\" The full error is in /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.chrysalis_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JNextIntegration20261204_233615/run/e3sm.log.1340966.261205-003058 on chrysalis.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -41170,7 +41170,7 @@
    "btid": 630669672,
    "error": {
     "class": "timeout",
-    "line": "slurmstepd: error: *** STEP 2874663.1 ON localhost CANCELLED AT 2026-12-05T00:12:27 DUE TO TIME LIMIT ***",
+    "line": "slurmstepd: error: *** STEP 2874663.1 ON localhost CANCELLED AT 2026-12-05T00:12:27 DUE TO TIME LIMIT *** | srun: got SIGCONT",
     "phase": "RUN (no final status: the job was probably killed)",
     "others": {
      "run": "2026-12-05 00:12:27: ERROR: RUN FAIL: Command 'srun --cpu_bind=threads /home/e3sm-jenkins/acme/scratch/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JMasterDeveloper20261204_210926/bld/e3sm.exe >> e3sm.log.$LID 2>&1 ' failed"
@@ -41196,7 +41196,7 @@
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "mappy / e3sm_developer_master_gnu",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"slurmstepd: error: *** STEP 2874663.1 ON localhost CANCELLED AT 2026-12-05T00:12:27 DUE TO TIME LIMIT ***\" The full error is in /home/e3sm-jenkins/acme/scratch/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JMasterDeveloper20261204_210926/run/case2run/e3sm.log.2874663.261204-235518 on mappy.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"slurmstepd: error: *** STEP 2874663.1 ON localhost CANCELLED AT 2026-12-05T00:12:27 DUE TO TIME LIMIT *** | srun: got SIGCONT\" The full error is in /home/e3sm-jenkins/acme/scratch/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JMasterDeveloper20261204_210926/run/case2run/e3sm.log.2874663.261204-235518 on mappy.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -41469,7 +41469,7 @@
    "btid": 630958253,
    "error": {
     "class": "timeout",
-    "line": "slurmstepd: error: *** STEP 2874759.1 ON localhost CANCELLED AT 2026-12-05T03:43:58 DUE TO TIME LIMIT ***",
+    "line": "slurmstepd: error: *** STEP 2874759.1 ON localhost CANCELLED AT 2026-12-05T03:43:58 DUE TO TIME LIMIT *** | srun: Job step aborted: Waiting up to 32 seconds for job step to finish.",
     "phase": "RUN (no final status: the job was probably killed)",
     "others": {
      "run": "2026-12-05 03:43:59: ERROR: RUN FAIL: Command 'srun --cpu_bind=threads /home/e3sm-jenkins/acme/scratch/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261205_010413/bld/e3sm.exe >> e3sm.log.$LID 2>&1 ' failed"
@@ -41495,7 +41495,7 @@
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "mappy / e3sm_developer_next_gnu",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"slurmstepd: error: *** STEP 2874759.1 ON localhost CANCELLED AT 2026-12-05T03:43:58 DUE TO TIME LIMIT ***\" The full error is in /home/e3sm-jenkins/acme/scratch/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261205_010413/run/case2run/e3sm.log.2874759.261205-032651 on mappy.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"slurmstepd: error: *** STEP 2874759.1 ON localhost CANCELLED AT 2026-12-05T03:43:58 DUE TO TIME LIMIT *** | srun: Job step aborted: Waiting up to 32 seconds for job step to finish.\" The full error is in /home/e3sm-jenkins/acme/scratch/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261205_010413/run/case2run/e3sm.log.2874759.261205-032651 on mappy.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -42228,12 +42228,12 @@
    ],
    "peers": [
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -42374,12 +42374,12 @@
    ],
    "peers": [
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -42585,12 +42585,12 @@
    ],
    "peers": [
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -43937,13 +43937,13 @@
    "peers": [
     {
      "site": "chrysalis",
-     "day": "2026-12-02",
-     "range": "29181720712f..f2708b1eead2"
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
     },
     {
      "site": "chrysalis",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
+     "day": "2026-12-02",
+     "range": "29181720712f..f2708b1eead2"
     }
    ],
    "cause": {
@@ -44111,11 +44111,6 @@
    ],
    "peers": [
     {
-     "site": "chrysalis",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
-    },
-    {
      "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
@@ -44124,6 +44119,11 @@
      "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
+    },
+    {
+     "site": "chrysalis",
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
     }
    ],
    "cause": {
@@ -44292,16 +44292,16 @@
    "peers": [
     {
      "site": "chrysalis",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
-    },
-    {
-     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
      "site": "chrysalis",
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
+    },
+    {
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -44910,7 +44910,7 @@
    "btid": 631638077,
    "error": {
     "class": "run",
-    "line": "ENDRUN:",
+    "line": "ENDRUN: | ERROR in BalanceCheckMod.F90 at line 794",
     "phase": "RUN (no final status: the job was probably killed)",
     "others": {},
     "from": "log archive"
@@ -44939,7 +44939,7 @@
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "known failure: ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.elm-elm_gsw_I1850GSWCNPPHSWFMCROP",
-    "why": "Failing since 2026-12-03 (last passed 2026-12-02), but the same test was already failing on 3 other sites (aurora, chrysalis, polaris) before the window, so its cause is older than these changes. Test output: \"ENDRUN:\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.pm-cpu_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.C.JNextIntegration20261204_185229/run/e3sm.log.62654528.261205-001612 on pm-cpu.",
+    "why": "Failing since 2026-12-03 (last passed 2026-12-02), but the same test was already failing on 3 other sites (aurora, chrysalis, polaris) before the window, so its cause is older than these changes. Test output: \"ENDRUN: | ERROR in BalanceCheckMod.F90 at line 794\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.pm-cpu_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.C.JNextIntegration20261204_185229/run/e3sm.log.62654528.261205-001612 on pm-cpu.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -44983,7 +44983,7 @@
    "btid": 631638078,
    "error": {
     "class": "run",
-    "line": "ENDRUN:",
+    "line": "ENDRUN: | ERROR in BalanceCheckMod.F90 at line 794",
     "phase": "RUN (no final status: the job was probably killed)",
     "others": {},
     "from": "log archive"
@@ -45012,7 +45012,7 @@
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "known failure: ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.elm-elm_wc_I1850WCCNPPHSWFMCROP",
-    "why": "Failing since 2026-12-03 (last passed 2026-12-02), but the same test was already failing on 3 other sites (aurora, chrysalis, polaris) before the window, so its cause is older than these changes. Test output: \"ENDRUN:\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JNextIntegration20261204_185229/run/e3sm.log.62654768.261205-024939 on pm-cpu.",
+    "why": "Failing since 2026-12-03 (last passed 2026-12-02), but the same test was already failing on 3 other sites (aurora, chrysalis, polaris) before the window, so its cause is older than these changes. Test output: \"ENDRUN: | ERROR in BalanceCheckMod.F90 at line 794\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JNextIntegration20261204_185229/run/e3sm.log.62654768.261205-024939 on pm-cpu.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -45289,12 +45289,12 @@
    ],
    "peers": [
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -45405,12 +45405,12 @@
    ],
    "peers": [
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -45809,12 +45809,12 @@
    ],
    "peers": [
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -46894,7 +46894,7 @@
    ],
    "peers": [
     {
-     "site": "pm-cpu",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
@@ -46904,7 +46904,7 @@
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "mappy",
+     "site": "pm-cpu",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -47566,7 +47566,7 @@
    "btid": 631638155,
    "error": {
     "class": "run",
-    "line": "forrtl: error (73): floating divide by zero",
+    "line": "forrtl: error (73): floating divide by zero | Image PC Routine Line Source",
     "phase": "RUN (no final status: the job was probably killed)",
     "others": {},
     "from": "log archive"
@@ -47605,7 +47605,7 @@
     "type": "suspected",
     "label": "Probably a code change (not pinned to one change)",
     "group": "one of #8047 cbegeman, #9208 xylar",
-    "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #8047 by cbegeman (cbegeman:ocn/modify-land-ice-melt-equations) [touches mpas-ocean (25 files), changes shared infrastructure, its diff mentions IcoswISC30E3r5, also merged just before the same test started failing on polaris (2026-12-05); against: the same test passes on chrysalis with this change included]; #9208 by xylar (xylar:mpaso/use-pcd-constants) [touches mpas-ocean, mpas-seaice (46 files), its diff mentions IcoswISC30E3r5, also merged just before the same test started failing on polaris (2026-12-05); against: the same test passes on chrysalis with this change included]. Not named because its score (4.96) is below the naming threshold (5.0); 1 other change(s) score within 1.5 of it. Test output: \"forrtl: error (73): floating divide by zero\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.pm-cpu_intel.allactive-wcprodssp.C.JNextIntegration20261204_185229/run/e3sm.log.62663810.261205-085940 on pm-cpu.",
+    "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #8047 by cbegeman (cbegeman:ocn/modify-land-ice-melt-equations) [touches mpas-ocean (25 files), changes shared infrastructure, its diff mentions IcoswISC30E3r5, also merged just before the same test started failing on polaris (2026-12-05); against: the same test passes on chrysalis with this change included]; #9208 by xylar (xylar:mpaso/use-pcd-constants) [touches mpas-ocean, mpas-seaice (46 files), its diff mentions IcoswISC30E3r5, also merged just before the same test started failing on polaris (2026-12-05); against: the same test passes on chrysalis with this change included]. Not named because its score (4.96) is below the naming threshold (5.0); 1 other change(s) score within 1.5 of it. Test output: \"forrtl: error (73): floating divide by zero | Image PC Routine Line Source\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.pm-cpu_intel.allactive-wcprodssp.C.JNextIntegration20261204_185229/run/e3sm.log.62663810.261205-085940 on pm-cpu.",
     "action": "Bisect the onset range f203348d4571..11f0a8b83585 (13 changes) starting with the candidates, or rerun with each candidate reverted. Read /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.pm-cpu_intel.allactive-wcprodssp.C.JNextIntegration20261204_185229/run/e3sm.log.62663810.261205-085940 on pm-cpu first: the error message usually settles it."
    }
   },
@@ -48532,7 +48532,7 @@
    "btid": 628089576,
    "error": {
     "class": "timeout",
-    "line": "[2026-12-04T03:43:34.035] error: *** STEP 62552953.0 ON nid004804 CANCELLED AT 2026-12-04T03:43:34 DUE TO TIME LIMIT ***",
+    "line": "[2026-12-04T03:43:34.035] error: *** STEP 62552953.0 ON nid004804 CANCELLED AT 2026-12-04T03:43:34 DUE TO TIME LIMIT *** | forrtl: error (78): process killed (SIGTERM)",
     "phase": "RUN (no final status: the job was probably killed)",
     "others": {
      "run": "2026-12-03 19:43:34: ERROR: RUN FAIL: Command 'srun --label -n 1024 -N 8 -c 2 --cpu_bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1_PS.northamericax4v1pg2_r025_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.allactive-wcprodrrm_1850.C.JMaint-"
@@ -48563,7 +48563,7 @@
     "type": "machine",
     "label": "Machine or environment",
     "group": "pm-cpu",
-    "why": "Failing since 2026-12-04 (last passed 2026-12-03). It hit a time limit and no merged change explains a slowdown. Test output: \"[2026-12-04T03:43:34.035] error: *** STEP 62552953.0 ON nid004804 CANCELLED AT 2026-12-04T03:43:34 DUE TO TIME LIMIT ***\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1_PS.northamericax4v1pg2_r025_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.allactive-wcprodrrm_1850.C.JMaint-3_0Prod20261203_152329/run/e3sm.log.62552953.261203-190942 on pm-cpu.",
+    "why": "Failing since 2026-12-04 (last passed 2026-12-03). It hit a time limit and no merged change explains a slowdown. Test output: \"[2026-12-04T03:43:34.035] error: *** STEP 62552953.0 ON nid004804 CANCELLED AT 2026-12-04T03:43:34 DUE TO TIME LIMIT *** | forrtl: error (78): process killed (SIGTERM)\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1_PS.northamericax4v1pg2_r025_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.allactive-wcprodrrm_1850.C.JMaint-3_0Prod20261203_152329/run/e3sm.log.62552953.261203-190942 on pm-cpu.",
     "action": "Check the machine: module or system updates, file system and queue status, and whether other builds on the same site fail the same way. Rerun before blaming a change."
    }
   },
@@ -53902,7 +53902,7 @@
    "btid": 630243074,
    "error": {
     "class": "run",
-    "line": "ENDRUN:",
+    "line": "ENDRUN: | ERROR in BalanceCheckMod.F90 at line 794",
     "phase": "RUN (no final status: the job was probably killed)",
     "others": {},
     "from": "log archive"
@@ -53926,7 +53926,7 @@
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_integration_next_intel",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"ENDRUN:\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.pm-cpu_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.C.JNextIntegration20261203_191055/run/e3sm.log.62578570.261204-051919 on pm-cpu.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"ENDRUN: | ERROR in BalanceCheckMod.F90 at line 794\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.pm-cpu_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.C.JNextIntegration20261203_191055/run/e3sm.log.62578570.261204-051919 on pm-cpu.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -53955,7 +53955,7 @@
    "btid": 630243075,
    "error": {
     "class": "run",
-    "line": "ENDRUN:",
+    "line": "ENDRUN: | ERROR in BalanceCheckMod.F90 at line 794",
     "phase": "RUN (no final status: the job was probably killed)",
     "others": {},
     "from": "log archive"
@@ -53979,7 +53979,7 @@
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_integration_next_intel",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"ENDRUN:\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JNextIntegration20261203_191055/run/e3sm.log.62578735.261204-150309 on pm-cpu.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"ENDRUN: | ERROR in BalanceCheckMod.F90 at line 794\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JNextIntegration20261203_191055/run/e3sm.log.62578735.261204-150309 on pm-cpu.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -54195,12 +54195,12 @@
    ],
    "peers": [
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -54311,12 +54311,12 @@
    ],
    "peers": [
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -54587,12 +54587,12 @@
    ],
    "peers": [
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -55516,7 +55516,7 @@
    ],
    "peers": [
     {
-     "site": "pm-cpu",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
@@ -55526,7 +55526,7 @@
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "mappy",
+     "site": "pm-cpu",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -56303,7 +56303,7 @@
    "btid": 630243152,
    "error": {
     "class": "run",
-    "line": "forrtl: error (73): floating divide by zero",
+    "line": "forrtl: error (73): floating divide by zero | Image PC Routine Line Source",
     "phase": "RUN (no final status: the job was probably killed)",
     "others": {},
     "from": "log archive"
@@ -56342,7 +56342,7 @@
     "type": "suspected",
     "label": "Probably a code change (not pinned to one change)",
     "group": "one of #8047 cbegeman, #9208 xylar",
-    "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #8047 by cbegeman (cbegeman:ocn/modify-land-ice-melt-equations) [touches mpas-ocean (25 files), changes shared infrastructure, its diff mentions IcoswISC30E3r5, also merged just before the same test started failing on polaris (2026-12-05); against: the same test passes on chrysalis with this change included]; #9208 by xylar (xylar:mpaso/use-pcd-constants) [touches mpas-ocean, mpas-seaice (46 files), its diff mentions IcoswISC30E3r5, also merged just before the same test started failing on polaris (2026-12-05); against: the same test passes on chrysalis with this change included]. Not named because its score (4.96) is below the naming threshold (5.0); 1 other change(s) score within 1.5 of it. Test output: \"forrtl: error (73): floating divide by zero\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.pm-cpu_intel.allactive-wcprodssp.C.JNextIntegration20261203_191055/run/e3sm.log.62584074.261203-220440 on pm-cpu.",
+    "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #8047 by cbegeman (cbegeman:ocn/modify-land-ice-melt-equations) [touches mpas-ocean (25 files), changes shared infrastructure, its diff mentions IcoswISC30E3r5, also merged just before the same test started failing on polaris (2026-12-05); against: the same test passes on chrysalis with this change included]; #9208 by xylar (xylar:mpaso/use-pcd-constants) [touches mpas-ocean, mpas-seaice (46 files), its diff mentions IcoswISC30E3r5, also merged just before the same test started failing on polaris (2026-12-05); against: the same test passes on chrysalis with this change included]. Not named because its score (4.96) is below the naming threshold (5.0); 1 other change(s) score within 1.5 of it. Test output: \"forrtl: error (73): floating divide by zero | Image PC Routine Line Source\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.pm-cpu_intel.allactive-wcprodssp.C.JNextIntegration20261203_191055/run/e3sm.log.62584074.261203-220440 on pm-cpu.",
     "action": "Bisect the onset range f203348d4571..8bfbb6c6bb9b (9 changes) starting with the candidates, or rerun with each candidate reverted. Read /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.pm-cpu_intel.allactive-wcprodssp.C.JNextIntegration20261203_191055/run/e3sm.log.62584074.261203-220440 on pm-cpu first: the error message usually settles it."
    }
   },
@@ -56526,7 +56526,7 @@
    "btid": 630243162,
    "error": {
     "class": "timeout",
-    "line": "[2026-12-04T08:47:48.635] error: *** STEP 62588270.0 ON nid004474 CANCELLED AT 2026-12-04T08:47:48 DUE TO TIME LIMIT ***",
+    "line": "[2026-12-04T08:47:48.635] error: *** STEP 62588270.0 ON nid004474 CANCELLED AT 2026-12-04T08:47:48 DUE TO TIME LIMIT *** | forrtl: error (78): process killed (SIGTERM)",
     "phase": "RUN (no final status: the job was probably killed)",
     "others": {
      "run": "2026-12-04 00:47:49: ERROR: RUN FAIL: Command 'srun --label -n 1024 -N 8 --kill-on-bad-exit -c 2 --cpu-bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld2.ne30pg2_r05_IcoswISC30E3r5.BGCEXP_CNTL_CNPECACNT_1850.pm-cpu_intel.elm-bgcexp.C.J"
@@ -56558,7 +56558,7 @@
     "type": "machine",
     "label": "Machine or environment",
     "group": "pm-cpu",
-    "why": "Failing since 2026-12-05 (last passed 2026-12-04). It hit a time limit and no merged change explains a slowdown. Test output: \"[2026-12-04T08:47:48.635] error: *** STEP 62588270.0 ON nid004474 CANCELLED AT 2026-12-04T08:47:48 DUE TO TIME LIMIT ***\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld2.ne30pg2_r05_IcoswISC30E3r5.BGCEXP_CNTL_CNPECACNT_1850.pm-cpu_intel.elm-bgcexp.C.JNextIntegration20261203_191055/run/e3sm.log.62588270.261204-001732 on pm-cpu.",
+    "why": "Failing since 2026-12-05 (last passed 2026-12-04). It hit a time limit and no merged change explains a slowdown. Test output: \"[2026-12-04T08:47:48.635] error: *** STEP 62588270.0 ON nid004474 CANCELLED AT 2026-12-04T08:47:48 DUE TO TIME LIMIT *** | forrtl: error (78): process killed (SIGTERM)\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld2.ne30pg2_r05_IcoswISC30E3r5.BGCEXP_CNTL_CNPECACNT_1850.pm-cpu_intel.elm-bgcexp.C.JNextIntegration20261203_191055/run/e3sm.log.62588270.261204-001732 on pm-cpu.",
     "action": "Check the machine: module or system updates, file system and queue status, and whether other builds on the same site fail the same way. Rerun before blaming a change."
    }
   },
@@ -58777,7 +58777,7 @@
    "type": "suspected",
    "label": "Probably a code change (not pinned to one change)",
    "group": "one of #9177 tcclevenger, #9256 odiazib",
-   "why": "Failing since 2026-12-02 (last passed 2026-12-01). Candidates in the onset range: #9177 by tcclevenger (tcclevenger:tcclevenger/update_ekat_mdspan_view_compatible) [touches eamxx (12 files), changes shared infrastructure, edits machine configuration]; #9256 by odiazib (E3SM-Project:odiazib/eamxx/convproc_dz_bug) [changes shared infrastructure, changed paths mention mam4xx, label matches eamxx, branch name matches component]. Not named because 1 other change(s) score within 1.5 of it; for a crash or build failure, touching the component alone is not enough, and there is no log, diff or cross-site evidence. Test output: \"slurmstepd: error: *** STEP 1341371.0 ON chr-0493 CANCELLED AT 2026-12-05T09:43:29 DUE TO TIME LIMIT ***\" The full error is in /lcrc/group/e3sm/e3smtest/scratch/chrys/SMS_D_Ld40.ne4pg2_oQU480.F2010-EAMxx-MAM4xx-MPASSI.chrysalis_intel.eamxx-L72.JMasterEamxx_mam4xx_long_runtime20261205_075623/run/e3sm.log.1341371.261205-080507 on chrysalis.",
+   "why": "Failing since 2026-12-02 (last passed 2026-12-01). Candidates in the onset range: #9177 by tcclevenger (tcclevenger:tcclevenger/update_ekat_mdspan_view_compatible) [touches eamxx (12 files), changes shared infrastructure, edits machine configuration]; #9256 by odiazib (E3SM-Project:odiazib/eamxx/convproc_dz_bug) [changes shared infrastructure, changed paths mention mam4xx, label matches eamxx, branch name matches component]. Not named because 1 other change(s) score within 1.5 of it; for a crash or build failure, touching the component alone is not enough, and there is no log, diff or cross-site evidence. Test output: \"slurmstepd: error: *** STEP 1341371.0 ON chr-0493 CANCELLED AT 2026-12-05T09:43:29 DUE TO TIME LIMIT *** | srun: got SIGCONT\" The full error is in /lcrc/group/e3sm/e3smtest/scratch/chrys/SMS_D_Ld40.ne4pg2_oQU480.F2010-EAMxx-MAM4xx-MPASSI.chrysalis_intel.eamxx-L72.JMasterEamxx_mam4xx_long_runtime20261205_075623/run/e3sm.log.1341371.261205-080507 on chrysalis.",
    "action": "Bisect the onset range 30371d97a402..d5d5a0d7438a (5 changes) starting with the candidates, or rerun with each candidate reverted. Read /lcrc/group/e3sm/e3smtest/scratch/chrys/SMS_D_Ld40.ne4pg2_oQU480.F2010-EAMxx-MAM4xx-MPASSI.chrysalis_intel.eamxx-L72.JMasterEamxx_mam4xx_long_runtime20261205_075623/run/e3sm.log.1341371.261205-080507 on chrysalis first: the error message usually settles it.",
    "members": [
     2
@@ -58895,7 +58895,7 @@
    "type": "machine",
    "label": "Machine or environment",
    "group": "pm-cpu",
-   "why": "Failing since 2026-12-04 (last passed 2026-12-03). It hit a time limit and no merged change explains a slowdown. Test output: \"[2026-12-04T03:43:34.035] error: *** STEP 62552953.0 ON nid004804 CANCELLED AT 2026-12-04T03:43:34 DUE TO TIME LIMIT ***\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1_PS.northamericax4v1pg2_r025_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.allactive-wcprodrrm_1850.C.JMaint-3_0Prod20261203_152329/run/e3sm.log.62552953.261203-190942 on pm-cpu.",
+   "why": "Failing since 2026-12-04 (last passed 2026-12-03). It hit a time limit and no merged change explains a slowdown. Test output: \"[2026-12-04T03:43:34.035] error: *** STEP 62552953.0 ON nid004804 CANCELLED AT 2026-12-04T03:43:34 DUE TO TIME LIMIT *** | forrtl: error (78): process killed (SIGTERM)\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1_PS.northamericax4v1pg2_r025_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.allactive-wcprodrrm_1850.C.JMaint-3_0Prod20261203_152329/run/e3sm.log.62552953.261203-190942 on pm-cpu.",
    "action": "Check the machine: module or system updates, file system and queue status, and whether other builds on the same site fail the same way. Rerun before blaming a change.",
    "members": [
     387,
@@ -59108,8 +59108,8 @@
   {
    "type": "unknown",
    "label": "Unexplained",
-   "group": "pm-cpu: ENDRUN:",
-   "why": "Failing since 2026-12-05 (last passed 2026-12-04). No change in the onset range touches what this test exercises. Test output: \"ENDRUN:\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS.f19_g16.I1850CNECACTCBC.pm-cpu_nvidia.elm-eca.JNextDeveloper20261203_211614/run/e3sm.log.62594464.261204-191352 on pm-cpu.",
+   "group": "pm-cpu: ENDRUN: | ERROR in /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_nvidia/E3SM/components/elm/src/biogeochem/EcosystemBalanceCheckMod.F90 at line 766",
+   "why": "Failing since 2026-12-05 (last passed 2026-12-04). No change in the onset range touches what this test exercises. Test output: \"ENDRUN: | ERROR in /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_nvidia/E3SM/components/elm/src/biogeochem/EcosystemBalanceCheckMod.F90 at line 766\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS.f19_g16.I1850CNECACTCBC.pm-cpu_nvidia.elm-eca.JNextDeveloper20261203_211614/run/e3sm.log.62594464.261204-191352 on pm-cpu.",
    "action": "Read /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS.f19_g16.I1850CNECACTCBC.pm-cpu_nvidia.elm-eca.JNextDeveloper20261203_211614/run/e3sm.log.62594464.261204-191352 on pm-cpu. No change, system error or history explains this failure. Open the test on CDash and read its output.",
    "members": [
     254
@@ -59118,7 +59118,7 @@
     "pm-cpu"
    ],
    "new": 1,
-   "key": "unknown|pm-cpu: ENDRUN:",
+   "key": "unknown|pm-cpu: ENDRUN: | ERROR in /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_nvidia/E3SM/components/elm/src/biogeochem/EcosystemBalanceCheckMod.F90 at line 766",
    "n_tests": 1,
    "builds": [
     "pm-cpu / e3sm_developer_next_nvidia"
@@ -59304,7 +59304,7 @@
    "type": "preexisting",
    "label": "Started before the history window",
    "group": "aurora / e3sm_integration_next_intel",
-   "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"ENDRUN:\" The full error is in /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.aurora_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.JNextIntegration20261204_085648/run/e3sm.log.9159777.261204-090451 on aurora.",
+   "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"ENDRUN: | ERROR in BalanceCheckMod.F90 at line 794\" The full error is in /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.aurora_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.JNextIntegration20261204_085648/run/e3sm.log.9159777.261204-090451 on aurora.",
    "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then.",
    "members": [
     225,
@@ -59376,7 +59376,7 @@
    "type": "preexisting",
    "label": "Started before the history window",
    "group": "polaris / e3sm_integration_next_gnu",
-   "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"ENDRUN:ERROR in /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/elm/src/biogeophys/BalanceCheckMod.F90 at line 794\" The full error is in /eagle/E3SMinput/azamat/scratch/polaris/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.polaris_gnu.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.JNextIntegration20261204_070806/run/e3sm.log.7947792.261204-072415 on polaris.",
+   "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"ENDRUN:ERROR in /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/elm/src/biogeophys/BalanceCheckMod.F90 at line 794 | ERROR: Unknown error submitted to shr_abort_abort.\" The full error is in /eagle/E3SMinput/azamat/scratch/polaris/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.polaris_gnu.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.JNextIntegration20261204_070806/run/e3sm.log.7947792.261204-072415 on polaris.",
    "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then.",
    "members": [
     273,
@@ -59410,7 +59410,7 @@
    "type": "preexisting",
    "label": "Started before the history window",
    "group": "chrysalis / e3sm_integration_master_intel",
-   "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"ERROR: get_proc_bounds ERROR: Calling from inside a threaded region\" The full error is in /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.chrysalis_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.C.JMasterIntegration20261205_035614/run/e3sm.log.1341194.261205-044851 on chrysalis.",
+   "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"ERROR: get_proc_bounds ERROR: Calling from inside a threaded region | Image PC Routine Line Source\" The full error is in /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.chrysalis_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.C.JMasterIntegration20261205_035614/run/e3sm.log.1341194.261205-044851 on chrysalis.",
    "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then.",
    "members": [
     280,
@@ -59444,7 +59444,7 @@
    "type": "preexisting",
    "label": "Started before the history window",
    "group": "chrysalis / e3sm_integration_next_intel",
-   "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"ERROR: get_proc_bounds ERROR: Calling from inside a threaded region\" The full error is in /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.chrysalis_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.C.JNextIntegration20261204_233615/run/e3sm.log.1340970.261205-003056 on chrysalis.",
+   "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"ERROR: get_proc_bounds ERROR: Calling from inside a threaded region | Image PC Routine Line Source\" The full error is in /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.chrysalis_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.C.JNextIntegration20261204_233615/run/e3sm.log.1340970.261205-003056 on chrysalis.",
    "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then.",
    "members": [
     288,
@@ -59574,7 +59574,7 @@
    "type": "preexisting",
    "label": "Started before the history window",
    "group": "pm-cpu / e3sm_superbfb_next_intel",
-   "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"[2026-12-01T08:09:44.092] error: *** STEP 62309453.1 ON nid004701 CANCELLED AT 2026-12-01T08:09:44 DUE TO TIME LIMIT ***\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PEM_Ld3_D.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.pemod-omp1.JNextSuperbfb20261130_090010/run/case2run/e3sm.log.62309453.261130-233903 on pm-cpu.",
+   "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"[2026-12-01T08:09:44.092] error: *** STEP 62309453.1 ON nid004701 CANCELLED AT 2026-12-01T08:09:44 DUE TO TIME LIMIT *** | srun: Job step aborted: Waiting up to 32 seconds for job step to finish.\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PEM_Ld3_D.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.pemod-omp1.JNextSuperbfb20261130_090010/run/case2run/e3sm.log.62309453.261130-233903 on pm-cpu.",
    "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then.",
    "members": [
     279
@@ -59636,7 +59636,7 @@
    "type": "preexisting",
    "label": "Started before the history window",
    "group": "mappy / e3sm_developer_master_gnu",
-   "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"slurmstepd: error: *** STEP 2874663.1 ON localhost CANCELLED AT 2026-12-05T00:12:27 DUE TO TIME LIMIT ***\" The full error is in /home/e3sm-jenkins/acme/scratch/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JMasterDeveloper20261204_210926/run/case2run/e3sm.log.2874663.261204-235518 on mappy.",
+   "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"slurmstepd: error: *** STEP 2874663.1 ON localhost CANCELLED AT 2026-12-05T00:12:27 DUE TO TIME LIMIT *** | srun: got SIGCONT\" The full error is in /home/e3sm-jenkins/acme/scratch/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JMasterDeveloper20261204_210926/run/case2run/e3sm.log.2874663.261204-235518 on mappy.",
    "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then.",
    "members": [
     308
@@ -59668,7 +59668,7 @@
    "type": "preexisting",
    "label": "Started before the history window",
    "group": "mappy / e3sm_developer_next_gnu",
-   "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"slurmstepd: error: *** STEP 2874759.1 ON localhost CANCELLED AT 2026-12-05T03:43:58 DUE TO TIME LIMIT ***\" The full error is in /home/e3sm-jenkins/acme/scratch/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261205_010413/run/case2run/e3sm.log.2874759.261205-032651 on mappy.",
+   "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"slurmstepd: error: *** STEP 2874759.1 ON localhost CANCELLED AT 2026-12-05T03:43:58 DUE TO TIME LIMIT *** | srun: Job step aborted: Waiting up to 32 seconds for job step to finish.\" The full error is in /home/e3sm-jenkins/acme/scratch/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261205_010413/run/case2run/e3sm.log.2874759.261205-032651 on mappy.",
    "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then.",
    "members": [
     314
@@ -59700,7 +59700,7 @@
    "type": "preexisting",
    "label": "Started before the history window",
    "group": "known failure: ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.elm-elm_gsw_I1850GSWCNPPHSWFMCROP",
-   "why": "Failing since 2026-12-03 (last passed 2026-12-02), but the same test was already failing on 3 other sites (aurora, chrysalis, polaris) before the window, so its cause is older than these changes. Test output: \"ENDRUN:\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.pm-cpu_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.C.JNextIntegration20261204_185229/run/e3sm.log.62654528.261205-001612 on pm-cpu.",
+   "why": "Failing since 2026-12-03 (last passed 2026-12-02), but the same test was already failing on 3 other sites (aurora, chrysalis, polaris) before the window, so its cause is older than these changes. Test output: \"ENDRUN: | ERROR in BalanceCheckMod.F90 at line 794\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.pm-cpu_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.C.JNextIntegration20261204_185229/run/e3sm.log.62654528.261205-001612 on pm-cpu.",
    "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then.",
    "members": [
     353
@@ -59732,7 +59732,7 @@
    "type": "preexisting",
    "label": "Started before the history window",
    "group": "known failure: ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.elm-elm_wc_I1850WCCNPPHSWFMCROP",
-   "why": "Failing since 2026-12-03 (last passed 2026-12-02), but the same test was already failing on 3 other sites (aurora, chrysalis, polaris) before the window, so its cause is older than these changes. Test output: \"ENDRUN:\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JNextIntegration20261204_185229/run/e3sm.log.62654768.261205-024939 on pm-cpu.",
+   "why": "Failing since 2026-12-03 (last passed 2026-12-02), but the same test was already failing on 3 other sites (aurora, chrysalis, polaris) before the window, so its cause is older than these changes. Test output: \"ENDRUN: | ERROR in BalanceCheckMod.F90 at line 794\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JNextIntegration20261204_185229/run/e3sm.log.62654768.261205-024939 on pm-cpu.",
    "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then.",
    "members": [
     354
