@@ -116,14 +116,16 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
     want = sorted((f for f in failures if f["category"] in order and f["btid"]), key=lambda f: order[f["category"]])
     want = want[: max(0, opts.max_logs)]
 
-    got_output, saved = [0], [0]
+    got_output, saved, per_slot = [0], [0], Counter()
     info_of = {id(f): info for f, info in zip(failures, infos)}
 
     def read_log(f):
         out = cdash.test_output(f["btid"])
         got_output[0] += bool(out)
-        if out and opts.save_logs and saved[0] < opts.save_logs and f["category"] == "new":
+        slot = (f["site"], f["kind"], f["category"])
+        if out and opts.save_logs and saved[0] < opts.save_logs and per_slot[slot] < 2:
             saved[0] += 1
+            per_slot[slot] += 1
             d = Path(opts.out) / f"logs-{date}"
             d.mkdir(parents=True, exist_ok=True)
             (d / (re.sub(r"[^\w.\-]+", "_", f"{f['site']}__{f['test']}")[:150] + ".txt")).write_text(out)
@@ -286,6 +288,7 @@ def analyze_causes(res: dict, profile: Profile) -> None:
     """
     builds, ch, fails, hints = res["builds"], res["changes"], res["failures"], profile.hints
     medium, ref = profile.w["medium"], res["meta"]["ref"]
+    input_labels = [x.lower() for x in profile.d["input_labels"]]
     new_by_build = Counter(f["build"] for f in fails if f["category"] == "new")
     sites_new = defaultdict(set)
     for f in fails:
@@ -338,7 +341,7 @@ def analyze_causes(res: dict, profile: Profile) -> None:
             nsites = len(sites_new[f["norm"]])
             also = f" The same test newly fails on {nsites} sites, which points at code." if nsites > 1 else ""
             # suspects that the evidence cannot tell apart from the top one
-            tied = [x for x in f["suspects"] if top and x["score"] >= top["score"] - 0.5
+            tied = [x for x in f["suspects"] if top and x["score"] >= max(medium, top["score"] - 1.0)
                     and bool(x.get("declared")) == bool(top.get("declared"))]
             rivals = (f" The evidence does not separate it from {len(tied) - 1} other change(s) in the range: "
                       + ", ".join(who(x["id"]) for x in tied[1:4]) + ".") if len(tied) > 1 else ""
@@ -347,10 +350,19 @@ def analyze_causes(res: dict, profile: Profile) -> None:
             n, c = new_by_build[f["build"]], b["cur"]
             together = (f"{n} of {c['fail'] + c['pass'] + c['notrun']} tests in this build started failing together, "
                         "and none of them newly fails on another site.")
-            if err.get("class") in ("machine", "memory"):
+            lines_by = {err.get("class"): err.get("line"), **(err.get("others") or {})}
+            if "input" in lines_by:
+                ctype, group = "input", f["site"]
+                why = "The test output shows that a required input file is missing on this machine."
+                if "machine" in lines_by:
+                    why += f" Fetching it failed with a system error: \"{lines_by['machine']}\"."
+                adders = [cid for cid in (r["changes"] if r else [])
+                          if any(any(x in l.lower() for x in input_labels) for l in ch[cid]["labels"])]
+                if adders:
+                    why += " In the range, " + ", ".join(who(c) for c in adders[:3]) + " is labelled as changing input data."
+                quote = f" Test output: \"{lines_by['input']}\""
+            elif err.get("class") in ("machine", "memory"):
                 ctype, group, why = "machine", f["site"], "The test output shows a system error."
-            elif err.get("class") == "input":
-                ctype, group, why = "input", f["site"], "The test output shows a missing file."
             elif r and r["method"] == "same-revision":
                 ctype, group = "machine", f["site"]
                 why = "Both days ran the same source revision, so no merge can be responsible."
@@ -445,6 +457,7 @@ def analyze_causes(res: dict, profile: Profile) -> None:
     """
     builds, ch, fails, hints = res["builds"], res["changes"], res["failures"], profile.hints
     medium, ref = profile.w["medium"], res["meta"]["ref"]
+    input_labels = [x.lower() for x in profile.d["input_labels"]]
     new_by_build = Counter(f["build"] for f in fails if f["category"] == "new")
     sites_new = defaultdict(set)
     for f in fails:
@@ -497,7 +510,7 @@ def analyze_causes(res: dict, profile: Profile) -> None:
             nsites = len(sites_new[f["norm"]])
             also = f" The same test newly fails on {nsites} sites, which points at code." if nsites > 1 else ""
             # suspects that the evidence cannot tell apart from the top one
-            tied = [x for x in f["suspects"] if top and x["score"] >= top["score"] - 0.5
+            tied = [x for x in f["suspects"] if top and x["score"] >= max(medium, top["score"] - 1.0)
                     and bool(x.get("declared")) == bool(top.get("declared"))]
             rivals = (f" The evidence does not separate it from {len(tied) - 1} other change(s) in the range: "
                       + ", ".join(who(x["id"]) for x in tied[1:4]) + ".") if len(tied) > 1 else ""
@@ -506,10 +519,19 @@ def analyze_causes(res: dict, profile: Profile) -> None:
             n, c = new_by_build[f["build"]], b["cur"]
             together = (f"{n} of {c['fail'] + c['pass'] + c['notrun']} tests in this build started failing together, "
                         "and none of them newly fails on another site.")
-            if err.get("class") in ("machine", "memory"):
+            lines_by = {err.get("class"): err.get("line"), **(err.get("others") or {})}
+            if "input" in lines_by:
+                ctype, group = "input", f["site"]
+                why = "The test output shows that a required input file is missing on this machine."
+                if "machine" in lines_by:
+                    why += f" Fetching it failed with a system error: \"{lines_by['machine']}\"."
+                adders = [cid for cid in (r["changes"] if r else [])
+                          if any(any(x in l.lower() for x in input_labels) for l in ch[cid]["labels"])]
+                if adders:
+                    why += " In the range, " + ", ".join(who(c) for c in adders[:3]) + " is labelled as changing input data."
+                quote = f" Test output: \"{lines_by['input']}\""
+            elif err.get("class") in ("machine", "memory"):
                 ctype, group, why = "machine", f["site"], "The test output shows a system error."
-            elif err.get("class") == "input":
-                ctype, group, why = "input", f["site"], "The test output shows a missing file."
             elif r and r["method"] == "same-revision":
                 ctype, group = "machine", f["site"]
                 why = "Both days ran the same source revision, so no merge can be responsible."

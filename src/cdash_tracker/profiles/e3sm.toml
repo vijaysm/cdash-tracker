@@ -284,7 +284,7 @@ weight = 1.0
 
 # ---- how CIME's TestStatus.log (the test output on CDash) marks phases -------
 [log]
-fail_pattern = ': (?P<phase>[A-Za-z_0-9]+)(?: \S+)? FAIL(ED)? for test'
+fail_pattern = ': (?P<phase>[A-Za-z_0-9]+)(?: \S+)? FAIL(?:ED)? for test|: ERROR: (?P<phase2>[A-Z_]+) FAIL'
 phase_pattern = ': [A-Za-z_0-9]+(?: \S+)? (PASS(ED)?|FAIL(ED)?|PEND(ING)?|DIFF) for test'
 
 # ---- failure phase from the CDash "details" column -------------------------
