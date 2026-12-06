@@ -81,7 +81,8 @@ def test_cli_writes_site(mock_url, tmp_path):
 def test_probe_runs(mock_url, capsys):
     assert main(["--date", "2026-12-03", "--cdash-url", mock_url, "--probe"]) == 0
     out = capsys.readouterr().out
-    assert "parsed 5 builds" in out and "OK   " in out
+    assert "parsed 5 builds" in out and "15 failed tests in 5 builds" in out
+    assert "GraphQL: available" in out and "source revision: " + "b" * 40 in out
 
 
 def test_generic_profile_end_to_end(run_cli):
@@ -134,3 +135,25 @@ def test_addresses_select_profile_and_project(mock_url):
                                       "--branch", "develop"])
     p = load_profile(args)
     assert (p.cdash_project, p.repo, p.source, p.default_branch) == ("Other", "owner/name", "builtin:generic", "develop")
+
+
+def test_legacy_server_gives_the_same_answer(run_cli):
+    import mock_server
+
+    new, _, _ = run_cli()
+    mock_server.LEGACY_ONLY[0] = True
+    try:
+        old, _, _ = run_cli()
+    finally:
+        mock_server.LEGACY_ONLY[0] = False
+    assert old["meta"]["counts"] == new["meta"]["counts"]
+    assert {f["test"]: f["cause"]["type"] for f in old["failures"] if f["cause"]} == \
+        {f["test"]: f["cause"]["type"] for f in new["failures"] if f["cause"]}
+
+
+def test_revision_from_build_note_and_phase_log(run_cli):
+    res, _, _ = run_cli()
+    b = next(b for b in res["builds"] if b["site"] == "chrysalis")
+    assert b["cur"]["revision"] == "b" * 40 and b["ref"]["revision"] == "a" * 40
+    f = by_test(res)["ERS.ne4pg2_oQU480.F2010.chrysalis_intel.eam-thetahy_sl"]
+    assert f["error"]["phase"] == "MODEL_BUILD" and "undefined reference" in f["error"]["line"]

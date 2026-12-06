@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "cdash-tracker"
-version = "0.3.0"
+version = "0.4.0"
 description = "Diff CDash test failures between two days and rank the merged changes most likely to have caused them."
 readme = "README.md"
 requires-python = ">=3.11"

@@ -45,12 +45,38 @@ def shape(obj, depth=3):
 
 
 class CDash:
-    def __init__(self, http: Http, base: str, project: str):
+    """Client for a CDash server.
+
+    CDash 4/5 answers the build list and the test query through api/v1 and
+    everything about one build or test through GraphQL.  Older servers answer
+    all of it through api/v1 (viewTest, buildSummary, testDetails).  Each
+    method tries the current interface first and falls back to the old one.
+    """
+
+    def __init__(self, http: Http, base: str, project: str, revision_note_pattern: str = ""):
         self.http, self.base, self.project = http, base.rstrip("/"), project
+        self._gql_ok = None
+        self._note_rx = re.compile(revision_note_pattern or r"(?i)\b(?:commit|revision|sha)\b[:= ]+([0-9a-f]{7,40})\b")
 
     def url(self, page, **params):
         return f"{self.base}/api/v1/{page}?{urllib.parse.urlencode(params)}"
 
+    def gql(self, query: str):
+        """Run a GraphQL query; None when the server has no usable GraphQL endpoint."""
+        if self._gql_ok is False:
+            return None
+        try:
+            d = self.http.post_json(f"{self.base}/graphql", {"query": query})
+            if not isinstance(d, dict) or d.get("data") is None:
+                raise RuntimeError(str(d)[:200])
+            self._gql_ok = True
+            return d["data"]
+        except Exception:  # noqa: BLE001 - fall back to api/v1
+            if self._gql_ok is None:
+                self._gql_ok = False
+            return None
+
+    # ------------------------------------------------------------------ builds
     def index(self, date: str, cache=False):
         return self.http.get_json(self.url("index.php", project=self.project, date=date), cache=cache)
 
@@ -67,27 +93,105 @@ class CDash:
                     "group": g.get("name", ""),
                     "site": b.get("site", ""),
                     "buildname": b.get("buildname", ""),
-                    "builddate": b.get("builddatefull") or b.get("builddate") or "",
+                    "builddate": b.get("builddateelapsed") or b.get("builddate") or "",
+                    "start": _int(b.get("builddatefull")),
                     "fail": _int(t.get("fail")),
                     "notrun": _int(t.get("notrun")),
                     "pass": _int(t.get("pass")),
                     "builderrors": _int(comp.get("error")),
                     "url": f"{self.base}/viewTest.php?buildid={bid}",
+                    "revision": None,
                 })
         return out
 
-    def view_test(self, build_id: int, mode="onlyfailed", cache=False):
-        return self.http.get_json(f"{self.base}/api/v1/viewTest.php?buildid={build_id}&{mode}", cache=cache)
+    def build_info(self, build, cache=False) -> None:
+        """Fill build['revision'] (and a start time if missing) from the update step or the build notes."""
+        d = self.gql('{ build(id: "%d") { startTime updateStep { revision } '
+                     'notes(first: 10) { edges { node { name text } } } } }' % build["id"])
+        if d and d.get("build"):
+            b = d["build"]
+            rev = (b.get("updateStep") or {}).get("revision") or ""
+            if not re.fullmatch(r"[0-9a-fA-F]{7,40}", rev.strip()):
+                rev = ""
+                for e in (b.get("notes") or {}).get("edges", []):
+                    m = self._note_rx.search((e.get("node") or {}).get("text") or "")
+                    if m:
+                        rev = m.group(1)
+                        break
+            build["revision"] = rev.strip().lower() or None
+            build["start_iso"] = b.get("startTime") or ""
+            return
+        build["revision"] = self._legacy_revision(build, cache)
 
-    def failed_tests(self, build, include_notrun=False, cache=False):
+    def _legacy_revision(self, build, cache=False):
+        for page in ("buildSummary.php", "viewUpdate.php"):
+            try:
+                data = self.http.get_json(self.url(page, buildid=build["id"]), cache=cache, retries=1)
+            except Exception:  # noqa: BLE001
+                continue
+            rev = find_key(data.get("update", data) if isinstance(data, dict) else data, "revision")
+            if rev and re.fullmatch(r"[0-9a-fA-F]{7,40}", rev):
+                return rev.lower()
+        return None
+
+    # ------------------------------------------------------------------ failed tests
+    def day_failures(self, date: str, include_notrun=False, cache=False):
+        """Every failed test of a testing day in one query. -> {build id: {test name: test}} or None."""
+        out = {}
+        for status in ["Failed"] + (["Not Run"] if include_notrun else []):
+            url = self.url("queryTests.php", project=self.project, date=date, filtercount=1, showfilters=1,
+                           field1="status", compare1=61, value1=status, limit=200000)
+            try:
+                data = self.http.get_json(url, cache=cache)
+            except Exception:  # noqa: BLE001 - old servers: ask build by build instead
+                return None
+            for t in data.get("builds", []):
+                mb = re.search(r"(\d+)", str(t.get("buildSummaryLink", "")))
+                if not mb:
+                    continue
+                link = str(t.get("testDetailsLink") or "")
+                mt = re.search(r"tests?/(\d+)", link)
+                out.setdefault(int(mb.group(1)), {})[t.get("testname", "")] = {
+                    "status": t.get("status") or status,
+                    "details": str(t.get("details") or "").strip(),
+                    "url": f"{self.base}/{link.lstrip('/')}" if link else "",
+                    "btid": int(mt.group(1)) if mt else 0,
+                }
+        return out
+
+    def build_failures(self, build, include_notrun=False, cache=False):
+        """Failed tests of one build: GraphQL, else the old viewTest page."""
+        tests, ok = {}, True
+        for status in ["FAILED"] + (["NOT_RUN"] if include_notrun else []):
+            after = ""
+            while True:
+                d = self.gql('{ build(id: "%d") { tests(first: 100%s, filters: {eq: {status: %s}}) '
+                             '{ pageInfo { hasNextPage endCursor } edges { node { id name status details } } } } }'
+                             % (build["id"], f', after: "{after}"' if after else "", status))
+                if not d or not d.get("build"):
+                    ok = False
+                    break
+                conn = d["build"]["tests"]
+                for e in conn.get("edges", []):
+                    n = e["node"]
+                    tests[n["name"]] = {
+                        "status": "Not Run" if n.get("status") == "NOT_RUN" else "Failed",
+                        "details": str(n.get("details") or "").strip(),
+                        "url": f"{self.base}/tests/{n['id']}", "btid": _int(n["id"]),
+                    }
+                if not conn["pageInfo"].get("hasNextPage"):
+                    break
+                after = conn["pageInfo"]["endCursor"]
+            if not ok:
+                break
+        return tests if ok else self._legacy_failures(build, include_notrun, cache)
+
+    def _legacy_failures(self, build, include_notrun=False, cache=False):
         tests = {}
-        modes = []
-        if build["fail"]:
-            modes.append("onlyfailed")
-        if include_notrun and build["notrun"]:
-            modes.append("onlynotrun")
+        modes = (["onlyfailed"] if build["fail"] else []) + (["onlynotrun"] if include_notrun and build["notrun"] else [])
         for mode in modes:
-            for t in self.view_test(build["id"], mode, cache).get("tests", []):
+            data = self.http.get_json(f"{self.base}/api/v1/viewTest.php?buildid={build['id']}&{mode}", cache=cache)
+            for t in data.get("tests", []):
                 status = str(t.get("status", ""))
                 s = status.lower().replace(" ", "")
                 if s == "passed" or (s == "notrun" and not include_notrun):
@@ -104,20 +208,11 @@ class CDash:
 
     def test_output(self, btid: int, cache=False) -> str:
         """Text a test printed (its log on CDash), or '' when the server does not expose it."""
+        d = self.gql('{ test(id: "%d") { output } }' % btid)
+        if d is not None:
+            return (d.get("test") or {}).get("output") or ""
         try:
             data = self.http.get_json(self.url("testDetails.php", buildtestid=btid), cache=cache, retries=1)
         except Exception:  # noqa: BLE001 - output is optional evidence
             return ""
         return find_key(data.get("test", data) if isinstance(data, dict) else data, "output") or ""
-
-    def revision(self, build, cache=False):
-        """Source revision the build ran from (from the Update step), or None."""
-        for page in ("buildSummary.php", "viewUpdate.php"):
-            try:
-                data = self.http.get_json(self.url(page, buildid=build["id"]), cache=cache)
-            except Exception:
-                continue
-            rev = find_key(data.get("update", data) if isinstance(data, dict) else data, "revision")
-            if rev and re.fullmatch(r"[0-9a-fA-F]{7,40}", rev):
-                return rev.lower()
-        return None

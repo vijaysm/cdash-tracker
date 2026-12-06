@@ -19,8 +19,8 @@ def T(n,d="Failed during RUN",out=""):
 NODE="srun: error: nid001234: task 3: Killed\nsrun: error: node failure on nid001234"
 TESTS={201:[T("SMS.ne4pg2_oQU480.F2010.chrysalis_intel"),T("ERS.f09_g16.I1850ELM.chrysalis_intel.elm-fan","Completed (DIFF)")],
  202:[T("ERP_Ld3.ne4pg2_oQU480.WCYCL1850.pm-cpu_gnu")],204:[T("SMS.T62_oQU120.CMPASO-NYF.anvil_gnu")],
- 301:[T("SMS.ne4pg2_oQU480.F2010.chrysalis_intel"),T("ERS_Ld5.T62_oQU240.GMPAS-IAF.chrysalis_intel","Completed (DIFF)","FAIL ERS_Ld5.T62_oQU240.GMPAS-IAF.chrysalis_intel BASELINE master: DIFF"),T("SMS_D.T62_oQU120.CMPASO-NYF.chrysalis_intel","Completed (DIFF)"),
-      T("ERS.ne4pg2_oQU480.F2010.chrysalis_intel.eam-thetahy_sl","Failed during MODEL_BUILD","ld: dyn_comp.o: undefined reference to `mkl_blas_dgemm'"),T("SMS.r05_r05.RMOSGPCC.chrysalis_intel","Completed (NLCOMP)")],
+ 301:[T("SMS.ne4pg2_oQU480.F2010.chrysalis_intel"),T("ERS_Ld5.T62_oQU240.GMPAS-IAF.chrysalis_intel","Completed (DIFF)","2026-12-03 01:00:00: RUN PASSED for test 'ERS_Ld5'.\n2026-12-03 01:10:00: BASELINE master FAILED for test 'ERS_Ld5'.\nOutput: FAIL ERS_Ld5.T62_oQU240.GMPAS-IAF.chrysalis_intel BASELINE master: DIFF"),T("SMS_D.T62_oQU120.CMPASO-NYF.chrysalis_intel","Completed (DIFF)"),
+      T("ERS.ne4pg2_oQU480.F2010.chrysalis_intel.eam-thetahy_sl","Failed during MODEL_BUILD","2026-12-03 01:00:00: SETUP PASSED for test 'ERS'.\nwarning: No such file or directory (harmless, phase passed)\n2026-12-03 01:10:00: MODEL_BUILD FAILED for test 'ERS'.\nld: dyn_comp.o: undefined reference to `mkl_blas_dgemm'"),T("SMS.r05_r05.RMOSGPCC.chrysalis_intel","Completed (NLCOMP)")],
  302:[T("ERP_Ld3.ne4pg2_oQU480.WCYCL1850.pm-cpu_gnu"),T("SMS.ne30_ne30.F2010.pm-cpu_gnu")],303:[T("shoc_tests_ut_np1","Failed","shoc_tests: Assertion `npbl > 0' failed")],
  306:[T("SMS.ne4pg2_oQU480.F2010.bebop_gnu","Failed during RUN",NODE),T("ERS.f09_g16.I1850ELM.bebop_gnu","Failed during RUN",NODE),T("SMS.T62_oQU120.CMPASO-NYF.bebop_gnu","Failed during RUN",NODE),
       T("ERP.ne4pg2_oQU480.F2010.bebop_gnu"),T("SMS.r05_r05.RMOSGPCC.bebop_gnu"),T("ERS.ne11_oQU240.WCYCL1850.bebop_gnu")],305:[T("SMS.ne4pg2_oQU480.F2010-SCREAMv1.frontier_craygnu-hipgpu")]}
@@ -39,18 +39,45 @@ PRS={7001:("Fix Redi mixing in MPAS-Ocean","alice","alice:alice/ocn/redi-fix",["
  7003:("Update intel modules on chrysalis","carol","carol:carol/machines/chrysalis-intel-update",["Machine Files"],["cime_config/machines/config_machines.xml","cime_config/machines/cmake_macros/intel_chrysalis.cmake"]),
  7004:("Fix typos in docs","dan","dan:dan/docs/typos",[],["docs/index.md","README.md"]),
  7005:("Refactor SHOC interface","erin","erin:erin/eamxx/shoc-refactor",["EAMxx"],["components/eamxx/src/physics/shoc/shoc_main.cpp"])}
+LEGACY_ONLY=[False]   # set True to behave like a CDash 2/3 server (no queryTests, no GraphQL)
+def find_build(bid):
+    for day,bs in DAYS.items():
+        for b in bs:
+            if b["id"]==bid: return day,b
+    return None,None
+def group_of(b): return "E3SM_SCREAM" if "scream" in b["buildname"] else "E3SM_Baselines"
+def test_id(t): return int(t["detailsLink"].split("/")[1])
 class H(BaseHTTPRequestHandler):
     def log_message(self,*a): pass
+    def do_POST(self):
+        body=json.loads(self.rfile.read(int(self.headers.get("Content-Length","0"))) or b"{}"); q=body.get("query",""); data=None
+        if self.path.endswith("/graphql") and not LEGACY_ONLY[0]:
+            if m:=re.search(r'test\(id: "(\d+)"\)',q): data={"test":{"output":OUTPUT.get(int(m[1]),"")}}
+            elif m:=re.search(r'build\(id: "(\d+)"\)',q):
+                bid=int(m[1]); day,b=find_build(bid)
+                if "tests(" in q:
+                    data={"build":{"tests":{"pageInfo":{"hasNextPage":False,"endCursor":""},"edges":[{"node":{"id":str(test_id(t)),"name":t["name"],"status":"FAILED","details":t["details"]}} for t in TESTS.get(bid,[])]}}}
+                else:
+                    notes=[] if "scream" in b["buildname"] else [{"node":{"name":"notes.txt","text":"Commit %s\nTotal testing time 10 seconds\n"%REV[bid]}}]
+                    upd={"revision":REV[bid]} if "scream" in b["buildname"] else None
+                    data={"build":{"startTime":"%sT06:00:00+00:00"%day,"updateStep":upd,"notes":{"edges":notes}}}
+        out=json.dumps({"data":data}).encode() if data is not None else b"{}"
+        self.send_response(200 if data is not None else 404); self.send_header("Content-Type","application/json"); self.end_headers(); self.wfile.write(out)
     def do_GET(self):
         u=urlparse(self.path); q=parse_qs(u.query,keep_blank_values=True); p=u.path; out=None
         if p.endswith("/api/v1/index.php"):
             bs=DAYS.get(q["date"][0],[]); gs={}
             for b in bs: gs.setdefault(b.get("g","E3SM_SCREAM" if "scream" in b["buildname"] else "E3SM_Baselines"),[]).append(b)
             out={"buildgroups":[{"name":g,"builds":l} for g,l in gs.items()]}
-        elif p.endswith("/api/v1/viewTest.php"): out={"tests":TESTS.get(int(q["buildid"][0]),[])}
-        elif p.endswith("/api/v1/testDetails.php"):
+        elif p.endswith("/api/v1/queryTests.php"):
+            if not LEGACY_ONLY[0]:
+                out={"builds":[{"testname":t["name"],"site":b["site"],"group":group_of(b),"buildName":b["buildname"],"details":t["details"]+"\n",
+                     "buildSummaryLink":"builds/%d"%b["id"],"testDetailsLink":"tests/%d"%test_id(t),"status":"Failed"} for b in DAYS.get(q["date"][0],[]) for t in TESTS.get(b["id"],[])]}
+        elif p.endswith("/api/v1/viewTest.php"):
+            if LEGACY_ONLY[0]: out={"tests":TESTS.get(int(q["buildid"][0]),[])}
+        elif p.endswith("/api/v1/testDetails.php") and LEGACY_ONLY[0]:
             o=OUTPUT.get(int(q["buildtestid"][0]),""); out={"test":{"output":o}} if o else None
-        elif p.endswith("/api/v1/buildSummary.php"): out={"build":{"id":1},"update":{"revision":REV[int(q["buildid"][0])],"priorrevision":""}}
+        elif p.endswith("/api/v1/buildSummary.php") and LEGACY_ONLY[0]: out={"build":{"id":1},"update":{"revision":REV[int(q["buildid"][0])],"priorrevision":""}}
         elif "/compare/" in p: out={"status":"ahead","total_commits":len(COMMITS),"commits":COMMITS if q.get("page",["1"])[0]=="1" else []}
         elif m:=re.search(r"/pulls/(\d+)/files$",p): out=[{"filename":f} for f in PRS[int(m[1])][4]]
         elif m:=re.search(r"/pulls/(\d+)$",p):

@@ -7,6 +7,8 @@ cdash_url = "https://my.cdash.org"
 cdash_project = "E3SM"
 repo = "E3SM-Project/E3SM"
 default_branch = "master"
+# CIME uploads a build note "Commit <sha>" instead of a CTest update step.
+revision_note_pattern = 'Commit ([0-9a-f]{7,40})'
 
 # Build name -> branch the build tests.  First match wins; "$0" is the match.
 [[branch_rules]]
@@ -275,6 +277,11 @@ weight = 1.0
 kind = "shared"
 label = "shared infrastructure"
 weight = 1.0
+
+# ---- how CIME's TestStatus.log (the test output on CDash) marks phases -------
+[log]
+fail_pattern = ': (?P<phase>[A-Za-z_0-9]+)(?: \S+)? FAIL(ED)? for test'
+phase_pattern = ': [A-Za-z_0-9]+(?: \S+)? (PASS(ED)?|FAIL(ED)?|PEND(ING)?|DIFF) for test'
 
 # ---- failure phase from the CDash "details" column -------------------------
 [[failure_kinds]]

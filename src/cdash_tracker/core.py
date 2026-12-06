@@ -16,7 +16,7 @@ from .github import GitHub, github_token
 from .http import Http
 from .profile import Profile
 
-BUILD_FIELDS = ("id", "url", "fail", "notrun", "pass", "revision", "builddate")
+BUILD_FIELDS = ("id", "url", "fail", "notrun", "pass", "revision", "builddate", "start")
 
 
 def resolve_date(s: str, today: dt.date, anchor: dt.date | None = None) -> dt.date:
@@ -45,9 +45,14 @@ def collect_day(cdash: CDash, date: dt.date, today: dt.date, opts) -> dict:
         if key not in keep or b["id"] > keep[key]["id"]:
             keep[key] = b
 
+    day = cdash.day_failures(date.isoformat(), opts.include_notrun, cache)
+
     def fill(b):
-        b["tests"] = cdash.failed_tests(b, opts.include_notrun, cache)
-        b["revision"] = cdash.revision(b, cache)
+        want = b["fail"] + (b["notrun"] if opts.include_notrun else 0)
+        tests = (day or {}).get(b["id"], {})
+        if want and len(tests) != want:  # the day query missed some (or is unavailable): ask the build itself
+            tests = cdash.build_failures(b, opts.include_notrun, cache) or tests
+        b["tests"] = tests
         return b
 
     with ThreadPoolExecutor(max_workers=opts.jobs) as ex:
@@ -62,7 +67,7 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
     if ref >= date:
         raise SystemExit("--ref must be earlier than --date")
     http = http or Http(None if opts.no_cache else Path(opts.cache_dir).expanduser(), opts.verbose)
-    cdash = CDash(http, profile.cdash_url, profile.cdash_project)
+    cdash = CDash(http, profile.cdash_url, profile.cdash_project, profile.d["project"].get("revision_note_pattern", ""))
     notes = []
 
     print(f"CDash {profile.cdash_project}: {date} vs {ref}", file=sys.stderr)
@@ -113,8 +118,12 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
 
     def read_log(f):
         f["error"] = profile.error_signature(cdash.test_output(f["btid"]))
-        if f["error"] and f["kind"] == "unknown" and f["error"]["class"] in ("timeout", "build", "diff", "run"):
-            f["kind"] = f["error"]["class"]
+        e = f["error"]
+        if e and e.get("phase") and f["kind"] in ("unknown", "run"):
+            k = profile.failure_kind(e["phase"], f["status"])
+            f["kind"] = k if k != "unknown" else f["kind"]
+        if e and f["kind"] == "unknown" and e["class"] in ("timeout", "build", "diff", "run", "nml", "perf"):
+            f["kind"] = e["class"]
 
     if want:
         with ThreadPoolExecutor(max_workers=opts.jobs) as ex:
@@ -133,6 +142,24 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
     elif not profile.repo:
         notes.append("No repository configured, so failures are diffed but not attributed.")
     new_by_build = Counter(f["build"] for f in failures if f["category"] == "new")
+    # source revisions, only for the builds that need a commit range
+    need = [x for bi, b in enumerate(builds) if b["status"] == "matched" and new_by_build.get(bi)
+            for x in (cur[b["key"]], old[b["key"]])]
+    if need:
+        with ThreadPoolExecutor(max_workers=opts.jobs) as ex:
+            list(ex.map(cdash.build_info, need))
+        for bi, b in enumerate(builds):
+            if b["status"] == "matched" and new_by_build.get(bi):
+                b["cur"]["revision"], b["ref"]["revision"] = cur[b["key"]]["revision"], old[b["key"]]["revision"]
+
+    def window(b):
+        t0, t1 = old[b["key"]].get("start"), cur[b["key"]].get("start")
+        if t0 and t1 and t1 > t0:
+            iso = lambda t: dt.datetime.fromtimestamp(t, dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")  # noqa: E731
+            return iso(t0), iso(t1), "between the start times of the two builds"
+        return (f"{ref.isoformat()}T00:00:00Z", f"{(date + dt.timedelta(days=1)).isoformat()}T00:00:00Z",
+                f"dated {ref} through {date}")
+
     for bi, b in enumerate(builds):
         if b["status"] != "matched" or not new_by_build.get(bi) or gh is None:
             continue
@@ -148,19 +175,23 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
                 r["method"] = "same-revision"
                 r["note"] = "Same source revision on both days."
                 continue
+            commits = None
             if base and head:
-                commits, status, total = gh.commits_between(base, head)
-                r.update(n_commits=total, url=f"{gh.web}/compare/{base}...{head}")
-                if status in ("behind", "diverged"):
-                    r["note"] = (f"History is '{status}' between the two builds (branch reset or rebuilt?); "
-                                 "showing commits only reachable from today's revision.")
-            else:
-                since = f"{ref.isoformat()}T00:00:00Z"
-                until = f"{(date + dt.timedelta(days=1)).isoformat()}T00:00:00Z"
+                try:
+                    commits, status, total = gh.commits_between(base, head)
+                    r.update(n_commits=total, url=f"{gh.web}/compare/{base}...{head}")
+                    if status in ("behind", "diverged"):
+                        r["note"] = (f"History is '{status}' between the two builds (branch reset or rebuilt?); "
+                                     "showing commits only reachable from today's revision.")
+                except urllib.error.HTTPError as e:
+                    r["note"] = (f"GitHub returned {e.code} for the recorded revisions (a local test merge that was "
+                                 "never pushed?). ")
+            if commits is None:
+                since, until, how = window(b)
                 commits = gh.commits_in_window(b["branch"], since, until)
                 r.update(method="time-window", n_commits=len(commits), url=f"{gh.web}/commits/{b['branch']}",
-                         note=f"CDash has no source revision for this build, so the range is every commit on "
-                              f"'{b['branch']}' dated {ref} through {date} (branch guessed from the build name).")
+                         note=r["note"] + f"The range is every commit on '{b['branch']}' {how} "
+                                          "(branch taken from the build name).")
             for ch in gh.changes_from_commits(commits, b["branch"]):
                 d = gh.describe(ch)
                 if d["id"] not in changes:

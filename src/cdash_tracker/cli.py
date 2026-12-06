@@ -119,85 +119,39 @@ def load_profile(args) -> Profile:
 
 
 def probe(profile: Profile, args) -> int:
-    """Show what the server actually returns, so field-name mismatches are easy to spot."""
+    """Show what the server answers, so a new CDash version or project is easy to check."""
     today = dt.datetime.now(dt.timezone.utc).date()
     date = resolve_date(args.date, today).isoformat()
-    cd = CDash(Http(None, True), profile.cdash_url, profile.cdash_project)
+    cd = CDash(Http(None, args.verbose), profile.cdash_url, profile.cdash_project,
+               profile.d["project"].get("revision_note_pattern", ""))
     idx = cd.index(date)
-    groups = idx.get("buildgroups", [])
     print(f"index.php {date}: top-level keys = {sorted(idx)[:40]}")
-    print(f"build groups: {[(g.get('name'), len(g.get('builds', []))) for g in groups]}")
+    print(f"build groups: {[(g.get('name'), len(g.get('builds', []))) for g in idx.get('buildgroups', [])]}")
     builds = cd.builds(date)
-    print(f"parsed {len(builds)} builds; with failures: {sum(1 for b in builds if b['fail'])}")
-    first = next((b for g in groups for b in g.get("builds", [])), None)
-    if first is None:
+    failing = [b for b in builds if b["fail"]]
+    print(f"parsed {len(builds)} builds; with failures: {len(failing)}; failed tests per index: {sum(b['fail'] for b in builds)}")
+    if not builds:
         print("no builds on this day; try another --date")
         return 1
-    print("first build structure:")
-    print(json.dumps(shape(first), indent=1))
-    target = next((b for b in builds if b["fail"]), builds[0])
-    bid, base, proj = target["id"], cd.base, urllib.parse.quote(profile.cdash_project)
-    print(f"\ntarget build {bid} ({target['site']} / {target['buildname']}), CDash reports {target['fail']} failed")
-    failed = f"project={proj}&date={date}&filtercount=1&showfilters=1&field1=status&compare1=61&value1=Failed"
-    candidates = [
-        f"{base}/api/v1/viewTest.php?buildid={bid}&onlyfailed",
-        f"{base}/api/v1/viewTest.php?buildid={bid}&onlyfailed=1",
-        f"{base}/api/v1/viewTest.php?buildid={bid}",
-        f"{base}/api/v1/queryTests.php?{failed}&limit=3",
-        f"{base}/api/v1/queryTests.php?project={proj}&date={date}&limit=3",
-        f"{base}/api/v1/buildSummary.php?buildid={bid}",
-        f"{base}/api/v1/viewUpdate.php?buildid={bid}",
-        f"{base}/api/v1/viewNotes.php?buildid={bid}",
-        f"{base}/api/v1/viewBuildError.php?buildid={bid}",
-        f"{base}/api/v1/testOverview.php?project={proj}&date={date}",
-    ]
-    found = {}
-    for url in candidates:
-        try:
-            data = cd.http.get_json(url, retries=1)
-            found[url] = data
-            print(f"OK   {url}\n{json.dumps(shape(data, 4), indent=1)[:3500]}")
-        except Exception as e:  # noqa: BLE001 - diagnostic output
-            print(f"FAIL {url}: {e}")
-    def gql(label, q, limit=3000):
-        try:
-            data = cd.http.post_json(f"{base}/graphql", {"query": q})
-            print(f"OK   graphql {label}\n{json.dumps(data, indent=1)[:limit]}")
-            return data.get("data") or {}
-        except Exception as e:  # noqa: BLE001
-            print(f"FAIL graphql {label}: {e}")
-            return {}
-
-    tref = "type { name kind ofType { name kind ofType { name kind ofType { name } } } }"
-    gql("query fields", "{ __schema { queryType { fields { name args { name } } } } }", 2500)
-    d = gql("Build field types", "{ __type(name: \"Build\") { fields { name args { name %s } %s } } }" % (tref, tref), 200)
-
-    def leaf(t):
-        while t and not t.get("name"):
-            t = t.get("ofType")
-        return (t or {}).get("name")
-
-    types = {f["name"]: leaf(f["type"]) for f in ((d.get("__type") or {}).get("fields") or [])}
-    print("Build field -> type:", types)
-    for fld in ("updateStep", "notes", "tests", "site", "labels"):
-        if types.get(fld):
-            gql(f"type {types[fld]}", "{ __type(name: \"%s\") { fields { name args { name %s } %s } inputFields { name } } }"
-                % (types[fld], tref, tref), 1800)
-    for tname in ("TestStatus", "BuildTestsFilterInput", "BuildTestsFilterInputMultiFilterInput", "Update", "UpdateStep", "Note"):
-        gql(f"type {tname}", "{ __type(name: \"%s\") { kind enumValues { name } fields { name } inputFields { name %s } } }" % (tname, tref), 1500)
-    raw = [b for g in groups for b in g.get("builds", [])]
-    upd = next((b for b in raw if b.get("hasupdate")), None)
-    print("builds with hasupdate:", sum(1 for b in raw if b.get("hasupdate")), "of", len(raw),
-          "| example:", upd and (upd.get("id"), upd.get("site"), upd.get("buildname")))
-    for label, b in (("failing build", bid), ("build with update", upd and upd.get("id"))):
-        if not b:
-            continue
-        gql(f"{label} {b}: update and notes",
-            "{ build(id: \"%s\") { name startTime endTime submissionTime sourceDirectory command "
-            "updateStep { revision priorRevision command type } notes(first: 3) { edges { node { name text } } } } }" % b, 4000)
-    gql("failed tests with output",
-        "{ build(id: \"%d\") { failedTestsCount notRunTestsCount tests(first: 2, filters: {eq: {status: FAILED}}) "
-        "{ pageInfo { hasNextPage endCursor } edges { node { id name status details output } } } } }" % bid, 5000)
+    day = cd.day_failures(date)
+    print("queryTests.php: " + ("not available (will ask build by build)" if day is None else
+          f"{sum(len(v) for v in day.values())} failed tests in {len(day)} builds"))
+    target = failing[0] if failing else builds[0]
+    print(f"target build {target['id']} ({target['site']} / {target['buildname']}), CDash reports {target['fail']} failed")
+    tests = cd.build_failures(target)
+    print(f"GraphQL: {'available' if cd._gql_ok else 'not available, using api/v1'}; "
+          f"failed tests read for the build: {len(tests)}")
+    cd.build_info(target)
+    print(f"source revision: {target['revision']}")
+    sample = [(n, t) for n, t in tests.items() if t["btid"]][:3]
+    for name, t in sample:
+        out = cd.test_output(t["btid"])
+        print(f"output of {name}: {len(out)} characters; details: {t['details']!r}; signature: {profile.error_signature(out)}")
+    if not sample:
+        print("test output: no test ids found, so logs cannot be read")
+    if args.verbose and failing:
+        print("first build as returned by index.php:")
+        print(json.dumps(shape(next(b for g in idx["buildgroups"] for b in g.get("builds", []))), indent=1))
     return 0
 
 

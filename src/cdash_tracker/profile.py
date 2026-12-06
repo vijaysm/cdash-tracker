@@ -21,6 +21,8 @@ DEFAULTS = {
         "repo": "",
         "github_api": "https://api.github.com",
         "default_branch": "main",
+        # how a build note records the source revision when there is no update step
+        "revision_note_pattern": r"(?i)\b(?:commit|revision|sha)\b[:= ]+([0-9a-f]{7,40})\b",
     },
     "merge": {
         "pr_patterns": [r"Merge pull request #(\d+)", r"\(#(\d+)\)\s*$"],
@@ -59,6 +61,7 @@ DEFAULTS = {
     },
     "default_path": {"kind": "shared", "label": "shared code", "weight": 1.0},
     "auto_components": False,
+    "log": {"fail_pattern": "", "phase_pattern": ""},
     # First matching class wins; within a class, the first matching line of the test output is kept.
     "error_patterns": [
         {"class": "timeout", "pattern": r"DUE TO TIME LIMIT|walltime.{0,20}exceeded|Timeout after|TIMEOUT"},
@@ -110,6 +113,9 @@ class Profile:
         self._label_comp = {k.lower(): v for k, v in self.d["label_components"].items()}
         self._branch_comp = {k.lower(): v for k, v in self.d["branch_components"].items()}
         self._errors = [(r["class"], re.compile(r["pattern"])) for r in self.d["error_patterns"]]
+        log = self.d["log"]
+        self._fail_rx = re.compile(log["fail_pattern"]) if log.get("fail_pattern") else None
+        self._phase_rx = re.compile(log.get("phase_pattern") or log.get("fail_pattern") or "$^")
         self.auto_components = bool(self.d["auto_components"])
 
     # ------------------------------------------------------------------ loading
@@ -158,15 +164,37 @@ class Profile:
         }
 
     def error_signature(self, output: str) -> dict | None:
-        """Pick the most telling error line from a test's output. -> {"class", "line"} or None."""
+        """Pick the most telling error line from a test's output.
+
+        -> {"class", "line", "phase"} or None.  When the profile knows how the
+        log marks a failed phase ([log] fail_pattern), only the part of the log
+        that belongs to the first failed phase is searched, which avoids false
+        matches in the phases that passed.
+        """
         if not output:
             return None
-        text = output if len(output) <= 60000 else output[:10000] + "\n" + output[-50000:]
-        lines = text.splitlines()
+        lines = output.splitlines()
+        phase, system_only = "", False
+        if self._fail_rx:
+            idx = next((i for i, l in enumerate(lines) if self._fail_rx.search(l)), None)
+            if idx is None:
+                system_only = True  # no failed phase recorded: trust only unmistakable system errors
+                lines = lines[-400:]
+            else:
+                phase = self._fail_rx.search(lines[idx]).groupdict().get("phase", "") or ""
+                end = next((i for i in range(idx + 1, len(lines)) if self._phase_rx.search(lines[i])), len(lines))
+                lines = lines[idx:min(end, idx + 400)]
+        elif len(lines) > 3000:
+            lines = lines[:500] + lines[-2500:]
         for cls, rx in self._errors:
+            if system_only and cls not in ("timeout", "machine", "memory"):
+                continue
             for line in lines:
                 if rx.search(line):
-                    return {"class": cls, "line": " ".join(line.split())[:200]}
+                    return {"class": cls, "line": " ".join(line.split())[:220], "phase": phase}
+        if phase:
+            k = self.failure_kind(phase, "Failed")
+            return {"class": k if k != "unknown" else "run", "line": " ".join(lines[0].split())[:220], "phase": phase}
         return None
 
     def failure_kind(self, details: str, status: str) -> str:
