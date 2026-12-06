@@ -1,0 +1,95 @@
+name: On-demand report
+
+# Run the tracker for one or more testing days, without publishing to Pages.
+# Reports, history and the run log are committed to the "data" branch and
+# attached to the run as an artifact.
+
+on:
+  workflow_dispatch:
+    inputs:
+      dates:
+        description: "Testing days, oldest first, separated by spaces (YYYY-MM-DD, today, yesterday)"
+        default: "today"
+      cdash:
+        description: "Dashboard address (blank: repository variable CDASH_ADDRESS, else E3SM)"
+        default: ""
+      source:
+        description: "Source repository address (blank: repository variable SOURCE_REPO)"
+        default: ""
+      extra:
+        description: "Extra cdash-tracker options, e.g. --build integration --site chrysalis"
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-report
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      DATES: ${{ inputs.dates }}
+      CDASH_ADDRESS: ${{ inputs.cdash || vars.CDASH_ADDRESS }}
+      SOURCE_REPO: ${{ inputs.source || vars.SOURCE_REPO }}
+      EXTRA: ${{ inputs.extra }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - run: pip install -e .
+
+      - name: Check out the data branch
+        run: |
+          if git ls-remote --exit-code --heads origin data >/dev/null; then
+            git fetch --depth=1 origin data
+            git worktree add -B data data FETCH_HEAD
+          else
+            git worktree add --orphan -b data data
+          fi
+          mkdir -p data/logs
+
+      - name: Run the tracker
+        run: |
+          args=()
+          [ -n "$CDASH_ADDRESS" ] && args+=("$CDASH_ADDRESS")
+          [ -n "$SOURCE_REPO" ] && args+=(--repo "$SOURCE_REPO")
+          read -ra extra <<< "$EXTRA"
+          log="data/logs/run-${GITHUB_RUN_ID}.log"
+          first="${DATES%% *}"
+          {
+            echo "== probe $first"
+            cdash-tracker "${args[@]}" --date "$first" --probe || echo "PROBE FAILED ($?)"
+            for d in $DATES; do
+              echo "== report $d"
+              cdash-tracker "${args[@]}" "${extra[@]}" --date "$d" --ref -1 \
+                --out data/reports --site-dir data --state data/state.json --no-cache \
+                || echo "REPORT FAILED for $d ($?)"
+            done
+          } 2>&1 | tee "$log"
+          tail -n 60 "$log" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Save reports and history
+        if: always()
+        run: |
+          cd data
+          touch .nojekyll
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "On-demand reports for: $DATES" || echo "nothing to commit"
+          git push origin data
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reports
+          path: |
+            data/reports
+            data/logs
