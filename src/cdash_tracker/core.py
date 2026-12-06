@@ -47,7 +47,7 @@ def collect_day(cdash: CDash, date: dt.date, today: dt.date, opts, only_keys=Non
         if opts.build and not re.search(opts.build, b["buildname"], re.I):
             continue
         key = f"{b['group']} | {b['site']} | {b['buildname']}"
-        b["key"] = key
+        b["key"], b["day"] = key, date
         if key not in keep or b["id"] > keep[key]["id"]:
             keep[key] = b
 
@@ -68,21 +68,28 @@ def collect_day(cdash: CDash, date: dt.date, today: dt.date, opts, only_keys=Non
     return keep
 
 
-def _onset(tl: str):
-    """From a timeline (oldest -> today; F fail, P pass, N not run, . no report), find the
-    start of today's failing streak. -> (onset index, last good index or None, earlier streaks)."""
-    i = len(tl) - 1
-    onset, j = i, i
-    while j >= 0:
-        if tl[j] == "F":
-            onset = j
-        elif tl[j] == "P":
-            break
-        j -= 1
-    good = j if j >= 0 and tl[j] == "P" else None
-    compact = tl[: good + 1 if good is not None else 0].replace(".", "").replace("N", "")
-    earlier = len(re.findall(r"F+", compact))
-    return onset, good, earlier
+def _streaks(tl: str, kinds: list):
+    """Failing streaks in a timeline (oldest -> today; F fail, P pass, N not run, . no report).
+
+    -> list of {start, end, good, kind}: start/end are indices of the first and last
+    failing report, good is the index of the last passing report before it (None when
+    the streak runs back to the start of the window), kind is the failure kind at start.
+    """
+    out, cur, last_p = [], None, None
+    for i, c in enumerate(tl):
+        if c == "F":
+            if cur is None:
+                cur = {"start": i, "end": i, "good": last_p, "kind": kinds[i], "n": 1}
+            else:
+                cur["end"], cur["n"] = i, cur["n"] + 1
+        elif c == "P":
+            if cur is not None:
+                out.append(cur)
+                cur = None
+            last_p = i
+    if cur is not None:
+        out.append(cur)
+    return out
 
 
 def run(profile: Profile, opts, http: Http | None = None) -> dict:
@@ -110,12 +117,45 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
     if not old:
         notes.append(f"No builds found on the reference day {ref}, so nothing can be classified as new or fixed.")
 
-    def timeline(key, name):
-        out = []
+    # The same build (site and build name) can appear under different groups on different days;
+    # history follows the build, preferring the same group.
+    ident = lambda b: f"{b['site']} | {b['buildname']}"  # noqa: E731
+    by_ident = {d: {} for d in days}
+    for d in days:
+        for b in data[d].values():
+            o = by_ident[d].get(ident(b))
+            if o is None or b["id"] > o["id"]:
+                by_ident[d][ident(b)] = b
+
+    def build_on(d, key, idn):
+        return data[d].get(key) or by_ident[d].get(idn)
+
+    def history(key, idn, name):
+        tl, kinds = [], []
         for d in days:
-            b = data[d].get(key)
-            out.append("." if not b else "F" if name in b["tests"] else "N" if name in b["notrun_tests"] else "P")
-        return "".join(out)
+            b = build_on(d, key, idn) if key else by_ident[d].get(idn)
+            if not b:
+                tl.append(".")
+                kinds.append("")
+            elif name in b["tests"]:
+                t = b["tests"][name]
+                tl.append("F")
+                kinds.append(profile.failure_kind(t["details"], t["status"]))
+            else:
+                tl.append("N" if name in b["notrun_tests"] else "P")
+                kinds.append("")
+        return "".join(tl), kinds
+
+    norm_cache = {}
+
+    def norm_of(name, b):
+        k = (name, b["group"], b["buildname"])
+        if k not in norm_cache:
+            info = profile.parse_test(name, b["group"], b["buildname"], b["site"])
+            fl = info["fields"]
+            norm_cache[k] = (".".join(x for x in (fl.get("type"), fl.get("grid"), fl.get("compset"), fl.get("mods")) if x)
+                             if info["structured"] and fl.get("compset") else name), info
+        return norm_cache[k]
 
     # ---- diff failures build by build (today vs reference), with each test's history
     builds, failures, infos = [], [], []
@@ -137,25 +177,28 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
                 cat, t = "fixed", ot[name]
             else:
                 continue  # the build did not report today, so the test cannot be called fixed
-            info = profile.parse_test(name, b["group"], b["buildname"], b["site"])
+            norm, info = norm_of(name, b)
+            info = {**info, "comps": set(info["comps"])}
             infos.append(info)
-            fl = info["fields"]
-            norm = ".".join(x for x in (fl.get("type"), fl.get("grid"), fl.get("compset"), fl.get("mods")) if x) \
-                if info["structured"] and fl.get("compset") else name
-            tl = timeline(key, name)
+            tl, kinds = history(key, ident(b), name)
+            kind0 = profile.failure_kind(t["details"], t["status"])
             f = {
                 "test": name, "category": cat, "status": t["status"], "details": t["details"], "url": t["url"],
-                "kind": profile.failure_kind(t["details"], t["status"]), "build": bi, "group": b["group"],
-                "site": b["site"], "buildname": b["buildname"], "comps": sorted(info["comps"]),
+                "kind": kind0, "kind0": kind0, "build": bi, "group": b["group"],
+                "site": b["site"], "buildname": b["buildname"], "ident": ident(b), "comps": sorted(info["comps"]),
                 "machine": info["machine"], "compiler": info["compiler"], "suspects": [], "hint": "",
                 "norm": norm, "btid": t.get("btid", 0), "error": None, "timeline": tl,
                 "onset": None, "range": None, "attribution": None, "log_path": "", "missing": [],
             }
             if cat != "fixed":
-                oi, gi, earlier = _onset(tl)
-                f["onset"] = {"known": gi is not None, "day": days[oi].isoformat(),
-                              "good_day": days[gi].isoformat() if gi is not None else "",
-                              "recurrences": earlier, "reported_before": tl[:-1].strip(".") != ""}
+                st = _streaks(tl, kinds)
+                last = st[-1] if st and st[-1]["end"] == len(tl) - 1 else None
+                # earlier failures of the same kind that lasted at most two reports and then passed
+                blips = [x for x in st[:-1] if x["kind"] == kind0 and x["n"] <= 2]
+                f["onset"] = {"known": bool(last and last["good"] is not None),
+                              "day": days[last["start"]].isoformat() if last else date.isoformat(),
+                              "good_day": days[last["good"]].isoformat() if last and last["good"] is not None else "",
+                              "recurrences": len(blips), "reported_before": tl[:-1].strip(".") != ""}
             failures.append(f)
 
     # ---- error signatures from the test output (onset failures first, bounded)
@@ -193,7 +236,6 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
         if not got_output[0]:
             notes.append("No test output could be read from CDash, so causes rest on the failure phase and code changes only.")
 
-    # ---- onset build pairs and their source revisions
     gh = None
     if not opts.no_github and profile.repo:
         token = github_token()
@@ -203,21 +245,59 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
     elif not profile.repo:
         notes.append("No repository configured, so failures are diffed but not attributed.")
 
-    def pair(f):
+    # ---- onset build pairs: each current failure's, and every onset of the same test on other builds
+    def pair_of(f):
         o = f["onset"]
         if not o or not o["known"]:
             return None
         key = builds[f["build"]]["key"]
-        return data[dt.date.fromisoformat(o["good_day"])][key], data[dt.date.fromisoformat(o["day"])][key]
+        return (build_on(dt.date.fromisoformat(o["good_day"]), key, f["ident"]),
+                build_on(dt.date.fromisoformat(o["day"]), key, f["ident"]))
 
-    pairs = {}
+    focus_norms = {f["norm"] for f in failures if f["category"] != "fixed" and f["onset"]["known"]}
+    seen_names = defaultdict(set)  # norm -> {(ident, name)} of every failing report in the window
+    for d in days:
+        for b in by_ident[d].values():
+            for name in b["tests"]:
+                nm, _ = norm_of(name, b)
+                if nm in focus_norms:
+                    seen_names[nm].add((ident(b), name))
+    peer_onsets = defaultdict(list)
+    for nm, members in seen_names.items():
+        for idn, name in members:
+            tl, kinds = history(None, idn, name)
+            for x in _streaks(tl, kinds):
+                if x["good"] is None:
+                    continue
+                peer_onsets[nm].append({"ident": idn, "site": idn.split(" | ")[0], "day": days[x["start"]].isoformat(),
+                                        "kind": x["kind"], "pair": (by_ident[days[x["good"]]][idn],
+                                                                    by_ident[days[x["start"]]][idn])})
+
+    main_pairs, peer_pairs = {}, {}
     for f in failures:
-        pr = pair(f)
+        pr = pair_of(f)
         if pr:
-            pairs[(pr[0]["id"], pr[1]["id"])] = pr
-    need = {b["id"]: b for pr in pairs.values() for b in pr if "start_iso" not in b}
+            main_pairs[(pr[0]["id"], pr[1]["id"])] = pr
+    for lst in peer_onsets.values():
+        for p in lst:
+            k = (p["pair"][0]["id"], p["pair"][1]["id"])
+            if k not in main_pairs:
+                peer_pairs[k] = p["pair"]
+
+    # ---- source revisions; a build without one borrows it from a sibling (same site and name, same day)
+    need = {b["id"]: b for pr in list(main_pairs.values()) + list(peer_pairs.values()) for b in pr if "start_iso" not in b}
     with ThreadPoolExecutor(max_workers=opts.jobs) as ex:
         list(ex.map(cdash.build_info, need.values()))
+    for b in need.values():
+        if b.get("revision"):
+            continue
+        sibs = [x for x in data[b["day"]].values() if ident(x) == ident(b) and x["id"] != b["id"]]
+        for x in sibs:
+            if "start_iso" not in x:
+                cdash.build_info(x)
+            if x.get("revision") and abs((x.get("start") or 0) - (b.get("start") or 0)) <= 6 * 3600:
+                b["revision"], b["revision_from"] = x["revision"], x["id"]
+                break
     for b in builds:  # today's and the reference day's revisions, where known
         for side, d in (("cur", cur), ("ref", old)):
             if b[side] and b["key"] in d:
@@ -232,25 +312,29 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
         if not lg.fetch(branches, (days[0] - dt.timedelta(days=60)).isoformat()):
             lg = None
             notes.append("Could not fetch the commit graph locally; ranges come from the GitHub API and the "
-                         "'passes elsewhere' check is skipped.")
+                         "'passes on another machine' check is skipped.")
 
     ranges, raw = {}, {}
-    for (gid, oid), (gb, ob) in pairs.items():
-        branch = profile.branch_for(ob["buildname"])
+
+    def range_key(gb, ob, branch):
         base, head = gb.get("revision"), ob.get("revision")
-        rk = f"{base[:12]}..{head[:12]}" if base and head else f"{branch}@{gb['builddate']}..{ob['builddate']}"
-        for f in failures:
-            pr = pair(f)
-            if pr and (pr[0]["id"], pr[1]["id"]) == (gid, oid):
-                f["range"] = rk
+        return f"{base[:12]}..{head[:12]}" if base and head else f"{branch}@{gb['builddate']}..{ob['builddate']}"
+
+    def resolve(gb, ob, exact_only):
+        branch = profile.branch_for(ob["buildname"])
+        rk = range_key(gb, ob, branch)
         if rk in ranges or gh is None:
-            continue
-        r = ranges[rk] = {"id": rk, "branch": branch, "base": base, "head": head, "method": "revision",
-                          "n_commits": 0, "changes": [], "url": "", "note": "", "good_build": gid, "onset_build": oid}
+            return rk if rk in ranges else None
+        base, head = gb.get("revision"), ob.get("revision")
+        if exact_only and not (base and head):
+            return None
+        r = {"id": rk, "branch": branch, "base": base, "head": head, "method": "revision", "approximate": False,
+             "n_commits": 0, "changes": [], "url": "", "note": "", "good_build": gb["id"], "onset_build": ob["id"]}
         try:
             if base and head and base == head:
                 r["method"], r["note"] = "same-revision", "Same source revision in the last good and the first failing build."
-                continue
+                ranges[rk] = r
+                return rk
             commits = None
             if base and head:
                 commits = lg.commits_between(base, head) if lg else None
@@ -264,27 +348,43 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
                             r["note"] = (f"History is '{status}' between the two builds (branch reset or rebuilt?); "
                                          "showing commits only reachable from the failing build.")
                     except urllib.error.HTTPError as e:
+                        if exact_only:
+                            return None
                         r["note"] = (f"GitHub returned {e.code} for the recorded revisions (a local test merge that "
                                      "was never pushed?). ")
             if commits is None:
+                if exact_only:
+                    return None
+                # No revision: take a generous window, since a build may test code checked out well before it starts.
                 t0, t1 = gb.get("start"), ob.get("start")
                 iso = lambda t: dt.datetime.fromtimestamp(t, dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")  # noqa: E731
-                since, until = (iso(t0), iso(t1)) if t0 and t1 and t1 > t0 else (
-                    f"{(date - dt.timedelta(days=lookback)).isoformat()}T00:00:00Z", f"{date.isoformat()}T23:59:59Z")
+                since = iso(t0 - 86400) if t0 else f"{days[0].isoformat()}T00:00:00Z"
+                until = iso(t1) if t1 else f"{date.isoformat()}T23:59:59Z"
                 commits = gh.commits_in_window(branch, since, until)
-                r.update(method="time-window", n_commits=len(commits), url=f"{gh.web}/commits/{branch}",
-                         note=r["note"] + f"The range is every commit on '{branch}' between the start times of the "
-                                          "two builds (branch taken from the build name).")
+                r.update(method="time-window", approximate=True, n_commits=len(commits), url=f"{gh.web}/commits/{branch}",
+                         note=r["note"] + f"CDash has no source revision for one of the two builds, so this range is "
+                                          f"every commit on '{branch}' from a day before the last good build started "
+                                          "until the failing build started. It is approximate: nobody is named from it, "
+                                          "and it is not used to argue against changes elsewhere.")
             for chg in gh.changes_from_commits(commits, branch):
                 k = f"#{chg['pr']}" if chg["pr"] else chg["sha"][:9]
-                raw.setdefault(k, chg)
+                if not exact_only:
+                    raw.setdefault(k, chg)
                 r["changes"].append(k)
+            ranges[rk] = r
+            return rk
         except RuntimeError as e:
-            r["note"] = f"Could not get the commit range: {e}"
             notes.append(str(e))
-        except urllib.error.HTTPError as e:
-            r["note"] = (f"GitHub returned {e.code} for this range: the revision is not in {profile.repo} "
-                         "(a fork, or a local test merge that was never pushed?).")
+            return None
+        except urllib.error.HTTPError:
+            return None
+
+    main_rk = {k: resolve(gb, ob, False) for k, (gb, ob) in main_pairs.items()}
+    peer_rk = {k: resolve(gb, ob, True) for k, (gb, ob) in list(peer_pairs.items())[: opts.max_peer_ranges]}
+    for f in failures:
+        pr = pair_of(f)
+        if pr:
+            f["range"] = main_rk.get((pr[0]["id"], pr[1]["id"]))
 
     changes, alias = {}, {}
     if gh and raw:
@@ -294,8 +394,9 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
             d["fsum"] = profile.summarize_files(d["files"])
             changes[d["id"]] = d
             alias[k] = d["id"]
-        for r in ranges.values():
-            r["changes"] = list(dict.fromkeys(alias[k] for k in r["changes"]))
+    for r in ranges.values():
+        r["changes"] = list(dict.fromkeys(alias.get(k, k) for k in r["changes"]))
+    used = {k for k in alias.values()}
 
     # ---- score every change in each failure's onset range
     scored = {}
@@ -305,6 +406,8 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
             continue
         ranked = []
         for cid in r["changes"]:
+            if cid not in changes:
+                continue
             ch = changes[cid]
             sc, why, declared, tags = profile.score(ch, info, f["kind"])
             d2, why2, against, tags2 = attribution.diff_evidence(ch, info, f["missing"], profile)
@@ -312,33 +415,37 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
                            "tags": tags | tags2, "declared": declared, "contradicted": False})
         scored[i] = ranked
 
-    # ---- cross-build evidence: the same test starting to fail on other builds
-    peers = defaultdict(list)
+    # ---- cross-build evidence: every onset of the same test, of the same kind, on another build
+    bad_peer = {(f["ident"], f["onset"]["day"]) for f in failures if f["category"] != "fixed" and
+                ((f.get("error") or {}).get("class") in ("machine", "memory") or f["missing"])}
     for i, f in enumerate(failures):
         r = ranges.get(f["range"] or "")
-        if i in scored and r and r["changes"]:
-            peers[(f["norm"], f["kind"])].append(i)
-    for (norm, kind), idx in peers.items():
-        if len(idx) < 2:
+        if i not in scored or not r or r["approximate"]:
             continue
-        for i in idx:
-            others = [j for j in idx if failures[j]["site"] != failures[i]["site"]
-                      or failures[j]["buildname"] != failures[i]["buildname"]]
-            for s in scored[i]:
-                if s["score"] <= 0:
-                    continue
-                inside = [failures[j]["site"] for j in others if s["id"] in ranges[failures[j]["range"]]["changes"]]
-                outside = [failures[j]["site"] for j in others if s["id"] not in ranges[failures[j]["range"]]["changes"]]
-                if inside and not outside:
-                    s["score"] = round(s["score"] + min(2.0, 1.0 * len(inside)), 2)
-                    s["why"].append(f"also in the onset range on {', '.join(sorted(set(inside))[:4])}, where the same "
-                                    "test started failing")
-                    s["tags"].add("cross-build")
-                elif outside and "machine" not in s["tags"]:
-                    s["score"] = round(s["score"] - 3.0, 2)
-                    s["against"].append(f"not in the onset range on {', '.join(sorted(set(outside))[:4])}, where the "
-                                        "same test also started failing")
-                    s["contradicted"] = True
+        peers = []
+        for p in peer_onsets.get(f["norm"], []):
+            k = (p["pair"][0]["id"], p["pair"][1]["id"])
+            prk = main_rk.get(k) or peer_rk.get(k)
+            pr_ = ranges.get(prk or "")
+            if (p["ident"] == f["ident"] or p["kind"] != f["kind0"] or not pr_ or pr_["approximate"]
+                    or pr_["method"] == "same-revision" or (p["ident"], p["day"]) in bad_peer):
+                continue
+            peers.append((p, pr_))
+        f["peers"] = [{"site": p["site"], "day": p["day"], "range": pr_["id"]} for p, pr_ in peers]
+        for s in scored[i]:
+            if s["score"] <= 0:
+                continue
+            inside = sorted({f"{p['site']} ({p['day']})" for p, pr_ in peers if s["id"] in pr_["changes"]})
+            outside = sorted({f"{p['site']} ({p['day']})" for p, pr_ in peers if s["id"] not in pr_["changes"]})
+            if inside and not outside:
+                s["score"] = round(s["score"] + min(2.0, 1.0 * len(inside)), 2)
+                s["why"].append(f"also merged just before the same test started failing on {', '.join(inside[:4])}")
+                s["tags"].add("cross-build")
+            elif outside and "machine" not in s["tags"]:
+                s["score"] = round(s["score"] - 3.0, 2)
+                s["against"].append(f"the same test started failing on {', '.join(outside[:4])} without this change "
+                                    "(it was not in that build's onset range)")
+                s["contradicted"] = True
 
     # ---- 'passes elsewhere' check for crashes: does the test pass on another machine whose code has the change?
     if lg:
@@ -346,10 +453,12 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
         suite = lambda bn: bn.rsplit("_", 1)[0]  # noqa: E731  build name without the compiler
         for i, f in enumerate(failures):
             info = infos[i]
-            if i not in scored or f["kind"] not in attribution.CRASH_KINDS or not info["structured"]:
+            r = ranges.get(f["range"] or "")
+            if (i not in scored or f["kind"] not in attribution.CRASH_KINDS or not info["structured"]
+                    or f["missing"] or (f.get("error") or {}).get("class") in ("input", "machine", "memory")):
                 continue
             fl = info["fields"]
-            for key2, b2 in cur.items():
+            for b2 in cur.values():
                 if budget[0] <= 0:
                     break
                 if b2["site"] == f["site"] or suite(b2["buildname"]) != suite(f["buildname"]):
@@ -376,7 +485,13 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
         if i not in scored:
             continue
         ranked = sorted(scored[i], key=lambda x: -x["score"])
-        f["attribution"] = attribution.decide(ranked, f["kind"], profile)
+        r = ranges.get(f["range"] or "")
+        a = attribution.decide(ranked, f["kind"], profile)
+        if a["status"] == "named" and r and r["approximate"]:
+            a = {**a, "status": "candidates", "confidence": "low",
+                 "reason": "Not named because the onset range is approximate (CDash has no source revision for one "
+                           "of the two builds)."}
+        f["attribution"] = a
         f["suspects"] = [{**s, "tags": sorted(s["tags"]), "confidence": profile.confidence(s["score"])}
                          for s in ranked if s["score"] > 0][: opts.top]
         f["hint"] = profile.hints.get(f["kind"], profile.hints.get("unknown", ""))
@@ -388,6 +503,8 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
         ch["areas"] = sorted(fs["comp_n"], key=lambda c: -fs["comp_n"][c])[:6] + sorted(fs["shared"]) + (
             ["machine files"] if fs["machine_files"] else [])
         ch["sample_files"] = files[:12]
+    for r in ranges.values():  # peer-only ranges keep their PR numbers; the report only needs described ones
+        r["changes"] = [c for c in r["changes"] if c in used] if gh else r["changes"]
 
     counts = Counter(f["category"] for f in failures)
     res = {
@@ -530,6 +647,10 @@ def analyze_causes(res: dict, profile: Profile) -> None:
             why = (f"{since}. {who(cid)} is the only change in the onset range that the evidence singles out "
                    f"({att['confidence']} confidence): {'; '.join(sus[cid]['why'])}."
                    + (f" Counter-evidence: {'; '.join(against)}." if against else ""))
+            also = [x for x in f["suspects"] if x["id"] != cid and x.get("declared") and "component" in x["tags"]]
+            if declared and also:
+                why += (" Also declared answer-changing for this component in the range: "
+                        + "; ".join(f"{who(x['id'])} ({'; '.join(x['against']) or 'not separable'})" for x in also[:3]) + ".")
         elif alone:
             ctype, group = "machine", f["site"]
             why = (f"{since}. {n_start} of {total} tests in this build started failing on the same day, and none of "

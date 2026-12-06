@@ -53,6 +53,8 @@ def build_parser():
     ap.add_argument("--no-clone", action="store_true",
                     help="do not fetch a local commit graph (ranges then come from the GitHub API, and the "
                          "'passes on another machine' check is skipped)")
+    ap.add_argument("--max-peer-ranges", type=int, default=150,
+                    help="at most this many extra commit ranges for onsets of the same test on other builds (default: 150)")
     ap.add_argument("--max-status-checks", type=int, default=80,
                     help="at most this many CDash lookups for the 'passes on another machine' check (default: 80)")
     ap.add_argument("--site-dir", help="also write index.html (latest) and archive.html here; --out must be inside it")

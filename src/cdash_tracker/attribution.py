@@ -98,12 +98,22 @@ def diff_evidence(change: dict, info: dict, missing: list[str], profile) -> tupl
                     tags.add("input-file")
                     break
 
+    # a component's own machine settings (e.g. HOMME's standalone machine files) for this machine
+    machine = info.get("machine", "").lower()
+    tcomps = {c.lower() for c in info.get("comps", ())}
+    own = [f for f in files if re.search(r"machine", f, re.I) and _word(machine, f.lower())
+           and profile.classify_path(f)[0] == "component" and {c.lower() for c in profile.classify_path(f)[1]} & tcomps]
+    if machine and own:
+        s += 2.0
+        why.append(f"edits the {machine} settings of a component this test builds ({own[0].rsplit('/', 1)[-1]})")
+        tags.add("machine")
+
     # machine-file-only changes that cannot reach this machine or compiler
     kinds = [profile.classify_path(f)[0] for f in files]
     counted = [k for k in kinds if k != "ignore"]
     if counted and all(k == "machine" for k in counted):
         mtext = (paths + "\n" + text + "\n" + change.get("title", "")).lower()
-        machine, compiler = info.get("machine", "").lower(), info.get("compiler", "").lower()
+        compiler = info.get("compiler", "").lower()
         mentioned = {c for c in profile.d["compilers"] if _word(c, mtext)}
         if compiler and mentioned and compiler not in mentioned and not _word(machine, mtext):
             s -= 1.5

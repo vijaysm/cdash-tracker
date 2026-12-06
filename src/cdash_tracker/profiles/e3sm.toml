@@ -243,8 +243,11 @@ components = ["omega"]
 pattern = '^(docs/|\.github/)|\.(md|rst)$'
 kind = "ignore"
 
+# Only CIME's machine files configure every CIME case on a machine.  The HOMME and
+# EAMxx machine files configure their standalone builds, so they count as the
+# component (and as machine evidence only for tests of that component).
 [[path_rules]]
-pattern = '^cime_config/machines/|^components/eamxx/cmake/machine-files/|^components/homme/cmake/machineFiles/'
+pattern = '^cime_config/machines/'
 kind = "machine"
 
 [[path_rules]]
