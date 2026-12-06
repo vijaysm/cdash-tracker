@@ -7,8 +7,8 @@
   "cdash_url": "https://my.cdash.org",
   "cdash_project": "E3SM",
   "profile": "builtin:e3sm",
-  "generated": "2026-12-06T04:37:35+00:00",
-  "version": "0.4.0",
+  "generated": "2026-12-06T04:43:19+00:00",
+  "version": "0.5.0",
   "notes": [],
   "api_calls": 552,
   "counts": {
@@ -23,9 +23,9 @@
    "missing_today": 0
   },
   "cause_counts": {
-   "code": 89,
-   "preexisting": 215,
-   "expected": 27,
+   "preexisting": 217,
+   "code": 86,
+   "expected": 28,
    "input": 22,
    "machine": 1,
    "noref": 45
@@ -1524,7 +1524,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": null,
-    "builddate": "21 hours ago",
+    "builddate": "22 hours ago",
     "start": 1796452857
    },
    "ref": {
@@ -1999,7 +1999,7 @@
     "notrun": 0,
     "pass": 221,
     "revision": null,
-    "builddate": "20 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796456309
    },
    "ref": {
@@ -2798,8 +2798,8 @@
    "n_files": 41,
    "areas": [
     "mpas-ocean",
-    "mpas-albany-landice",
-    "mpas-seaice"
+    "mpas-seaice",
+    "mpas-albany-landice"
    ],
    "sample_files": [
     "components/mpas-framework/src/framework/Makefile",
@@ -3657,8 +3657,8 @@
    "n_files": 38,
    "areas": [
     "mpas-albany-landice",
-    "mpas-ocean",
     "mpas-seaice",
+    "mpas-ocean",
     "shared infrastructure"
    ],
    "sample_files": [
@@ -3945,11 +3945,11 @@
     "others": {}
    },
    "cause": {
-    "type": "code",
-    "label": "Code change",
-    "group": "one of #9143 whannah1, #9230 bartgol, #9251 odiazib, #9267 ndkeen, #9269 ndkeen",
-    "why": "#9251 by odiazib (E3SM-Project:odiazib/eamxx/convective_transport_options) merged in the range: touches eamxx (3 files); changes shared infrastructure. The evidence does not separate it from 4 other change(s) in the range: #9267 by ndkeen (E3SM-Project:ndk/homme/HOMMEXX_CUDA_MAX_WARP_PER_TEAM_to_8), #9230 by bartgol (E3SM-Project:bartgol/eamxx/dexpr-free-functions), #9143 by whannah1 (E3SM-Project:whannah/eamxx/fix-beta-F-compsets). Test output: \"2026-12-05 12:23:24: ERROR: RUN FAIL: Command 'mpiexec --label -np 16 -ppn 12 -d 1 --cpu-bind list:1-8:9-16:17-24:25-32:33-40:41-48:53-60:61-68:69-76:77-84:85-92:93-100 --gpu-bind list:0.0:0.1:1.0:1.1:2.0:2.1:3.0:3.1:4.0:4.1:5.0:5.1 --mem-bind list:0:0:0:0:0:0\"",
-    "action": "Read the end of the run log (e3sm.log / cpl.log). Rerun once to rule out a node failure before blaming a change."
+    "type": "preexisting",
+    "label": "Failing before the comparison window",
+    "group": "known failure: ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.eamxx-dpxx-dycomsrf01",
+    "why": "New on this build, but the same test has been failing on 3 other sites (chrysalis, pm-cpu, pm-gpu) since before this range, so the cause is older than these changes. Test output: \"2026-12-05 12:23:24: ERROR: RUN FAIL: Command 'mpiexec --label -np 16 -ppn 12 -d 1 --cpu-bind list:1-8:9-16:17-24:25-32:33-40:41-48:53-60:61-68:69-76:77-84:85-92:93-100 --gpu-bind list:0.0:0.1:1.0:1.1:2.0:2.1:3.0:3.1:4.0:4.1:5.0:5.1 --mem-bind list:0:0:0:0:0:0\"",
+    "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    },
    "since": "2026-12-05",
    "since_exact": true
@@ -3968,6 +3968,7 @@
    "comps": [
     "driver",
     "eam",
+    "eamxx",
     "elm",
     "mosart",
     "mpas-ocean",
@@ -3991,8 +3992,8 @@
    "cause": {
     "type": "preexisting",
     "label": "Failing before the comparison window",
-    "group": "#9271 bartgol: Homme: stop using EKAT's SetCudaFlags macro",
-    "why": "Failing since 2026-12-03. The top suspect on that day was #9271 by bartgol. Test output: \"Cannot write to /lus/flare/projects/E3SMinput/data/ocn/mpas-o/EC30to60E2r2/ocean.EC30to60E2r2.20261118.nc.tmp.b9dc0199e6104d328c83aa8dc6828c39 (Disk quota exceeded).\"",
+    "group": "#9266 bartgol: EAMxx: set the file provenance entries once, after the run type is kno",
+    "why": "Failing since 2026-12-03. The top suspect on that day was #9266 by bartgol. Test output: \"Cannot write to /lus/flare/projects/E3SMinput/data/ocn/mpas-o/EC30to60E2r2/ocean.EC30to60E2r2.20261118.nc.tmp.b9dc0199e6104d328c83aa8dc6828c39 (Disk quota exceeded).\"",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    },
    "since": "2026-12-03",
@@ -4000,24 +4001,24 @@
    "onset_suspects": [
     {
      "author": "bartgol",
-     "id": "#9271",
+     "id": "#9266",
      "score": 4.0,
-     "title": "Homme: stop using EKAT's SetCudaFlags macro",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9271"
+     "title": "EAMxx: set the file provenance entries once, after the run type is known",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9266"
     },
     {
-     "author": "xylar",
-     "id": "#9208",
+     "author": "bogensch",
+     "id": "#9099",
      "score": 4.0,
-     "title": "v4 Use shared physical constants in MPAS-Ocean",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9208"
+     "title": "EAMxx: Turn hard coded SHOC shear production parameter to runtime namelist",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9099"
     },
     {
-     "author": "odiazib",
-     "id": "#9256",
-     "score": 1.0,
-     "title": "EAMxx: update mam4xx submodule to address issues in computing dz within convproc logic",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9256"
+     "author": "whannah1",
+     "id": "#9052",
+     "score": 4.0,
+     "title": "Add ZM Turbulent Fractional Mixing Parameter",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9052"
     }
    ]
   },
@@ -4153,16 +4154,6 @@
      "declared": false
     },
     {
-     "id": "#8047",
-     "score": 3.0,
-     "confidence": "medium",
-     "why": [
-      "changes shared infrastructure",
-      "declared non-BFB and the test shows a baseline DIFF"
-     ],
-     "declared": true
-    },
-    {
      "id": "#9018",
      "score": 3.0,
      "confidence": "medium",
@@ -4181,6 +4172,17 @@
       "declared BFB (less likely for a DIFF)"
      ],
      "declared": false
+    },
+    {
+     "id": "#8047",
+     "score": 1.5,
+     "confidence": "low",
+     "why": [
+      "changes shared infrastructure",
+      "declared non-BFB and the test shows a baseline DIFF",
+      "its labels concern mpas-ocean only"
+     ],
+     "declared": true
     }
    ],
    "hint": "If the top suspect declares itself non-BFB, the DIFF is expected: bless baselines for this machine and compiler. Otherwise rerun the test at the reference revision to confirm, then bisect the merges in the range.",
@@ -4237,16 +4239,6 @@
      "declared": false
     },
     {
-     "id": "#8047",
-     "score": 3.0,
-     "confidence": "medium",
-     "why": [
-      "changes shared infrastructure",
-      "declared non-BFB and the test shows a baseline DIFF"
-     ],
-     "declared": true
-    },
-    {
      "id": "#9018",
      "score": 3.0,
      "confidence": "medium",
@@ -4265,6 +4257,17 @@
       "declared BFB (less likely for a DIFF)"
      ],
      "declared": false
+    },
+    {
+     "id": "#8047",
+     "score": 1.5,
+     "confidence": "low",
+     "why": [
+      "changes shared infrastructure",
+      "declared non-BFB and the test shows a baseline DIFF",
+      "its labels concern mpas-ocean only"
+     ],
+     "declared": true
     }
    ],
    "hint": "If the top suspect declares itself non-BFB, the DIFF is expected: bless baselines for this machine and compiler. Otherwise rerun the test at the reference revision to confirm, then bisect the merges in the range.",
@@ -4321,16 +4324,6 @@
      "declared": false
     },
     {
-     "id": "#8047",
-     "score": 3.0,
-     "confidence": "medium",
-     "why": [
-      "changes shared infrastructure",
-      "declared non-BFB and the test shows a baseline DIFF"
-     ],
-     "declared": true
-    },
-    {
      "id": "#9018",
      "score": 3.0,
      "confidence": "medium",
@@ -4349,6 +4342,17 @@
       "declared BFB (less likely for a DIFF)"
      ],
      "declared": false
+    },
+    {
+     "id": "#8047",
+     "score": 1.5,
+     "confidence": "low",
+     "why": [
+      "changes shared infrastructure",
+      "declared non-BFB and the test shows a baseline DIFF",
+      "its labels concern mpas-ocean only"
+     ],
+     "declared": true
     }
    ],
    "hint": "If the top suspect declares itself non-BFB, the DIFF is expected: bless baselines for this machine and compiler. Otherwise rerun the test at the reference revision to confirm, then bisect the merges in the range.",
@@ -4394,17 +4398,6 @@
      "declared": true
     },
     {
-     "id": "#8047",
-     "score": 5.0,
-     "confidence": "high",
-     "why": [
-      "changes shared infrastructure",
-      "changed paths mention fluxes",
-      "declared non-BFB and the test shows a baseline DIFF"
-     ],
-     "declared": true
-    },
-    {
      "id": "#9251",
      "score": 3.75,
      "confidence": "medium",
@@ -4414,6 +4407,18 @@
       "declared BFB (less likely for a DIFF)"
      ],
      "declared": false
+    },
+    {
+     "id": "#8047",
+     "score": 3.5,
+     "confidence": "medium",
+     "why": [
+      "changes shared infrastructure",
+      "changed paths mention fluxes",
+      "declared non-BFB and the test shows a baseline DIFF",
+      "its labels concern mpas-ocean only"
+     ],
+     "declared": true
     },
     {
      "id": "#9018",
@@ -4443,8 +4448,8 @@
    "cause": {
     "type": "code",
     "label": "Code change",
-    "group": "one of #8047 cbegeman, #8814 whannah1",
-    "why": "#8814 by whannah1 (E3SM-Project:whannah/eamxx/add-rayleigh-friction) merged in the range: touches eamxx (27 files); declared non-BFB and the test shows a baseline DIFF. The evidence does not separate it from 1 other change(s) in the range: #8047 by cbegeman (cbegeman:ocn/modify-land-ice-melt-equations).",
+    "group": "#8814 whannah1: EAMxx: add rayleigh_friction physics process",
+    "why": "#8814 by whannah1 (E3SM-Project:whannah/eamxx/add-rayleigh-friction) merged in the range: touches eamxx (27 files); declared non-BFB and the test shows a baseline DIFF.",
     "action": "If the top suspect declares itself non-BFB, the DIFF is expected: bless baselines for this machine and compiler. Otherwise rerun the test at the reference revision to confirm, then bisect the merges in the range."
    },
    "since": "2026-12-05",
@@ -4490,16 +4495,6 @@
      "declared": false
     },
     {
-     "id": "#8047",
-     "score": 3.0,
-     "confidence": "medium",
-     "why": [
-      "changes shared infrastructure",
-      "declared non-BFB and the test shows a baseline DIFF"
-     ],
-     "declared": true
-    },
-    {
      "id": "#9018",
      "score": 3.0,
      "confidence": "medium",
@@ -4518,6 +4513,17 @@
       "declared BFB (less likely for a DIFF)"
      ],
      "declared": false
+    },
+    {
+     "id": "#8047",
+     "score": 1.5,
+     "confidence": "low",
+     "why": [
+      "changes shared infrastructure",
+      "declared non-BFB and the test shows a baseline DIFF",
+      "its labels concern mpas-ocean only"
+     ],
+     "declared": true
     }
    ],
    "hint": "If the top suspect declares itself non-BFB, the DIFF is expected: bless baselines for this machine and compiler. Otherwise rerun the test at the reference revision to confirm, then bisect the merges in the range.",
@@ -4574,16 +4580,6 @@
      "declared": false
     },
     {
-     "id": "#8047",
-     "score": 3.0,
-     "confidence": "medium",
-     "why": [
-      "changes shared infrastructure",
-      "declared non-BFB and the test shows a baseline DIFF"
-     ],
-     "declared": true
-    },
-    {
      "id": "#9018",
      "score": 3.0,
      "confidence": "medium",
@@ -4602,6 +4598,17 @@
       "declared BFB (less likely for a DIFF)"
      ],
      "declared": false
+    },
+    {
+     "id": "#8047",
+     "score": 1.5,
+     "confidence": "low",
+     "why": [
+      "changes shared infrastructure",
+      "declared non-BFB and the test shows a baseline DIFF",
+      "its labels concern mpas-ocean only"
+     ],
+     "declared": true
     }
    ],
    "hint": "If the top suspect declares itself non-BFB, the DIFF is expected: bless baselines for this machine and compiler. Otherwise rerun the test at the reference revision to confirm, then bisect the merges in the range.",
@@ -4658,16 +4665,6 @@
      "declared": false
     },
     {
-     "id": "#8047",
-     "score": 3.0,
-     "confidence": "medium",
-     "why": [
-      "changes shared infrastructure",
-      "declared non-BFB and the test shows a baseline DIFF"
-     ],
-     "declared": true
-    },
-    {
      "id": "#9018",
      "score": 3.0,
      "confidence": "medium",
@@ -4686,6 +4683,17 @@
       "declared BFB (less likely for a DIFF)"
      ],
      "declared": false
+    },
+    {
+     "id": "#8047",
+     "score": 1.5,
+     "confidence": "low",
+     "why": [
+      "changes shared infrastructure",
+      "declared non-BFB and the test shows a baseline DIFF",
+      "its labels concern mpas-ocean only"
+     ],
+     "declared": true
     }
    ],
    "hint": "If the top suspect declares itself non-BFB, the DIFF is expected: bless baselines for this machine and compiler. Otherwise rerun the test at the reference revision to confirm, then bisect the merges in the range.",
@@ -5409,11 +5417,11 @@
      "url": "https://github.com/E3SM-Project/E3SM/pull/9106"
     },
     {
-     "author": "xylar",
-     "id": "#9208",
-     "score": 4.0,
-     "title": "v4 Use shared physical constants in MPAS-Ocean",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9208"
+     "author": "bartgol",
+     "id": "#9230",
+     "score": 3.57,
+     "title": "EAMxx: support function-call syntax f(..) in diagnostic expressions",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9230"
     }
    ]
   },
@@ -6454,11 +6462,11 @@
      "url": "https://github.com/E3SM-Project/E3SM/pull/9106"
     },
     {
-     "author": "xylar",
-     "id": "#9208",
-     "score": 4.0,
-     "title": "v4 Use shared physical constants in MPAS-Ocean",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9208"
+     "author": "bartgol",
+     "id": "#9230",
+     "score": 3.57,
+     "title": "EAMxx: support function-call syntax f(..) in diagnostic expressions",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9230"
     }
    ]
   },
@@ -6641,6 +6649,7 @@
    "comps": [
     "driver",
     "eam",
+    "eamxx",
     "elm",
     "mosart",
     "mpas-ocean",
@@ -6673,16 +6682,16 @@
     {
      "author": "whannah1",
      "id": "#8870",
-     "score": 3.0,
+     "score": 6.0,
      "title": "Update default set_cld_frac_r_to_one for all grids",
      "url": "https://github.com/E3SM-Project/E3SM/pull/8870"
     },
     {
-     "author": "bartgol",
-     "id": "#9262",
-     "score": 3.0,
-     "title": "Homme: fix cuda crash with internal diagnostics by using rank N-1 MDRangePolicy in hash reductions",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9262"
+     "author": "brhillman",
+     "id": "#9106",
+     "score": 6.0,
+     "title": "EAMxx: Add asymmetric VIS/NIR split of RRTMGP transition band",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9106"
     }
    ]
   },
@@ -14891,6 +14900,7 @@
    "comps": [
     "driver",
     "eam",
+    "eamxx",
     "elm",
     "mosart",
     "mpas-ocean",
@@ -16237,11 +16247,11 @@
      "url": "https://github.com/E3SM-Project/E3SM/pull/9106"
     },
     {
-     "author": "xylar",
-     "id": "#9208",
-     "score": 4.0,
-     "title": "v4 Use shared physical constants in MPAS-Ocean",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9208"
+     "author": "bartgol",
+     "id": "#9230",
+     "score": 3.57,
+     "title": "EAMxx: support function-call syntax f(..) in diagnostic expressions",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9230"
     }
    ]
   },
@@ -17282,11 +17292,11 @@
      "url": "https://github.com/E3SM-Project/E3SM/pull/9106"
     },
     {
-     "author": "xylar",
-     "id": "#9208",
-     "score": 4.0,
-     "title": "v4 Use shared physical constants in MPAS-Ocean",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9208"
+     "author": "bartgol",
+     "id": "#9230",
+     "score": 3.57,
+     "title": "EAMxx: support function-call syntax f(..) in diagnostic expressions",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9230"
     }
    ]
   },
@@ -17469,6 +17479,7 @@
    "comps": [
     "driver",
     "eam",
+    "eamxx",
     "elm",
     "mosart",
     "mpas-ocean",
@@ -17501,16 +17512,16 @@
     {
      "author": "whannah1",
      "id": "#8870",
-     "score": 3.0,
+     "score": 6.0,
      "title": "Update default set_cld_frac_r_to_one for all grids",
      "url": "https://github.com/E3SM-Project/E3SM/pull/8870"
     },
     {
-     "author": "bartgol",
-     "id": "#9262",
-     "score": 3.0,
-     "title": "Homme: fix cuda crash with internal diagnostics by using rank N-1 MDRangePolicy in hash reductions",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9262"
+     "author": "brhillman",
+     "id": "#9106",
+     "score": 6.0,
+     "title": "EAMxx: Add asymmetric VIS/NIR split of RRTMGP transition band",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9106"
     }
    ]
   },
@@ -17756,16 +17767,6 @@
      "declared": false
     },
     {
-     "id": "#9177",
-     "score": 2.0,
-     "confidence": "low",
-     "why": [
-      "changes shared infrastructure",
-      "edits machine configuration"
-     ],
-     "declared": false
-    },
-    {
      "id": "#9258",
      "score": 1.0,
      "confidence": "low",
@@ -17775,7 +17776,16 @@
      "declared": false
     },
     {
-     "id": "#9210",
+     "id": "#9274",
+     "score": 1.0,
+     "confidence": "low",
+     "why": [
+      "edits machine configuration"
+     ],
+     "declared": false
+    },
+    {
+     "id": "#9261",
      "score": 1.0,
      "confidence": "low",
      "why": [
@@ -17908,16 +17918,6 @@
      "declared": false
     },
     {
-     "id": "#9177",
-     "score": 2.0,
-     "confidence": "low",
-     "why": [
-      "changes shared infrastructure",
-      "edits machine configuration"
-     ],
-     "declared": false
-    },
-    {
      "id": "#9258",
      "score": 1.0,
      "confidence": "low",
@@ -17927,7 +17927,16 @@
      "declared": false
     },
     {
-     "id": "#9210",
+     "id": "#9274",
+     "score": 1.0,
+     "confidence": "low",
+     "why": [
+      "edits machine configuration"
+     ],
+     "declared": false
+    },
+    {
+     "id": "#9261",
      "score": 1.0,
      "confidence": "low",
      "why": [
@@ -17996,16 +18005,6 @@
      "declared": false
     },
     {
-     "id": "#9177",
-     "score": 2.0,
-     "confidence": "low",
-     "why": [
-      "changes shared infrastructure",
-      "edits machine configuration"
-     ],
-     "declared": false
-    },
-    {
      "id": "#9258",
      "score": 1.0,
      "confidence": "low",
@@ -18015,7 +18014,16 @@
      "declared": false
     },
     {
-     "id": "#9210",
+     "id": "#9274",
+     "score": 1.0,
+     "confidence": "low",
+     "why": [
+      "edits machine configuration"
+     ],
+     "declared": false
+    },
+    {
+     "id": "#9261",
      "score": 1.0,
      "confidence": "low",
      "why": [
@@ -18084,16 +18092,6 @@
      "declared": false
     },
     {
-     "id": "#9177",
-     "score": 2.0,
-     "confidence": "low",
-     "why": [
-      "changes shared infrastructure",
-      "edits machine configuration"
-     ],
-     "declared": false
-    },
-    {
      "id": "#9258",
      "score": 1.0,
      "confidence": "low",
@@ -18103,7 +18101,16 @@
      "declared": false
     },
     {
-     "id": "#9210",
+     "id": "#9274",
+     "score": 1.0,
+     "confidence": "low",
+     "why": [
+      "edits machine configuration"
+     ],
+     "declared": false
+    },
+    {
+     "id": "#9261",
      "score": 1.0,
      "confidence": "low",
      "why": [
@@ -18296,16 +18303,6 @@
      "declared": false
     },
     {
-     "id": "#9177",
-     "score": 2.0,
-     "confidence": "low",
-     "why": [
-      "changes shared infrastructure",
-      "edits machine configuration"
-     ],
-     "declared": false
-    },
-    {
      "id": "#9258",
      "score": 1.0,
      "confidence": "low",
@@ -18315,7 +18312,16 @@
      "declared": false
     },
     {
-     "id": "#9210",
+     "id": "#9274",
+     "score": 1.0,
+     "confidence": "low",
+     "why": [
+      "edits machine configuration"
+     ],
+     "declared": false
+    },
+    {
+     "id": "#9261",
      "score": 1.0,
      "confidence": "low",
      "why": [
@@ -18384,16 +18390,6 @@
      "declared": false
     },
     {
-     "id": "#9177",
-     "score": 2.0,
-     "confidence": "low",
-     "why": [
-      "changes shared infrastructure",
-      "edits machine configuration"
-     ],
-     "declared": false
-    },
-    {
      "id": "#9258",
      "score": 1.0,
      "confidence": "low",
@@ -18403,7 +18399,16 @@
      "declared": false
     },
     {
-     "id": "#9210",
+     "id": "#9274",
+     "score": 1.0,
+     "confidence": "low",
+     "why": [
+      "edits machine configuration"
+     ],
+     "declared": false
+    },
+    {
+     "id": "#9261",
      "score": 1.0,
      "confidence": "low",
      "why": [
@@ -18472,12 +18477,12 @@
      "declared": false
     },
     {
-     "id": "#9177",
+     "id": "#9210",
      "score": 2.0,
      "confidence": "low",
      "why": [
-      "changes shared infrastructure",
-      "edits machine configuration"
+      "edits machine configuration",
+      "label matches mpas-albany-landice"
      ],
      "declared": false
     },
@@ -18491,7 +18496,7 @@
      "declared": false
     },
     {
-     "id": "#9210",
+     "id": "#9274",
      "score": 1.0,
      "confidence": "low",
      "why": [
@@ -18536,14 +18541,37 @@
    "comps": [
     "driver",
     "eam",
+    "eamxx",
     "elm",
     "mosart",
     "mpas-ocean",
-    "mpas-seaice"
+    "mpas-seaice",
+    "omega"
    ],
    "machine": "aurora",
    "compiler": "intel",
    "suspects": [
+    {
+     "id": "#9177",
+     "score": 5.79,
+     "confidence": "high",
+     "why": [
+      "touches eamxx (11 files)",
+      "changes shared infrastructure",
+      "edits machine configuration"
+     ],
+     "declared": false
+    },
+    {
+     "id": "#9267",
+     "score": 5.0,
+     "confidence": "high",
+     "why": [
+      "touches eam, eamxx (6 files)",
+      "edits machine configuration"
+     ],
+     "declared": false
+    },
     {
      "id": "#8047",
      "score": 4.96,
@@ -18555,40 +18583,22 @@
      "declared": false
     },
     {
-     "id": "#9267",
-     "score": 4.6,
+     "id": "#9251",
+     "score": 4.75,
      "confidence": "medium",
      "why": [
-      "touches eam (3 files)",
-      "edits machine configuration"
+      "touches eamxx (3 files)",
+      "changes shared infrastructure"
      ],
      "declared": false
     },
     {
-     "id": "#9269",
-     "score": 4.17,
+     "id": "#9230",
+     "score": 4.57,
      "confidence": "medium",
      "why": [
-      "touches eam (1 files)",
-      "edits machine configuration"
-     ],
-     "declared": false
-    },
-    {
-     "id": "#9271",
-     "score": 4.0,
-     "confidence": "medium",
-     "why": [
-      "touches eam (1 files)"
-     ],
-     "declared": false
-    },
-    {
-     "id": "#9208",
-     "score": 4.0,
-     "confidence": "medium",
-     "why": [
-      "touches mpas-ocean, mpas-seaice (46 files)"
+      "touches eamxx (4 files)",
+      "changes shared infrastructure"
      ],
      "declared": false
     }
@@ -18650,16 +18660,6 @@
      "declared": false
     },
     {
-     "id": "#9177",
-     "score": 2.0,
-     "confidence": "low",
-     "why": [
-      "changes shared infrastructure",
-      "edits machine configuration"
-     ],
-     "declared": false
-    },
-    {
      "id": "#9258",
      "score": 1.0,
      "confidence": "low",
@@ -18669,7 +18669,16 @@
      "declared": false
     },
     {
-     "id": "#9210",
+     "id": "#9274",
+     "score": 1.0,
+     "confidence": "low",
+     "why": [
+      "edits machine configuration"
+     ],
+     "declared": false
+    },
+    {
+     "id": "#9261",
      "score": 1.0,
      "confidence": "low",
      "why": [
@@ -18738,16 +18747,6 @@
      "declared": false
     },
     {
-     "id": "#9177",
-     "score": 2.0,
-     "confidence": "low",
-     "why": [
-      "changes shared infrastructure",
-      "edits machine configuration"
-     ],
-     "declared": false
-    },
-    {
      "id": "#9258",
      "score": 1.0,
      "confidence": "low",
@@ -18757,7 +18756,16 @@
      "declared": false
     },
     {
-     "id": "#9210",
+     "id": "#9274",
+     "score": 1.0,
+     "confidence": "low",
+     "why": [
+      "edits machine configuration"
+     ],
+     "declared": false
+    },
+    {
+     "id": "#9261",
      "score": 1.0,
      "confidence": "low",
      "why": [
@@ -18919,16 +18927,6 @@
      "declared": false
     },
     {
-     "id": "#9177",
-     "score": 2.0,
-     "confidence": "low",
-     "why": [
-      "changes shared infrastructure",
-      "edits machine configuration"
-     ],
-     "declared": false
-    },
-    {
      "id": "#9258",
      "score": 1.0,
      "confidence": "low",
@@ -18938,7 +18936,16 @@
      "declared": false
     },
     {
-     "id": "#9210",
+     "id": "#9274",
+     "score": 1.0,
+     "confidence": "low",
+     "why": [
+      "edits machine configuration"
+     ],
+     "declared": false
+    },
+    {
+     "id": "#9261",
      "score": 1.0,
      "confidence": "low",
      "why": [
@@ -19007,16 +19014,6 @@
      "declared": false
     },
     {
-     "id": "#9177",
-     "score": 2.0,
-     "confidence": "low",
-     "why": [
-      "changes shared infrastructure",
-      "edits machine configuration"
-     ],
-     "declared": false
-    },
-    {
      "id": "#9258",
      "score": 1.0,
      "confidence": "low",
@@ -19026,7 +19023,16 @@
      "declared": false
     },
     {
-     "id": "#9210",
+     "id": "#9274",
+     "score": 1.0,
+     "confidence": "low",
+     "why": [
+      "edits machine configuration"
+     ],
+     "declared": false
+    },
+    {
+     "id": "#9261",
      "score": 1.0,
      "confidence": "low",
      "why": [
@@ -19188,16 +19194,6 @@
      "declared": false
     },
     {
-     "id": "#9177",
-     "score": 2.0,
-     "confidence": "low",
-     "why": [
-      "changes shared infrastructure",
-      "edits machine configuration"
-     ],
-     "declared": false
-    },
-    {
      "id": "#9258",
      "score": 1.0,
      "confidence": "low",
@@ -19207,7 +19203,16 @@
      "declared": false
     },
     {
-     "id": "#9210",
+     "id": "#9274",
+     "score": 1.0,
+     "confidence": "low",
+     "why": [
+      "edits machine configuration"
+     ],
+     "declared": false
+    },
+    {
+     "id": "#9261",
      "score": 1.0,
      "confidence": "low",
      "why": [
@@ -19555,16 +19560,6 @@
      "declared": false
     },
     {
-     "id": "#9177",
-     "score": 2.0,
-     "confidence": "low",
-     "why": [
-      "changes shared infrastructure",
-      "edits machine configuration"
-     ],
-     "declared": false
-    },
-    {
      "id": "#9258",
      "score": 1.0,
      "confidence": "low",
@@ -19574,7 +19569,16 @@
      "declared": false
     },
     {
-     "id": "#9210",
+     "id": "#9274",
+     "score": 1.0,
+     "confidence": "low",
+     "why": [
+      "edits machine configuration"
+     ],
+     "declared": false
+    },
+    {
+     "id": "#9261",
      "score": 1.0,
      "confidence": "low",
      "why": [
@@ -19960,26 +19964,6 @@
    "compiler": "nvidia",
    "suspects": [
     {
-     "id": "#9077",
-     "score": 4.0,
-     "confidence": "medium",
-     "why": [
-      "changes shared infrastructure",
-      "edits machine files for pm-cpu"
-     ],
-     "declared": false
-    },
-    {
-     "id": "#9269",
-     "score": 3.5,
-     "confidence": "medium",
-     "why": [
-      "edits machine files for pm-cpu",
-      "mentions compiler nvidia"
-     ],
-     "declared": false
-    },
-    {
      "id": "#9258",
      "score": 3.0,
      "confidence": "medium",
@@ -19989,11 +19973,13 @@
      "declared": false
     },
     {
-     "id": "#9210",
-     "score": 3.0,
-     "confidence": "medium",
+     "id": "#9077",
+     "score": 2.5,
+     "confidence": "low",
      "why": [
-      "edits machine files for pm-cpu"
+      "changes shared infrastructure",
+      "edits machine files for pm-cpu",
+      "its labels concern homme only"
      ],
      "declared": false
     },
@@ -20004,6 +19990,27 @@
      "why": [
       "changes shared infrastructure",
       "edits machine configuration"
+     ],
+     "declared": false
+    },
+    {
+     "id": "#9269",
+     "score": 2.0,
+     "confidence": "low",
+     "why": [
+      "edits machine files for pm-cpu",
+      "mentions compiler nvidia",
+      "its labels concern homme only"
+     ],
+     "declared": false
+    },
+    {
+     "id": "#9210",
+     "score": 1.5,
+     "confidence": "low",
+     "why": [
+      "edits machine files for pm-cpu",
+      "its labels concern mpas-albany-landice only"
      ],
      "declared": false
     }
@@ -20020,8 +20027,8 @@
    "cause": {
     "type": "code",
     "label": "Code change",
-    "group": "one of #9077 ndkeen, #9210 mperego, #9258 tcclevenger, #9269 ndkeen",
-    "why": "#9077 by ndkeen (E3SM-Project:ndk/homme/CAAR-opt-build-option-clean) merged in the range: changes shared infrastructure; edits machine files for pm-cpu. The evidence does not separate it from 3 other change(s) in the range: #9269 by ndkeen (E3SM-Project:ndk/homme/fix-bind-build-error-nvidia-compiler), #9258 by tcclevenger (tcclevenger:tcclevenger/homme/shorten_standalone_testing), #9210 by mperego (E3SM-Project:mperego/update_albany_trilinos_libraries). Test output: \"2026-12-04 19:14:43: ERROR: RUN FAIL: Command 'srun --label -n 128 -N 1 --kill-on-bad-exit -c 2 --cpu-bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ly2_P1x1.1x1_smallvilleIA.I20TRGSWCNPCROP.pm-cpu_nvidia.elm-lulcc_sville.JNextDevelope\"",
+    "group": "#9258 tcclevenger: Use \"short\" HOMME_TESTING_PROFILE, matching pm-cpu and ghci",
+    "why": "#9258 by tcclevenger (tcclevenger:tcclevenger/homme/shorten_standalone_testing) merged in the range: edits machine files for pm-cpu. Test output: \"2026-12-04 19:14:43: ERROR: RUN FAIL: Command 'srun --label -n 128 -N 1 --kill-on-bad-exit -c 2 --cpu-bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ly2_P1x1.1x1_smallvilleIA.I20TRGSWCNPCROP.pm-cpu_nvidia.elm-lulcc_sville.JNextDevelope\"",
     "action": "Read the end of the run log (e3sm.log / cpl.log). Rerun once to rule out a node failure before blaming a change."
    },
    "since": "2026-12-05",
@@ -20089,10 +20096,12 @@
    "comps": [
     "driver",
     "eam",
+    "eamxx",
     "elm",
     "mosart",
     "mpas-ocean",
-    "mpas-seaice"
+    "mpas-seaice",
+    "omega"
    ],
    "machine": "pm-cpu",
    "compiler": "nvidia",
@@ -20270,10 +20279,12 @@
    "comps": [
     "driver",
     "eam",
+    "eamxx",
     "elm",
     "mosart",
     "mpas-ocean",
-    "mpas-seaice"
+    "mpas-seaice",
+    "omega"
    ],
    "machine": "pm-cpu",
    "compiler": "nvidia",
@@ -20399,10 +20410,12 @@
    "comps": [
     "driver",
     "eam",
+    "eamxx",
     "elm",
     "mosart",
     "mpas-ocean",
-    "mpas-seaice"
+    "mpas-seaice",
+    "omega"
    ],
    "machine": "pm-cpu",
    "compiler": "nvidia",
@@ -20697,21 +20710,45 @@
    "comps": [
     "driver",
     "eam",
+    "eamxx",
     "elm",
     "mosart",
     "mpas-ocean",
-    "mpas-seaice"
+    "mpas-seaice",
+    "omega"
    ],
    "machine": "polaris",
    "compiler": "gnu",
    "suspects": [
     {
-     "id": "#9077",
-     "score": 5.62,
+     "id": "#9177",
+     "score": 6.29,
      "confidence": "high",
      "why": [
-      "touches eam (10 files)",
+      "touches eamxx (11 files)",
       "changes shared infrastructure",
+      "edits machine configuration",
+      "mentions compiler gnu"
+     ],
+     "declared": false
+    },
+    {
+     "id": "#9077",
+     "score": 6.0,
+     "confidence": "high",
+     "why": [
+      "touches eam, eamxx (21 files)",
+      "changes shared infrastructure",
+      "edits machine configuration"
+     ],
+     "declared": false
+    },
+    {
+     "id": "#9267",
+     "score": 5.0,
+     "confidence": "high",
+     "why": [
+      "touches eam, eamxx (6 files)",
       "edits machine configuration"
      ],
      "declared": false
@@ -20727,31 +20764,11 @@
      "declared": false
     },
     {
-     "id": "#9267",
-     "score": 4.6,
+     "id": "#9251",
+     "score": 4.75,
      "confidence": "medium",
      "why": [
-      "touches eam (3 files)",
-      "edits machine configuration"
-     ],
-     "declared": false
-    },
-    {
-     "id": "#9269",
-     "score": 4.17,
-     "confidence": "medium",
-     "why": [
-      "touches eam (1 files)",
-      "edits machine configuration"
-     ],
-     "declared": false
-    },
-    {
-     "id": "#9149",
-     "score": 4.05,
-     "confidence": "medium",
-     "why": [
-      "touches mpas-ocean, mpas-seaice (2 files)",
+      "touches eamxx (3 files)",
       "changes shared infrastructure"
      ],
      "declared": false
@@ -20767,11 +20784,11 @@
     "others": {}
    },
    "cause": {
-    "type": "code",
-    "label": "Code change",
-    "group": "one of #8047 cbegeman, #9077 ndkeen",
-    "why": "#9077 by ndkeen (E3SM-Project:ndk/homme/CAAR-opt-build-option-clean) merged in the range: touches eam (10 files); changes shared infrastructure; edits machine configuration. The same test newly fails on 2 sites, which points at code. The evidence does not separate it from 1 other change(s) in the range: #8047 by cbegeman (cbegeman:ocn/modify-land-ice-melt-equations). Test output: \"2026-12-04 17:03:32: ERROR: RUN FAIL: Command 'mpiexec -np 16 --label -ppn 16 --cpu-bind core -d 2 /eagle/E3SMinput/azamat/scratch/polaris/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.polaris_gnu.JNextIntegration20261204_070806/bld/e3sm.exe >> e3sm.log.$LID 2>&\"",
-    "action": "Read the end of the run log (e3sm.log / cpl.log). Rerun once to rule out a node failure before blaming a change."
+    "type": "preexisting",
+    "label": "Failing before the comparison window",
+    "group": "known failure: PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA",
+    "why": "New on this build, but the same test has been failing on 2 other sites (mappy, pm-cpu) since before this range, so the cause is older than these changes. Test output: \"2026-12-04 17:03:32: ERROR: RUN FAIL: Command 'mpiexec -np 16 --label -ppn 16 --cpu-bind core -d 2 /eagle/E3SMinput/azamat/scratch/polaris/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.polaris_gnu.JNextIntegration20261204_070806/bld/e3sm.exe >> e3sm.log.$LID 2>&\"",
+    "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    },
    "since": "2026-12-05",
    "since_exact": true
@@ -21008,10 +21025,12 @@
    "comps": [
     "driver",
     "eam",
+    "eamxx",
     "elm",
     "mosart",
     "mpas-ocean",
-    "mpas-seaice"
+    "mpas-seaice",
+    "omega"
    ],
    "machine": "chrysalis",
    "compiler": "intel",
@@ -21060,10 +21079,12 @@
    "comps": [
     "driver",
     "eam",
+    "eamxx",
     "elm",
     "mosart",
     "mpas-ocean",
-    "mpas-seaice"
+    "mpas-seaice",
+    "omega"
    ],
    "machine": "chrysalis",
    "compiler": "intel",
@@ -21088,10 +21109,12 @@
    "comps": [
     "driver",
     "eam",
+    "eamxx",
     "elm",
     "mosart",
     "mpas-ocean",
-    "mpas-seaice"
+    "mpas-seaice",
+    "omega"
    ],
    "machine": "chrysalis",
    "compiler": "intel",
@@ -21228,10 +21251,12 @@
    "comps": [
     "driver",
     "eam",
+    "eamxx",
     "elm",
     "mosart",
     "mpas-ocean",
-    "mpas-seaice"
+    "mpas-seaice",
+    "omega"
    ],
    "machine": "chrysalis",
    "compiler": "intel",
@@ -21376,10 +21401,12 @@
    "comps": [
     "driver",
     "eam",
+    "eamxx",
     "elm",
     "mosart",
     "mpas-ocean",
-    "mpas-seaice"
+    "mpas-seaice",
+    "omega"
    ],
    "machine": "chrysalis",
    "compiler": "intel",
@@ -21476,10 +21503,12 @@
    "comps": [
     "driver",
     "eam",
+    "eamxx",
     "elm",
     "mosart",
     "mpas-ocean",
-    "mpas-seaice"
+    "mpas-seaice",
+    "omega"
    ],
    "machine": "chrysalis",
    "compiler": "intel",
@@ -21644,10 +21673,12 @@
    "comps": [
     "driver",
     "eam",
+    "eamxx",
     "elm",
     "mosart",
     "mpas-ocean",
-    "mpas-seaice"
+    "mpas-seaice",
+    "omega"
    ],
    "machine": "chrysalis",
    "compiler": "intel",
@@ -21696,10 +21727,12 @@
    "comps": [
     "driver",
     "eam",
+    "eamxx",
     "elm",
     "mosart",
     "mpas-ocean",
-    "mpas-seaice"
+    "mpas-seaice",
+    "omega"
    ],
    "machine": "mappy",
    "compiler": "gnu",
@@ -21732,10 +21765,12 @@
    "comps": [
     "driver",
     "eam",
+    "eamxx",
     "elm",
     "mosart",
     "mpas-ocean",
-    "mpas-seaice"
+    "mpas-seaice",
+    "omega"
    ],
    "machine": "mappy",
    "compiler": "gnu",
@@ -21858,18 +21893,18 @@
      "url": "https://github.com/E3SM-Project/E3SM/pull/9208"
     },
     {
-     "author": "odiazib",
-     "id": "#9256",
-     "score": 3.0,
-     "title": "EAMxx: update mam4xx submodule to address issues in computing dz within convproc logic",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9256"
-    },
-    {
      "author": "mperego",
      "id": "#9210",
-     "score": 3.0,
+     "score": 4.0,
      "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
      "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
+    },
+    {
+     "author": "jgfouca",
+     "id": "#9274",
+     "score": 2.0,
+     "title": "Mappy: add metis support",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9274"
     }
    ]
   },
@@ -21887,10 +21922,12 @@
    "comps": [
     "driver",
     "eam",
+    "eamxx",
     "elm",
     "mosart",
     "mpas-ocean",
-    "mpas-seaice"
+    "mpas-seaice",
+    "omega"
    ],
    "machine": "mappy",
    "compiler": "gnu",
@@ -21995,10 +22032,12 @@
    "comps": [
     "driver",
     "eam",
+    "eamxx",
     "elm",
     "mosart",
     "mpas-ocean",
-    "mpas-seaice"
+    "mpas-seaice",
+    "omega"
    ],
    "machine": "mappy",
    "compiler": "gnu",
@@ -22086,20 +22125,13 @@
    "cause": {
     "type": "preexisting",
     "label": "Failing before the comparison window",
-    "group": "#9210 mperego: Update Albany and Trilinos on pm-cpu and chrysalis",
-    "why": "Failing since 2026-12-03. The top suspect on that day was #9210 by mperego.",
+    "group": "#9271 bartgol: Homme: stop using EKAT's SetCudaFlags macro",
+    "why": "Failing since 2026-12-03. The top suspect on that day was #9271 by bartgol.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    },
    "since": "2026-12-03",
    "since_exact": true,
    "onset_suspects": [
-    {
-     "author": "mperego",
-     "id": "#9210",
-     "score": 4.0,
-     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
-    },
     {
      "author": "bartgol",
      "id": "#9271",
@@ -22113,6 +22145,13 @@
      "score": 4.0,
      "title": "v4 Use shared physical constants in MPAS-Ocean",
      "url": "https://github.com/E3SM-Project/E3SM/pull/9208"
+    },
+    {
+     "author": "mperego",
+     "id": "#9210",
+     "score": 2.5,
+     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
     }
    ]
   },
@@ -22154,10 +22193,12 @@
    "comps": [
     "driver",
     "eam",
+    "eamxx",
     "elm",
     "mosart",
     "mpas-ocean",
-    "mpas-seaice"
+    "mpas-seaice",
+    "omega"
    ],
    "machine": "pm-cpu",
    "compiler": "gnu",
@@ -22201,26 +22242,26 @@
    "cause": {
     "type": "preexisting",
     "label": "Failing before the comparison window",
-    "group": "#9210 mperego: Update Albany and Trilinos on pm-cpu and chrysalis",
-    "why": "Failing since 2026-12-03. The top suspect on that day was #9210 by mperego.",
+    "group": "#9208 xylar: v4 Use shared physical constants in MPAS-Ocean",
+    "why": "Failing since 2026-12-03. The top suspect on that day was #9208 by xylar.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    },
    "since": "2026-12-03",
    "since_exact": true,
    "onset_suspects": [
     {
-     "author": "mperego",
-     "id": "#9210",
-     "score": 4.0,
-     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
-    },
-    {
      "author": "xylar",
      "id": "#9208",
      "score": 4.0,
      "title": "v4 Use shared physical constants in MPAS-Ocean",
      "url": "https://github.com/E3SM-Project/E3SM/pull/9208"
+    },
+    {
+     "author": "mperego",
+     "id": "#9210",
+     "score": 2.5,
+     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
     },
     {
      "author": "jgfouca",
@@ -22256,26 +22297,26 @@
    "cause": {
     "type": "preexisting",
     "label": "Failing before the comparison window",
-    "group": "#9210 mperego: Update Albany and Trilinos on pm-cpu and chrysalis",
-    "why": "Failing since 2026-12-03. The top suspect on that day was #9210 by mperego.",
+    "group": "#9208 xylar: v4 Use shared physical constants in MPAS-Ocean",
+    "why": "Failing since 2026-12-03. The top suspect on that day was #9208 by xylar.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    },
    "since": "2026-12-03",
    "since_exact": true,
    "onset_suspects": [
     {
-     "author": "mperego",
-     "id": "#9210",
-     "score": 4.0,
-     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
-    },
-    {
      "author": "xylar",
      "id": "#9208",
      "score": 4.0,
      "title": "v4 Use shared physical constants in MPAS-Ocean",
      "url": "https://github.com/E3SM-Project/E3SM/pull/9208"
+    },
+    {
+     "author": "mperego",
+     "id": "#9210",
+     "score": 2.5,
+     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
     },
     {
      "author": "jgfouca",
@@ -22311,26 +22352,26 @@
    "cause": {
     "type": "preexisting",
     "label": "Failing before the comparison window",
-    "group": "#9210 mperego: Update Albany and Trilinos on pm-cpu and chrysalis",
-    "why": "Failing since 2026-12-03. The top suspect on that day was #9210 by mperego.",
+    "group": "#9208 xylar: v4 Use shared physical constants in MPAS-Ocean",
+    "why": "Failing since 2026-12-03. The top suspect on that day was #9208 by xylar.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    },
    "since": "2026-12-03",
    "since_exact": true,
    "onset_suspects": [
     {
-     "author": "mperego",
-     "id": "#9210",
-     "score": 4.0,
-     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
-    },
-    {
      "author": "xylar",
      "id": "#9208",
      "score": 4.0,
      "title": "v4 Use shared physical constants in MPAS-Ocean",
      "url": "https://github.com/E3SM-Project/E3SM/pull/9208"
+    },
+    {
+     "author": "mperego",
+     "id": "#9210",
+     "score": 2.5,
+     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
     },
     {
      "author": "jgfouca",
@@ -22412,26 +22453,26 @@
    "cause": {
     "type": "preexisting",
     "label": "Failing before the comparison window",
-    "group": "#9210 mperego: Update Albany and Trilinos on pm-cpu and chrysalis",
-    "why": "Failing since 2026-12-03. The top suspect on that day was #9210 by mperego.",
+    "group": "#9208 xylar: v4 Use shared physical constants in MPAS-Ocean",
+    "why": "Failing since 2026-12-03. The top suspect on that day was #9208 by xylar.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    },
    "since": "2026-12-03",
    "since_exact": true,
    "onset_suspects": [
     {
-     "author": "mperego",
-     "id": "#9210",
-     "score": 4.0,
-     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
-    },
-    {
      "author": "xylar",
      "id": "#9208",
      "score": 4.0,
      "title": "v4 Use shared physical constants in MPAS-Ocean",
      "url": "https://github.com/E3SM-Project/E3SM/pull/9208"
+    },
+    {
+     "author": "mperego",
+     "id": "#9210",
+     "score": 2.5,
+     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
     },
     {
      "author": "jgfouca",
@@ -22467,26 +22508,26 @@
    "cause": {
     "type": "preexisting",
     "label": "Failing before the comparison window",
-    "group": "#9210 mperego: Update Albany and Trilinos on pm-cpu and chrysalis",
-    "why": "Failing since 2026-12-03. The top suspect on that day was #9210 by mperego.",
+    "group": "#9208 xylar: v4 Use shared physical constants in MPAS-Ocean",
+    "why": "Failing since 2026-12-03. The top suspect on that day was #9208 by xylar.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    },
    "since": "2026-12-03",
    "since_exact": true,
    "onset_suspects": [
     {
-     "author": "mperego",
-     "id": "#9210",
-     "score": 4.0,
-     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
-    },
-    {
      "author": "xylar",
      "id": "#9208",
      "score": 4.0,
      "title": "v4 Use shared physical constants in MPAS-Ocean",
      "url": "https://github.com/E3SM-Project/E3SM/pull/9208"
+    },
+    {
+     "author": "mperego",
+     "id": "#9210",
+     "score": 2.5,
+     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
     },
     {
      "author": "jgfouca",
@@ -22532,7 +22573,7 @@
     {
      "author": "mperego",
      "id": "#9210",
-     "score": 4.0,
+     "score": 5.0,
      "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
      "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
     },
@@ -22581,20 +22622,13 @@
    "cause": {
     "type": "preexisting",
     "label": "Failing before the comparison window",
-    "group": "#9210 mperego: Update Albany and Trilinos on pm-cpu and chrysalis",
-    "why": "Failing since 2026-12-03. The top suspect on that day was #9210 by mperego.",
+    "group": "#9271 bartgol: Homme: stop using EKAT's SetCudaFlags macro",
+    "why": "Failing since 2026-12-03. The top suspect on that day was #9271 by bartgol.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    },
    "since": "2026-12-03",
    "since_exact": true,
    "onset_suspects": [
-    {
-     "author": "mperego",
-     "id": "#9210",
-     "score": 4.0,
-     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
-    },
     {
      "author": "bartgol",
      "id": "#9271",
@@ -22608,6 +22642,13 @@
      "score": 4.0,
      "title": "v4 Use shared physical constants in MPAS-Ocean",
      "url": "https://github.com/E3SM-Project/E3SM/pull/9208"
+    },
+    {
+     "author": "mperego",
+     "id": "#9210",
+     "score": 2.5,
+     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
     }
    ]
   },
@@ -22671,10 +22712,12 @@
    "comps": [
     "driver",
     "eam",
+    "eamxx",
     "elm",
     "mosart",
     "mpas-ocean",
-    "mpas-seaice"
+    "mpas-seaice",
+    "omega"
    ],
    "machine": "pm-cpu",
    "compiler": "gnu",
@@ -22718,26 +22761,26 @@
    "cause": {
     "type": "preexisting",
     "label": "Failing before the comparison window",
-    "group": "#9210 mperego: Update Albany and Trilinos on pm-cpu and chrysalis",
-    "why": "Failing since 2026-12-03. The top suspect on that day was #9210 by mperego.",
+    "group": "#9208 xylar: v4 Use shared physical constants in MPAS-Ocean",
+    "why": "Failing since 2026-12-03. The top suspect on that day was #9208 by xylar.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    },
    "since": "2026-12-03",
    "since_exact": true,
    "onset_suspects": [
     {
-     "author": "mperego",
-     "id": "#9210",
-     "score": 4.0,
-     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
-    },
-    {
      "author": "xylar",
      "id": "#9208",
      "score": 4.0,
      "title": "v4 Use shared physical constants in MPAS-Ocean",
      "url": "https://github.com/E3SM-Project/E3SM/pull/9208"
+    },
+    {
+     "author": "mperego",
+     "id": "#9210",
+     "score": 2.5,
+     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
     },
     {
      "author": "jgfouca",
@@ -22773,26 +22816,26 @@
    "cause": {
     "type": "preexisting",
     "label": "Failing before the comparison window",
-    "group": "#9210 mperego: Update Albany and Trilinos on pm-cpu and chrysalis",
-    "why": "Failing since 2026-12-03. The top suspect on that day was #9210 by mperego.",
+    "group": "#9208 xylar: v4 Use shared physical constants in MPAS-Ocean",
+    "why": "Failing since 2026-12-03. The top suspect on that day was #9208 by xylar.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    },
    "since": "2026-12-03",
    "since_exact": true,
    "onset_suspects": [
     {
-     "author": "mperego",
-     "id": "#9210",
-     "score": 4.0,
-     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
-    },
-    {
      "author": "xylar",
      "id": "#9208",
      "score": 4.0,
      "title": "v4 Use shared physical constants in MPAS-Ocean",
      "url": "https://github.com/E3SM-Project/E3SM/pull/9208"
+    },
+    {
+     "author": "mperego",
+     "id": "#9210",
+     "score": 2.5,
+     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
     },
     {
      "author": "jgfouca",
@@ -22875,26 +22918,26 @@
    "cause": {
     "type": "preexisting",
     "label": "Failing before the comparison window",
-    "group": "#9210 mperego: Update Albany and Trilinos on pm-cpu and chrysalis",
-    "why": "Failing since 2026-12-03. The top suspect on that day was #9210 by mperego.",
+    "group": "#9208 xylar: v4 Use shared physical constants in MPAS-Ocean",
+    "why": "Failing since 2026-12-03. The top suspect on that day was #9208 by xylar.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    },
    "since": "2026-12-03",
    "since_exact": true,
    "onset_suspects": [
     {
-     "author": "mperego",
-     "id": "#9210",
-     "score": 4.0,
-     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
-    },
-    {
      "author": "xylar",
      "id": "#9208",
      "score": 4.0,
      "title": "v4 Use shared physical constants in MPAS-Ocean",
      "url": "https://github.com/E3SM-Project/E3SM/pull/9208"
+    },
+    {
+     "author": "mperego",
+     "id": "#9210",
+     "score": 2.5,
+     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
     },
     {
      "author": "jgfouca",
@@ -22953,26 +22996,26 @@
    "cause": {
     "type": "preexisting",
     "label": "Failing before the comparison window",
-    "group": "#9210 mperego: Update Albany and Trilinos on pm-cpu and chrysalis",
-    "why": "Failing since 2026-12-03. The top suspect on that day was #9210 by mperego.",
+    "group": "#9208 xylar: v4 Use shared physical constants in MPAS-Ocean",
+    "why": "Failing since 2026-12-03. The top suspect on that day was #9208 by xylar.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    },
    "since": "2026-12-03",
    "since_exact": true,
    "onset_suspects": [
     {
-     "author": "mperego",
-     "id": "#9210",
-     "score": 4.0,
-     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
-    },
-    {
      "author": "xylar",
      "id": "#9208",
      "score": 4.0,
      "title": "v4 Use shared physical constants in MPAS-Ocean",
      "url": "https://github.com/E3SM-Project/E3SM/pull/9208"
+    },
+    {
+     "author": "mperego",
+     "id": "#9210",
+     "score": 2.5,
+     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
     },
     {
      "author": "jgfouca",
@@ -22997,10 +23040,12 @@
    "comps": [
     "driver",
     "eam",
+    "eamxx",
     "elm",
     "mosart",
     "mpas-ocean",
-    "mpas-seaice"
+    "mpas-seaice",
+    "omega"
    ],
    "machine": "pm-cpu",
    "compiler": "gnu",
@@ -23012,33 +23057,33 @@
    "cause": {
     "type": "preexisting",
     "label": "Failing before the comparison window",
-    "group": "#9208 xylar: v4 Use shared physical constants in MPAS-Ocean",
-    "why": "Failing since 2026-12-03. The top suspect on that day was #9208 by xylar.",
+    "group": "#8870 whannah1: Update default set_cld_frac_r_to_one for all grids",
+    "why": "Failing since 2026-12-03. The top suspect on that day was #8870 by whannah1.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    },
    "since": "2026-12-03",
    "since_exact": true,
    "onset_suspects": [
     {
+     "author": "whannah1",
+     "id": "#8870",
+     "score": 6.0,
+     "title": "Update default set_cld_frac_r_to_one for all grids",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/8870"
+    },
+    {
+     "author": "brhillman",
+     "id": "#9106",
+     "score": 6.0,
+     "title": "EAMxx: Add asymmetric VIS/NIR split of RRTMGP transition band",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9106"
+    },
+    {
      "author": "xylar",
      "id": "#9208",
      "score": 6.0,
      "title": "v4 Use shared physical constants in MPAS-Ocean",
      "url": "https://github.com/E3SM-Project/E3SM/pull/9208"
-    },
-    {
-     "author": "mperego",
-     "id": "#9210",
-     "score": 5.0,
-     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
-    },
-    {
-     "author": "odiazib",
-     "id": "#9256",
-     "score": 3.0,
-     "title": "EAMxx: update mam4xx submodule to address issues in computing dz within convproc logic",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9256"
     }
    ]
   },
@@ -23089,11 +23134,11 @@
      "url": "https://github.com/E3SM-Project/E3SM/pull/9106"
     },
     {
-     "author": "mperego",
-     "id": "#9210",
-     "score": 5.0,
-     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
+     "author": "odiazib",
+     "id": "#9256",
+     "score": 4.5,
+     "title": "EAMxx: update mam4xx submodule to address issues in computing dz within convproc logic",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9256"
     }
    ]
   },
@@ -23144,11 +23189,11 @@
      "url": "https://github.com/E3SM-Project/E3SM/pull/9106"
     },
     {
-     "author": "mperego",
-     "id": "#9210",
-     "score": 5.0,
-     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
+     "author": "odiazib",
+     "id": "#9256",
+     "score": 4.5,
+     "title": "EAMxx: update mam4xx submodule to address issues in computing dz within convproc logic",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9256"
     }
    ]
   },
@@ -23360,29 +23405,32 @@
     },
     {
      "id": "#8870",
-     "score": 2.0,
+     "score": 0.5,
      "confidence": "low",
      "why": [
-      "declared non-BFB and the test shows a baseline DIFF"
+      "declared non-BFB and the test shows a baseline DIFF",
+      "its labels concern eam, eamxx only"
      ],
      "declared": true
     },
     {
      "id": "#9106",
-     "score": 2.0,
+     "score": 0.5,
      "confidence": "low",
      "why": [
-      "declared non-BFB and the test shows a baseline DIFF"
+      "declared non-BFB and the test shows a baseline DIFF",
+      "its labels concern eamxx only"
      ],
      "declared": true
     },
     {
      "id": "#9269",
-     "score": 2.0,
+     "score": 0.5,
      "confidence": "low",
      "why": [
       "edits machine files for pm-cpu",
-      "declared BFB (less likely for a DIFF)"
+      "declared BFB (less likely for a DIFF)",
+      "its labels concern homme only"
      ],
      "declared": false
     }
@@ -23616,23 +23664,23 @@
     {
      "author": "mperego",
      "id": "#9210",
-     "score": 3.0,
+     "score": 1.5,
      "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
      "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
     },
     {
-     "author": "odiazib",
-     "id": "#9256",
+     "author": "jgfouca",
+     "id": "#9274",
      "score": 1.0,
-     "title": "EAMxx: update mam4xx submodule to address issues in computing dz within convproc logic",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9256"
+     "title": "Mappy: add metis support",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9274"
     },
     {
-     "author": "whannah1",
-     "id": "#9143",
+     "author": "jgfouca",
+     "id": "#9261",
      "score": 1.0,
-     "title": "Update F2010xx-BETA compset and add BETA test suite",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9143"
+     "title": "Require more mem for pm batch builds",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9261"
     }
    ]
   },
@@ -23671,23 +23719,23 @@
     {
      "author": "mperego",
      "id": "#9210",
-     "score": 3.0,
+     "score": 1.5,
      "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
      "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
     },
     {
-     "author": "odiazib",
-     "id": "#9256",
+     "author": "jgfouca",
+     "id": "#9274",
      "score": 1.0,
-     "title": "EAMxx: update mam4xx submodule to address issues in computing dz within convproc logic",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9256"
+     "title": "Mappy: add metis support",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9274"
     },
     {
-     "author": "whannah1",
-     "id": "#9143",
+     "author": "jgfouca",
+     "id": "#9261",
      "score": 1.0,
-     "title": "Update F2010xx-BETA compset and add BETA test suite",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9143"
+     "title": "Require more mem for pm batch builds",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9261"
     }
    ]
   },
@@ -23705,10 +23753,12 @@
    "comps": [
     "driver",
     "eam",
+    "eamxx",
     "elm",
     "mosart",
     "mpas-ocean",
-    "mpas-seaice"
+    "mpas-seaice",
+    "omega"
    ],
    "machine": "pm-cpu",
    "compiler": "intel",
@@ -23768,29 +23818,32 @@
     },
     {
      "id": "#8870",
-     "score": 2.0,
+     "score": 0.5,
      "confidence": "low",
      "why": [
-      "declared non-BFB and the test shows a baseline DIFF"
+      "declared non-BFB and the test shows a baseline DIFF",
+      "its labels concern eam, eamxx only"
      ],
      "declared": true
     },
     {
      "id": "#9106",
-     "score": 2.0,
+     "score": 0.5,
      "confidence": "low",
      "why": [
-      "declared non-BFB and the test shows a baseline DIFF"
+      "declared non-BFB and the test shows a baseline DIFF",
+      "its labels concern eamxx only"
      ],
      "declared": true
     },
     {
      "id": "#9269",
-     "score": 2.0,
+     "score": 0.5,
      "confidence": "low",
      "why": [
       "edits machine files for pm-cpu",
-      "declared BFB (less likely for a DIFF)"
+      "declared BFB (less likely for a DIFF)",
+      "its labels concern homme only"
      ],
      "declared": false
     }
@@ -23850,29 +23903,32 @@
     },
     {
      "id": "#8870",
-     "score": 2.0,
+     "score": 0.5,
      "confidence": "low",
      "why": [
-      "declared non-BFB and the test shows a baseline DIFF"
+      "declared non-BFB and the test shows a baseline DIFF",
+      "its labels concern eam, eamxx only"
      ],
      "declared": true
     },
     {
      "id": "#9106",
-     "score": 2.0,
+     "score": 0.5,
      "confidence": "low",
      "why": [
-      "declared non-BFB and the test shows a baseline DIFF"
+      "declared non-BFB and the test shows a baseline DIFF",
+      "its labels concern eamxx only"
      ],
      "declared": true
     },
     {
      "id": "#9269",
-     "score": 2.0,
+     "score": 0.5,
      "confidence": "low",
      "why": [
       "edits machine files for pm-cpu",
-      "declared BFB (less likely for a DIFF)"
+      "declared BFB (less likely for a DIFF)",
+      "its labels concern homme only"
      ],
      "declared": false
     }
@@ -23932,29 +23988,32 @@
     },
     {
      "id": "#8870",
-     "score": 2.0,
+     "score": 0.5,
      "confidence": "low",
      "why": [
-      "declared non-BFB and the test shows a baseline DIFF"
+      "declared non-BFB and the test shows a baseline DIFF",
+      "its labels concern eam, eamxx only"
      ],
      "declared": true
     },
     {
      "id": "#9106",
-     "score": 2.0,
+     "score": 0.5,
      "confidence": "low",
      "why": [
-      "declared non-BFB and the test shows a baseline DIFF"
+      "declared non-BFB and the test shows a baseline DIFF",
+      "its labels concern eamxx only"
      ],
      "declared": true
     },
     {
      "id": "#9269",
-     "score": 2.0,
+     "score": 0.5,
      "confidence": "low",
      "why": [
       "edits machine files for pm-cpu",
-      "declared BFB (less likely for a DIFF)"
+      "declared BFB (less likely for a DIFF)",
+      "its labels concern homme only"
      ],
      "declared": false
     }
@@ -24020,11 +24079,11 @@
      "url": "https://github.com/E3SM-Project/E3SM/pull/9106"
     },
     {
-     "author": "mperego",
-     "id": "#9210",
-     "score": 5.0,
-     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
+     "author": "odiazib",
+     "id": "#9256",
+     "score": 4.5,
+     "title": "EAMxx: update mam4xx submodule to address issues in computing dz within convproc logic",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9256"
     }
    ]
   },
@@ -24057,20 +24116,13 @@
    "cause": {
     "type": "preexisting",
     "label": "Failing before the comparison window",
-    "group": "#9210 mperego: Update Albany and Trilinos on pm-cpu and chrysalis",
-    "why": "Failing since 2026-12-03. The top suspect on that day was #9210 by mperego.",
+    "group": "#9271 bartgol: Homme: stop using EKAT's SetCudaFlags macro",
+    "why": "Failing since 2026-12-03. The top suspect on that day was #9271 by bartgol.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    },
    "since": "2026-12-03",
    "since_exact": true,
    "onset_suspects": [
-    {
-     "author": "mperego",
-     "id": "#9210",
-     "score": 4.0,
-     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
-    },
     {
      "author": "bartgol",
      "id": "#9271",
@@ -24079,11 +24131,18 @@
      "url": "https://github.com/E3SM-Project/E3SM/pull/9271"
     },
     {
-     "author": "whannah1",
-     "id": "#9143",
-     "score": 3.0,
-     "title": "Update F2010xx-BETA compset and add BETA test suite",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9143"
+     "author": "mperego",
+     "id": "#9210",
+     "score": 2.5,
+     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
+    },
+    {
+     "author": "jgfouca",
+     "id": "#9274",
+     "score": 2.0,
+     "title": "Mappy: add metis support",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9274"
     }
    ]
   },
@@ -24128,29 +24187,32 @@
     },
     {
      "id": "#8870",
-     "score": 2.0,
+     "score": 0.5,
      "confidence": "low",
      "why": [
-      "declared non-BFB and the test shows a baseline DIFF"
+      "declared non-BFB and the test shows a baseline DIFF",
+      "its labels concern eam, eamxx only"
      ],
      "declared": true
     },
     {
      "id": "#9106",
-     "score": 2.0,
+     "score": 0.5,
      "confidence": "low",
      "why": [
-      "declared non-BFB and the test shows a baseline DIFF"
+      "declared non-BFB and the test shows a baseline DIFF",
+      "its labels concern eamxx only"
      ],
      "declared": true
     },
     {
      "id": "#9269",
-     "score": 2.0,
+     "score": 0.5,
      "confidence": "low",
      "why": [
       "edits machine files for pm-cpu",
-      "declared BFB (less likely for a DIFF)"
+      "declared BFB (less likely for a DIFF)",
+      "its labels concern homme only"
      ],
      "declared": false
     }
@@ -24210,29 +24272,32 @@
     },
     {
      "id": "#8870",
-     "score": 2.0,
+     "score": 0.5,
      "confidence": "low",
      "why": [
-      "declared non-BFB and the test shows a baseline DIFF"
+      "declared non-BFB and the test shows a baseline DIFF",
+      "its labels concern eam, eamxx only"
      ],
      "declared": true
     },
     {
      "id": "#9106",
-     "score": 2.0,
+     "score": 0.5,
      "confidence": "low",
      "why": [
-      "declared non-BFB and the test shows a baseline DIFF"
+      "declared non-BFB and the test shows a baseline DIFF",
+      "its labels concern eamxx only"
      ],
      "declared": true
     },
     {
      "id": "#9269",
-     "score": 2.0,
+     "score": 0.5,
      "confidence": "low",
      "why": [
       "edits machine files for pm-cpu",
-      "declared BFB (less likely for a DIFF)"
+      "declared BFB (less likely for a DIFF)",
+      "its labels concern homme only"
      ],
      "declared": false
     }
@@ -24292,29 +24357,32 @@
     },
     {
      "id": "#8870",
-     "score": 2.0,
+     "score": 0.5,
      "confidence": "low",
      "why": [
-      "declared non-BFB and the test shows a baseline DIFF"
+      "declared non-BFB and the test shows a baseline DIFF",
+      "its labels concern eam, eamxx only"
      ],
      "declared": true
     },
     {
      "id": "#9106",
-     "score": 2.0,
+     "score": 0.5,
      "confidence": "low",
      "why": [
-      "declared non-BFB and the test shows a baseline DIFF"
+      "declared non-BFB and the test shows a baseline DIFF",
+      "its labels concern eamxx only"
      ],
      "declared": true
     },
     {
      "id": "#9269",
-     "score": 2.0,
+     "score": 0.5,
      "confidence": "low",
      "why": [
       "edits machine files for pm-cpu",
-      "declared BFB (less likely for a DIFF)"
+      "declared BFB (less likely for a DIFF)",
+      "its labels concern homme only"
      ],
      "declared": false
     }
@@ -24527,10 +24595,12 @@
    "comps": [
     "driver",
     "eam",
+    "eamxx",
     "elm",
     "mosart",
     "mpas-ocean",
-    "mpas-seaice"
+    "mpas-seaice",
+    "omega"
    ],
    "machine": "pm-cpu",
    "compiler": "intel",
@@ -24542,33 +24612,33 @@
    "cause": {
     "type": "preexisting",
     "label": "Failing before the comparison window",
-    "group": "#9210 mperego: Update Albany and Trilinos on pm-cpu and chrysalis",
-    "why": "Failing since 2026-12-03. The top suspect on that day was #9210 by mperego.",
+    "group": "#8870 whannah1: Update default set_cld_frac_r_to_one for all grids",
+    "why": "Failing since 2026-12-03. The top suspect on that day was #8870 by whannah1.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    },
    "since": "2026-12-03",
    "since_exact": true,
    "onset_suspects": [
     {
-     "author": "mperego",
-     "id": "#9210",
-     "score": 5.0,
-     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
+     "author": "whannah1",
+     "id": "#8870",
+     "score": 6.0,
+     "title": "Update default set_cld_frac_r_to_one for all grids",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/8870"
+    },
+    {
+     "author": "brhillman",
+     "id": "#9106",
+     "score": 6.0,
+     "title": "EAMxx: Add asymmetric VIS/NIR split of RRTMGP transition band",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9106"
     },
     {
      "author": "odiazib",
      "id": "#9256",
-     "score": 3.0,
+     "score": 4.5,
      "title": "EAMxx: update mam4xx submodule to address issues in computing dz within convproc logic",
      "url": "https://github.com/E3SM-Project/E3SM/pull/9256"
-    },
-    {
-     "author": "bartgol",
-     "id": "#9271",
-     "score": 3.0,
-     "title": "Homme: stop using EKAT's SetCudaFlags macro",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9271"
     }
    ]
   },
@@ -24613,29 +24683,32 @@
     },
     {
      "id": "#8870",
-     "score": 2.0,
+     "score": 0.5,
      "confidence": "low",
      "why": [
-      "declared non-BFB and the test shows a baseline DIFF"
+      "declared non-BFB and the test shows a baseline DIFF",
+      "its labels concern eam, eamxx only"
      ],
      "declared": true
     },
     {
      "id": "#9106",
-     "score": 2.0,
+     "score": 0.5,
      "confidence": "low",
      "why": [
-      "declared non-BFB and the test shows a baseline DIFF"
+      "declared non-BFB and the test shows a baseline DIFF",
+      "its labels concern eamxx only"
      ],
      "declared": true
     },
     {
      "id": "#9269",
-     "score": 2.0,
+     "score": 0.5,
      "confidence": "low",
      "why": [
       "edits machine files for pm-cpu",
-      "declared BFB (less likely for a DIFF)"
+      "declared BFB (less likely for a DIFF)",
+      "its labels concern homme only"
      ],
      "declared": false
     }
@@ -24695,29 +24768,32 @@
     },
     {
      "id": "#8870",
-     "score": 2.0,
+     "score": 0.5,
      "confidence": "low",
      "why": [
-      "declared non-BFB and the test shows a baseline DIFF"
+      "declared non-BFB and the test shows a baseline DIFF",
+      "its labels concern eam, eamxx only"
      ],
      "declared": true
     },
     {
      "id": "#9106",
-     "score": 2.0,
+     "score": 0.5,
      "confidence": "low",
      "why": [
-      "declared non-BFB and the test shows a baseline DIFF"
+      "declared non-BFB and the test shows a baseline DIFF",
+      "its labels concern eamxx only"
      ],
      "declared": true
     },
     {
      "id": "#9269",
-     "score": 2.0,
+     "score": 0.5,
      "confidence": "low",
      "why": [
       "edits machine files for pm-cpu",
-      "declared BFB (less likely for a DIFF)"
+      "declared BFB (less likely for a DIFF)",
+      "its labels concern homme only"
      ],
      "declared": false
     }
@@ -24867,29 +24943,32 @@
     },
     {
      "id": "#8870",
-     "score": 2.0,
+     "score": 0.5,
      "confidence": "low",
      "why": [
-      "declared non-BFB and the test shows a baseline DIFF"
+      "declared non-BFB and the test shows a baseline DIFF",
+      "its labels concern eam, eamxx only"
      ],
      "declared": true
     },
     {
      "id": "#9106",
-     "score": 2.0,
+     "score": 0.5,
      "confidence": "low",
      "why": [
-      "declared non-BFB and the test shows a baseline DIFF"
+      "declared non-BFB and the test shows a baseline DIFF",
+      "its labels concern eamxx only"
      ],
      "declared": true
     },
     {
      "id": "#9269",
-     "score": 2.0,
+     "score": 0.5,
      "confidence": "low",
      "why": [
       "edits machine files for pm-cpu",
-      "declared BFB (less likely for a DIFF)"
+      "declared BFB (less likely for a DIFF)",
+      "its labels concern homme only"
      ],
      "declared": false
     }
@@ -24949,29 +25028,32 @@
     },
     {
      "id": "#8870",
-     "score": 2.0,
+     "score": 0.5,
      "confidence": "low",
      "why": [
-      "declared non-BFB and the test shows a baseline DIFF"
+      "declared non-BFB and the test shows a baseline DIFF",
+      "its labels concern eam, eamxx only"
      ],
      "declared": true
     },
     {
      "id": "#9106",
-     "score": 2.0,
+     "score": 0.5,
      "confidence": "low",
      "why": [
-      "declared non-BFB and the test shows a baseline DIFF"
+      "declared non-BFB and the test shows a baseline DIFF",
+      "its labels concern eamxx only"
      ],
      "declared": true
     },
     {
      "id": "#9269",
-     "score": 2.0,
+     "score": 0.5,
      "confidence": "low",
      "why": [
       "edits machine files for pm-cpu",
-      "declared BFB (less likely for a DIFF)"
+      "declared BFB (less likely for a DIFF)",
+      "its labels concern homme only"
      ],
      "declared": false
     }
@@ -25031,29 +25113,32 @@
     },
     {
      "id": "#8870",
-     "score": 2.0,
+     "score": 0.5,
      "confidence": "low",
      "why": [
-      "declared non-BFB and the test shows a baseline DIFF"
+      "declared non-BFB and the test shows a baseline DIFF",
+      "its labels concern eam, eamxx only"
      ],
      "declared": true
     },
     {
      "id": "#9106",
-     "score": 2.0,
+     "score": 0.5,
      "confidence": "low",
      "why": [
-      "declared non-BFB and the test shows a baseline DIFF"
+      "declared non-BFB and the test shows a baseline DIFF",
+      "its labels concern eamxx only"
      ],
      "declared": true
     },
     {
      "id": "#9269",
-     "score": 2.0,
+     "score": 0.5,
      "confidence": "low",
      "why": [
       "edits machine files for pm-cpu",
-      "declared BFB (less likely for a DIFF)"
+      "declared BFB (less likely for a DIFF)",
+      "its labels concern homme only"
      ],
      "declared": false
     }
@@ -25356,10 +25441,12 @@
    "comps": [
     "driver",
     "eam",
+    "eamxx",
     "elm",
     "mosart",
     "mpas-ocean",
-    "mpas-seaice"
+    "mpas-seaice",
+    "omega"
    ],
    "machine": "pm-cpu",
    "compiler": "intel",
@@ -25371,33 +25458,33 @@
    "cause": {
     "type": "preexisting",
     "label": "Failing before the comparison window",
-    "group": "#9210 mperego: Update Albany and Trilinos on pm-cpu and chrysalis",
-    "why": "Failing since 2026-12-03. The top suspect on that day was #9210 by mperego.",
+    "group": "#8870 whannah1: Update default set_cld_frac_r_to_one for all grids",
+    "why": "Failing since 2026-12-03. The top suspect on that day was #8870 by whannah1.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    },
    "since": "2026-12-03",
    "since_exact": true,
    "onset_suspects": [
     {
-     "author": "mperego",
-     "id": "#9210",
-     "score": 5.0,
-     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
+     "author": "whannah1",
+     "id": "#8870",
+     "score": 6.0,
+     "title": "Update default set_cld_frac_r_to_one for all grids",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/8870"
+    },
+    {
+     "author": "brhillman",
+     "id": "#9106",
+     "score": 6.0,
+     "title": "EAMxx: Add asymmetric VIS/NIR split of RRTMGP transition band",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9106"
     },
     {
      "author": "odiazib",
      "id": "#9256",
-     "score": 3.0,
+     "score": 4.5,
      "title": "EAMxx: update mam4xx submodule to address issues in computing dz within convproc logic",
      "url": "https://github.com/E3SM-Project/E3SM/pull/9256"
-    },
-    {
-     "author": "bartgol",
-     "id": "#9271",
-     "score": 3.0,
-     "title": "Homme: stop using EKAT's SetCudaFlags macro",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9271"
     }
    ]
   },
@@ -25442,29 +25529,32 @@
     },
     {
      "id": "#8870",
-     "score": 2.0,
+     "score": 0.5,
      "confidence": "low",
      "why": [
-      "declared non-BFB and the test shows a baseline DIFF"
+      "declared non-BFB and the test shows a baseline DIFF",
+      "its labels concern eam, eamxx only"
      ],
      "declared": true
     },
     {
      "id": "#9106",
-     "score": 2.0,
+     "score": 0.5,
      "confidence": "low",
      "why": [
-      "declared non-BFB and the test shows a baseline DIFF"
+      "declared non-BFB and the test shows a baseline DIFF",
+      "its labels concern eamxx only"
      ],
      "declared": true
     },
     {
      "id": "#9269",
-     "score": 2.0,
+     "score": 0.5,
      "confidence": "low",
      "why": [
       "edits machine files for pm-cpu",
-      "declared BFB (less likely for a DIFF)"
+      "declared BFB (less likely for a DIFF)",
+      "its labels concern homme only"
      ],
      "declared": false
     }
@@ -26097,50 +26187,63 @@
    "comps": [
     "driver",
     "eam",
+    "eamxx",
     "elm",
     "mosart",
     "mpas-ocean",
-    "mpas-seaice"
+    "mpas-seaice",
+    "omega"
    ],
    "machine": "pm-cpu",
    "compiler": "intel",
    "suspects": [
     {
+     "id": "#8814",
+     "score": 6.0,
+     "confidence": "high",
+     "why": [
+      "touches eamxx (27 files)",
+      "declared non-BFB and the test shows a baseline DIFF"
+     ],
+     "declared": true
+    },
+    {
      "id": "#9262",
      "score": 3.0,
      "confidence": "medium",
      "why": [
-      "touches eam (1 files)",
+      "touches eam, eamxx (2 files)",
       "declared BFB (less likely for a DIFF)"
      ],
      "declared": false
     },
     {
-     "id": "#8814",
+     "id": "#9018",
      "score": 3.0,
      "confidence": "medium",
      "why": [
-      "declared non-BFB and the test shows a baseline DIFF",
-      "label matches eam"
-     ],
-     "declared": true
-    },
-    {
-     "id": "#9018",
-     "score": 2.08,
-     "confidence": "low",
-     "why": [
-      "touches eam (1 files)",
+      "touches eam, eamxx (13 files)",
       "declared BFB (less likely for a DIFF)"
      ],
      "declared": false
     },
     {
      "id": "#8964",
-     "score": 1.0,
+     "score": 3.0,
+     "confidence": "medium",
+     "why": [
+      "touches eamxx (24 files)",
+      "declared BFB (less likely for a DIFF)"
+     ],
+     "declared": false
+    },
+    {
+     "id": "#9235",
+     "score": 1.5,
      "confidence": "low",
      "why": [
-      "label matches eam"
+      "label matches eamxx",
+      "branch name matches component"
      ],
      "declared": false
     }
@@ -26150,11 +26253,11 @@
    "btid": 630368141,
    "error": null,
    "cause": {
-    "type": "code",
-    "label": "Code change",
-    "group": "#9262 bartgol: Homme: fix cuda crash with internal diagnostics by using rank N-1 MDRa",
-    "why": "#9262 by bartgol (E3SM-Project:bartgol/homme/fix-ps-v-hash-cuda) merged in the range: touches eam (1 files); declared BFB (less likely for a DIFF).",
-    "action": "If the top suspect declares itself non-BFB, the DIFF is expected: bless baselines for this machine and compiler. Otherwise rerun the test at the reference revision to confirm, then bisect the merges in the range."
+    "type": "expected",
+    "label": "Expected change (declared by its author)",
+    "group": "#8814 whannah1: EAMxx: add rayleigh_friction physics process",
+    "why": "#8814 by whannah1 (E3SM-Project:whannah/eamxx/add-rayleigh-friction) merged in the range: touches eamxx (27 files); declared non-BFB and the test shows a baseline DIFF.",
+    "action": "The change declares that answers or namelists change. Bless the baselines for this machine and compiler once the change is confirmed as intended."
    },
    "flaky": "2026-12-04",
    "since": "2026-12-05",
@@ -26647,7 +26750,7 @@
     {
      "author": "whannah1",
      "id": "#8870",
-     "score": 2.0,
+     "score": 0.5,
      "title": "Update default set_cld_frac_r_to_one for all grids",
      "url": "https://github.com/E3SM-Project/E3SM/pull/8870"
     }
@@ -29086,11 +29189,10 @@
  "rollup": [
   {
    "id": "#9251",
-   "top": 76,
-   "any": 86,
-   "score": 398.5,
+   "top": 75,
+   "any": 85,
+   "score": 393.8,
    "sites": [
-    "aurora",
     "chrysalis",
     "ghci-cuda",
     "ghci-gnu",
@@ -29098,25 +29200,25 @@
     "ghci-intel",
     "pm-gpu"
    ],
-   "n_tests": 30
+   "n_tests": 29
   },
   {
    "id": "#8047",
    "top": 23,
-   "any": 34,
-   "score": 202.9,
+   "any": 27,
+   "score": 178.5,
    "sites": [
     "chrysalis",
     "pm-cpu",
     "polaris"
    ],
-   "n_tests": 34
+   "n_tests": 27
   },
   {
    "id": "#8814",
-   "top": 8,
+   "top": 9,
    "any": 87,
-   "score": 369.0,
+   "score": 372.0,
    "sites": [
     "chrysalis",
     "ghci-cuda",
@@ -29142,35 +29244,13 @@
   {
    "id": "#9269",
    "top": 2,
-   "any": 16,
-   "score": 81.1,
-   "sites": [
-    "aurora",
-    "pm-cpu",
-    "polaris"
-   ],
-   "n_tests": 16
-  },
-  {
-   "id": "#9077",
-   "top": 2,
-   "any": 3,
-   "score": 15.2,
+   "any": 13,
+   "score": 69.2,
    "sites": [
     "pm-cpu",
     "polaris"
    ],
-   "n_tests": 3
-  },
-  {
-   "id": "#9262",
-   "top": 1,
-   "any": 4,
-   "score": 14.0,
-   "sites": [
-    "pm-cpu"
-   ],
-   "n_tests": 4
+   "n_tests": 13
   },
   {
    "id": "#9178",
@@ -29183,10 +29263,20 @@
    "n_tests": 1
   },
   {
+   "id": "#9258",
+   "top": 1,
+   "any": 1,
+   "score": 3.0,
+   "sites": [
+    "pm-cpu"
+   ],
+   "n_tests": 1
+  },
+  {
    "id": "#9018",
    "top": 0,
-   "any": 83,
-   "score": 324.0,
+   "any": 84,
+   "score": 327.0,
    "sites": [
     "chrysalis",
     "ghci-cuda",
@@ -29195,13 +29285,13 @@
     "ghci-intel",
     "pm-cpu"
    ],
-   "n_tests": 27
+   "n_tests": 28
   },
   {
    "id": "#8964",
    "top": 0,
-   "any": 83,
-   "score": 324.0,
+   "any": 84,
+   "score": 327.0,
    "sites": [
     "chrysalis",
     "ghci-cuda",
@@ -29210,7 +29300,7 @@
     "ghci-intel",
     "pm-cpu"
    ],
-   "n_tests": 27
+   "n_tests": 28
   },
   {
    "id": "#9208",
@@ -29225,14 +29315,13 @@
   {
    "id": "#9267",
    "top": 0,
-   "any": 15,
-   "score": 60.0,
+   "any": 13,
+   "score": 50.8,
    "sites": [
-    "aurora",
     "pm-cpu",
     "polaris"
    ],
-   "n_tests": 15
+   "n_tests": 13
   },
   {
    "id": "#9106",
@@ -29245,53 +29334,32 @@
    "n_tests": 3
   },
   {
-   "id": "#9230",
+   "id": "#9262",
    "top": 0,
    "any": 4,
-   "score": 15.3,
+   "score": 14.0,
    "sites": [
-    "aurora",
-    "pm-gpu"
+    "pm-cpu"
    ],
    "n_tests": 4
   },
   {
-   "id": "#9143",
+   "id": "#9230",
    "top": 0,
-   "any": 1,
-   "score": 4.3,
+   "any": 3,
+   "score": 10.7,
    "sites": [
-    "aurora"
+    "pm-gpu"
    ],
-   "n_tests": 1
+   "n_tests": 3
   },
   {
-   "id": "#9149",
+   "id": "#9077",
    "top": 0,
    "any": 1,
-   "score": 4.0,
+   "score": 5.6,
    "sites": [
     "polaris"
-   ],
-   "n_tests": 1
-  },
-  {
-   "id": "#9258",
-   "top": 0,
-   "any": 1,
-   "score": 3.0,
-   "sites": [
-    "pm-cpu"
-   ],
-   "n_tests": 1
-  },
-  {
-   "id": "#9210",
-   "top": 0,
-   "any": 1,
-   "score": 3.0,
-   "sites": [
-    "pm-cpu"
    ],
    "n_tests": 1
   }
@@ -29472,6 +29540,7 @@
     4,
     5,
     6,
+    7,
     8,
     9,
     10
@@ -29479,8 +29548,8 @@
    "sites": [
     "chrysalis"
    ],
-   "new": 6,
-   "n": 6
+   "new": 7,
+   "n": 7
   },
   {
    "type": "expected",
@@ -29516,61 +29585,32 @@
    "n": 2
   },
   {
-   "type": "code",
-   "label": "Code change",
-   "group": "one of #9143 whannah1, #9230 bartgol, #9251 odiazib, #9267 ndkeen, #9269 ndkeen",
-   "why": "#9251 by odiazib (E3SM-Project:odiazib/eamxx/convective_transport_options) merged in the range: touches eamxx (3 files); changes shared infrastructure. The evidence does not separate it from 4 other change(s) in the range: #9267 by ndkeen (E3SM-Project:ndk/homme/HOMMEXX_CUDA_MAX_WARP_PER_TEAM_to_8), #9230 by bartgol (E3SM-Project:bartgol/eamxx/dexpr-free-functions), #9143 by whannah1 (E3SM-Project:whannah/eamxx/fix-beta-F-compsets). Test output: \"2026-12-05 12:23:24: ERROR: RUN FAIL: Command 'mpiexec --label -np 16 -ppn 12 -d 1 --cpu-bind list:1-8:9-16:17-24:25-32:33-40:41-48:53-60:61-68:69-76:77-84:85-92:93-100 --gpu-bind list:0.0:0.1:1.0:1.1:2.0:2.1:3.0:3.1:4.0:4.1:5.0:5.1 --mem-bind list:0:0:0:0:0:0\"",
-   "action": "Read the end of the run log (e3sm.log / cpl.log). Rerun once to rule out a node failure before blaming a change.",
+   "type": "expected",
+   "label": "Expected change (declared by its author)",
+   "group": "#8814 whannah1: EAMxx: add rayleigh_friction physics process",
+   "why": "#8814 by whannah1 (E3SM-Project:whannah/eamxx/add-rayleigh-friction) merged in the range: touches eamxx (27 files); declared non-BFB and the test shows a baseline DIFF.",
+   "action": "The change declares that answers or namelists change. Bless the baselines for this machine and compiler once the change is confirmed as intended.",
    "members": [
-    0
+    390,
+    397
    ],
    "sites": [
-    "aurora"
+    "pm-cpu"
    ],
-   "new": 1,
-   "n": 1
+   "new": 2,
+   "n": 2
   },
   {
    "type": "code",
    "label": "Code change",
-   "group": "one of #8047 cbegeman, #8814 whannah1",
-   "why": "#8814 by whannah1 (E3SM-Project:whannah/eamxx/add-rayleigh-friction) merged in the range: touches eamxx (27 files); declared non-BFB and the test shows a baseline DIFF. The evidence does not separate it from 1 other change(s) in the range: #8047 by cbegeman (cbegeman:ocn/modify-land-ice-melt-equations).",
-   "action": "If the top suspect declares itself non-BFB, the DIFF is expected: bless baselines for this machine and compiler. Otherwise rerun the test at the reference revision to confirm, then bisect the merges in the range.",
-   "members": [
-    7
-   ],
-   "sites": [
-    "chrysalis"
-   ],
-   "new": 1,
-   "n": 1
-  },
-  {
-   "type": "code",
-   "label": "Code change",
-   "group": "one of #9077 ndkeen, #9210 mperego, #9258 tcclevenger, #9269 ndkeen",
-   "why": "#9077 by ndkeen (E3SM-Project:ndk/homme/CAAR-opt-build-option-clean) merged in the range: changes shared infrastructure; edits machine files for pm-cpu. The evidence does not separate it from 3 other change(s) in the range: #9269 by ndkeen (E3SM-Project:ndk/homme/fix-bind-build-error-nvidia-compiler), #9258 by tcclevenger (tcclevenger:tcclevenger/homme/shorten_standalone_testing), #9210 by mperego (E3SM-Project:mperego/update_albany_trilinos_libraries). Test output: \"2026-12-04 19:14:43: ERROR: RUN FAIL: Command 'srun --label -n 128 -N 1 --kill-on-bad-exit -c 2 --cpu-bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ly2_P1x1.1x1_smallvilleIA.I20TRGSWCNPCROP.pm-cpu_nvidia.elm-lulcc_sville.JNextDevelope\"",
+   "group": "#9258 tcclevenger: Use \"short\" HOMME_TESTING_PROFILE, matching pm-cpu and ghci",
+   "why": "#9258 by tcclevenger (tcclevenger:tcclevenger/homme/shorten_standalone_testing) merged in the range: edits machine files for pm-cpu. Test output: \"2026-12-04 19:14:43: ERROR: RUN FAIL: Command 'srun --label -n 128 -N 1 --kill-on-bad-exit -c 2 --cpu-bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ly2_P1x1.1x1_smallvilleIA.I20TRGSWCNPCROP.pm-cpu_nvidia.elm-lulcc_sville.JNextDevelope\"",
    "action": "Read the end of the run log (e3sm.log / cpl.log). Rerun once to rule out a node failure before blaming a change.",
    "members": [
     254
    ],
    "sites": [
     "pm-cpu"
-   ],
-   "new": 1,
-   "n": 1
-  },
-  {
-   "type": "code",
-   "label": "Code change",
-   "group": "one of #8047 cbegeman, #9077 ndkeen",
-   "why": "#9077 by ndkeen (E3SM-Project:ndk/homme/CAAR-opt-build-option-clean) merged in the range: touches eam (10 files); changes shared infrastructure; edits machine configuration. The same test newly fails on 2 sites, which points at code. The evidence does not separate it from 1 other change(s) in the range: #8047 by cbegeman (cbegeman:ocn/modify-land-ice-melt-equations). Test output: \"2026-12-04 17:03:32: ERROR: RUN FAIL: Command 'mpiexec -np 16 --label -ppn 16 --cpu-bind core -d 2 /eagle/E3SMinput/azamat/scratch/polaris/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.polaris_gnu.JNextIntegration20261204_070806/bld/e3sm.exe >> e3sm.log.$LID 2>&\"",
-   "action": "Read the end of the run log (e3sm.log / cpl.log). Rerun once to rule out a node failure before blaming a change.",
-   "members": [
-    276
-   ],
-   "sites": [
-    "polaris"
    ],
    "new": 1,
    "n": 1
@@ -29591,36 +29631,6 @@
    "n": 1
   },
   {
-   "type": "code",
-   "label": "Code change",
-   "group": "#9262 bartgol: Homme: fix cuda crash with internal diagnostics by using rank N-1 MDRa",
-   "why": "#9262 by bartgol (E3SM-Project:bartgol/homme/fix-ps-v-hash-cuda) merged in the range: touches eam (1 files); declared BFB (less likely for a DIFF).",
-   "action": "If the top suspect declares itself non-BFB, the DIFF is expected: bless baselines for this machine and compiler. Otherwise rerun the test at the reference revision to confirm, then bisect the merges in the range.",
-   "members": [
-    390
-   ],
-   "sites": [
-    "pm-cpu"
-   ],
-   "new": 1,
-   "n": 1
-  },
-  {
-   "type": "expected",
-   "label": "Expected change (declared by its author)",
-   "group": "#8814 whannah1: EAMxx: add rayleigh_friction physics process",
-   "why": "#8814 by whannah1 (E3SM-Project:whannah/eamxx/add-rayleigh-friction) merged in the range: touches eamxx (27 files); declared non-BFB and the test shows a baseline DIFF.",
-   "action": "The change declares that answers or namelists change. Bless the baselines for this machine and compiler once the change is confirmed as intended.",
-   "members": [
-    397
-   ],
-   "sites": [
-    "pm-cpu"
-   ],
-   "new": 1,
-   "n": 1
-  },
-  {
    "type": "machine",
    "label": "Machine or environment",
    "group": "aurora",
@@ -29631,6 +29641,36 @@
    ],
    "sites": [
     "aurora"
+   ],
+   "new": 1,
+   "n": 1
+  },
+  {
+   "type": "preexisting",
+   "label": "Failing before the comparison window",
+   "group": "known failure: ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.eamxx-dpxx-dycomsrf01",
+   "why": "New on this build, but the same test has been failing on 3 other sites (chrysalis, pm-cpu, pm-gpu) since before this range, so the cause is older than these changes. Test output: \"2026-12-05 12:23:24: ERROR: RUN FAIL: Command 'mpiexec --label -np 16 -ppn 12 -d 1 --cpu-bind list:1-8:9-16:17-24:25-32:33-40:41-48:53-60:61-68:69-76:77-84:85-92:93-100 --gpu-bind list:0.0:0.1:1.0:1.1:2.0:2.1:3.0:3.1:4.0:4.1:5.0:5.1 --mem-bind list:0:0:0:0:0:0\"",
+   "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then.",
+   "members": [
+    0
+   ],
+   "sites": [
+    "aurora"
+   ],
+   "new": 1,
+   "n": 1
+  },
+  {
+   "type": "preexisting",
+   "label": "Failing before the comparison window",
+   "group": "known failure: PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA",
+   "why": "New on this build, but the same test has been failing on 2 other sites (mappy, pm-cpu) since before this range, so the cause is older than these changes. Test output: \"2026-12-04 17:03:32: ERROR: RUN FAIL: Command 'mpiexec -np 16 --label -ppn 16 --cpu-bind core -d 2 /eagle/E3SMinput/azamat/scratch/polaris/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.polaris_gnu.JNextIntegration20261204_070806/bld/e3sm.exe >> e3sm.log.$LID 2>&\"",
+   "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then.",
+   "members": [
+    276
+   ],
+   "sites": [
+    "polaris"
    ],
    "new": 1,
    "n": 1
@@ -29714,9 +29754,12 @@
     219,
     221,
     222,
+    343,
     344,
     345,
-    359
+    359,
+    366,
+    376
    ],
    "sites": [
     "chrysalis",
@@ -29724,7 +29767,7 @@
     "pm-gpu"
    ],
    "new": 0,
-   "n": 75
+   "n": 78
   },
   {
    "type": "preexisting",
@@ -29794,37 +29837,6 @@
   {
    "type": "preexisting",
    "label": "Failing before the comparison window",
-   "group": "#9210 mperego: Update Albany and Trilinos on pm-cpu and chrysalis",
-   "why": "Failing since 2026-12-03. The top suspect on that day was #9210 by mperego.",
-   "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then.",
-   "members": [
-    321,
-    324,
-    325,
-    326,
-    329,
-    330,
-    331,
-    332,
-    336,
-    337,
-    340,
-    342,
-    353,
-    354,
-    360,
-    366,
-    376
-   ],
-   "sites": [
-    "pm-cpu"
-   ],
-   "new": 0,
-   "n": 17
-  },
-  {
-   "type": "preexisting",
-   "label": "Failing before the comparison window",
    "group": "pm-cpu / e3sm_eamxx_v1_medres_master_gnu",
    "why": "Already failing on 2026-12-02 or earlier; the day it started is not known.",
    "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then.",
@@ -29849,6 +29861,35 @@
    ],
    "new": 0,
    "n": 14
+  },
+  {
+   "type": "preexisting",
+   "label": "Failing before the comparison window",
+   "group": "#9208 xylar: v4 Use shared physical constants in MPAS-Ocean",
+   "why": "Failing since 2026-12-04. The top suspect on that day was #9208 by xylar.",
+   "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then.",
+   "members": [
+    46,
+    220,
+    313,
+    324,
+    325,
+    326,
+    329,
+    330,
+    336,
+    337,
+    340,
+    342
+   ],
+   "sites": [
+    "chrysalis",
+    "mappy",
+    "pm-cpu",
+    "pm-gpu"
+   ],
+   "new": 0,
+   "n": 12
   },
   {
    "type": "preexisting",
@@ -29922,27 +29963,6 @@
   {
    "type": "preexisting",
    "label": "Failing before the comparison window",
-   "group": "#9208 xylar: v4 Use shared physical constants in MPAS-Ocean",
-   "why": "Failing since 2026-12-04. The top suspect on that day was #9208 by xylar.",
-   "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then.",
-   "members": [
-    46,
-    220,
-    313,
-    343
-   ],
-   "sites": [
-    "chrysalis",
-    "mappy",
-    "pm-cpu",
-    "pm-gpu"
-   ],
-   "new": 0,
-   "n": 4
-  },
-  {
-   "type": "preexisting",
-   "label": "Failing before the comparison window",
    "group": "aurora / e3sm_integration_next_intel",
    "why": "Already failing on 2026-12-02 or earlier; the day it started is not known.",
    "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then.",
@@ -29987,6 +30007,40 @@
    ],
    "sites": [
     "polaris"
+   ],
+   "new": 0,
+   "n": 3
+  },
+  {
+   "type": "preexisting",
+   "label": "Failing before the comparison window",
+   "group": "#9271 bartgol: Homme: stop using EKAT's SetCudaFlags macro",
+   "why": "Failing since 2026-12-03. The top suspect on that day was #9271 by bartgol.",
+   "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then.",
+   "members": [
+    321,
+    332,
+    360
+   ],
+   "sites": [
+    "pm-cpu"
+   ],
+   "new": 0,
+   "n": 3
+  },
+  {
+   "type": "preexisting",
+   "label": "Failing before the comparison window",
+   "group": "#9210 mperego: Update Albany and Trilinos on pm-cpu and chrysalis",
+   "why": "Failing since 2026-12-03. The top suspect on that day was #9210 by mperego.",
+   "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then.",
+   "members": [
+    331,
+    353,
+    354
+   ],
+   "sites": [
+    "pm-cpu"
    ],
    "new": 0,
    "n": 3
@@ -30091,8 +30145,8 @@
   {
    "type": "preexisting",
    "label": "Failing before the comparison window",
-   "group": "#9271 bartgol: Homme: stop using EKAT's SetCudaFlags macro",
-   "why": "Failing since 2026-12-03. The top suspect on that day was #9271 by bartgol. Test output: \"Cannot write to /lus/flare/projects/E3SMinput/data/ocn/mpas-o/EC30to60E2r2/ocean.EC30to60E2r2.20261118.nc.tmp.b9dc0199e6104d328c83aa8dc6828c39 (Disk quota exceeded).\"",
+   "group": "#9266 bartgol: EAMxx: set the file provenance entries once, after the run type is kno",
+   "why": "Failing since 2026-12-03. The top suspect on that day was #9266 by bartgol. Test output: \"Cannot write to /lus/flare/projects/E3SMinput/data/ocn/mpas-o/EC30to60E2r2/ocean.EC30to60E2r2.20261118.nc.tmp.b9dc0199e6104d328c83aa8dc6828c39 (Disk quota exceeded).\"",
    "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then.",
    "members": [
     1

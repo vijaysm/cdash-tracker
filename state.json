@@ -185,24 +185,24 @@
    "onset": [
     {
      "author": "bartgol",
-     "id": "#9271",
+     "id": "#9266",
      "score": 4.0,
-     "title": "Homme: stop using EKAT's SetCudaFlags macro",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9271"
+     "title": "EAMxx: set the file provenance entries once, after the run type is known",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9266"
     },
     {
-     "author": "xylar",
-     "id": "#9208",
+     "author": "bogensch",
+     "id": "#9099",
      "score": 4.0,
-     "title": "v4 Use shared physical constants in MPAS-Ocean",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9208"
+     "title": "EAMxx: Turn hard coded SHOC shear production parameter to runtime namelist",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9099"
     },
     {
-     "author": "odiazib",
-     "id": "#9256",
-     "score": 1.0,
-     "title": "EAMxx: update mam4xx submodule to address issues in computing dz within convproc logic",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9256"
+     "author": "whannah1",
+     "id": "#9052",
+     "score": 4.0,
+     "title": "Add ZM Turbulent Fractional Mixing Parameter",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9052"
     }
    ]
   },
@@ -260,11 +260,11 @@
      "url": "https://github.com/E3SM-Project/E3SM/pull/9251"
     },
     {
-     "author": "cbegeman",
-     "id": "#8047",
+     "author": "whannah1",
+     "id": "#9018",
      "score": 3.0,
-     "title": "Modify land ice melt equations",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/8047"
+     "title": "Support non-integer physics time step seconds via eamxx subcycling",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9018"
     }
    ]
   },
@@ -288,11 +288,11 @@
      "url": "https://github.com/E3SM-Project/E3SM/pull/9251"
     },
     {
-     "author": "cbegeman",
-     "id": "#8047",
+     "author": "whannah1",
+     "id": "#9018",
      "score": 3.0,
-     "title": "Modify land ice melt equations",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/8047"
+     "title": "Support non-integer physics time step seconds via eamxx subcycling",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9018"
     }
    ]
   },
@@ -316,11 +316,11 @@
      "url": "https://github.com/E3SM-Project/E3SM/pull/9251"
     },
     {
-     "author": "cbegeman",
-     "id": "#8047",
+     "author": "whannah1",
+     "id": "#9018",
      "score": 3.0,
-     "title": "Modify land ice melt equations",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/8047"
+     "title": "Support non-integer physics time step seconds via eamxx subcycling",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9018"
     }
    ]
   },
@@ -337,18 +337,18 @@
      "url": "https://github.com/E3SM-Project/E3SM/pull/8814"
     },
     {
-     "author": "cbegeman",
-     "id": "#8047",
-     "score": 5.0,
-     "title": "Modify land ice melt equations",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/8047"
-    },
-    {
      "author": "odiazib",
      "id": "#9251",
      "score": 3.75,
      "title": "EAMxx: convective transport options",
      "url": "https://github.com/E3SM-Project/E3SM/pull/9251"
+    },
+    {
+     "author": "cbegeman",
+     "id": "#8047",
+     "score": 3.5,
+     "title": "Modify land ice melt equations",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/8047"
     }
    ]
   },
@@ -372,11 +372,11 @@
      "url": "https://github.com/E3SM-Project/E3SM/pull/9251"
     },
     {
-     "author": "cbegeman",
-     "id": "#8047",
+     "author": "whannah1",
+     "id": "#9018",
      "score": 3.0,
-     "title": "Modify land ice melt equations",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/8047"
+     "title": "Support non-integer physics time step seconds via eamxx subcycling",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9018"
     }
    ]
   },
@@ -400,11 +400,11 @@
      "url": "https://github.com/E3SM-Project/E3SM/pull/9251"
     },
     {
-     "author": "cbegeman",
-     "id": "#8047",
+     "author": "whannah1",
+     "id": "#9018",
      "score": 3.0,
-     "title": "Modify land ice melt equations",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/8047"
+     "title": "Support non-integer physics time step seconds via eamxx subcycling",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9018"
     }
    ]
   },
@@ -428,11 +428,11 @@
      "url": "https://github.com/E3SM-Project/E3SM/pull/9251"
     },
     {
-     "author": "cbegeman",
-     "id": "#8047",
+     "author": "whannah1",
+     "id": "#9018",
      "score": 3.0,
-     "title": "Modify land ice melt equations",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/8047"
+     "title": "Support non-integer physics time step seconds via eamxx subcycling",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9018"
     }
    ]
   },
@@ -792,11 +792,11 @@
      "url": "https://github.com/E3SM-Project/E3SM/pull/9106"
     },
     {
-     "author": "xylar",
-     "id": "#9208",
-     "score": 4.0,
-     "title": "v4 Use shared physical constants in MPAS-Ocean",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9208"
+     "author": "bartgol",
+     "id": "#9230",
+     "score": 3.57,
+     "title": "EAMxx: support function-call syntax f(..) in diagnostic expressions",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9230"
     }
    ]
   },
@@ -1324,11 +1324,11 @@
      "url": "https://github.com/E3SM-Project/E3SM/pull/9106"
     },
     {
-     "author": "xylar",
-     "id": "#9208",
-     "score": 4.0,
-     "title": "v4 Use shared physical constants in MPAS-Ocean",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9208"
+     "author": "bartgol",
+     "id": "#9230",
+     "score": 3.57,
+     "title": "EAMxx: support function-call syntax f(..) in diagnostic expressions",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9230"
     }
    ]
   },
@@ -1431,16 +1431,16 @@
     {
      "author": "whannah1",
      "id": "#8870",
-     "score": 3.0,
+     "score": 6.0,
      "title": "Update default set_cld_frac_r_to_one for all grids",
      "url": "https://github.com/E3SM-Project/E3SM/pull/8870"
     },
     {
-     "author": "bartgol",
-     "id": "#9262",
-     "score": 3.0,
-     "title": "Homme: fix cuda crash with internal diagnostics by using rank N-1 MDRangePolicy in hash reductions",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9262"
+     "author": "brhillman",
+     "id": "#9106",
+     "score": 6.0,
+     "title": "EAMxx: Add asymmetric VIS/NIR split of RRTMGP transition band",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9106"
     }
    ]
   },
@@ -5216,11 +5216,11 @@
      "url": "https://github.com/E3SM-Project/E3SM/pull/9106"
     },
     {
-     "author": "xylar",
-     "id": "#9208",
-     "score": 4.0,
-     "title": "v4 Use shared physical constants in MPAS-Ocean",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9208"
+     "author": "bartgol",
+     "id": "#9230",
+     "score": 3.57,
+     "title": "EAMxx: support function-call syntax f(..) in diagnostic expressions",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9230"
     }
    ]
   },
@@ -5748,11 +5748,11 @@
      "url": "https://github.com/E3SM-Project/E3SM/pull/9106"
     },
     {
-     "author": "xylar",
-     "id": "#9208",
-     "score": 4.0,
-     "title": "v4 Use shared physical constants in MPAS-Ocean",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9208"
+     "author": "bartgol",
+     "id": "#9230",
+     "score": 3.57,
+     "title": "EAMxx: support function-call syntax f(..) in diagnostic expressions",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9230"
     }
    ]
   },
@@ -5855,16 +5855,16 @@
     {
      "author": "whannah1",
      "id": "#8870",
-     "score": 3.0,
+     "score": 6.0,
      "title": "Update default set_cld_frac_r_to_one for all grids",
      "url": "https://github.com/E3SM-Project/E3SM/pull/8870"
     },
     {
-     "author": "bartgol",
-     "id": "#9262",
-     "score": 3.0,
-     "title": "Homme: fix cuda crash with internal diagnostics by using rank N-1 MDRangePolicy in hash reductions",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9262"
+     "author": "brhillman",
+     "id": "#9106",
+     "score": 6.0,
+     "title": "EAMxx: Add asymmetric VIS/NIR split of RRTMGP transition band",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9106"
     }
    ]
   },
@@ -5973,10 +5973,10 @@
     },
     {
      "author": "tcclevenger",
-     "id": "#9177",
-     "score": 2.0,
-     "title": "Update EKAT, changes from Legacy to MDSpan view impl in EAMxx",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9177"
+     "id": "#9258",
+     "score": 1.0,
+     "title": "Use \"short\" HOMME_TESTING_PROFILE, matching pm-cpu and ghci",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9258"
     }
    ]
   },
@@ -6013,10 +6013,10 @@
     },
     {
      "author": "tcclevenger",
-     "id": "#9177",
-     "score": 2.0,
-     "title": "Update EKAT, changes from Legacy to MDSpan view impl in EAMxx",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9177"
+     "id": "#9258",
+     "score": 1.0,
+     "title": "Use \"short\" HOMME_TESTING_PROFILE, matching pm-cpu and ghci",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9258"
     }
    ]
   },
@@ -6041,10 +6041,10 @@
     },
     {
      "author": "tcclevenger",
-     "id": "#9177",
-     "score": 2.0,
-     "title": "Update EKAT, changes from Legacy to MDSpan view impl in EAMxx",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9177"
+     "id": "#9258",
+     "score": 1.0,
+     "title": "Use \"short\" HOMME_TESTING_PROFILE, matching pm-cpu and ghci",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9258"
     }
    ]
   },
@@ -6069,10 +6069,10 @@
     },
     {
      "author": "tcclevenger",
-     "id": "#9177",
-     "score": 2.0,
-     "title": "Update EKAT, changes from Legacy to MDSpan view impl in EAMxx",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9177"
+     "id": "#9258",
+     "score": 1.0,
+     "title": "Use \"short\" HOMME_TESTING_PROFILE, matching pm-cpu and ghci",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9258"
     }
    ]
   },
@@ -6131,10 +6131,10 @@
     },
     {
      "author": "tcclevenger",
-     "id": "#9177",
-     "score": 2.0,
-     "title": "Update EKAT, changes from Legacy to MDSpan view impl in EAMxx",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9177"
+     "id": "#9258",
+     "score": 1.0,
+     "title": "Use \"short\" HOMME_TESTING_PROFILE, matching pm-cpu and ghci",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9258"
     }
    ]
   },
@@ -6159,10 +6159,10 @@
     },
     {
      "author": "tcclevenger",
-     "id": "#9177",
-     "score": 2.0,
-     "title": "Update EKAT, changes from Legacy to MDSpan view impl in EAMxx",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9177"
+     "id": "#9258",
+     "score": 1.0,
+     "title": "Use \"short\" HOMME_TESTING_PROFILE, matching pm-cpu and ghci",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9258"
     }
    ]
   },
@@ -6186,11 +6186,11 @@
      "url": "https://github.com/E3SM-Project/E3SM/pull/9208"
     },
     {
-     "author": "tcclevenger",
-     "id": "#9177",
+     "author": "mperego",
+     "id": "#9210",
      "score": 2.0,
-     "title": "Update EKAT, changes from Legacy to MDSpan view impl in EAMxx",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9177"
+     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
     }
    ]
   },
@@ -6200,25 +6200,25 @@
    "last_seen": "2026-12-05",
    "onset": [
     {
+     "author": "tcclevenger",
+     "id": "#9177",
+     "score": 5.79,
+     "title": "Update EKAT, changes from Legacy to MDSpan view impl in EAMxx",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9177"
+    },
+    {
+     "author": "ndkeen",
+     "id": "#9267",
+     "score": 5.0,
+     "title": "Fix Hommexx CUDA team-size launch failures in preqx_kokkos (and on cech)",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9267"
+    },
+    {
      "author": "cbegeman",
      "id": "#8047",
      "score": 4.96,
      "title": "Modify land ice melt equations",
      "url": "https://github.com/E3SM-Project/E3SM/pull/8047"
-    },
-    {
-     "author": "ndkeen",
-     "id": "#9267",
-     "score": 4.6,
-     "title": "Fix Hommexx CUDA team-size launch failures in preqx_kokkos (and on cech)",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9267"
-    },
-    {
-     "author": "ndkeen",
-     "id": "#9269",
-     "score": 4.17,
-     "title": "Fix Homme build and standalone test failures with NVIDIA compilers",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9269"
     }
    ]
   },
@@ -6243,10 +6243,10 @@
     },
     {
      "author": "tcclevenger",
-     "id": "#9177",
-     "score": 2.0,
-     "title": "Update EKAT, changes from Legacy to MDSpan view impl in EAMxx",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9177"
+     "id": "#9258",
+     "score": 1.0,
+     "title": "Use \"short\" HOMME_TESTING_PROFILE, matching pm-cpu and ghci",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9258"
     }
    ]
   },
@@ -6271,10 +6271,10 @@
     },
     {
      "author": "tcclevenger",
-     "id": "#9177",
-     "score": 2.0,
-     "title": "Update EKAT, changes from Legacy to MDSpan view impl in EAMxx",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9177"
+     "id": "#9258",
+     "score": 1.0,
+     "title": "Use \"short\" HOMME_TESTING_PROFILE, matching pm-cpu and ghci",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9258"
     }
    ]
   },
@@ -6327,10 +6327,10 @@
     },
     {
      "author": "tcclevenger",
-     "id": "#9177",
-     "score": 2.0,
-     "title": "Update EKAT, changes from Legacy to MDSpan view impl in EAMxx",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9177"
+     "id": "#9258",
+     "score": 1.0,
+     "title": "Use \"short\" HOMME_TESTING_PROFILE, matching pm-cpu and ghci",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9258"
     }
    ]
   },
@@ -6355,10 +6355,10 @@
     },
     {
      "author": "tcclevenger",
-     "id": "#9177",
-     "score": 2.0,
-     "title": "Update EKAT, changes from Legacy to MDSpan view impl in EAMxx",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9177"
+     "id": "#9258",
+     "score": 1.0,
+     "title": "Use \"short\" HOMME_TESTING_PROFILE, matching pm-cpu and ghci",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9258"
     }
    ]
   },
@@ -6411,10 +6411,10 @@
     },
     {
      "author": "tcclevenger",
-     "id": "#9177",
-     "score": 2.0,
-     "title": "Update EKAT, changes from Legacy to MDSpan view impl in EAMxx",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9177"
+     "id": "#9258",
+     "score": 1.0,
+     "title": "Use \"short\" HOMME_TESTING_PROFILE, matching pm-cpu and ghci",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9258"
     }
    ]
   },
@@ -6523,10 +6523,10 @@
     },
     {
      "author": "tcclevenger",
-     "id": "#9177",
-     "score": 2.0,
-     "title": "Update EKAT, changes from Legacy to MDSpan view impl in EAMxx",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9177"
+     "id": "#9258",
+     "score": 1.0,
+     "title": "Use \"short\" HOMME_TESTING_PROFILE, matching pm-cpu and ghci",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9258"
     }
    ]
   },
@@ -6616,25 +6616,25 @@
    "last_seen": "2026-12-05",
    "onset": [
     {
-     "author": "ndkeen",
-     "id": "#9077",
-     "score": 4.0,
-     "title": "Add build option HOMMEXX_ENABLE_CAAR_OPT for HOMMEXX theta-l CAAR kernel optimization",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9077"
-    },
-    {
-     "author": "ndkeen",
-     "id": "#9269",
-     "score": 3.5,
-     "title": "Fix Homme build and standalone test failures with NVIDIA compilers",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9269"
-    },
-    {
      "author": "tcclevenger",
      "id": "#9258",
      "score": 3.0,
      "title": "Use \"short\" HOMME_TESTING_PROFILE, matching pm-cpu and ghci",
      "url": "https://github.com/E3SM-Project/E3SM/pull/9258"
+    },
+    {
+     "author": "ndkeen",
+     "id": "#9077",
+     "score": 2.5,
+     "title": "Add build option HOMMEXX_ENABLE_CAAR_OPT for HOMMEXX theta-l CAAR kernel optimization",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9077"
+    },
+    {
+     "author": "amametjanov",
+     "id": "#9178",
+     "score": 2.0,
+     "title": "Update aurora+polaris for omega runs",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9178"
     }
    ]
   },
@@ -6756,23 +6756,23 @@
    "last_seen": "2026-12-05",
    "onset": [
     {
+     "author": "tcclevenger",
+     "id": "#9177",
+     "score": 6.29,
+     "title": "Update EKAT, changes from Legacy to MDSpan view impl in EAMxx",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9177"
+    },
+    {
      "author": "ndkeen",
      "id": "#9077",
-     "score": 5.62,
+     "score": 6.0,
      "title": "Add build option HOMMEXX_ENABLE_CAAR_OPT for HOMMEXX theta-l CAAR kernel optimization",
      "url": "https://github.com/E3SM-Project/E3SM/pull/9077"
     },
     {
-     "author": "cbegeman",
-     "id": "#8047",
-     "score": 4.96,
-     "title": "Modify land ice melt equations",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/8047"
-    },
-    {
      "author": "ndkeen",
      "id": "#9267",
-     "score": 4.6,
+     "score": 5.0,
      "title": "Fix Hommexx CUDA team-size launch failures in preqx_kokkos (and on cech)",
      "url": "https://github.com/E3SM-Project/E3SM/pull/9267"
     }
@@ -6861,18 +6861,18 @@
      "url": "https://github.com/E3SM-Project/E3SM/pull/9208"
     },
     {
-     "author": "odiazib",
-     "id": "#9256",
-     "score": 3.0,
-     "title": "EAMxx: update mam4xx submodule to address issues in computing dz within convproc logic",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9256"
-    },
-    {
      "author": "mperego",
      "id": "#9210",
-     "score": 3.0,
+     "score": 4.0,
      "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
      "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
+    },
+    {
+     "author": "jgfouca",
+     "id": "#9274",
+     "score": 2.0,
+     "title": "Mappy: add metis support",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9274"
     }
    ]
   },
@@ -6888,13 +6888,6 @@
    "last_seen": "2026-12-05",
    "onset": [
     {
-     "author": "mperego",
-     "id": "#9210",
-     "score": 4.0,
-     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
-    },
-    {
      "author": "bartgol",
      "id": "#9271",
      "score": 4.0,
@@ -6907,6 +6900,13 @@
      "score": 4.0,
      "title": "v4 Use shared physical constants in MPAS-Ocean",
      "url": "https://github.com/E3SM-Project/E3SM/pull/9208"
+    },
+    {
+     "author": "mperego",
+     "id": "#9210",
+     "score": 2.5,
+     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
     }
    ]
   },
@@ -6922,18 +6922,18 @@
    "last_seen": "2026-12-05",
    "onset": [
     {
-     "author": "mperego",
-     "id": "#9210",
-     "score": 4.0,
-     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
-    },
-    {
      "author": "xylar",
      "id": "#9208",
      "score": 4.0,
      "title": "v4 Use shared physical constants in MPAS-Ocean",
      "url": "https://github.com/E3SM-Project/E3SM/pull/9208"
+    },
+    {
+     "author": "mperego",
+     "id": "#9210",
+     "score": 2.5,
+     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
     },
     {
      "author": "jgfouca",
@@ -6950,18 +6950,18 @@
    "last_seen": "2026-12-05",
    "onset": [
     {
-     "author": "mperego",
-     "id": "#9210",
-     "score": 4.0,
-     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
-    },
-    {
      "author": "xylar",
      "id": "#9208",
      "score": 4.0,
      "title": "v4 Use shared physical constants in MPAS-Ocean",
      "url": "https://github.com/E3SM-Project/E3SM/pull/9208"
+    },
+    {
+     "author": "mperego",
+     "id": "#9210",
+     "score": 2.5,
+     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
     },
     {
      "author": "jgfouca",
@@ -6978,18 +6978,18 @@
    "last_seen": "2026-12-05",
    "onset": [
     {
-     "author": "mperego",
-     "id": "#9210",
-     "score": 4.0,
-     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
-    },
-    {
      "author": "xylar",
      "id": "#9208",
      "score": 4.0,
      "title": "v4 Use shared physical constants in MPAS-Ocean",
      "url": "https://github.com/E3SM-Project/E3SM/pull/9208"
+    },
+    {
+     "author": "mperego",
+     "id": "#9210",
+     "score": 2.5,
+     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
     },
     {
      "author": "jgfouca",
@@ -7006,18 +7006,18 @@
    "last_seen": "2026-12-05",
    "onset": [
     {
-     "author": "mperego",
-     "id": "#9210",
-     "score": 4.0,
-     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
-    },
-    {
      "author": "xylar",
      "id": "#9208",
      "score": 4.0,
      "title": "v4 Use shared physical constants in MPAS-Ocean",
      "url": "https://github.com/E3SM-Project/E3SM/pull/9208"
+    },
+    {
+     "author": "mperego",
+     "id": "#9210",
+     "score": 2.5,
+     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
     },
     {
      "author": "jgfouca",
@@ -7034,18 +7034,18 @@
    "last_seen": "2026-12-05",
    "onset": [
     {
-     "author": "mperego",
-     "id": "#9210",
-     "score": 4.0,
-     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
-    },
-    {
      "author": "xylar",
      "id": "#9208",
      "score": 4.0,
      "title": "v4 Use shared physical constants in MPAS-Ocean",
      "url": "https://github.com/E3SM-Project/E3SM/pull/9208"
+    },
+    {
+     "author": "mperego",
+     "id": "#9210",
+     "score": 2.5,
+     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
     },
     {
      "author": "jgfouca",
@@ -7064,7 +7064,7 @@
     {
      "author": "mperego",
      "id": "#9210",
-     "score": 4.0,
+     "score": 5.0,
      "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
      "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
     },
@@ -7090,13 +7090,6 @@
    "last_seen": "2026-12-05",
    "onset": [
     {
-     "author": "mperego",
-     "id": "#9210",
-     "score": 4.0,
-     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
-    },
-    {
      "author": "bartgol",
      "id": "#9271",
      "score": 4.0,
@@ -7109,6 +7102,13 @@
      "score": 4.0,
      "title": "v4 Use shared physical constants in MPAS-Ocean",
      "url": "https://github.com/E3SM-Project/E3SM/pull/9208"
+    },
+    {
+     "author": "mperego",
+     "id": "#9210",
+     "score": 2.5,
+     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
     }
    ]
   },
@@ -7124,18 +7124,18 @@
    "last_seen": "2026-12-05",
    "onset": [
     {
-     "author": "mperego",
-     "id": "#9210",
-     "score": 4.0,
-     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
-    },
-    {
      "author": "xylar",
      "id": "#9208",
      "score": 4.0,
      "title": "v4 Use shared physical constants in MPAS-Ocean",
      "url": "https://github.com/E3SM-Project/E3SM/pull/9208"
+    },
+    {
+     "author": "mperego",
+     "id": "#9210",
+     "score": 2.5,
+     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
     },
     {
      "author": "jgfouca",
@@ -7152,18 +7152,18 @@
    "last_seen": "2026-12-05",
    "onset": [
     {
-     "author": "mperego",
-     "id": "#9210",
-     "score": 4.0,
-     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
-    },
-    {
      "author": "xylar",
      "id": "#9208",
      "score": 4.0,
      "title": "v4 Use shared physical constants in MPAS-Ocean",
      "url": "https://github.com/E3SM-Project/E3SM/pull/9208"
+    },
+    {
+     "author": "mperego",
+     "id": "#9210",
+     "score": 2.5,
+     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
     },
     {
      "author": "jgfouca",
@@ -7180,18 +7180,18 @@
    "last_seen": "2026-12-05",
    "onset": [
     {
-     "author": "mperego",
-     "id": "#9210",
-     "score": 4.0,
-     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
-    },
-    {
      "author": "xylar",
      "id": "#9208",
      "score": 4.0,
      "title": "v4 Use shared physical constants in MPAS-Ocean",
      "url": "https://github.com/E3SM-Project/E3SM/pull/9208"
+    },
+    {
+     "author": "mperego",
+     "id": "#9210",
+     "score": 2.5,
+     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
     },
     {
      "author": "jgfouca",
@@ -7208,18 +7208,18 @@
    "last_seen": "2026-12-05",
    "onset": [
     {
-     "author": "mperego",
-     "id": "#9210",
-     "score": 4.0,
-     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
-    },
-    {
      "author": "xylar",
      "id": "#9208",
      "score": 4.0,
      "title": "v4 Use shared physical constants in MPAS-Ocean",
      "url": "https://github.com/E3SM-Project/E3SM/pull/9208"
+    },
+    {
+     "author": "mperego",
+     "id": "#9210",
+     "score": 2.5,
+     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
     },
     {
      "author": "jgfouca",
@@ -7236,25 +7236,25 @@
    "last_seen": "2026-12-05",
    "onset": [
     {
+     "author": "whannah1",
+     "id": "#8870",
+     "score": 6.0,
+     "title": "Update default set_cld_frac_r_to_one for all grids",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/8870"
+    },
+    {
+     "author": "brhillman",
+     "id": "#9106",
+     "score": 6.0,
+     "title": "EAMxx: Add asymmetric VIS/NIR split of RRTMGP transition band",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9106"
+    },
+    {
      "author": "xylar",
      "id": "#9208",
      "score": 6.0,
      "title": "v4 Use shared physical constants in MPAS-Ocean",
      "url": "https://github.com/E3SM-Project/E3SM/pull/9208"
-    },
-    {
-     "author": "mperego",
-     "id": "#9210",
-     "score": 5.0,
-     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
-    },
-    {
-     "author": "odiazib",
-     "id": "#9256",
-     "score": 3.0,
-     "title": "EAMxx: update mam4xx submodule to address issues in computing dz within convproc logic",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9256"
     }
    ]
   },
@@ -7278,11 +7278,11 @@
      "url": "https://github.com/E3SM-Project/E3SM/pull/9106"
     },
     {
-     "author": "mperego",
-     "id": "#9210",
-     "score": 5.0,
-     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
+     "author": "odiazib",
+     "id": "#9256",
+     "score": 4.5,
+     "title": "EAMxx: update mam4xx submodule to address issues in computing dz within convproc logic",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9256"
     }
    ]
   },
@@ -7306,11 +7306,11 @@
      "url": "https://github.com/E3SM-Project/E3SM/pull/9106"
     },
     {
-     "author": "mperego",
-     "id": "#9210",
-     "score": 5.0,
-     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
+     "author": "odiazib",
+     "id": "#9256",
+     "score": 4.5,
+     "title": "EAMxx: update mam4xx submodule to address issues in computing dz within convproc logic",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9256"
     }
    ]
   },
@@ -7364,7 +7364,7 @@
     {
      "author": "whannah1",
      "id": "#8870",
-     "score": 2.0,
+     "score": 0.5,
      "title": "Update default set_cld_frac_r_to_one for all grids",
      "url": "https://github.com/E3SM-Project/E3SM/pull/8870"
     }
@@ -7434,23 +7434,23 @@
     {
      "author": "mperego",
      "id": "#9210",
-     "score": 3.0,
+     "score": 1.5,
      "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
      "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
     },
     {
-     "author": "odiazib",
-     "id": "#9256",
+     "author": "jgfouca",
+     "id": "#9274",
      "score": 1.0,
-     "title": "EAMxx: update mam4xx submodule to address issues in computing dz within convproc logic",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9256"
+     "title": "Mappy: add metis support",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9274"
     },
     {
-     "author": "whannah1",
-     "id": "#9143",
+     "author": "jgfouca",
+     "id": "#9261",
      "score": 1.0,
-     "title": "Update F2010xx-BETA compset and add BETA test suite",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9143"
+     "title": "Require more mem for pm batch builds",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9261"
     }
    ]
   },
@@ -7462,23 +7462,23 @@
     {
      "author": "mperego",
      "id": "#9210",
-     "score": 3.0,
+     "score": 1.5,
      "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
      "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
     },
     {
-     "author": "odiazib",
-     "id": "#9256",
+     "author": "jgfouca",
+     "id": "#9274",
      "score": 1.0,
-     "title": "EAMxx: update mam4xx submodule to address issues in computing dz within convproc logic",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9256"
+     "title": "Mappy: add metis support",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9274"
     },
     {
-     "author": "whannah1",
-     "id": "#9143",
+     "author": "jgfouca",
+     "id": "#9261",
      "score": 1.0,
-     "title": "Update F2010xx-BETA compset and add BETA test suite",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9143"
+     "title": "Require more mem for pm batch builds",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9261"
     }
    ]
   },
@@ -7510,7 +7510,7 @@
     {
      "author": "whannah1",
      "id": "#8870",
-     "score": 2.0,
+     "score": 0.5,
      "title": "Update default set_cld_frac_r_to_one for all grids",
      "url": "https://github.com/E3SM-Project/E3SM/pull/8870"
     }
@@ -7538,7 +7538,7 @@
     {
      "author": "whannah1",
      "id": "#8870",
-     "score": 2.0,
+     "score": 0.5,
      "title": "Update default set_cld_frac_r_to_one for all grids",
      "url": "https://github.com/E3SM-Project/E3SM/pull/8870"
     }
@@ -7566,7 +7566,7 @@
     {
      "author": "whannah1",
      "id": "#8870",
-     "score": 2.0,
+     "score": 0.5,
      "title": "Update default set_cld_frac_r_to_one for all grids",
      "url": "https://github.com/E3SM-Project/E3SM/pull/8870"
     }
@@ -7592,11 +7592,11 @@
      "url": "https://github.com/E3SM-Project/E3SM/pull/9106"
     },
     {
-     "author": "mperego",
-     "id": "#9210",
-     "score": 5.0,
-     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
+     "author": "odiazib",
+     "id": "#9256",
+     "score": 4.5,
+     "title": "EAMxx: update mam4xx submodule to address issues in computing dz within convproc logic",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9256"
     }
    ]
   },
@@ -7606,13 +7606,6 @@
    "last_seen": "2026-12-05",
    "onset": [
     {
-     "author": "mperego",
-     "id": "#9210",
-     "score": 4.0,
-     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
-    },
-    {
      "author": "bartgol",
      "id": "#9271",
      "score": 4.0,
@@ -7620,11 +7613,18 @@
      "url": "https://github.com/E3SM-Project/E3SM/pull/9271"
     },
     {
-     "author": "whannah1",
-     "id": "#9143",
-     "score": 3.0,
-     "title": "Update F2010xx-BETA compset and add BETA test suite",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9143"
+     "author": "mperego",
+     "id": "#9210",
+     "score": 2.5,
+     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
+    },
+    {
+     "author": "jgfouca",
+     "id": "#9274",
+     "score": 2.0,
+     "title": "Mappy: add metis support",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9274"
     }
    ]
   },
@@ -7650,7 +7650,7 @@
     {
      "author": "whannah1",
      "id": "#8870",
-     "score": 2.0,
+     "score": 0.5,
      "title": "Update default set_cld_frac_r_to_one for all grids",
      "url": "https://github.com/E3SM-Project/E3SM/pull/8870"
     }
@@ -7678,7 +7678,7 @@
     {
      "author": "whannah1",
      "id": "#8870",
-     "score": 2.0,
+     "score": 0.5,
      "title": "Update default set_cld_frac_r_to_one for all grids",
      "url": "https://github.com/E3SM-Project/E3SM/pull/8870"
     }
@@ -7706,7 +7706,7 @@
     {
      "author": "whannah1",
      "id": "#8870",
-     "score": 2.0,
+     "score": 0.5,
      "title": "Update default set_cld_frac_r_to_one for all grids",
      "url": "https://github.com/E3SM-Project/E3SM/pull/8870"
     }
@@ -7774,25 +7774,25 @@
    "last_seen": "2026-12-05",
    "onset": [
     {
-     "author": "mperego",
-     "id": "#9210",
-     "score": 5.0,
-     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
+     "author": "whannah1",
+     "id": "#8870",
+     "score": 6.0,
+     "title": "Update default set_cld_frac_r_to_one for all grids",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/8870"
+    },
+    {
+     "author": "brhillman",
+     "id": "#9106",
+     "score": 6.0,
+     "title": "EAMxx: Add asymmetric VIS/NIR split of RRTMGP transition band",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9106"
     },
     {
      "author": "odiazib",
      "id": "#9256",
-     "score": 3.0,
+     "score": 4.5,
      "title": "EAMxx: update mam4xx submodule to address issues in computing dz within convproc logic",
      "url": "https://github.com/E3SM-Project/E3SM/pull/9256"
-    },
-    {
-     "author": "bartgol",
-     "id": "#9271",
-     "score": 3.0,
-     "title": "Homme: stop using EKAT's SetCudaFlags macro",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9271"
     }
    ]
   },
@@ -7818,7 +7818,7 @@
     {
      "author": "whannah1",
      "id": "#8870",
-     "score": 2.0,
+     "score": 0.5,
      "title": "Update default set_cld_frac_r_to_one for all grids",
      "url": "https://github.com/E3SM-Project/E3SM/pull/8870"
     }
@@ -7846,7 +7846,7 @@
     {
      "author": "whannah1",
      "id": "#8870",
-     "score": 2.0,
+     "score": 0.5,
      "title": "Update default set_cld_frac_r_to_one for all grids",
      "url": "https://github.com/E3SM-Project/E3SM/pull/8870"
     }
@@ -7902,7 +7902,7 @@
     {
      "author": "whannah1",
      "id": "#8870",
-     "score": 2.0,
+     "score": 0.5,
      "title": "Update default set_cld_frac_r_to_one for all grids",
      "url": "https://github.com/E3SM-Project/E3SM/pull/8870"
     }
@@ -7930,7 +7930,7 @@
     {
      "author": "whannah1",
      "id": "#8870",
-     "score": 2.0,
+     "score": 0.5,
      "title": "Update default set_cld_frac_r_to_one for all grids",
      "url": "https://github.com/E3SM-Project/E3SM/pull/8870"
     }
@@ -7958,7 +7958,7 @@
     {
      "author": "whannah1",
      "id": "#8870",
-     "score": 2.0,
+     "score": 0.5,
      "title": "Update default set_cld_frac_r_to_one for all grids",
      "url": "https://github.com/E3SM-Project/E3SM/pull/8870"
     }
@@ -8054,25 +8054,25 @@
    "last_seen": "2026-12-05",
    "onset": [
     {
-     "author": "mperego",
-     "id": "#9210",
-     "score": 5.0,
-     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9210"
+     "author": "whannah1",
+     "id": "#8870",
+     "score": 6.0,
+     "title": "Update default set_cld_frac_r_to_one for all grids",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/8870"
+    },
+    {
+     "author": "brhillman",
+     "id": "#9106",
+     "score": 6.0,
+     "title": "EAMxx: Add asymmetric VIS/NIR split of RRTMGP transition band",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/9106"
     },
     {
      "author": "odiazib",
      "id": "#9256",
-     "score": 3.0,
+     "score": 4.5,
      "title": "EAMxx: update mam4xx submodule to address issues in computing dz within convproc logic",
      "url": "https://github.com/E3SM-Project/E3SM/pull/9256"
-    },
-    {
-     "author": "bartgol",
-     "id": "#9271",
-     "score": 3.0,
-     "title": "Homme: stop using EKAT's SetCudaFlags macro",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/9271"
     }
    ]
   },
@@ -8098,7 +8098,7 @@
     {
      "author": "whannah1",
      "id": "#8870",
-     "score": 2.0,
+     "score": 0.5,
      "title": "Update default set_cld_frac_r_to_one for all grids",
      "url": "https://github.com/E3SM-Project/E3SM/pull/8870"
     }
@@ -8274,6 +8274,13 @@
    "last_seen": "2026-12-05",
    "onset": [
     {
+     "author": "whannah1",
+     "id": "#8814",
+     "score": 6.0,
+     "title": "EAMxx: add rayleigh_friction physics process",
+     "url": "https://github.com/E3SM-Project/E3SM/pull/8814"
+    },
+    {
      "author": "bartgol",
      "id": "#9262",
      "score": 3.0,
@@ -8282,15 +8289,8 @@
     },
     {
      "author": "whannah1",
-     "id": "#8814",
-     "score": 3.0,
-     "title": "EAMxx: add rayleigh_friction physics process",
-     "url": "https://github.com/E3SM-Project/E3SM/pull/8814"
-    },
-    {
-     "author": "whannah1",
      "id": "#9018",
-     "score": 2.08,
+     "score": 3.0,
      "title": "Support non-integer physics time step seconds via eamxx subcycling",
      "url": "https://github.com/E3SM-Project/E3SM/pull/9018"
     }
@@ -8514,7 +8514,7 @@
     {
      "author": "whannah1",
      "id": "#8870",
-     "score": 2.0,
+     "score": 0.5,
      "title": "Update default set_cld_frac_r_to_one for all grids",
      "url": "https://github.com/E3SM-Project/E3SM/pull/8870"
     }
