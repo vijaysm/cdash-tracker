@@ -176,7 +176,7 @@ def digest_logs(cdash, profile, failures, builds, opts, notes, info_of) -> None:
         f["missing"] = sorted(set(f["missing"]) | set(dg.get("missing", [])))
         f["diff_models"] = dg.get("diff_models", [])
         first = next((m for bl in dg["build"] for fl in bl["failures"] for m in fl["messages"] if m), None) or \
-            next((t for r in dg["run"].values() for e in r["errors"] for t in e["text"][:1]), None) or \
+            next((" | ".join(e["text"][:2]) for r in dg["run"].values() for e in r["errors"]), None) or \
             next((t for e in (dg.get("status") or {}).get("errors", []) for t in e["text"][:1]), "")
         if cls:
             old = f.get("error") or {}
@@ -402,6 +402,15 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
             if x.get("revision") and abs((x.get("start") or 0) - (b.get("start") or 0)) <= 6 * 3600:
                 b["revision"], b["revision_from"] = x["revision"], x["id"]
                 break
+    # still none: read it from the start of the build's uploaded log archive (CIME logs record model_version)
+    lacking = [b for b in need.values() if not b.get("revision")][: max(0, opts.max_archive_revisions)]
+    if lacking and not opts.no_digest:
+        with ThreadPoolExecutor(max_workers=min(4, opts.jobs)) as ex:
+            revs = list(ex.map(lambda b: cdash.revision_from_archive(b["id"], profile.d["log_archive_pattern"]), lacking))
+        for b, rv in zip(lacking, revs):
+            if rv:
+                b["revision"], b["revision_from"] = rv, "log archive"
+        print(f"revisions from log archives: {sum(1 for r in revs if r)} of {len(lacking)}", file=sys.stderr)
     for b in builds:  # today's and the reference day's revisions, where known
         for side, d in (("cur", cur), ("ref", old)):
             if b[side] and b["key"] in d:

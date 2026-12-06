@@ -177,6 +177,21 @@ class CDash:
                                      headers={"User-Agent": "cdash-tracker"})
         return urllib.request.urlopen(req, timeout=300)
 
+    def revision_from_archive(self, build_id: int, pattern: str):
+        """Source revision read from the build's uploaded log archive, or None."""
+        from . import digest
+        try:
+            arch = next((x for x in self.build_files(build_id) if re.search(pattern, x.get("name", ""))), None)
+            if not arch:
+                return None
+            resp = self.open_file(build_id, arch["id"])
+            try:
+                return digest.find_model_version(resp)
+            finally:
+                resp.close()
+        except Exception:  # noqa: BLE001 - optional evidence
+            return None
+
     def test_status(self, build_id: int, name: str):
         """'PASSED', 'FAILED' or 'NOT_RUN' for one test of one build; None if absent or unknown."""
         q = name.replace("\\", "\\\\").replace('"', '\\"')

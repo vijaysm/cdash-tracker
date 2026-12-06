@@ -343,5 +343,33 @@ def render(d: dict, limit: int = MAX_CASE_BYTES) -> str:
     return s if len(s) <= limit else s[: limit - 20] + "\n... (truncated)"
 
 
+VERSION = re.compile(rb"model_version\s*=\s*['\"]?([0-9a-f]{7,40})\b")
+
+
+def find_model_version(fileobj, max_members: int = 4000):
+    """The source revision CIME records in component logs (ELM prints model_version = <sha>).
+
+    Reads the archive stream only until the first log that carries it, so the rest
+    of the archive is never downloaded.
+    """
+    with tarfile.open(fileobj=fileobj, mode="r|gz") as tf:
+        for n, m in enumerate(tf):
+            if n > max_members:
+                break
+            base = m.name.rsplit("/", 1)[-1]
+            if not m.isfile() or not re.match(r"(lnd|atm|cpl|ocn|ice)\.log\.", base) or m.size > 200e6:
+                continue
+            data = tf.extractfile(m).read()
+            if base.endswith(".gz"):
+                try:
+                    data = gzip.decompress(data)
+                except OSError:
+                    continue
+            hit = VERSION.search(data[:2_000_000])
+            if hit:
+                return hit.group(1).decode()
+    return None
+
+
 def digest_bytes(data: bytes, wanted=None) -> dict:
     return digest_tarball(io.BytesIO(data), wanted)

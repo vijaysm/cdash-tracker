@@ -50,3 +50,16 @@ def test_digest_tarball_reads_only_failed_cases_and_plain_logs():
     v = d["T1.ne4_ne4.F2010.m_c"]
     assert v["class"] == "missing-input" and v["missing"] == ["ic.20261118.nc"] and not v["build"]
     assert "missing file" in render(v)
+
+
+def test_model_version_read_from_first_component_log():
+    from cdash_tracker.digest import find_model_version
+
+    buf = io.BytesIO()
+    with tarfile.open(fileobj=buf, mode="w:gz") as t:
+        for name, data in (("b/T_CASEDIR_logs/TestStatus.log", b"x"),
+                           ("b/T_RUNDIR_logs/lnd.log.1.gz", gzip.compress(b"  model_version         = 8bfbb6c6bb \n"))):
+            ti = tarfile.TarInfo(name)
+            ti.size = len(data)
+            t.addfile(ti, io.BytesIO(data))
+    assert find_model_version(io.BytesIO(buf.getvalue())) == "8bfbb6c6bb"

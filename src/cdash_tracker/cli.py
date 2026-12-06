@@ -53,6 +53,8 @@ def build_parser():
                     help="download at most this many MB of log archives per run; cached ones are free (default: 800)")
     ap.add_argument("--digest-file-mb", type=float, default=100,
                     help="skip log archives larger than this (default: 100 MB)")
+    ap.add_argument("--max-archive-revisions", type=int, default=60,
+                    help="read the source revision from at most this many builds' log archives when CDash has none (default: 60)")
     ap.add_argument("--no-github", action="store_true", help="only diff failures; skip attribution")
     ap.add_argument("--out", default="cdash-tracker-out", help="directory for reports (default: cdash-tracker-out)")
     ap.add_argument("--format", default="html,md,json", help="comma list of html, md, json (default: all)")
