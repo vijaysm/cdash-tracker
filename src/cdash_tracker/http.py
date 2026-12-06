@@ -25,6 +25,15 @@ class Http:
     def _cache_path(self, url: str) -> Path:
         return self.cache_dir / (hashlib.sha1(url.encode()).hexdigest() + ".json")
 
+    def post_json(self, url, payload, headers=None):
+        req = urllib.request.Request(
+            url, data=json.dumps(payload).encode(), method="POST",
+            headers={"User-Agent": UA, "Accept": "application/json", "Content-Type": "application/json", **(headers or {})},
+        )
+        self.calls += 1
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.loads(r.read().decode("utf-8", "replace"))
+
     def get_json(self, url, headers=None, cache=False, retries=3):
         if cache and self.cache_dir:
             p = self._cache_path(url)

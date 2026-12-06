@@ -81,7 +81,7 @@ def test_cli_writes_site(mock_url, tmp_path):
 def test_probe_runs(mock_url, capsys):
     assert main(["--date", "2026-12-03", "--cdash-url", mock_url, "--probe"]) == 0
     out = capsys.readouterr().out
-    assert "parsed 5 builds" in out and "revision: " in out and "signature: {'class': 'diff'" in out
+    assert "parsed 5 builds" in out and "OK   " in out
 
 
 def test_generic_profile_end_to_end(run_cli):

@@ -136,28 +136,41 @@ def probe(profile: Profile, args) -> int:
     print("first build structure:")
     print(json.dumps(shape(first), indent=1))
     target = next((b for b in builds if b["fail"]), builds[0])
-    print(f"\nviewTest.php for build {target['id']} ({target['site']} / {target['buildname']}):")
-    vt = cd.view_test(target["id"])
-    print(json.dumps(shape({k: v for k, v in vt.items() if k == "tests"} or vt), indent=1))
-    print(f"parsed failed tests: {len(cd.failed_tests(target))} (CDash reports {target['fail']})")
-    print(f"revision: {cd.revision(target)}")
-    ft = cd.failed_tests(target)
-    ids = [t["btid"] for t in ft.values() if t["btid"]][:5]
-    outs = [(i, cd.test_output(i)) for i in ids]
-    one = next(((i, o) for i, o in outs if o), None)
-    if one:
-        print(f"test output for buildtestid {one[0]}: {len(one[1])} characters; signature: {profile.error_signature(one[1])}")
-    elif ids:
-        print(f"test output: empty for buildtestids {ids}; testDetails.php may use other field names")
-    if not ids:
-        print("test output: no buildtestid found in the failed-test list, so logs cannot be read")
-    for page in ("buildSummary.php", "viewUpdate.php"):
+    bid, base, proj = target["id"], cd.base, urllib.parse.quote(profile.cdash_project)
+    print(f"\ntarget build {bid} ({target['site']} / {target['buildname']}), CDash reports {target['fail']} failed")
+    failed = f"project={proj}&date={date}&filtercount=1&showfilters=1&field1=status&compare1=61&value1=Failed"
+    candidates = [
+        f"{base}/api/v1/viewTest.php?buildid={bid}&onlyfailed",
+        f"{base}/api/v1/viewTest.php?buildid={bid}&onlyfailed=1",
+        f"{base}/api/v1/viewTest.php?buildid={bid}",
+        f"{base}/api/v1/queryTests.php?{failed}&limit=3",
+        f"{base}/api/v1/queryTests.php?project={proj}&date={date}&limit=3",
+        f"{base}/api/v1/buildSummary.php?buildid={bid}",
+        f"{base}/api/v1/viewUpdate.php?buildid={bid}",
+        f"{base}/api/v1/viewNotes.php?buildid={bid}",
+        f"{base}/api/v1/viewBuildError.php?buildid={bid}",
+        f"{base}/api/v1/testOverview.php?project={proj}&date={date}",
+    ]
+    found = {}
+    for url in candidates:
         try:
-            data = cd.http.get_json(cd.url(page, buildid=target["id"]))
-            print(f"{page} 'update' structure:")
-            print(json.dumps(shape(data.get("update", data), 2), indent=1))
+            data = cd.http.get_json(url, retries=1)
+            found[url] = data
+            print(f"OK   {url}\n{json.dumps(shape(data, 4), indent=1)[:3500]}")
         except Exception as e:  # noqa: BLE001 - diagnostic output
-            print(f"{page}: {e}")
+            print(f"FAIL {url}: {e}")
+    queries = {
+        "build": "{ build(id: \"%d\") { id name stamp startTime tests(first: 3, filters: {eq: {status: FAILED}}) "
+                 "{ edges { node { id name status details runningTime } } } } }" % bid,
+        "schema": "{ __type(name: \"Build\") { fields { name } } }",
+        "test": "{ __type(name: \"Test\") { fields { name } } }",
+    }
+    for name, q in queries.items():
+        try:
+            data = cd.http.post_json(f"{base}/graphql", {"query": q})
+            print(f"OK   graphql {name}\n{json.dumps(data, indent=1)[:3000]}")
+        except Exception as e:  # noqa: BLE001
+            print(f"FAIL graphql {name}: {e}")
     return 0
 
 

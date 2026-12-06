@@ -16,6 +16,10 @@ on:
       source:
         description: "Source repository address (blank: repository variable SOURCE_REPO)"
         default: ""
+      probe_only:
+        description: "Only print what the CDash server returns"
+        type: boolean
+        default: false
       extra:
         description: "Extra cdash-tracker options, e.g. --build integration --site chrysalis"
         default: ""
@@ -36,6 +40,7 @@ jobs:
       CDASH_ADDRESS: ${{ inputs.cdash || vars.CDASH_ADDRESS }}
       SOURCE_REPO: ${{ inputs.source || vars.SOURCE_REPO }}
       EXTRA: ${{ inputs.extra }}
+      PROBE_ONLY: ${{ inputs.probe_only }}
     steps:
       - uses: actions/checkout@v4
 
@@ -66,6 +71,7 @@ jobs:
           {
             echo "== probe $first"
             cdash-tracker "${args[@]}" --date "$first" --probe || echo "PROBE FAILED ($?)"
+            [ "$PROBE_ONLY" = "true" ] && DATES=""
             for d in $DATES; do
               echo "== report $d"
               cdash-tracker "${args[@]}" "${extra[@]}" --date "$d" --ref -1 \
