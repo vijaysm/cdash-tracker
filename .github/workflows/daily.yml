@@ -1,0 +1,98 @@
+name: Daily CDash report
+
+# Runs the tracker once a day, keeps every report and the failure history on
+# the "data" branch, and publishes that branch as a GitHub Pages site.
+#
+# One-time setup: Settings > Pages > Source = "GitHub Actions".
+
+on:
+  schedule:
+    - cron: "23 16 * * *"   # 16:23 UTC; move this to after your nightly tests have reported
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Testing day to inspect (YYYY-MM-DD, today, yesterday)"
+        default: "today"
+      ref:
+        description: "Day to compare against (YYYY-MM-DD, or -N days before date)"
+        default: "-1"
+      profile:
+        description: "Profile name or path to a .toml in this repo"
+        default: "e3sm"
+      probe:
+        description: "Only print the structure of the CDash responses (first-run check)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: daily-report
+  cancel-in-progress: false
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      DATE: ${{ inputs.date || 'today' }}
+      REF: ${{ inputs.ref || '-1' }}
+      PROFILE: ${{ inputs.profile || 'e3sm' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - run: pip install -e .
+
+      - name: Probe CDash
+        if: ${{ inputs.probe }}
+        run: cdash-tracker --profile "$PROFILE" --date "$DATE" --probe
+
+      - name: Check out the data branch
+        if: ${{ !inputs.probe }}
+        run: |
+          if git ls-remote --exit-code --heads origin data >/dev/null; then
+            git fetch --depth=1 origin data
+            git worktree add -B data data FETCH_HEAD
+          else
+            git worktree add --orphan -b data data
+          fi
+
+      - name: Run the tracker
+        if: ${{ !inputs.probe }}
+        run: |
+          cdash-tracker --profile "$PROFILE" --date "$DATE" --ref "$REF" \
+            --out data/reports --site-dir data --state data/state.json \
+            --summary "$GITHUB_STEP_SUMMARY" --no-cache -v
+
+      - name: Save reports and history
+        if: ${{ !inputs.probe }}
+        run: |
+          cd data
+          touch .nojekyll
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Report for $(date -u +%F)" || echo "nothing to commit"
+          git push origin data
+
+      - uses: actions/configure-pages@v5
+        if: ${{ !inputs.probe }}
+
+      - uses: actions/upload-pages-artifact@v3
+        if: ${{ !inputs.probe }}
+        with:
+          path: data
+
+      - id: deploy
+        if: ${{ !inputs.probe }}
+        uses: actions/deploy-pages@v4

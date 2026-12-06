@@ -1,0 +1,377 @@
+# Profile for the E3SM project (https://my.cdash.org/index.php?project=E3SM).
+# Copy this file to describe another project; every table is optional.
+
+[project]
+name = "E3SM"
+cdash_url = "https://my.cdash.org"
+cdash_project = "E3SM"
+repo = "E3SM-Project/E3SM"
+default_branch = "master"
+
+# Build name -> branch the build tests.  First match wins; "$0" is the match.
+[[branch_rules]]
+pattern = 'maint-\d+(\.\d+)?'
+branch = "$0"
+
+[[branch_rules]]
+pattern = '(^|[_\-.])next([_\-.]|$)'
+branch = "next"
+
+# How integrators record the pull request in a merge commit.
+[merge]
+pr_patterns = ['\(PR ?#(\d+)\)', 'Merge pull request #(\d+)', '\(#(\d+)\)\s*$']
+integration_branches = ["master", "next"]
+# Tags such as [BFB], [non-BFB], [NML] in the merge message count as labels.
+message_tags = true
+
+# CIME case names: TYPE.GRID.COMPSET.MACHINE_COMPILER[.TESTMODS]
+[test_name]
+pattern = '^(?P<type>[^.]+)\.(?P<grid>[^.]+)\.(?P<compset>[^.]+)\.(?P<machine>[^.]+)_(?P<compiler>[^_.]+)(?:\.(?P<mods>.+))?$'
+
+# ---- which components a test exercises -------------------------------------
+# Rules run in order.  Rules sharing a "group" are first-match-wins;
+# "unless_matched" skips the rule when an earlier rule already found components.
+
+# Long compset names, e.g. 2010_EAM%CMIP6_ELM%SPBC_MPASSI%PRES_DOCN%DOM_...
+[[test_rules]]
+field = "compset"
+pattern = '(^|_)EAM(%|_|$)'
+components = ["eam"]
+
+[[test_rules]]
+field = "compset"
+pattern = '(^|_)(SCREAM|EAMXX)(%|_|$)'
+components = ["eamxx"]
+
+[[test_rules]]
+field = "compset"
+pattern = '(^|_)ELM(%|_|$)'
+components = ["elm"]
+
+[[test_rules]]
+field = "compset"
+pattern = '(^|_)MPASO(%|_|$)'
+components = ["mpas-ocean"]
+
+[[test_rules]]
+field = "compset"
+pattern = '(^|_)MPASSI(%|_|$)'
+components = ["mpas-seaice"]
+
+[[test_rules]]
+field = "compset"
+pattern = '(^|_)MOSART(%|_|$)'
+components = ["mosart"]
+
+[[test_rules]]
+field = "compset"
+pattern = '(^|_)MALI(%|_|$)'
+components = ["mpas-albany-landice"]
+
+[[test_rules]]
+field = "compset"
+pattern = '(^|_)OMEGA(%|_|$)'
+components = ["omega"]
+
+# Compset aliases
+[[test_rules]]
+field = "compset"
+group = "alias"
+unless_matched = true
+pattern = 'WCYCL|CRYO|^B'
+components = ["eam", "elm", "mpas-ocean", "mpas-seaice", "mosart", "driver"]
+
+[[test_rules]]
+field = "compset"
+group = "alias"
+unless_matched = true
+pattern = 'MALI|MPAS_LISIO|^MPASLI'
+components = ["mpas-albany-landice"]
+
+[[test_rules]]
+field = "compset"
+group = "alias"
+unless_matched = true
+pattern = 'OMEGA'
+components = ["omega"]
+
+[[test_rules]]
+field = "compset"
+group = "alias"
+unless_matched = true
+pattern = '^F.*(SCREAMV1|EAMXX|XX)'
+components = ["eamxx", "elm"]
+
+[[test_rules]]
+field = "compset"
+group = "alias"
+unless_matched = true
+pattern = '^F'
+components = ["eam", "elm"]
+
+[[test_rules]]
+field = "compset"
+group = "alias"
+unless_matched = true
+pattern = '^I'
+components = ["elm", "mosart"]
+
+[[test_rules]]
+field = "compset"
+group = "alias"
+unless_matched = true
+pattern = '^[CG]'
+components = ["mpas-ocean", "mpas-seaice"]
+
+[[test_rules]]
+field = "compset"
+group = "alias"
+unless_matched = true
+pattern = '^D'
+components = ["mpas-seaice"]
+
+[[test_rules]]
+field = "compset"
+group = "alias"
+unless_matched = true
+pattern = '^R'
+components = ["mosart"]
+
+[[test_rules]]
+field = "compset"
+group = "alias"
+unless_matched = true
+pattern = '^[XAS]'
+components = ["driver"]
+
+# Test types and testmods add components
+[[test_rules]]
+field = "type"
+pattern = '^HOMME'
+components = ["homme"]
+
+[[test_rules]]
+field = "mods"
+pattern = '(^|\.)eam-'
+components = ["eam"]
+
+[[test_rules]]
+field = "mods"
+pattern = '(^|\.)elm-'
+components = ["elm"]
+
+[[test_rules]]
+field = "mods"
+pattern = '(^|\.)mpaso-'
+components = ["mpas-ocean"]
+
+[[test_rules]]
+field = "mods"
+pattern = '(^|\.)mpassi-'
+components = ["mpas-seaice"]
+
+[[test_rules]]
+field = "mods"
+pattern = '(^|\.)(eamxx|scream)-'
+components = ["eamxx"]
+
+[[test_rules]]
+field = "mods"
+pattern = '(^|\.)mosart-'
+components = ["mosart"]
+
+[[test_rules]]
+field = "mods"
+pattern = '(^|\.)mali-'
+components = ["mpas-albany-landice"]
+
+[[test_rules]]
+field = "mods"
+pattern = '(^|\.)homme-'
+components = ["homme"]
+
+[[test_rules]]
+field = "mods"
+pattern = '(^|\.)allactive-'
+components = ["eam", "elm", "mpas-ocean", "mpas-seaice", "mosart", "driver"]
+
+# Standalone (ctest) suites that are not CIME cases
+[[test_rules]]
+field = "buildgroup"
+unless_matched = true
+pattern = 'scream|eamxx'
+components = ["eamxx"]
+
+[[test_rules]]
+field = "buildname"
+unless_matched = true
+pattern = 'scream|eamxx'
+components = ["eamxx"]
+
+[[test_rules]]
+field = "buildname"
+unless_matched = true
+pattern = 'homme'
+components = ["homme"]
+
+[[test_rules]]
+field = "buildname"
+unless_matched = true
+pattern = 'omega'
+components = ["omega"]
+
+# ---- which components a changed path belongs to ----------------------------
+# First match wins.  kind: component | shared | machine | ignore.
+[[path_rules]]
+pattern = '^(docs/|\.github/)|\.(md|rst)$'
+kind = "ignore"
+
+[[path_rules]]
+pattern = '^cime_config/machines/|^components/eamxx/cmake/machine-files/|^components/homme/cmake/machineFiles/'
+kind = "machine"
+
+[[path_rules]]
+pattern = '^components/mpas-framework/'
+kind = "component"
+components = ["mpas-ocean", "mpas-seaice", "mpas-albany-landice"]
+
+[[path_rules]]
+pattern = '^components/homme/'
+kind = "component"
+components = ["homme", "eam", "eamxx"]
+
+[[path_rules]]
+pattern = '^components/(data_comps|stub_comps|xcpl_comps)/'
+kind = "shared"
+label = "coupler/driver code"
+weight = 1.5
+components = ["driver"]
+
+[[path_rules]]
+pattern = '^components/cmake/'
+kind = "shared"
+label = "shared build infrastructure"
+weight = 1.0
+
+[[path_rules]]
+pattern = '^components/([^/]+)/'
+kind = "component"
+components = ["$1"]
+
+[[path_rules]]
+pattern = '^driver-(mct|moab)/'
+kind = "shared"
+label = "coupler/driver code"
+weight = 1.5
+components = ["driver"]
+
+[[path_rules]]
+pattern = '^externals/(ekat|mam4xx|haero|scorpio)/'
+kind = "shared"
+label = "an external library"
+weight = 1.0
+
+[default_path]
+kind = "shared"
+label = "shared infrastructure"
+weight = 1.0
+
+# ---- failure phase from the CDash "details" column -------------------------
+[[failure_kinds]]
+pattern = 'NLCOMP|NML|NAMELIST'
+kind = "nml"
+
+[[failure_kinds]]
+pattern = 'DIFF|BASELINE|COMPARE'
+kind = "diff"
+
+[[failure_kinds]]
+pattern = 'BUILD|SHAREDLIB|CONFIGURE|SETUP'
+kind = "build"
+
+[[failure_kinds]]
+pattern = 'MEMLEAK|TPUT|MEMCOMP|PERF'
+kind = "perf"
+
+[[failure_kinds]]
+pattern = 'TIMEOUT|TIMED OUT'
+kind = "timeout"
+
+[[failure_kinds]]
+pattern = 'RUN|SUBMIT|EXCEPTION|SEGFAULT'
+kind = "run"
+
+# ---- PR labels and merge-message tags --------------------------------------
+[[label_rules]]
+group = "bfb"
+kind = "diff"
+labels = ["non-bfb", "cc", "ncc", "climate changing", "roundoff"]
+contains = ["non-bfb"]
+delta = 2.0
+reason = "declared non-BFB and the test shows a baseline DIFF"
+
+[[label_rules]]
+group = "bfb"
+kind = "diff"
+labels = ["bfb"]
+delta = -1.0
+only_if_scored = true
+reason = "declared BFB (less likely for a DIFF)"
+
+[[label_rules]]
+kind = "nml"
+labels = ["nml"]
+contains = ["namelist"]
+delta = 2.0
+reason = "declared NML and the test shows a namelist diff"
+
+[label_components]
+"atmosphere" = "eam"
+"eam" = "eam"
+"land" = "elm"
+"elm" = "elm"
+"ocean" = "mpas-ocean"
+"mpas-ocean" = "mpas-ocean"
+"sea ice" = "mpas-seaice"
+"seaice" = "mpas-seaice"
+"eamxx" = "eamxx"
+"scream" = "eamxx"
+"coupler" = "driver"
+"river" = "mosart"
+"mosart" = "mosart"
+"land ice" = "mpas-albany-landice"
+"homme" = "homme"
+"omega" = "omega"
+
+# Tokens of a branch name such as user/component/feature
+[branch_components]
+atm = "eam"
+eam = "eam"
+lnd = "elm"
+elm = "elm"
+ocn = "mpas-ocean"
+ocean = "mpas-ocean"
+mpaso = "mpas-ocean"
+seaice = "mpas-seaice"
+mpassi = "mpas-seaice"
+eamxx = "eamxx"
+scream = "eamxx"
+cpl = "driver"
+rof = "mosart"
+mosart = "mosart"
+mali = "mpas-albany-landice"
+homme = "homme"
+omega = "omega"
+
+# ---- suggested next step per failure kind ----------------------------------
+[hints]
+diff = "If the top suspect declares itself non-BFB, the DIFF is expected: bless baselines for this machine and compiler. Otherwise rerun the test at the reference revision to confirm, then bisect the merges in the range."
+nml = "A namelist default changed. If the suspect is tagged NML, bless the namelist baselines; otherwise check its namelist_defaults edits."
+build = "Check the build log for the first error. A machine-file or compiler-flag change in the range is the usual cause; reverting it on a test branch confirms quickly."
+run = "Read the end of the run log (e3sm.log / cpl.log). Rerun once to rule out a node failure before blaming a change."
+timeout = "Compare wallclock with the reference day. Look for changes to test length, PE layout or queue settings, or a machine slowdown."
+perf = "Throughput or memory moved past tolerance. Compare timing files with the reference day before changing the tolerance."
+notrun = "The test never started: look at the build or submit phase of the same case, or at a batch outage on the machine."
+unknown = "Open the test on CDash and read the last phase in TestStatus."
+no_change = "Both days ran the same source revision, so no merge can be responsible. Suspect the machine (modules, file system, queue), input data, or a flaky test."
+no_suspect = "No merged change scores against this test. Check the machine for an outage and whether the test fails on other machines."

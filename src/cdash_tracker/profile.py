@@ -1,0 +1,243 @@
+"""Project profiles: everything project-specific lives in a TOML file.
+
+A profile says where the dashboard and the repository are, how build names map
+to branches, how merge commits name their pull request, which components a test
+exercises, and which components a changed path belongs to.  The scoring engine
+in this module is generic; it only interprets those rules.
+"""
+from __future__ import annotations
+
+import re
+import tomllib
+from collections import Counter
+from importlib import resources
+from pathlib import Path
+
+DEFAULTS = {
+    "project": {
+        "name": "",
+        "cdash_url": "https://my.cdash.org",
+        "cdash_project": "",
+        "repo": "",
+        "github_api": "https://api.github.com",
+        "default_branch": "main",
+    },
+    "merge": {
+        "pr_patterns": [r"Merge pull request #(\d+)", r"\(#(\d+)\)\s*$"],
+        "integration_branches": ["main", "master"],
+        "message_tags": False,
+    },
+    "test_name": {"pattern": "", "stop_tokens": ["test", "tests", "unit", "check"]},
+    "scoring": {
+        "component": 3.0,
+        "component_share": 1.0,
+        "machine_match": 3.0,
+        "machine_generic": 1.0,
+        "machine_build_failure": 1.0,
+        "compiler_match": 0.5,
+        "name_overlap": 2.0,
+        "label_component": 1.0,
+        "branch_component": 0.5,
+        "high": 5.0,
+        "medium": 3.0,
+    },
+    "branch_rules": [],
+    "test_rules": [],
+    "path_rules": [],
+    "failure_kinds": [],
+    "label_rules": [],
+    "label_components": {},
+    "branch_components": {},
+    "hints": {},
+    "default_path": {"kind": "shared", "label": "shared code", "weight": 1.0},
+}
+
+BUILTIN = ("e3sm", "generic")
+
+
+def _merge(base, over):
+    out = dict(base)
+    for k, v in over.items():
+        if isinstance(v, dict) and isinstance(out.get(k), dict):
+            out[k] = _merge(out[k], v)
+        else:
+            out[k] = v
+    return out
+
+
+def _tokens(text, minlen=4):
+    return {t for t in re.split(r"[^a-z0-9]+", text.lower()) if len(t) >= minlen and not t.isdigit()}
+
+
+class Profile:
+    def __init__(self, data: dict, source: str = ""):
+        self.d = _merge(DEFAULTS, data)
+        self.source = source
+        p = self.d["project"]
+        self.name = p["name"] or p["cdash_project"]
+        self.cdash_url, self.cdash_project = p["cdash_url"], p["cdash_project"]
+        self.repo, self.github_api, self.default_branch = p["repo"], p["github_api"], p["default_branch"]
+        self.w = self.d["scoring"]
+        self.hints = self.d["hints"]
+        self.pr_patterns = [re.compile(x, re.M) for x in self.d["merge"]["pr_patterns"]]
+        self.integration_branches = list(self.d["merge"]["integration_branches"])
+        self.message_tags = bool(self.d["merge"]["message_tags"])
+        tn = self.d["test_name"]["pattern"]
+        self._test_re = re.compile(tn) if tn else None
+        self._stop = set(self.d["test_name"]["stop_tokens"])
+        self._path_rules = [(re.compile(r["pattern"], re.I), r) for r in self.d["path_rules"]]
+        self._kinds = [(re.compile(r["pattern"], re.I), r["kind"]) for r in self.d["failure_kinds"]]
+        self._branch_rules = [(re.compile(r["pattern"], re.I), r["branch"]) for r in self.d["branch_rules"]]
+        self._label_comp = {k.lower(): v for k, v in self.d["label_components"].items()}
+        self._branch_comp = {k.lower(): v for k, v in self.d["branch_components"].items()}
+
+    # ------------------------------------------------------------------ loading
+    @classmethod
+    def load(cls, name_or_path: str) -> "Profile":
+        p = Path(name_or_path)
+        if p.suffix == ".toml" or p.exists():
+            return cls(tomllib.loads(p.read_text()), str(p))
+        if name_or_path not in BUILTIN:
+            raise SystemExit(f"Unknown profile '{name_or_path}'. Built in: {', '.join(BUILTIN)}; or pass a .toml path.")
+        text = resources.files("cdash_tracker").joinpath(f"profiles/{name_or_path}.toml").read_text()
+        return cls(tomllib.loads(text), f"builtin:{name_or_path}")
+
+    # ------------------------------------------------------------------ builds
+    def branch_for(self, buildname: str) -> str:
+        for rx, branch in self._branch_rules:
+            m = rx.search(buildname)
+            if m:
+                return m.expand(branch.replace("$0", r"\g<0>")) if "$" in branch or "\\" in branch else branch
+        return self.default_branch
+
+    # ------------------------------------------------------------------ tests
+    def parse_test(self, name: str, buildgroup: str = "", buildname: str = "", site: str = "") -> dict:
+        """Work out what a test exercises: named fields, components, machine, compiler."""
+        fields = {"name": name, "buildgroup": buildgroup, "buildname": buildname, "site": site}
+        m = self._test_re.match(name) if self._test_re else None
+        if m:
+            fields.update({k: v or "" for k, v in m.groupdict().items()})
+        comps, done = set(), set()
+        for r in self.d["test_rules"]:
+            g = r.get("group")
+            if g and g in done:
+                continue
+            if r.get("unless_matched") and comps:
+                continue
+            if re.search(r["pattern"], fields.get(r.get("field", "name"), ""), re.I):
+                comps |= set(r.get("components", []))
+                if g:
+                    done.add(g)
+        machine = fields.get("machine") or site.split(".")[0]
+        compiler = fields.get("compiler", "")
+        skip = self._stop | _tokens(machine, 1) | _tokens(compiler, 1)
+        return {
+            "structured": bool(m), "fields": fields, "comps": comps, "machine": machine, "compiler": compiler,
+            "tokens": _tokens(name) - skip,
+        }
+
+    def failure_kind(self, details: str, status: str) -> str:
+        if status.lower().replace(" ", "") == "notrun":
+            return "notrun"
+        for rx, kind in self._kinds:
+            if rx.search(details):
+                return kind
+        return "unknown"
+
+    # ------------------------------------------------------------------ paths
+    def classify_path(self, path: str):
+        """-> (kind, components, label, weight). kind: component | shared | machine | ignore."""
+        for rx, r in self._path_rules:
+            m = rx.search(path)
+            if m:
+                comps = {m.expand(c.replace("$", "\\")) if "$" in c else c for c in r.get("components", [])}
+                return r.get("kind", "component"), comps, r.get("label", ""), float(r.get("weight", 1.0))
+        dp = self.d["default_path"]
+        return dp["kind"], set(), dp.get("label", "shared code"), float(dp.get("weight", 1.0))
+
+    def summarize_files(self, files) -> dict:
+        """Digest the changed paths of one change for scoring."""
+        comp_n, kinds, shared, machine_files, tokens = Counter(), Counter(), {}, [], set()
+        for f in files:
+            kind, comps, label, weight = self.classify_path(f)
+            kinds[kind] += 1
+            if kind == "ignore":
+                continue
+            for c in comps:
+                comp_n[c.lower()] += 1
+            if kind == "shared":
+                cur = shared.setdefault(label, {"weight": weight, "comps": set()})
+                cur["weight"] = max(cur["weight"], weight)
+                cur["comps"] |= {c.lower() for c in comps}
+            elif kind == "machine":
+                machine_files.append(f.lower())
+            tokens |= _tokens(f)
+        return {"comp_n": dict(comp_n), "kinds": dict(kinds), "shared": shared, "machine_files": machine_files,
+                "tokens": tokens, "n": len(files)}
+
+    # ------------------------------------------------------------------ scoring
+    def score(self, change: dict, tinfo: dict, kind: str):
+        """Heuristic likelihood that `change` broke a test. -> (score, [reasons])."""
+        w, fs, s, why = self.w, change["fsum"], 0.0, []
+        counted = max(1, fs["n"] - fs["kinds"].get("ignore", 0))
+        tcomps = {c.lower() for c in tinfo["comps"]}
+        hit = sorted(c for c in tcomps if fs["comp_n"].get(c))
+        if hit:
+            n = sum(fs["comp_n"][c] for c in hit)
+            s += w["component"] + w["component_share"] * min(1.0, n / counted)
+            why.append(f"touches {', '.join(hit)} ({n} files)")
+        for label, sh in fs["shared"].items():
+            if sh["comps"] and sh["comps"] & set(hit):
+                continue
+            s += sh["weight"]
+            why.append(f"changes {label}")
+        machine = tinfo["machine"].lower()
+        if fs["machine_files"]:
+            blob = " ".join(fs["machine_files"]) + " " + change["title"].lower()
+            if machine and re.search(rf"(^|[^a-z0-9]){re.escape(machine)}([^a-z0-9]|$)", blob):
+                s += w["machine_match"]
+                why.append(f"edits machine files for {machine}")
+            else:
+                s += w["machine_generic"]
+                why.append("edits machine configuration")
+            if kind == "build":
+                s += w["machine_build_failure"]
+                why.append("test fails at build time")
+            comp = tinfo["compiler"].lower()
+            if comp and re.search(rf"(^|[^a-z0-9]){re.escape(comp)}([^a-z0-9]|$)", blob):
+                s += w["compiler_match"]
+                why.append(f"mentions compiler {comp}")
+        if not hit and w["name_overlap"]:
+            common = sorted(tinfo["tokens"] & fs["tokens"])
+            if common:
+                s += w["name_overlap"]
+                why.append(f"changed paths mention {', '.join(common[:3])}")
+        labels = [l.lower() for l in change["labels"]]
+        done = set()
+        for r in self.d["label_rules"]:
+            g = r.get("group")
+            if (g and g in done) or (r.get("kind") and r["kind"] != kind):
+                continue
+            exact = {x.lower() for x in r.get("labels", [])}
+            sub = [x.lower() for x in r.get("contains", [])]
+            if not any(l in exact or any(x in l for x in sub) for l in labels):
+                continue
+            if g:
+                done.add(g)
+            if r.get("only_if_scored") and s <= 0:
+                continue
+            s += float(r["delta"])
+            why.append(r.get("reason", "label match"))
+        if not hit:
+            lab = sorted({self._label_comp[l] for l in labels if l in self._label_comp} & tcomps)
+            if lab:
+                s += w["label_component"]
+                why.append(f"label matches {', '.join(lab)}")
+            btok = re.split(r"[/_\-:]", change["branch"].lower())
+            if {self._branch_comp[t] for t in btok if t in self._branch_comp} & tcomps:
+                s += w["branch_component"]
+                why.append("branch name matches component")
+        return round(max(s, 0.0), 2), why
+
+    def confidence(self, s: float) -> str:
+        return "high" if s >= self.w["high"] else "medium" if s >= self.w["medium"] else "low"

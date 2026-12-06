@@ -1,0 +1,47 @@
+# Generic profile: works for any CDash project hosted on GitHub.
+# Set the project on the command line:
+#   cdash-tracker --profile generic --cdash-url https://open.cdash.org \
+#       --project MyProject --repo owner/name
+# Without component rules, suspects are ranked by overlap between the test name
+# and the changed paths (a test "io_hdf5_restart" and a change under src/io/hdf5).
+# Copy e3sm.toml for an example of component rules.
+
+[project]
+default_branch = "main"
+
+[merge]
+pr_patterns = ['Merge pull request #(\d+)', '\(#(\d+)\)\s*$']
+integration_branches = ["main", "master", "develop"]
+
+[scoring]
+name_overlap = 3.0
+
+[[path_rules]]
+pattern = '^(docs?/|\.github/)|\.(md|rst)$'
+kind = "ignore"
+
+[[path_rules]]
+pattern = '(^|/)(CMakeLists\.txt|cmake/)|\.cmake$'
+kind = "shared"
+label = "the build system"
+weight = 1.0
+
+[default_path]
+kind = "shared"
+label = "source code"
+weight = 0.5
+
+[[failure_kinds]]
+pattern = 'TIMEOUT|TIMED OUT'
+kind = "timeout"
+
+[[failure_kinds]]
+pattern = 'SEGFAULT|EXCEPTION|SIGNAL|ABORT'
+kind = "run"
+
+[hints]
+timeout = "Compare the run time with the reference day; look for a slower machine or a longer test."
+run = "Read the test output on CDash and rerun once to rule out a flaky failure."
+unknown = "Open the test on CDash and read its output."
+no_change = "Both days ran the same source revision, so no merge can be responsible. Suspect the machine or a flaky test."
+no_suspect = "No merged change scores against this test. Check whether it fails on other sites."

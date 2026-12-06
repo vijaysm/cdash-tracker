@@ -1,0 +1,63 @@
+"""Mock CDash + GitHub server with synthetic fixtures for end-to-end testing.
+
+Two testing days (2026-12-02, 2026-12-03), four builds, and a commit range with
+five pull requests and one unnumbered integration merge.  All data is invented.
+"""
+import json, re, sys
+from http.server import BaseHTTPRequestHandler, HTTPServer
+from urllib.parse import urlparse, parse_qs
+A,B,C="a"*40,"b"*40,"c"*40
+def build(i,site,name,fail,group="E3SM_Baselines"):
+    return {"id":i,"site":site,"buildname":name,"builddate":"2026-12-0%d"%(i//100),"test":{"fail":fail,"notrun":0,"pass":50},"compilation":{"error":0}}
+DAYS={"2026-12-02":[build(201,"chrysalis","e3sm_integration_next_intel",2),build(202,"pm-cpu","e3sm_developer_master_gnu",1),build(203,"mappy","scream_unified_next",0,"E3SM_SCREAM"),build(204,"anvil","e3sm_integration_next_gnu",1)],
+      "2026-12-03":[build(301,"chrysalis","e3sm_integration_next_intel",5),build(302,"pm-cpu","e3sm_developer_master_gnu",1),build(303,"mappy","scream_unified_next",1,"E3SM_SCREAM"),build(305,"frontier","e3sm_gpu_next",1)]}
+T=lambda n,d="Failed during RUN":{"name":n,"status":"Failed","details":d,"detailsLink":"test/9"}
+TESTS={201:[T("SMS.ne4pg2_oQU480.F2010.chrysalis_intel"),T("ERS.f09_g16.I1850ELM.chrysalis_intel.elm-fan","Completed (DIFF)")],
+ 202:[T("ERP_Ld3.ne4pg2_oQU480.WCYCL1850.pm-cpu_gnu")],204:[T("SMS.T62_oQU120.CMPASO-NYF.anvil_gnu")],
+ 301:[T("SMS.ne4pg2_oQU480.F2010.chrysalis_intel"),T("ERS_Ld5.T62_oQU240.GMPAS-IAF.chrysalis_intel","Completed (DIFF)"),T("SMS_D.T62_oQU120.CMPASO-NYF.chrysalis_intel","Completed (DIFF)"),
+      T("ERS.ne4pg2_oQU480.F2010.chrysalis_intel.eam-thetahy_sl","Failed during MODEL_BUILD"),T("SMS.r05_r05.RMOSGPCC.chrysalis_intel","Completed (NLCOMP)")],
+ 302:[T("ERP_Ld3.ne4pg2_oQU480.WCYCL1850.pm-cpu_gnu")],303:[T("shoc_tests_ut_np1","Failed")],305:[T("SMS.ne4pg2_oQU480.F2010-SCREAMv1.frontier_craygnu-hipgpu")]}
+REV={201:A,301:B,202:C,302:C,203:A,303:B,204:A,305:B}
+def commit(sha,msg,login,merge=True):
+    return {"sha":sha,"parents":[{}]*(2 if merge else 1),"author":{"login":login},"commit":{"message":msg,"author":{"name":login},"committer":{"date":"2026-12-02T20:00:00Z"}}}
+COMMITS=[commit("1"*40,"fix a thing","dev1",False),commit("2"*40,"Merge branch 'master' into alice/ocn/redi-fix","alice"),
+ commit("3"*40,"Merge branch 'alice/ocn/redi-fix' into next (PR #7001)\n\nFix Redi mixing\n[non-BFB]","integrator1"),
+ commit("4"*40,"Merge branch 'bob/atm/sl-transport' into next (PR #7002)","integrator2"),
+ commit("5"*40,"Merge branch 'carol/machines/chrysalis-intel-update' into next (PR #7003)","integrator1"),
+ commit("6"*40,"Merge branch 'dan/docs/typos' into next (PR #7004)","integrator2"),
+ commit("7"*40,"Merge branch 'erin/eamxx/shoc-refactor' into next (PR #7005)","integrator2"),
+ commit("8"*40,"Merge branch 'frank/rof/nml-default' into next\n\nChange a MOSART default\n[NML]","integrator1")]
+PRS={7001:("Fix Redi mixing in MPAS-Ocean","alice","alice:alice/ocn/redi-fix",["Ocean","non-BFB"],["components/mpas-ocean/src/shared/mpas_ocn_gm.F","components/mpas-ocean/bld/namelist_files/namelist_defaults_mpaso.xml"]),
+ 7002:("New SL transport option","bob","bob:bob/atm/sl-transport",["Atmosphere","BFB"],["components/homme/src/share/sl_advection.F90","components/eam/src/dynamics/se/dyn_comp.F90"]),
+ 7003:("Update intel modules on chrysalis","carol","carol:carol/machines/chrysalis-intel-update",["Machine Files"],["cime_config/machines/config_machines.xml","cime_config/machines/cmake_macros/intel_chrysalis.cmake"]),
+ 7004:("Fix typos in docs","dan","dan:dan/docs/typos",[],["docs/index.md","README.md"]),
+ 7005:("Refactor SHOC interface","erin","erin:erin/eamxx/shoc-refactor",["EAMxx"],["components/eamxx/src/physics/shoc/shoc_main.cpp"])}
+class H(BaseHTTPRequestHandler):
+    def log_message(self,*a): pass
+    def do_GET(self):
+        u=urlparse(self.path); q=parse_qs(u.query,keep_blank_values=True); p=u.path; out=None
+        if p.endswith("/api/v1/index.php"):
+            bs=DAYS.get(q["date"][0],[]); gs={}
+            for b in bs: gs.setdefault(b.get("g","E3SM_SCREAM" if "scream" in b["buildname"] else "E3SM_Baselines"),[]).append(b)
+            out={"buildgroups":[{"name":g,"builds":l} for g,l in gs.items()]}
+        elif p.endswith("/api/v1/viewTest.php"): out={"tests":TESTS.get(int(q["buildid"][0]),[])}
+        elif p.endswith("/api/v1/buildSummary.php"): out={"build":{"id":1},"update":{"revision":REV[int(q["buildid"][0])],"priorrevision":""}}
+        elif "/compare/" in p: out={"status":"ahead","total_commits":len(COMMITS),"commits":COMMITS if q.get("page",["1"])[0]=="1" else []}
+        elif m:=re.search(r"/pulls/(\d+)/files$",p): out=[{"filename":f} for f in PRS[int(m[1])][4]]
+        elif m:=re.search(r"/pulls/(\d+)$",p):
+            t,a,br,lab,_=PRS[int(m[1])]; out={"title":t,"user":{"login":a},"head":{"label":br},"labels":[{"name":l} for l in lab],"html_url":f"https://github.com/E3SM-Project/E3SM/pull/{m[1]}"}
+        elif m:=re.search(r"/commits/(\w{40})$",p): out={"files":[{"filename":"components/mosart/bld/namelist_files/namelist_defaults_mosart.xml"}]}
+        body=json.dumps(out).encode() if out is not None else b"{}"
+        self.send_response(200 if out is not None else 404); self.send_header("Content-Type","application/json"); self.end_headers(); self.wfile.write(body)
+
+
+def start(port=0):
+    """Start the mock on a background thread; returns (server, base_url)."""
+    import threading
+    srv = HTTPServer(("127.0.0.1", port), H)
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    return srv, f"http://127.0.0.1:{srv.server_address[1]}"
+
+
+if __name__ == "__main__":
+    HTTPServer(("127.0.0.1", int(sys.argv[1])), H).serve_forever()
