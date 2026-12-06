@@ -41,8 +41,8 @@ def build_parser():
     ap.add_argument("--build", help="regex filter on build name")
     ap.add_argument("--include-notrun", action="store_true", help="count 'Not Run' tests as failures")
     ap.add_argument("--top", type=int, default=5, help="suspects kept per failing test (default: 5)")
-    ap.add_argument("--max-logs", type=int, default=200,
-                    help="read the CDash output of at most this many failing tests to find error lines; 0 disables (default: 200)")
+    ap.add_argument("--max-logs", type=int, default=600,
+                    help="read the CDash output of at most this many failing tests to find error lines; 0 disables (default: 600)")
     ap.add_argument("--save-logs", type=int, default=0, metavar="N",
                     help="save the raw CDash output of the first N new failures under OUT/logs-DATE/ (for tuning patterns)")
     ap.add_argument("--no-github", action="store_true", help="only diff failures; skip attribution")

@@ -461,8 +461,10 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
         for i, f in enumerate(failures):
             info = infos[i]
             r = ranges.get(f["range"] or "")
+            # only when the failure's own log was read and shows neither missing input nor a machine error
             if (i not in scored or f["kind"] not in attribution.CRASH_KINDS or not info["structured"]
-                    or f["missing"] or (f.get("error") or {}).get("class") in ("input", "machine", "memory")):
+                    or f.get("error") is None or f["missing"]
+                    or (f.get("error") or {}).get("class") in ("input", "machine", "memory")):
                 continue
             fl = info["fields"]
             for b2 in cur.values():
