@@ -1,0 +1,264 @@
+== probe 2026-12-03
+  GET https://my.cdash.org/api/v1/index.php?project=E3SM&date=2026-12-03
+  GET https://my.cdash.org/api/v1/index.php?project=E3SM&date=2026-12-03
+  GET https://my.cdash.org/api/v1/viewTest.php?buildid=4696525&onlyfailed
+index.php 2026-12-03: top-level keys = ['all_buildgroups', 'banners', 'bugtracker', 'buildgroups', 'childview', 'comparecoverage', 'coverages', 'currentdate', 'date', 'date_set', 'datetime', 'displaylabels', 'documentation', 'dynamicanalyses', 'enableTestTiming', 'filterdata', 'filterurl', 'generationtime', 'home', 'logoid', 'menu', 'nextdate', 'nightlytime', 'parentid', 'previousdate', 'projectid', 'projectname', 'projectname_encoded', 'public', 'querytestfilters', 'showProcTime', 'showcalendar', 'showorder', 'showstarttime', 'showtesttime', 'startdate', 'subprojecttestsquery', 'thresholdgreen', 'thresholdyellow', 'title']
+build groups: [('Experimental', 64), ('E3SM_MustPass_wBaselines', 18), ('E3SM_Machine_Coverage', 9), ('E3SM_EAMXX', 30), ('E3SM_MustPass', 6), ('E3SM_Performance_Tests', 3)]
+parsed 130 builds; with failures: 43
+first build structure:
+{
+ "numchildren": "int: 0",
+ "site": "str: 'chrysalis'",
+ "siteoutoforder": "int: 0",
+ "siteid": "int: 78659",
+ "buildname": "str: 'e3sm_prod_bench_next_intel'",
+ "buildplatform": "str: 'linux'",
+ "uploadfilecount": "int: 0",
+ "id": "int: 4696365",
+ "done": "int: 1",
+ "buildnotes": "int: 0",
+ "notes": "int: 1",
+ "label": "str: '(none)'",
+ "position": "int: -1",
+ "time": "str: '3s'",
+ "timefull": "int: 3",
+ "hasupdate": "bool: False",
+ "hascompilation": "bool: True",
+ "compilation": {
+  "error": "int: 0",
+  "warning": "int: 0",
+  "time": "str: 'Some time in the future'",
+  "timefull": "int: -1796275899",
+  "nerrordiffp": "int: 0",
+  "nerrordiffn": "int: 0",
+  "nwarningdiffp": "int: 0",
+  "nwarningdiffn": "int: 0"
+ },
+ "hasconfigure": "bool: True",
+ "configure": {
+  "error": "int: 0",
+  "warning": "int: 2",
+  "warningdiff": "int: 0",
+  "time": "str: 'Some time in the future'",
+  "timefull": "int: -1796275898"
+ },
+ "hastest": "bool: True",
+ "test": {
+  "nnotrundiffp": "NoneType: None",
+  "nnotrundiffn": "NoneType: None",
+  "nfaildiffp": "NoneType: None",
+  "nfaildiffn": "NoneType: None",
+  "npassdiffp": "NoneType: None",
+  "npassdiffn": "NoneType: None",
+  "notrun": "int: 0",
+  "fail": "int: 0",
+  "pass": "int: 2",
+  "time": "str: '0s'",
+  "timefull": "int: 0",
+  "procTime": "str: '1h 17m 38s'",
+  "procTimeFull": "int: 4658"
+ },
+ "builddatefull": "int: 1796275898",
+ "builddateelapsed": "str: 'Dec 03, 2026 - 00:31 EST'",
+ "builddate": "str: '2 days ago'",
+ "submitdate": "str: 'Dec 03, 2026 - 00:31 EST'",
+ "timesummary": "str: '2 days ago, Configure time: Some time in the future, Build "
+}
+
+viewTest.php for build 4696525 (chrysalis / e3sm_prod_next_intel):
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/bin/cdash-tracker", line 6, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/runner/work/cdash-tracker/cdash-tracker/src/cdash_tracker/cli.py", line 168, in main
+    return probe(profile, args)
+  File "/home/runner/work/cdash-tracker/cdash-tracker/src/cdash_tracker/cli.py", line 140, in probe
+    vt = cd.view_test(target["id"])
+  File "/home/runner/work/cdash-tracker/cdash-tracker/src/cdash_tracker/cdash.py", line 80, in view_test
+    return self.http.get_json(f"{self.base}/api/v1/viewTest.php?buildid={build_id}&{mode}", cache=cache)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/cdash-tracker/cdash-tracker/src/cdash_tracker/http.py", line 42, in get_json
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/urllib/request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/urllib/request.py", line 495, in open
+    response = meth(req, response)
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/urllib/request.py", line 604, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/urllib/request.py", line 533, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/urllib/request.py", line 466, in _call_chain
+    result = func(*args)
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/urllib/request.py", line 613, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 404: Not Found
+PROBE FAILED (1)
+== report 2026-12-03
+CDash E3SM: 2026-12-03 vs 2026-12-02
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/bin/cdash-tracker", line 6, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/runner/work/cdash-tracker/cdash-tracker/src/cdash_tracker/cli.py", line 169, in main
+    res = run(profile, args)
+  File "/home/runner/work/cdash-tracker/cdash-tracker/src/cdash_tracker/core.py", line 69, in run
+    cur = collect_day(cdash, date, today, opts)
+  File "/home/runner/work/cdash-tracker/cdash-tracker/src/cdash_tracker/core.py", line 54, in collect_day
+    list(ex.map(fill, keep.values()))
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/concurrent/futures/_base.py", line 625, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/concurrent/futures/_base.py", line 318, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/concurrent/futures/_base.py", line 453, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/concurrent/futures/_base.py", line 402, in __get_result
+    raise self._exception
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/home/runner/work/cdash-tracker/cdash-tracker/src/cdash_tracker/core.py", line 49, in fill
+    b["tests"] = cdash.failed_tests(b, opts.include_notrun, cache)
+                 ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/cdash-tracker/cdash-tracker/src/cdash_tracker/cdash.py", line 90, in failed_tests
+    for t in self.view_test(build["id"], mode, cache).get("tests", []):
+             ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/cdash-tracker/cdash-tracker/src/cdash_tracker/cdash.py", line 80, in view_test
+    return self.http.get_json(f"{self.base}/api/v1/viewTest.php?buildid={build_id}&{mode}", cache=cache)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/cdash-tracker/cdash-tracker/src/cdash_tracker/http.py", line 42, in get_json
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/urllib/request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/urllib/request.py", line 495, in open
+    response = meth(req, response)
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/urllib/request.py", line 604, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/urllib/request.py", line 533, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/urllib/request.py", line 466, in _call_chain
+    result = func(*args)
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/urllib/request.py", line 613, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 404: Not Found
+REPORT FAILED for 2026-12-03 (1)
+== report 2026-12-04
+CDash E3SM: 2026-12-04 vs 2026-12-03
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/bin/cdash-tracker", line 6, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/runner/work/cdash-tracker/cdash-tracker/src/cdash_tracker/cli.py", line 169, in main
+    res = run(profile, args)
+  File "/home/runner/work/cdash-tracker/cdash-tracker/src/cdash_tracker/core.py", line 69, in run
+    cur = collect_day(cdash, date, today, opts)
+  File "/home/runner/work/cdash-tracker/cdash-tracker/src/cdash_tracker/core.py", line 54, in collect_day
+    list(ex.map(fill, keep.values()))
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/concurrent/futures/_base.py", line 625, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/concurrent/futures/_base.py", line 318, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/concurrent/futures/_base.py", line 460, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/concurrent/futures/_base.py", line 402, in __get_result
+    raise self._exception
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/home/runner/work/cdash-tracker/cdash-tracker/src/cdash_tracker/core.py", line 49, in fill
+    b["tests"] = cdash.failed_tests(b, opts.include_notrun, cache)
+                 ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/cdash-tracker/cdash-tracker/src/cdash_tracker/cdash.py", line 90, in failed_tests
+    for t in self.view_test(build["id"], mode, cache).get("tests", []):
+             ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/cdash-tracker/cdash-tracker/src/cdash_tracker/cdash.py", line 80, in view_test
+    return self.http.get_json(f"{self.base}/api/v1/viewTest.php?buildid={build_id}&{mode}", cache=cache)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/cdash-tracker/cdash-tracker/src/cdash_tracker/http.py", line 42, in get_json
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/urllib/request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/urllib/request.py", line 495, in open
+    response = meth(req, response)
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/urllib/request.py", line 604, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/urllib/request.py", line 533, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/urllib/request.py", line 466, in _call_chain
+    result = func(*args)
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/urllib/request.py", line 613, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 404: Not Found
+REPORT FAILED for 2026-12-04 (1)
+== report 2026-12-05
+CDash E3SM: 2026-12-05 vs 2026-12-04
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/bin/cdash-tracker", line 6, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/runner/work/cdash-tracker/cdash-tracker/src/cdash_tracker/cli.py", line 169, in main
+    res = run(profile, args)
+  File "/home/runner/work/cdash-tracker/cdash-tracker/src/cdash_tracker/core.py", line 69, in run
+    cur = collect_day(cdash, date, today, opts)
+  File "/home/runner/work/cdash-tracker/cdash-tracker/src/cdash_tracker/core.py", line 54, in collect_day
+    list(ex.map(fill, keep.values()))
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/concurrent/futures/_base.py", line 625, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/concurrent/futures/_base.py", line 318, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/concurrent/futures/_base.py", line 460, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/concurrent/futures/_base.py", line 402, in __get_result
+    raise self._exception
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/home/runner/work/cdash-tracker/cdash-tracker/src/cdash_tracker/core.py", line 49, in fill
+    b["tests"] = cdash.failed_tests(b, opts.include_notrun, cache)
+                 ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/cdash-tracker/cdash-tracker/src/cdash_tracker/cdash.py", line 90, in failed_tests
+    for t in self.view_test(build["id"], mode, cache).get("tests", []):
+             ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/cdash-tracker/cdash-tracker/src/cdash_tracker/cdash.py", line 80, in view_test
+    return self.http.get_json(f"{self.base}/api/v1/viewTest.php?buildid={build_id}&{mode}", cache=cache)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/cdash-tracker/cdash-tracker/src/cdash_tracker/http.py", line 42, in get_json
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/urllib/request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/urllib/request.py", line 495, in open
+    response = meth(req, response)
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/urllib/request.py", line 604, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/urllib/request.py", line 533, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/urllib/request.py", line 466, in _call_chain
+    result = func(*args)
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/urllib/request.py", line 613, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 404: Not Found
+REPORT FAILED for 2026-12-05 (1)
