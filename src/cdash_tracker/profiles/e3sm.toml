@@ -12,8 +12,12 @@ revision_note_pattern = 'Commit ([0-9a-f]{7,40})'
 
 # Build name -> branch the build tests.  First match wins; "$0" is the match.
 [[branch_rules]]
-pattern = 'maint-\d+(\.\d+)?'
-branch = "$0"
+pattern = 'maint-(\d+)[._](\d+)'
+branch = "maint-$1.$2"
+
+[[branch_rules]]
+pattern = '(^|[_\-.])master([_\-.]|$)'
+branch = "master"
 
 [[branch_rules]]
 pattern = '(^|[_\-.])next([_\-.]|$)'

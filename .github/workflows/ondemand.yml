@@ -16,6 +16,10 @@ on:
       source:
         description: "Source repository address (blank: repository variable SOURCE_REPO)"
         default: ""
+      reset_state:
+        description: "Forget the stored failure history before running (use when re-running past days)"
+        type: boolean
+        default: false
       probe_only:
         description: "Only print what the CDash server returns"
         type: boolean
@@ -41,6 +45,7 @@ jobs:
       SOURCE_REPO: ${{ inputs.source || vars.SOURCE_REPO }}
       EXTRA: ${{ inputs.extra }}
       PROBE_ONLY: ${{ inputs.probe_only }}
+      RESET_STATE: ${{ inputs.reset_state }}
     steps:
       - uses: actions/checkout@v4
 
@@ -59,6 +64,7 @@ jobs:
             git worktree add --orphan -b data data
           fi
           mkdir -p data/logs
+          if [ "$RESET_STATE" = "true" ]; then rm -f data/state.json; fi
 
       - name: Run the tracker
         run: |

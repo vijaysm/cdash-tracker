@@ -38,6 +38,7 @@ DEFAULTS = {
         "machine_build_failure": 1.0,
         "compiler_match": 0.5,
         "name_overlap": 2.0,
+        "log_file": 3.0,
         "label_component": 1.0,
         "branch_component": 0.5,
         "high": 5.0,
@@ -134,7 +135,7 @@ class Profile:
         for rx, branch in self._branch_rules:
             m = rx.search(buildname)
             if m:
-                return m.expand(branch.replace("$0", r"\g<0>")) if "$" in branch or "\\" in branch else branch
+                return m.expand(re.sub(r"\$(\d)", r"\\g<\1>", branch)) if "$" in branch else branch
         return self.default_branch
 
     # ------------------------------------------------------------------ tests
@@ -191,11 +192,19 @@ class Profile:
                 continue
             for line in lines:
                 if rx.search(line):
-                    return {"class": cls, "line": " ".join(line.split())[:220], "phase": phase}
+                    return {"class": cls, "line": " ".join(line.split())[:220], "phase": phase,
+                            "tokens": self._log_tokens(lines) if phase or not self._fail_rx else set()}
         if phase:
             k = self.failure_kind(phase, "Failed")
-            return {"class": k if k != "unknown" else "run", "line": " ".join(lines[0].split())[:220], "phase": phase}
+            return {"class": k if k != "unknown" else "run", "line": " ".join(lines[0].split())[:220], "phase": phase,
+                    "tokens": self._log_tokens(lines)}
         return None
+
+    @staticmethod
+    def _log_tokens(lines) -> set:
+        """Source-file names mentioned in the failing part of a log (e.g. shoc_main.cpp)."""
+        text = "\n".join(lines[:400])
+        return {m.lower() for m in re.findall(r"\b([A-Za-z_][\w\-]{3,}\.(?:F90|f90|F|f|cpp|cxx|cc|c|hpp|h|py|cmake|xml|yaml))\b", text)}
 
     def failure_kind(self, details: str, status: str) -> str:
         if status.lower().replace(" ", "") == "notrun":
@@ -233,8 +242,9 @@ class Profile:
             elif kind == "machine":
                 machine_files.append(f.lower())
             tokens |= _tokens(f)
+        names = {f.rsplit("/", 1)[-1].lower() for f in files}
         return {"comp_n": dict(comp_n), "kinds": dict(kinds), "shared": shared, "machine_files": machine_files,
-                "tokens": tokens, "n": len(files)}
+                "tokens": tokens, "names": names, "n": len(files)}
 
     # ------------------------------------------------------------------ scoring
     def score(self, change: dict, tinfo: dict, kind: str):
@@ -274,6 +284,10 @@ class Profile:
             if comp and re.search(rf"(^|[^a-z0-9]){re.escape(comp)}([^a-z0-9]|$)", blob):
                 s += w["compiler_match"]
                 why.append(f"mentions compiler {comp}")
+        named = sorted(tinfo.get("log_files", set()) & fs["names"])
+        if named:
+            s += w["log_file"]
+            why.append(f"the failing output names {', '.join(named[:3])}, which this change edits")
         if not hit and w["name_overlap"]:
             common = sorted(tinfo["tokens"] & fs["tokens"])
             if common:

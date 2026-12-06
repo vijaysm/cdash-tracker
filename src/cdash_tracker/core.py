@@ -116,9 +116,21 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
     want = sorted((f for f in failures if f["category"] in order and f["btid"]), key=lambda f: order[f["category"]])
     want = want[: max(0, opts.max_logs)]
 
+    got_output, saved = [0], [0]
+    info_of = {id(f): info for f, info in zip(failures, infos)}
+
     def read_log(f):
-        f["error"] = profile.error_signature(cdash.test_output(f["btid"]))
+        out = cdash.test_output(f["btid"])
+        got_output[0] += bool(out)
+        if out and opts.save_logs and saved[0] < opts.save_logs and f["category"] == "new":
+            saved[0] += 1
+            d = Path(opts.out) / f"logs-{date}"
+            d.mkdir(parents=True, exist_ok=True)
+            (d / (re.sub(r"[^\w.\-]+", "_", f"{f['site']}__{f['test']}")[:150] + ".txt")).write_text(out)
+        f["error"] = profile.error_signature(out)
         e = f["error"]
+        if e:
+            info_of[id(f)]["log_files"] = e.pop("tokens", set())
         if e and e.get("phase") and f["kind"] in ("unknown", "run"):
             k = profile.failure_kind(e["phase"], f["status"])
             f["kind"] = k if k != "unknown" else f["kind"]
@@ -128,7 +140,7 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
     if want:
         with ThreadPoolExecutor(max_workers=opts.jobs) as ex:
             list(ex.map(read_log, want))
-        if not any(f["error"] for f in want):
+        if not got_output[0]:
             notes.append("No test output could be read from CDash, so causes rest on the failure phase and code changes only.")
 
     # ---- commit ranges: one per distinct base..head, shared by many builds
@@ -289,6 +301,13 @@ def analyze_causes(res: dict, profile: Profile) -> None:
         total = c["fail"] + c["pass"] + c["notrun"]
         return new_by_build[bi] >= 5 and total > 0 and new_by_build[bi] / total >= 0.5
 
+    def label_of(tied):
+        c = ch[tied[0]["id"]]
+        if len(tied) == 1:
+            return f"{c['id']} {c['author']}: {c['title'][:70]}"
+        ids = sorted(f"{ch[x['id']]['id']} {ch[x['id']]['author']}" for x in tied)
+        return "one of " + ", ".join(ids[:5]) + (f" and {len(ids) - 5} more" if len(ids) > 5 else "")
+
     def who(cid):
         c = ch[cid]
         return f"{c['id']} by {c['author']}" + (f" ({c['branch']})" if c["branch"] else "")
@@ -318,6 +337,11 @@ def analyze_causes(res: dict, profile: Profile) -> None:
             r = res["ranges"].get(b["range"] or "")
             nsites = len(sites_new[f["norm"]])
             also = f" The same test newly fails on {nsites} sites, which points at code." if nsites > 1 else ""
+            # suspects that the evidence cannot tell apart from the top one
+            tied = [x for x in f["suspects"] if top and x["score"] >= top["score"] - 0.5
+                    and bool(x.get("declared")) == bool(top.get("declared"))]
+            rivals = (f" The evidence does not separate it from {len(tied) - 1} other change(s) in the range: "
+                      + ", ".join(who(x["id"]) for x in tied[1:4]) + ".") if len(tied) > 1 else ""
             touches_machine = bool(top) and any("machine" in w for w in top["why"])
             alone = sitewide(f["build"]) and nsites == 1
             n, c = new_by_build[f["build"]], b["cur"]
@@ -335,11 +359,11 @@ def analyze_causes(res: dict, profile: Profile) -> None:
                 why = (f"{sys_err[f['build']]} of the {n} new failures in this build show system errors in their output, "
                        "so the build as a whole was probably hit by a machine problem.")
             elif top and top.get("declared") and not alone:
-                ctype, group = "expected", f"{ch[top['id']]['id']} {ch[top['id']]['author']}: {ch[top['id']]['title'][:70]}"
-                why = f"{who(top['id'])} merged in the range: {'; '.join(top['why'])}.{also}"
+                ctype, group = "expected", label_of(tied)
+                why = f"{who(top['id'])} merged in the range: {'; '.join(top['why'])}.{also}{rivals}"
             elif top and (not alone or touches_machine or top["confidence"] == "high"):
-                ctype, group = "code", f"{ch[top['id']]['id']} {ch[top['id']]['author']}: {ch[top['id']]['title'][:70]}"
-                why = f"{who(top['id'])} merged in the range: {'; '.join(top['why'])}.{also}"
+                ctype, group = "code", label_of(tied)
+                why = f"{who(top['id'])} merged in the range: {'; '.join(top['why'])}.{also}{rivals}"
             elif alone:
                 ctype, group, why = "machine", f["site"], together
                 if top:
@@ -436,6 +460,13 @@ def analyze_causes(res: dict, profile: Profile) -> None:
         total = c["fail"] + c["pass"] + c["notrun"]
         return new_by_build[bi] >= 5 and total > 0 and new_by_build[bi] / total >= 0.5
 
+    def label_of(tied):
+        c = ch[tied[0]["id"]]
+        if len(tied) == 1:
+            return f"{c['id']} {c['author']}: {c['title'][:70]}"
+        ids = sorted(f"{ch[x['id']]['id']} {ch[x['id']]['author']}" for x in tied)
+        return "one of " + ", ".join(ids[:5]) + (f" and {len(ids) - 5} more" if len(ids) > 5 else "")
+
     def who(cid):
         c = ch[cid]
         return f"{c['id']} by {c['author']}" + (f" ({c['branch']})" if c["branch"] else "")
@@ -465,6 +496,11 @@ def analyze_causes(res: dict, profile: Profile) -> None:
             r = res["ranges"].get(b["range"] or "")
             nsites = len(sites_new[f["norm"]])
             also = f" The same test newly fails on {nsites} sites, which points at code." if nsites > 1 else ""
+            # suspects that the evidence cannot tell apart from the top one
+            tied = [x for x in f["suspects"] if top and x["score"] >= top["score"] - 0.5
+                    and bool(x.get("declared")) == bool(top.get("declared"))]
+            rivals = (f" The evidence does not separate it from {len(tied) - 1} other change(s) in the range: "
+                      + ", ".join(who(x["id"]) for x in tied[1:4]) + ".") if len(tied) > 1 else ""
             touches_machine = bool(top) and any("machine" in w for w in top["why"])
             alone = sitewide(f["build"]) and nsites == 1
             n, c = new_by_build[f["build"]], b["cur"]
@@ -482,11 +518,11 @@ def analyze_causes(res: dict, profile: Profile) -> None:
                 why = (f"{sys_err[f['build']]} of the {n} new failures in this build show system errors in their output, "
                        "so the build as a whole was probably hit by a machine problem.")
             elif top and top.get("declared") and not alone:
-                ctype, group = "expected", f"{ch[top['id']]['id']} {ch[top['id']]['author']}: {ch[top['id']]['title'][:70]}"
-                why = f"{who(top['id'])} merged in the range: {'; '.join(top['why'])}.{also}"
+                ctype, group = "expected", label_of(tied)
+                why = f"{who(top['id'])} merged in the range: {'; '.join(top['why'])}.{also}{rivals}"
             elif top and (not alone or touches_machine or top["confidence"] == "high"):
-                ctype, group = "code", f"{ch[top['id']]['id']} {ch[top['id']]['author']}: {ch[top['id']]['title'][:70]}"
-                why = f"{who(top['id'])} merged in the range: {'; '.join(top['why'])}.{also}"
+                ctype, group = "code", label_of(tied)
+                why = f"{who(top['id'])} merged in the range: {'; '.join(top['why'])}.{also}{rivals}"
             elif alone:
                 ctype, group, why = "machine", f["site"], together
                 if top:

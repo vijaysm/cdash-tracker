@@ -83,8 +83,13 @@ class CDash:
     def builds(self, date: str, cache=False):
         """All builds submitted for a testing day, flattened across build groups."""
         out = []
-        for g in self.index(date, cache).get("buildgroups", []):
+        groups = self.index(date, cache).get("buildgroups", [])
+        # A build can be listed under several groups (e.g. a catch-all plus its own): keep the most specific.
+        size = {g.get("name", ""): len(g.get("builds", [])) for g in groups}
+        for g in sorted(groups, key=lambda g: size[g.get("name", "")]):
             for b in g.get("builds", []):
+                if any(o["id"] == _int(b.get("id")) for o in out):
+                    continue
                 t = b.get("test") if isinstance(b.get("test"), dict) else {}
                 comp = b.get("compilation") if isinstance(b.get("compilation"), dict) else {}
                 bid = _int(b.get("id"))
