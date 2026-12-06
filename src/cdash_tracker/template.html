@@ -40,7 +40,7 @@ a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
 .group small{font-weight:400;color:var(--mut)}
 table{width:100%;border-collapse:collapse;font-size:13.5px}
 th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
-th{font-size:12px;color:var(--mut);font-weight:500}
+th{font-size:12px;color:var(--mut);font-weight:500;white-space:nowrap}
 .scroll{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:10px}
 code{font-family:var(--mono);font-size:12px}
 .empty{color:var(--mut);padding:30px 0;text-align:center}
@@ -64,16 +64,17 @@ footer{color:var(--mut);font-size:12px;margin-top:30px}
 </main>
 <script id="data" type="application/json">__DATA__</script>
 <script>
+const SITE=location.pathname.includes('/reports/')?'../':'';
 const D=JSON.parse(document.getElementById('data').textContent),M=D.meta;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const link=(u,t)=>u&&/^https?:/.test(u)?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`:esc(t);
-let tab=(D.causes||[]).length?'causes':'new';
+let tab=(D.causes||[]).length?'summary':'new';
 $('h').textContent=`${M.project} CDash failures: ${M.date} vs ${M.ref}`;
-$('sub').innerHTML=`${M.builds.today} builds today, ${M.builds.ref} on the reference day`+(M.builds.missing_today?`, ${M.builds.missing_today} did not report today`:'')+` &middot; ${link(M.cdash_url+'/index.php?project='+encodeURIComponent(M.cdash_project)+'&date='+M.date,'open CDash')} &middot; <a href="archive.html">archive</a>`;
+$('sub').innerHTML=`${M.builds.today} builds today, ${M.builds.ref} on the reference day`+(M.builds.missing_today?`, ${M.builds.missing_today} did not report today`:'')+` &middot; ${link(M.cdash_url+'/index.php?project='+encodeURIComponent(M.cdash_project)+'&date='+M.date,'open CDash')} &middot; <a href="${SITE}summary.html">7-day summary</a> &middot; <a href="${SITE}archive.html">archive</a>`;
 $('notes').innerHTML=M.notes.map(n=>`<div class="note">${esc(n)}</div>`).join('');
 $('foot').innerHTML=`<b>How causes are decided.</b> Each failing test's history over ${(M.days||[]).length} days of CDash finds the day it started and the last build where it passed; the changes merged between those two builds are the onset range. Each change is scored on direct evidence (it edits a component the test exercises, the machine files of the failing machine, a file named in the failing output, or its diff names this test's grid, compset, testmods or missing input file), on agreement with other builds where the same test started failing, and on labels such as non-BFB. Counter-evidence lowers a score: the change is absent from another build's onset range, or the test passes on another machine whose code contains it. One change is named only when it clears the threshold, no other change comes within 1.5 points, and for crashes there is corroborating evidence; otherwise the candidates are listed and nobody is named. These are inferences, not proofs.<br>Generated ${esc(M.generated)} by cdash-tracker ${esc(M.version)}.`;
-const TABS=[['causes','Causes',(D.causes||[]).length],['new','New failures',M.counts.new],['suspects','Suspect changes',D.rollup.length],['persist','Still failing',M.counts.persist],['fixed','Fixed',M.counts.fixed]];
+const TABS=[['summary','Summary',(D.causes||[]).filter(g=>g.type!=='preexisting').length],['causes','Causes',(D.causes||[]).length],['new','New failures',M.counts.new],['suspects','Suspect changes',D.rollup.length],['persist','Still failing',M.counts.persist],['fixed','Fixed',M.counts.fixed]];
 if(M.counts.noref)TABS.push(['noref','No reference build',M.counts.noref]);
 function opts(el,label,vals){el.innerHTML=`<option value="">${label}</option>`+[...new Set(vals)].sort().map(v=>`<option>${esc(v)}</option>`).join('')}
 opts($('fsite'),'All machines',D.failures.map(f=>f.site));
@@ -110,7 +111,18 @@ const CT={code:'new',expected:'ok',suspected:'new',machine:'warn',input:'warn',i
 function renderCauses(){const gs=(D.causes||[]).map(g=>({g,ms:g.members.map(i=>D.failures[i]).filter(match)})).filter(x=>x.ms.length);
 if(!gs.length)return `<div class="empty">Nothing here with these filters.</div>`;
 return gs.map(({g,ms})=>`<details class="card"><summary><span class="tn" style="font-family:inherit;font-size:14px"><b>${esc(g.group)}</b></span><span class="chip ${CT[g.type]}">${esc(g.label)}</span><span class="chip">${ms.length} tests</span><span class="meta">${esc(g.sites.join(', '))}${g.new?' &middot; '+g.new+' new':''}</span></summary><div class="body"><div>${esc(g.why)}</div>${g.action?`<div class="hint"><b>Next step:</b> ${esc(g.action)}</div>`:''}<div style="margin-top:10px">${ms.slice(0,200).map(f=>`<div class="sus"><span class="tn">${link(f.url,f.test)}</span> <span class="why">${esc(f.site)} / ${esc(f.buildname)} &middot; ${esc(f.kind)}${f.error?' &middot; '+esc(f.error.line):''}</span></div>`).join('')}</div></div></details>`).join('')}
-function render(){stats();$('view').innerHTML=tab==='suspects'?renderSuspects():tab==='causes'?renderCauses():renderFails()}
+const ORDER=['code','expected','input','machine','suspected','intermittent','unknown','noref','preexisting'];
+function who(id){const p=D.changes[id];return p?`${link(p.url,p.id)} <span class="why">${esc(p.author)}</span>`:esc(id)}
+function fmtDays(a,b){return !a?'before window':a===b?esc(a):`${esc(a)} to ${esc(b)}`}
+function renderSummary(){const gs=(D.causes||[]).map(g=>({g,ms:g.members.map(i=>D.failures[i]).filter(match)})).filter(x=>x.ms.length)
+ .sort((x,y)=>ORDER.indexOf(x.g.type)-ORDER.indexOf(y.g.type)||y.ms.length-x.ms.length);
+if(!gs.length)return `<div class="empty">Nothing here with these filters.</div>`;
+return `<div class="why" style="margin-bottom:8px">One row per cause. Type a build name (for example <code>integration</code>) in the filter to restrict the table.</div><div class="scroll"><table><tr><th>Failures</th><th>Started</th><th>Where</th><th>Cause</th><th>Responsible</th><th>Confidence</th><th>Evidence</th><th>Next step</th></tr>`+gs.map(({g,ms})=>{
+ const tests=new Set(ms.map(f=>f.norm)).size,builds=[...new Set(ms.map(f=>f.site+' / '+f.buildname))],kinds=[...new Set(ms.map(f=>f.kind))];
+ const resp=g.ids&&g.ids.length?(g.ids.length>1&&g.type!=='input'?'one of '+g.ids.map(who).join(', '):g.ids.map(who).join(', ')):'<span class="why">none</span>';
+ const ev=(g.evidence||[]).map(esc).join('; ')+((g.against||[]).length?'<br><span class="why">against: '+(g.against||[]).map(esc).join('; ')+'</span>':'');
+ return `<tr><td><b>${ms.length}</b> (${tests} test${tests>1?'s':''})<br><span class="why">${esc(kinds.join(', '))}</span></td><td>${fmtDays(g.first_onset,g.last_onset)}</td><td>${builds.slice(0,4).map(esc).join('<br>')}${builds.length>4?`<br><span class="why">+${builds.length-4} more</span>`:''}</td><td><span class="chip ${CT[g.type]}">${esc(g.label)}</span></td><td>${resp}</td><td>${esc(g.confidence||'')}</td><td>${ev||esc(g.why.slice(0,220))}</td><td>${esc(g.action||'')}</td></tr>`}).join('')+`</table></div>`}
+function render(){stats();$('view').innerHTML=tab==='summary'?renderSummary():tab==='suspects'?renderSuspects():tab==='causes'?renderCauses():renderFails()}
 ['q','fsite','fgroup','fkind'].forEach(i=>$(i).addEventListener('input',render));
 render();
 </script>

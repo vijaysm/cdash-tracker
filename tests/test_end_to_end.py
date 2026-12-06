@@ -25,7 +25,7 @@ def test_filters_and_no_github(run_cli):
 def test_reports_render(run_cli):
     res, _, _ = run_cli()
     md, page = to_markdown(res), to_html(res)
-    assert "## Causes of the current failures" in md and "## Changes named or listed as candidates" in md and "#7001" in md and "## Failures attributed to code changes" in md
+    assert "## Summary" in md and "## Changes named or listed as candidates" in md and "#7001" in md and "## Failures attributed to code changes" in md
     assert "__DATA__" not in page and "ERS_Ld5.T62_oQU240" in page
     assert all(ord(c) < 128 for c in md)
 
@@ -123,4 +123,6 @@ def test_cli_writes_site(mock_url, tmp_path):
     assert rc == 0
     assert (site / "index.html").exists()
     assert "report-2026-12-03-vs-2026-12-02.html" in (site / "archive.html").read_text()
+    summary = (site / "summary.html").read_text()
+    assert "#7001" in summary and "__DATA__" not in summary
     assert (tmp_path / "summary.md").read_text().startswith("# E3SM CDash failures")

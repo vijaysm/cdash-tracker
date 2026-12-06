@@ -698,10 +698,33 @@ def analyze_causes(res: dict, profile: Profile) -> None:
             continue
         g = groups.setdefault((c["type"], c["group"]), {
             "type": c["type"], "label": c["label"], "group": c["group"], "why": c["why"], "action": c["action"],
-            "members": [], "sites": set(), "new": 0})
+            "members": [], "sites": set(), "new": 0, "key": "|".join([c["type"]] + (
+                sorted((f.get("attribution") or {}).get("ids", [])) if c["type"] in ("code", "expected", "suspected")
+                else [c["group"]]))})
         g["members"].append(i)
         g["sites"].add(f["site"])
         g["new"] += f["category"] == "new"
+    for g in groups.values():  # consolidated fields for the summary table
+        ms = [fails[i] for i in g["members"]]
+        atts = [m.get("attribution") or {} for m in ms]
+        onsets = sorted(m["onset"]["day"] for m in ms if m["onset"]["known"])
+        g["n_tests"] = len({m["norm"] for m in ms})
+        g["builds"] = sorted({f"{m['site']} / {m['buildname']}" for m in ms})
+        g["kinds"] = dict(Counter(m["kind"] for m in ms))
+        g["first_onset"], g["last_onset"] = (onsets[0], onsets[-1]) if onsets else ("", "")
+        g["ids"] = list(atts[0].get("ids", [])) if g["type"] in ("code", "expected", "suspected") else []
+        if g["type"] == "input":
+            g["ids"] = sorted({s["id"] for m in ms for s in m["suspects"] if "input-file" in s["tags"]})[:2]
+        confs = [a.get("confidence") for a in atts if a.get("status") == "named"]
+        g["confidence"] = (("high" if all(c == "high" for c in confs) else "medium") if confs and g["type"] in ("code", "expected")
+                           else "exact file match" if g["type"] == "input" and g["ids"]
+                           else "low" if g["type"] == "suspected" else "")
+        lead = g["ids"][0] if g["ids"] else None
+        ev = Counter(w for m in ms for s in m["suspects"] if s["id"] == lead for w in s["why"])
+        g["evidence"] = [w for w, _ in ev.most_common(4)]
+        g["against"] = [w for w, _ in Counter(w for m in ms for s in m["suspects"] if s["id"] == lead
+                                              for w in s["against"]).most_common(2)]
+        g["log_paths"] = sorted({m["log_path"] for m in ms if m.get("log_path")})[:3]
     # Suspect roll-up: a change counts only where it was named, or is a candidate for a code-caused failure.
     roll = defaultdict(lambda: {"top": 0, "any": 0, "score": 0.0, "sites": set(), "tests": set()})
     for f in fails:
