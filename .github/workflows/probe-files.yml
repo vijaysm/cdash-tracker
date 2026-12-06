@@ -1,0 +1,41 @@
+name: Probe build files
+
+# Finds how CDash exposes the files uploaded with a build, downloads samples within
+# a size cap, and attaches them to the run as an artifact (nothing is committed).
+
+on:
+  workflow_dispatch:
+    inputs:
+      builds:
+        description: "Comma-separated CDash build ids"
+        required: true
+      cdash:
+        description: "CDash server"
+        default: "https://my.cdash.org"
+      max_mb:
+        description: "Total download cap (MB)"
+        default: "400"
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Probe
+        run: |
+          python tools/probe_files.py --cdash "${{ inputs.cdash }}" --builds "${{ inputs.builds }}" \
+            --max-mb "${{ inputs.max_mb }}" --out probe-out 2>&1 | tee probe-out.log
+          du -sh probe-out || true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: probe-files
+          path: |
+            probe-out
+            probe-out.log
+          retention-days: 7
