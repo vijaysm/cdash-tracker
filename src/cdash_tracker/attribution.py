@@ -101,8 +101,11 @@ def diff_evidence(change: dict, info: dict, missing: list[str], profile) -> tupl
     # a component's own machine settings (e.g. HOMME's standalone machine files) for this machine
     machine = info.get("machine", "").lower()
     tcomps = {c.lower() for c in info.get("comps", ())}
-    own = [f for f in files if re.search(r"machine", f, re.I) and _word(machine, f.lower())
-           and profile.classify_path(f)[0] == "component" and {c.lower() for c in profile.classify_path(f)[1]} & tcomps]
+    def primary(f):  # the component a path belongs to first (homme for components/homme/...)
+        k, comps, _, _ = profile.classify_path(f)
+        return k == "component" and comps and sorted(comps, key=lambda c: c not in f.lower())[0].lower()
+
+    own = [f for f in files if re.search(r"machine", f, re.I) and _word(machine, f.lower()) and primary(f) in tcomps]
     if machine and own:
         s += 2.0
         why.append(f"edits the {machine} settings of a component this test builds ({own[0].rsplit('/', 1)[-1]})")

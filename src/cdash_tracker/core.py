@@ -366,6 +366,13 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
                                           f"every commit on '{branch}' from a day before the last good build started "
                                           "until the failing build started. It is approximate: nobody is named from it, "
                                           "and it is not used to argue against changes elsewhere.")
+            if lg and base:
+                # A merge whose branch tip is already in the last good build brings nothing new: this happens when
+                # an integration branch is merged into another and re-lists pull requests merged long before.
+                before = len(commits)
+                commits = [c for c in commits if len(c.get("parents") or []) < 2
+                           or not lg.is_ancestor(c["parents"][-1].get("sha", ""), base)]
+                r["already_present"] = before - len(commits)
             for chg in gh.changes_from_commits(commits, branch):
                 k = f"#{chg['pr']}" if chg["pr"] else chg["sha"][:9]
                 if not exact_only:
