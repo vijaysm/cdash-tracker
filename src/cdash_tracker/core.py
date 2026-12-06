@@ -95,12 +95,32 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
                 continue  # the build did not report today, so the test cannot be called fixed
             info = profile.parse_test(name, b["group"], b["buildname"], b["site"])
             infos.append(info)
+            fl = info["fields"]
+            norm = ".".join(x for x in (fl.get("type"), fl.get("grid"), fl.get("compset"), fl.get("mods")) if x) \
+                if info["structured"] and fl.get("compset") else name
             failures.append({
                 "test": name, "category": cat, "status": t["status"], "details": t["details"], "url": t["url"],
                 "kind": profile.failure_kind(t["details"], t["status"]), "build": bi, "group": b["group"],
                 "site": b["site"], "buildname": b["buildname"], "comps": sorted(info["comps"]),
                 "machine": info["machine"], "compiler": info["compiler"], "suspects": [], "hint": "",
+                "norm": norm, "btid": t.get("btid", 0), "error": None,
             })
+
+    # ---- error signatures from the test output (new failures first, bounded)
+    order = {"new": 0, "noref": 1, "persist": 2}
+    want = sorted((f for f in failures if f["category"] in order and f["btid"]), key=lambda f: order[f["category"]])
+    want = want[: max(0, opts.max_logs)]
+
+    def read_log(f):
+        f["error"] = profile.error_signature(cdash.test_output(f["btid"]))
+        if f["error"] and f["kind"] == "unknown" and f["error"]["class"] in ("timeout", "build", "diff", "run"):
+            f["kind"] = f["error"]["class"]
+
+    if want:
+        with ThreadPoolExecutor(max_workers=opts.jobs) as ex:
+            list(ex.map(read_log, want))
+        if not any(f["error"] for f in want):
+            notes.append("No test output could be read from CDash, so causes rest on the failure phase and code changes only.")
 
     # ---- commit ranges: one per distinct base..head, shared by many builds
     ranges, changes = {}, {}
@@ -155,7 +175,6 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
                          "(a fork, or a local test merge that was never pushed?).")
 
     # ---- rank suspects for each new failure
-    roll = defaultdict(lambda: {"top": 0, "any": 0, "score": 0.0, "sites": set(), "tests": set(), "kinds": Counter()})
     for f, info in zip(failures, infos):
         if f["category"] != "new":
             continue
@@ -164,9 +183,10 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
             continue
         ranked = []
         for cid in r["changes"]:
-            sc, why = profile.score(changes[cid], info, f["kind"])
+            sc, why, declared = profile.score(changes[cid], info, f["kind"])
             if sc > 0:
-                ranked.append({"id": cid, "score": sc, "confidence": profile.confidence(sc), "why": why})
+                ranked.append({"id": cid, "score": sc, "confidence": profile.confidence(sc), "why": why,
+                               "declared": declared})
         ranked.sort(key=lambda x: -x["score"])
         f["suspects"] = ranked[: opts.top]
         if r["method"] == "same-revision":
@@ -175,22 +195,6 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
             f["hint"] = profile.hints.get("no_suspect", "")
         else:
             f["hint"] = profile.hints.get(f["kind"], profile.hints.get("unknown", ""))
-        for i, sus in enumerate(f["suspects"]):
-            if sus["score"] < profile.w["medium"]:
-                continue
-            e = roll[sus["id"]]
-            e["any"] += 1
-            e["score"] += sus["score"]
-            e["sites"].add(f["site"])
-            e["tests"].add(f["test"])
-            if i == 0:
-                e["top"] += 1
-                e["kinds"][f["kind"]] += 1
-    rollup = sorted(
-        ({"id": k, "top": v["top"], "any": v["any"], "score": round(v["score"], 1), "sites": sorted(v["sites"]),
-          "n_tests": len(v["tests"]), "kinds": dict(v["kinds"])} for k, v in roll.items()),
-        key=lambda x: (-x["top"], -x["score"]),
-    )
 
     for ch in changes.values():  # slim down for output
         files, fs = ch.pop("files"), ch.pop("fsum")
@@ -200,7 +204,7 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
         ch["sample_files"] = files[:12]
 
     counts = Counter(f["category"] for f in failures)
-    return {
+    res = {
         "meta": {
             "project": profile.name, "date": date.isoformat(), "ref": ref.isoformat(), "repo": profile.repo,
             "cdash_url": profile.cdash_url, "cdash_project": profile.cdash_project, "profile": profile.source,
@@ -210,8 +214,304 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
             "builds": {"today": len(cur), "ref": len(old),
                        "missing_today": sum(b["status"] == "missing-today" for b in builds)},
         },
-        "builds": builds, "ranges": ranges, "changes": changes, "failures": failures, "rollup": rollup,
+        "builds": builds, "ranges": ranges, "changes": changes, "failures": failures, "rollup": [],
     }
+    analyze_causes(res, profile)
+    return res
+
+
+CAUSE_LABELS = {
+    "code": "Code change",
+    "expected": "Expected change (declared by its author)",
+    "machine": "Machine or environment",
+    "input": "Missing input data",
+    "intermittent": "Intermittent",
+    "preexisting": "Failing before the comparison window",
+    "noref": "No reference build",
+    "unknown": "Unexplained",
+}
+
+
+def analyze_causes(res: dict, profile: Profile) -> None:
+    """Give every current failure one most-likely cause, and group failures that share it.
+
+    Evidence, strongest first: a system error in the test output; no code change
+    between the two builds; a merged change that declares the failure; a merged
+    change that touches what the test exercises; a whole build failing at once on
+    one site only; a recent pass/fail history.  Safe to call again after
+    apply_state() has added history.
+    """
+    builds, ch, fails, hints = res["builds"], res["changes"], res["failures"], profile.hints
+    medium, ref = profile.w["medium"], res["meta"]["ref"]
+    new_by_build = Counter(f["build"] for f in fails if f["category"] == "new")
+    sites_new = defaultdict(set)
+    for f in fails:
+        if f["category"] == "new":
+            sites_new[f["norm"]].add(f["site"])
+
+    sys_err = Counter(f["build"] for f in fails
+                      if f["category"] == "new" and (f.get("error") or {}).get("class") in ("machine", "memory"))
+    incident = {bi for bi, n in sys_err.items() if n >= max(2, 0.3 * new_by_build[bi])}
+
+    def sitewide(bi):
+        c = builds[bi]["cur"]
+        total = c["fail"] + c["pass"] + c["notrun"]
+        return new_by_build[bi] >= 5 and total > 0 and new_by_build[bi] / total >= 0.5
+
+    def who(cid):
+        c = ch[cid]
+        return f"{c['id']} by {c['author']}" + (f" ({c['branch']})" if c["branch"] else "")
+
+    for f in fails:
+        if f["category"] == "fixed":
+            f["cause"] = None
+            continue
+        err = f.get("error") or {}
+        quote = f" Test output: \"{err['line']}\"" if err.get("line") else ""
+        top = f["suspects"][0] if f["suspects"] and f["suspects"][0]["score"] >= medium else None
+        ctype, group, why, action = "unknown", f"{f['site']}: {err.get('line') or f['kind']}", "", hints.get("cause_unknown", "")
+        if f["category"] == "noref":
+            ctype, group = "noref", f"{f['site']} / {f['buildname']}"
+            why = f"This build did not report on {ref}, so there is nothing to compare with."
+        elif f["category"] == "persist":
+            ctype, onset, since = "preexisting", f.get("onset_suspects") or [], f.get("since")
+            if onset:
+                o = onset[0]
+                group = f"{o['id']} {o['author']}: {o['title'][:70]}"
+                why = f"Failing since {since}. The top suspect on that day was {o['id']} by {o['author']}."
+            else:
+                group = f"{f['site']} / {f['buildname']}"
+                why = f"Already failing on {since or ref}" + ("." if f.get("since_exact") else " or earlier; the day it started is not known.")
+        else:
+            b = builds[f["build"]]
+            r = res["ranges"].get(b["range"] or "")
+            nsites = len(sites_new[f["norm"]])
+            also = f" The same test newly fails on {nsites} sites, which points at code." if nsites > 1 else ""
+            touches_machine = bool(top) and any("machine" in w for w in top["why"])
+            alone = sitewide(f["build"]) and nsites == 1
+            n, c = new_by_build[f["build"]], b["cur"]
+            together = (f"{n} of {c['fail'] + c['pass'] + c['notrun']} tests in this build started failing together, "
+                        "and none of them newly fails on another site.")
+            if err.get("class") in ("machine", "memory"):
+                ctype, group, why = "machine", f["site"], "The test output shows a system error."
+            elif err.get("class") == "input":
+                ctype, group, why = "input", f["site"], "The test output shows a missing file."
+            elif r and r["method"] == "same-revision":
+                ctype, group = "machine", f["site"]
+                why = "Both days ran the same source revision, so no merge can be responsible."
+            elif f["build"] in incident and not (top and top.get("declared")):
+                ctype, group = "machine", f["site"]
+                why = (f"{sys_err[f['build']]} of the {n} new failures in this build show system errors in their output, "
+                       "so the build as a whole was probably hit by a machine problem.")
+            elif top and top.get("declared") and not alone:
+                ctype, group = "expected", f"{ch[top['id']]['id']} {ch[top['id']]['author']}: {ch[top['id']]['title'][:70]}"
+                why = f"{who(top['id'])} merged in the range: {'; '.join(top['why'])}.{also}"
+            elif top and (not alone or touches_machine or top["confidence"] == "high"):
+                ctype, group = "code", f"{ch[top['id']]['id']} {ch[top['id']]['author']}: {ch[top['id']]['title'][:70]}"
+                why = f"{who(top['id'])} merged in the range: {'; '.join(top['why'])}.{also}"
+            elif alone:
+                ctype, group, why = "machine", f["site"], together
+                if top:
+                    why += f" Weaker code suspect: {who(top['id'])}."
+            elif f.get("flaky"):
+                ctype, group = "intermittent", f["norm"]
+                why = f"It was last fixed on {f['flaky']} and fails again with no change that explains it."
+            elif err.get("class") == "timeout":
+                ctype, group = "machine", f["site"]
+                why = "It hit a time limit and no merged change explains a slowdown."
+            else:
+                why = ("No merged change in the range touches what this test exercises." if r
+                       else "The commit range for this build could not be determined.")
+        why += quote
+        if ctype in ("code",):
+            action = f["hint"] or hints.get(f["kind"], hints.get("unknown", ""))
+        elif ctype != "unknown":
+            action = hints.get(f"cause_{ctype}", "")
+        f["cause"] = {"type": ctype, "label": CAUSE_LABELS[ctype], "group": group, "why": why, "action": action}
+
+    groups = {}
+    for i, f in enumerate(fails):
+        c = f.get("cause")
+        if not c:
+            continue
+        g = groups.setdefault((c["type"], c["group"]), {
+            "type": c["type"], "label": c["label"], "group": c["group"], "why": c["why"], "action": c["action"],
+            "members": [], "sites": set(), "new": 0})
+        g["members"].append(i)
+        g["sites"].add(f["site"])
+        g["new"] += f["category"] == "new"
+    # Suspect roll-up: only failures whose cause is a code change count against a change.
+    roll = defaultdict(lambda: {"top": 0, "any": 0, "score": 0.0, "sites": set(), "tests": set()})
+    for f in fails:
+        if f["category"] != "new" or f["cause"]["type"] not in ("code", "expected"):
+            continue
+        for i, sus in enumerate(f["suspects"]):
+            if sus["score"] < medium:
+                continue
+            e = roll[sus["id"]]
+            e["any"] += 1
+            e["score"] += sus["score"]
+            e["sites"].add(f["site"])
+            e["tests"].add(f["test"])
+            e["top"] += i == 0
+    res["rollup"] = sorted(
+        ({"id": k, "top": v["top"], "any": v["any"], "score": round(v["score"], 1), "sites": sorted(v["sites"]),
+          "n_tests": len(v["tests"])} for k, v in roll.items()),
+        key=lambda x: (-x["top"], -x["score"]),
+    )
+    order = list(CAUSE_LABELS)
+    res["causes"] = sorted(
+        ({**g, "sites": sorted(g["sites"]), "n": len(g["members"])} for g in groups.values()),
+        key=lambda g: (-g["new"], order.index(g["type"]), -g["n"]),
+    )
+    res["meta"]["cause_counts"] = dict(Counter(f["cause"]["type"] for f in fails if f.get("cause")))
+
+
+CAUSE_LABELS = {
+    "code": "Code change",
+    "expected": "Expected change (declared by its author)",
+    "machine": "Machine or environment",
+    "input": "Missing input data",
+    "intermittent": "Intermittent",
+    "preexisting": "Failing before the comparison window",
+    "noref": "No reference build",
+    "unknown": "Unexplained",
+}
+
+
+def analyze_causes(res: dict, profile: Profile) -> None:
+    """Give every current failure one most-likely cause, and group failures that share it.
+
+    Evidence, strongest first: a system error in the test output; no code change
+    between the two builds; a merged change that declares the failure; a merged
+    change that touches what the test exercises; a whole build failing at once on
+    one site only; a recent pass/fail history.  Safe to call again after
+    apply_state() has added history.
+    """
+    builds, ch, fails, hints = res["builds"], res["changes"], res["failures"], profile.hints
+    medium, ref = profile.w["medium"], res["meta"]["ref"]
+    new_by_build = Counter(f["build"] for f in fails if f["category"] == "new")
+    sites_new = defaultdict(set)
+    for f in fails:
+        if f["category"] == "new":
+            sites_new[f["norm"]].add(f["site"])
+
+    sys_err = Counter(f["build"] for f in fails
+                      if f["category"] == "new" and (f.get("error") or {}).get("class") in ("machine", "memory"))
+    incident = {bi for bi, n in sys_err.items() if n >= max(2, 0.3 * new_by_build[bi])}
+
+    def sitewide(bi):
+        c = builds[bi]["cur"]
+        total = c["fail"] + c["pass"] + c["notrun"]
+        return new_by_build[bi] >= 5 and total > 0 and new_by_build[bi] / total >= 0.5
+
+    def who(cid):
+        c = ch[cid]
+        return f"{c['id']} by {c['author']}" + (f" ({c['branch']})" if c["branch"] else "")
+
+    for f in fails:
+        if f["category"] == "fixed":
+            f["cause"] = None
+            continue
+        err = f.get("error") or {}
+        quote = f" Test output: \"{err['line']}\"" if err.get("line") else ""
+        top = f["suspects"][0] if f["suspects"] and f["suspects"][0]["score"] >= medium else None
+        ctype, group, why, action = "unknown", f"{f['site']}: {err.get('line') or f['kind']}", "", hints.get("cause_unknown", "")
+        if f["category"] == "noref":
+            ctype, group = "noref", f"{f['site']} / {f['buildname']}"
+            why = f"This build did not report on {ref}, so there is nothing to compare with."
+        elif f["category"] == "persist":
+            ctype, onset, since = "preexisting", f.get("onset_suspects") or [], f.get("since")
+            if onset:
+                o = onset[0]
+                group = f"{o['id']} {o['author']}: {o['title'][:70]}"
+                why = f"Failing since {since}. The top suspect on that day was {o['id']} by {o['author']}."
+            else:
+                group = f"{f['site']} / {f['buildname']}"
+                why = f"Already failing on {since or ref}" + ("." if f.get("since_exact") else " or earlier; the day it started is not known.")
+        else:
+            b = builds[f["build"]]
+            r = res["ranges"].get(b["range"] or "")
+            nsites = len(sites_new[f["norm"]])
+            also = f" The same test newly fails on {nsites} sites, which points at code." if nsites > 1 else ""
+            touches_machine = bool(top) and any("machine" in w for w in top["why"])
+            alone = sitewide(f["build"]) and nsites == 1
+            n, c = new_by_build[f["build"]], b["cur"]
+            together = (f"{n} of {c['fail'] + c['pass'] + c['notrun']} tests in this build started failing together, "
+                        "and none of them newly fails on another site.")
+            if err.get("class") in ("machine", "memory"):
+                ctype, group, why = "machine", f["site"], "The test output shows a system error."
+            elif err.get("class") == "input":
+                ctype, group, why = "input", f["site"], "The test output shows a missing file."
+            elif r and r["method"] == "same-revision":
+                ctype, group = "machine", f["site"]
+                why = "Both days ran the same source revision, so no merge can be responsible."
+            elif f["build"] in incident and not (top and top.get("declared")):
+                ctype, group = "machine", f["site"]
+                why = (f"{sys_err[f['build']]} of the {n} new failures in this build show system errors in their output, "
+                       "so the build as a whole was probably hit by a machine problem.")
+            elif top and top.get("declared") and not alone:
+                ctype, group = "expected", f"{ch[top['id']]['id']} {ch[top['id']]['author']}: {ch[top['id']]['title'][:70]}"
+                why = f"{who(top['id'])} merged in the range: {'; '.join(top['why'])}.{also}"
+            elif top and (not alone or touches_machine or top["confidence"] == "high"):
+                ctype, group = "code", f"{ch[top['id']]['id']} {ch[top['id']]['author']}: {ch[top['id']]['title'][:70]}"
+                why = f"{who(top['id'])} merged in the range: {'; '.join(top['why'])}.{also}"
+            elif alone:
+                ctype, group, why = "machine", f["site"], together
+                if top:
+                    why += f" Weaker code suspect: {who(top['id'])}."
+            elif f.get("flaky"):
+                ctype, group = "intermittent", f["norm"]
+                why = f"It was last fixed on {f['flaky']} and fails again with no change that explains it."
+            elif err.get("class") == "timeout":
+                ctype, group = "machine", f["site"]
+                why = "It hit a time limit and no merged change explains a slowdown."
+            else:
+                why = ("No merged change in the range touches what this test exercises." if r
+                       else "The commit range for this build could not be determined.")
+        why += quote
+        if ctype in ("code",):
+            action = f["hint"] or hints.get(f["kind"], hints.get("unknown", ""))
+        elif ctype != "unknown":
+            action = hints.get(f"cause_{ctype}", "")
+        f["cause"] = {"type": ctype, "label": CAUSE_LABELS[ctype], "group": group, "why": why, "action": action}
+
+    groups = {}
+    for i, f in enumerate(fails):
+        c = f.get("cause")
+        if not c:
+            continue
+        g = groups.setdefault((c["type"], c["group"]), {
+            "type": c["type"], "label": c["label"], "group": c["group"], "why": c["why"], "action": c["action"],
+            "members": [], "sites": set(), "new": 0})
+        g["members"].append(i)
+        g["sites"].add(f["site"])
+        g["new"] += f["category"] == "new"
+    # Suspect roll-up: only failures whose cause is a code change count against a change.
+    roll = defaultdict(lambda: {"top": 0, "any": 0, "score": 0.0, "sites": set(), "tests": set()})
+    for f in fails:
+        if f["category"] != "new" or f["cause"]["type"] not in ("code", "expected"):
+            continue
+        for i, sus in enumerate(f["suspects"]):
+            if sus["score"] < medium:
+                continue
+            e = roll[sus["id"]]
+            e["any"] += 1
+            e["score"] += sus["score"]
+            e["sites"].add(f["site"])
+            e["tests"].add(f["test"])
+            e["top"] += i == 0
+    res["rollup"] = sorted(
+        ({"id": k, "top": v["top"], "any": v["any"], "score": round(v["score"], 1), "sites": sorted(v["sites"]),
+          "n_tests": len(v["tests"])} for k, v in roll.items()),
+        key=lambda x: (-x["top"], -x["score"]),
+    )
+    order = list(CAUSE_LABELS)
+    res["causes"] = sorted(
+        ({**g, "sites": sorted(g["sites"]), "n": len(g["members"])} for g in groups.values()),
+        key=lambda g: (-g["new"], order.index(g["type"]), -g["n"]),
+    )
+    res["meta"]["cause_counts"] = dict(Counter(f["cause"]["type"] for f in fails if f.get("cause")))
 
 
 def apply_state(res: dict, path: Path) -> None:
@@ -239,3 +539,40 @@ def apply_state(res: dict, path: Path) -> None:
     if date >= state.get("date", ""):  # never let a back-dated run overwrite newer state
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(json.dumps({"date": date, "tests": new_tests}, indent=1, sort_keys=True))
+
+
+def apply_state(res: dict, path: Path, profile: Profile | None = None) -> None:
+    """Carry history across daily runs: when each failure started, the suspects found on
+    that day, and which tests were fixed recently (to recognise intermittent ones)."""
+    state = json.loads(path.read_text()) if path.exists() else {"date": "", "tests": {}, "fixed": {}}
+    date, ref, tests, new_tests = res["meta"]["date"], res["meta"]["ref"], state.get("tests", {}), {}
+    fixed = dict(state.get("fixed", {}))
+    day = dt.date.fromisoformat(date)
+    for f in res["failures"]:
+        key = f"{res['builds'][f['build']]['key']} | {f['test']}"
+        if f["category"] == "fixed":
+            fixed[key] = date
+            continue
+        old = tests.get(key)
+        if f["category"] == "new":
+            since, exact = date, True
+            onset = [{"id": s["id"], "score": s["score"], "author": res["changes"][s["id"]]["author"],
+                      "url": res["changes"][s["id"]]["url"], "title": res["changes"][s["id"]]["title"]}
+                     for s in f["suspects"][:3]]
+            last_fix = fixed.get(key)
+            if last_fix and last_fix < date and (day - dt.date.fromisoformat(last_fix)).days <= 14:
+                f["flaky"] = last_fix
+        elif old and old["last_seen"] >= ref:  # an unbroken failing streak we have been watching
+            since, exact, onset = old["first_seen"], old.get("exact", False), old.get("onset", [])
+        else:  # already failing when tracking started
+            since, exact, onset = ref, False, []
+        f["since"], f["since_exact"] = since, exact
+        if f["category"] != "new" and onset:
+            f["onset_suspects"] = onset
+        new_tests[key] = {"first_seen": since, "exact": exact, "last_seen": date, "onset": onset}
+    fixed = {k: v for k, v in fixed.items() if (day - dt.date.fromisoformat(v)).days <= 30}
+    if date >= state.get("date", ""):  # never let a back-dated run overwrite newer state
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps({"date": date, "tests": new_tests, "fixed": fixed}, indent=1, sort_keys=True))
+    if profile is not None:
+        analyze_causes(res, profile)

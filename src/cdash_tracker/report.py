@@ -26,6 +26,14 @@ def to_markdown(res: dict, max_list: int = 60) -> str:
     )
     for n in m["notes"]:
         L += ["", f"> Note: {n}"]
+    if res.get("causes"):
+        L += ["", "## Causes of the current failures", "", "| Cause | Tests | Sites | Why | Next step |", "|---|---|---|---|---|"]
+        cell = lambda t: str(t).replace("|", "/").replace("\n", " ")  # noqa: E731
+        for g in res["causes"][:25]:
+            L.append(f"| **{g['label']}**: {cell(g['group'])} | {g['n']} ({g['new']} new) | "
+                     f"{', '.join(g['sites'][:4])} | {cell(g['why'])} | {cell(g['action'])} |")
+        if len(res["causes"]) > 25:
+            L.append(f"\n{len(res['causes']) - 25} more cause groups are in the HTML and JSON reports.")
     if res["rollup"]:
         L += ["", "## Top suspects", "", "| Change | Author | Branch | Top suspect for | Sites |", "|---|---|---|---|---|"]
         for r in res["rollup"][:15]:

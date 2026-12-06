@@ -48,8 +48,27 @@ DEFAULTS = {
     "label_rules": [],
     "label_components": {},
     "branch_components": {},
-    "hints": {},
+    "hints": {
+        "cause_expected": "The change declares that answers or namelists change. Bless the baselines for this machine and compiler once the change is confirmed as intended.",
+        "cause_machine": "Check the machine: module or system updates, file system and queue status, and whether other builds on the same site fail the same way. Rerun before blaming a change.",
+        "cause_input": "A file the test needs is missing. Check that new input data was copied to this machine and that paths in the change are correct.",
+        "cause_intermittent": "This test passed and failed on recent days without a matching change. Rerun it, and consider marking it as flaky until it is fixed.",
+        "cause_preexisting": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then.",
+        "cause_noref": "Pick a reference day on which this build reported (--ref) to classify these failures.",
+        "cause_unknown": "No change, system error or history explains this failure. Open the test on CDash and read its output.",
+    },
     "default_path": {"kind": "shared", "label": "shared code", "weight": 1.0},
+    "auto_components": False,
+    # First matching class wins; within a class, the first matching line of the test output is kept.
+    "error_patterns": [
+        {"class": "timeout", "pattern": r"DUE TO TIME LIMIT|walltime.{0,20}exceeded|Timeout after|TIMEOUT"},
+        {"class": "machine", "pattern": r"NODE_FAIL|node failure|srun: error|launch failed|Bus error|Disk quota exceeded|No space left on device|Stale file handle|Input/output error|Connection timed out|module: command not found|Lmod has detected the following error"},
+        {"class": "memory", "pattern": r"Out Of Memory|oom-kill|OOM Killed|std::bad_alloc|Cannot allocate memory"},
+        {"class": "input", "pattern": r"No such file or directory|check_input_data|[Ii]nput ?data.{0,40}(missing|not found)"},
+        {"class": "build", "pattern": r"undefined reference|CMake Error|ninja: build stopped|make.{0,40}\*\*\*.{0,40}Error|[Ee]rror: .{0,80}\.(F90|f90|F|cpp|cxx|c|hpp|h)\b"},
+        {"class": "run", "pattern": r"Segmentation fault|SIGSEGV|forrtl: severe|Floating[- ]point exception|MPI_Abort|MPICH ERROR|Traceback \(most recent call last\)|Assertion.{0,60}failed|terminate called|ERROR:"},
+        {"class": "diff", "pattern": r"\bDIFF\b|differences found|FAIL .{0,80}(COMPARE|BASELINE|NLCOMP)"},
+    ],
 }
 
 BUILTIN = ("e3sm", "generic")
@@ -90,6 +109,8 @@ class Profile:
         self._branch_rules = [(re.compile(r["pattern"], re.I), r["branch"]) for r in self.d["branch_rules"]]
         self._label_comp = {k.lower(): v for k, v in self.d["label_components"].items()}
         self._branch_comp = {k.lower(): v for k, v in self.d["branch_components"].items()}
+        self._errors = [(r["class"], re.compile(r["pattern"])) for r in self.d["error_patterns"]]
+        self.auto_components = bool(self.d["auto_components"])
 
     # ------------------------------------------------------------------ loading
     @classmethod
@@ -133,8 +154,20 @@ class Profile:
         skip = self._stop | _tokens(machine, 1) | _tokens(compiler, 1)
         return {
             "structured": bool(m), "fields": fields, "comps": comps, "machine": machine, "compiler": compiler,
-            "tokens": _tokens(name) - skip,
+            "tokens": _tokens(name) - skip, "words": _tokens(name, 2) - skip,
         }
+
+    def error_signature(self, output: str) -> dict | None:
+        """Pick the most telling error line from a test's output. -> {"class", "line"} or None."""
+        if not output:
+            return None
+        text = output if len(output) <= 60000 else output[:10000] + "\n" + output[-50000:]
+        lines = text.splitlines()
+        for cls, rx in self._errors:
+            for line in lines:
+                if rx.search(line):
+                    return {"class": cls, "line": " ".join(line.split())[:200]}
+        return None
 
     def failure_kind(self, details: str, status: str) -> str:
         if status.lower().replace(" ", "") == "notrun":
@@ -177,10 +210,16 @@ class Profile:
 
     # ------------------------------------------------------------------ scoring
     def score(self, change: dict, tinfo: dict, kind: str):
-        """Heuristic likelihood that `change` broke a test. -> (score, [reasons])."""
-        w, fs, s, why = self.w, change["fsum"], 0.0, []
+        """Heuristic likelihood that `change` broke a test. -> (score, [reasons], declared).
+
+        `declared` is True when the change itself announces this kind of failure
+        (for example a non-BFB tag against a baseline DIFF).
+        """
+        w, fs, s, why, declared = self.w, change["fsum"], 0.0, [], False
         counted = max(1, fs["n"] - fs["kinds"].get("ignore", 0))
         tcomps = {c.lower() for c in tinfo["comps"]}
+        if self.auto_components:  # no component rules: a test exercises the directories its name mentions
+            tcomps |= tinfo["words"] & set(fs["comp_n"])
         hit = sorted(c for c in tcomps if fs["comp_n"].get(c))
         if hit:
             n = sum(fs["comp_n"][c] for c in hit)
@@ -228,6 +267,7 @@ class Profile:
                 continue
             s += float(r["delta"])
             why.append(r.get("reason", "label match"))
+            declared = declared or float(r["delta"]) > 0
         if not hit:
             lab = sorted({self._label_comp[l] for l in labels if l in self._label_comp} & tcomps)
             if lab:
@@ -237,7 +277,7 @@ class Profile:
             if {self._branch_comp[t] for t in btok if t in self._branch_comp} & tcomps:
                 s += w["branch_component"]
                 why.append("branch name matches component")
-        return round(max(s, 0.0), 2), why
+        return round(max(s, 0.0), 2), why, declared
 
     def confidence(self, s: float) -> str:
         return "high" if s >= self.w["high"] else "medium" if s >= self.w["medium"] else "low"

@@ -93,12 +93,22 @@ class CDash:
                 if s == "passed" or (s == "notrun" and not include_notrun):
                     continue
                 link = t.get("detailsLink") or t.get("summaryLink") or ""
+                m = re.search(r"(?:tests?/|buildtestid=)(\d+)", link)
                 tests[t.get("name", "")] = {
                     "status": status or ("Not Run" if mode == "onlynotrun" else "Failed"),
                     "details": str(t.get("details") or "").strip(),
                     "url": f"{self.base}/{link.lstrip('/')}" if link else build["url"],
+                    "btid": _int(t.get("buildtestid")) or (int(m.group(1)) if m else 0),
                 }
         return tests
+
+    def test_output(self, btid: int, cache=False) -> str:
+        """Text a test printed (its log on CDash), or '' when the server does not expose it."""
+        try:
+            data = self.http.get_json(self.url("testDetails.php", buildtestid=btid), cache=cache, retries=1)
+        except Exception:  # noqa: BLE001 - output is optional evidence
+            return ""
+        return find_key(data.get("test", data) if isinstance(data, dict) else data, "output") or ""
 
     def revision(self, build, cache=False):
         """Source revision the build ran from (from the Update step), or None."""

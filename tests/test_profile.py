@@ -55,3 +55,9 @@ def test_generic_profile_ranks_by_name_overlap():
     hit = {"title": "x", "labels": [], "branch": "", "fsum": g.summarize_files(["src/io/hdf5/writer.cpp"])}
     miss = {"title": "x", "labels": [], "branch": "", "fsum": g.summarize_files(["src/solver/gmres.cpp"])}
     assert g.score(hit, t, "unknown")[0] > g.score(miss, t, "unknown")[0]
+
+
+def test_error_signature_prefers_system_errors():
+    out = "ERROR: model failed\nsrun: error: node failure on nid0001\n"
+    assert E.error_signature(out)["class"] == "machine"
+    assert E.error_signature("all good") is None

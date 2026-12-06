@@ -11,7 +11,7 @@ def by_test(res, cat="new"):
 
 def test_failure_diff(run_cli):
     res, _, _ = run_cli()
-    assert res["meta"]["counts"] == {"new": 5, "persist": 2, "fixed": 1, "noref": 1}
+    assert res["meta"]["counts"] == {"new": 12, "persist": 2, "fixed": 1, "noref": 1}
     assert res["meta"]["builds"]["missing_today"] == 1
     assert "ERS.f09_g16.I1850ELM.chrysalis_intel.elm-fan" in by_test(res, "fixed")
 
@@ -35,6 +35,7 @@ def test_filters_and_no_github(run_cli):
     res, _, _ = run_cli("--site", "chrysalis", "--no-github")
     assert {f["site"] for f in res["failures"]} == {"chrysalis"}
     assert not res["changes"] and res["meta"]["counts"]["new"] == 4
+    assert {f["cause"]["type"] for f in res["failures"] if f["category"] == "new"} == {"unknown"}
 
 
 def test_state_tracks_streaks(run_cli, tmp_path):
@@ -44,7 +45,7 @@ def test_state_tracks_streaks(run_cli, tmp_path):
     saved = json.loads(state.read_text())
     assert saved["date"] == "2026-12-03"
     new = [v for v in saved["tests"].values() if v["exact"]]
-    assert len(new) == 5 and any(v["onset"] for v in new)
+    assert len(new) == 12 and any(v["onset"] for v in new)
     persist = by_test(res, "persist")
     assert all(f["since"] == "2026-12-02" and not f["since_exact"] for f in persist.values())
     # the next day, a still-failing test keeps its start date and its first-day suspects
@@ -61,7 +62,7 @@ def test_state_tracks_streaks(run_cli, tmp_path):
 def test_reports_render(run_cli):
     res, _, _ = run_cli()
     md, page = to_markdown(res), to_html(res)
-    assert "## Top suspects" in md and "#7001" in md and "next step:" in md
+    assert "## Causes of the current failures" in md and "## Top suspects" in md and "#7001" in md and "next step:" in md
     assert "__DATA__" not in page and "ERS_Ld5.T62_oQU240" in page
     assert all(ord(c) < 128 for c in md)
 
@@ -80,9 +81,56 @@ def test_cli_writes_site(mock_url, tmp_path):
 def test_probe_runs(mock_url, capsys):
     assert main(["--date", "2026-12-03", "--cdash-url", mock_url, "--probe"]) == 0
     out = capsys.readouterr().out
-    assert "parsed 4 builds" in out and "revision: " in out
+    assert "parsed 5 builds" in out and "revision: " in out and "signature: {'class': 'diff'" in out
 
 
 def test_generic_profile_end_to_end(run_cli):
     res, _, _ = run_cli("--project", "E3SM", "--repo", "E3SM-Project/E3SM", "--branch", "next", profile="generic")
-    assert res["meta"]["counts"]["new"] == 5 and res["changes"]
+    assert res["meta"]["counts"]["new"] == 12 and res["changes"]
+
+
+def test_every_failure_gets_a_cause(run_cli):
+    res, _, _ = run_cli()
+    current = [f for f in res["failures"] if f["category"] != "fixed"]
+    assert all(f["cause"] and f["cause"]["why"] and f["cause"]["action"] for f in current)
+    cause = {f["test"]: f["cause"] for f in current}
+    # declared non-BFB change against a baseline DIFF, and an [NML] merge against a namelist diff
+    assert cause["ERS_Ld5.T62_oQU240.GMPAS-IAF.chrysalis_intel"]["type"] == "expected"
+    assert cause["SMS.r05_r05.RMOSGPCC.chrysalis_intel"]["type"] == "expected"
+    # machine-file edit and a build failure whose output shows a link error
+    c = cause["ERS.ne4pg2_oQU480.F2010.chrysalis_intel.eam-thetahy_sl"]
+    assert c["type"] == "code" and "#7003" in c["group"] and "undefined reference" in c["why"]
+    assert cause["shoc_tests_ut_np1"]["type"] == "code"
+    # a node failure in the output, and a whole build failing together on one site only
+    assert cause["SMS.ne4pg2_oQU480.F2010.bebop_gnu"]["type"] == "machine"
+    assert cause["ERP.ne4pg2_oQU480.F2010.bebop_gnu"]["type"] == "machine"
+    # same source revision on both days
+    assert cause["SMS.ne30_ne30.F2010.pm-cpu_gnu"]["type"] == "machine"
+    assert "same source revision" in cause["SMS.ne30_ne30.F2010.pm-cpu_gnu"]["why"]
+    assert cause["ERP_Ld3.ne4pg2_oQU480.WCYCL1850.pm-cpu_gnu"]["type"] == "preexisting"
+    assert cause["SMS.ne4pg2_oQU480.F2010-SCREAMv1.frontier_craygnu-hipgpu"]["type"] == "noref"
+    groups = {(g["type"], g["group"]): g["n"] for g in res["causes"]}
+    assert groups[("machine", "bebop")] == 6
+    assert sum(g["n"] for g in res["causes"]) == len(current)
+
+
+def test_intermittent_from_history(run_cli, tmp_path):
+    res, _, prof = run_cli("--site", "pm-cpu", "--no-github")
+    state = tmp_path / "state.json"
+    key = next(f"{res['builds'][f['build']]['key']} | {f['test']}" for f in res["failures"] if f["category"] == "new")
+    state.write_text(json.dumps({"date": "2026-12-01", "tests": {}, "fixed": {key: "2026-11-29"}}))
+    apply_state(res, state, prof)
+    f = by_test(res)["SMS.ne30_ne30.F2010.pm-cpu_gnu"]
+    assert f["flaky"] == "2026-11-29" and f["cause"]["type"] == "intermittent"
+
+
+def test_addresses_select_profile_and_project(mock_url):
+    from cdash_tracker.cli import build_parser, load_profile
+
+    args = build_parser().parse_args([f"{mock_url}/index.php?project=E3SM", "git@github.com:E3SM-Project/E3SM.git"])
+    p = load_profile(args)
+    assert (p.cdash_url, p.cdash_project, p.repo, p.source) == (mock_url, "E3SM", "E3SM-Project/E3SM", "builtin:e3sm")
+    args = build_parser().parse_args([f"{mock_url}/index.php?project=Other", "https://github.com/owner/name",
+                                      "--branch", "develop"])
+    p = load_profile(args)
+    assert (p.cdash_project, p.repo, p.source, p.default_branch) == ("Other", "owner/name", "builtin:generic", "develop")

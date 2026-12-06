@@ -2,9 +2,14 @@
 # Set the project on the command line:
 #   cdash-tracker --profile generic --cdash-url https://open.cdash.org \
 #       --project MyProject --repo owner/name
+# or just pass the two addresses:
+#   cdash-tracker "https://open.cdash.org/index.php?project=MyProject" https://github.com/owner/name
 # Without component rules, suspects are ranked by overlap between the test name
 # and the changed paths (a test "io_hdf5_restart" and a change under src/io/hdf5).
 # Copy e3sm.toml for an example of component rules.
+
+# Treat directories as components and match them against words in test names.
+auto_components = true
 
 [project]
 default_branch = "main"
@@ -26,9 +31,19 @@ kind = "shared"
 label = "the build system"
 weight = 1.0
 
+[[path_rules]]
+pattern = '^(?:components|src|source|packages|lib|libs|modules|apps|tests?)/([^/]+)/'
+kind = "component"
+components = ["$1"]
+
+[[path_rules]]
+pattern = '^([^/]+)/'
+kind = "component"
+components = ["$1"]
+
 [default_path]
 kind = "shared"
-label = "source code"
+label = "top-level files"
 weight = 0.5
 
 [[failure_kinds]]

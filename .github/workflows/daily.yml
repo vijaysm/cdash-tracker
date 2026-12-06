@@ -4,6 +4,8 @@ name: Daily CDash report
 # the "data" branch, and publishes that branch as a GitHub Pages site.
 #
 # One-time setup: Settings > Pages > Source = "GitHub Actions".
+# To track another project, set the repository variables CDASH_ADDRESS and
+# SOURCE_REPO (Settings > Secrets and variables > Actions > Variables).
 
 on:
   schedule:
@@ -16,9 +18,15 @@ on:
       ref:
         description: "Day to compare against (YYYY-MM-DD, or -N days before date)"
         default: "-1"
+      cdash:
+        description: "Dashboard address (blank: repository variable CDASH_ADDRESS, else E3SM)"
+        default: ""
+      source:
+        description: "Source repository address (blank: repository variable SOURCE_REPO)"
+        default: ""
       profile:
-        description: "Profile name or path to a .toml in this repo"
-        default: "e3sm"
+        description: "Profile name or .toml path (blank: variable PROFILE, else chosen from the addresses)"
+        default: ""
       probe:
         description: "Only print the structure of the CDash responses (first-run check)"
         type: boolean
@@ -43,7 +51,9 @@ jobs:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       DATE: ${{ inputs.date || 'today' }}
       REF: ${{ inputs.ref || '-1' }}
-      PROFILE: ${{ inputs.profile || 'e3sm' }}
+      CDASH_ADDRESS: ${{ inputs.cdash || vars.CDASH_ADDRESS }}
+      SOURCE_REPO: ${{ inputs.source || vars.SOURCE_REPO }}
+      PROFILE: ${{ inputs.profile || vars.PROFILE }}
     steps:
       - uses: actions/checkout@v4
 
@@ -53,9 +63,19 @@ jobs:
 
       - run: pip install -e .
 
+      - name: Assemble arguments
+        run: |
+          args=()
+          [ -n "$CDASH_ADDRESS" ] && args+=("$CDASH_ADDRESS")
+          [ -n "$SOURCE_REPO" ] && args+=(--repo "$SOURCE_REPO")
+          [ -n "$PROFILE" ] && args+=(--profile "$PROFILE")
+          printf '%s\n' "${args[@]}" > "$RUNNER_TEMP/args"
+
       - name: Probe CDash
         if: ${{ inputs.probe }}
-        run: cdash-tracker --profile "$PROFILE" --date "$DATE" --probe
+        run: |
+          mapfile -t args < "$RUNNER_TEMP/args"
+          cdash-tracker "${args[@]}" --date "$DATE" --probe
 
       - name: Check out the data branch
         if: ${{ !inputs.probe }}
@@ -70,7 +90,8 @@ jobs:
       - name: Run the tracker
         if: ${{ !inputs.probe }}
         run: |
-          cdash-tracker --profile "$PROFILE" --date "$DATE" --ref "$REF" \
+          mapfile -t args < "$RUNNER_TEMP/args"
+          cdash-tracker "${args[@]}" --date "$DATE" --ref "$REF" \
             --out data/reports --site-dir data --state data/state.json \
             --summary "$GITHUB_STEP_SUMMARY" --no-cache -v
 

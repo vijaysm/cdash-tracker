@@ -4,14 +4,17 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import json
+import re
 import sys
+import urllib.parse
 from pathlib import Path
 
 from . import __version__
 from .cdash import CDash, shape
 from .core import apply_state, resolve_date, run
+from .github import github_token
 from .http import Http
-from .profile import Profile
+from .profile import BUILTIN, Profile
 from .report import to_html, to_markdown, write_site
 
 DESCRIPTION = """Compare the failed tests on one CDash testing day with another day, find the
@@ -20,12 +23,17 @@ code merged in between, and rank the changes most likely to have caused each new
 
 def build_parser():
     ap = argparse.ArgumentParser(prog="cdash-tracker", description=DESCRIPTION)
-    ap.add_argument("--profile", default="e3sm", help="built-in profile (e3sm, generic) or path to a .toml (default: e3sm)")
+    ap.add_argument("cdash", nargs="?", metavar="CDASH_ADDRESS",
+                    help="dashboard address, e.g. 'https://my.cdash.org/index.php?project=E3SM'")
+    ap.add_argument("source", nargs="?", metavar="REPO_ADDRESS",
+                    help="source repository, e.g. https://github.com/E3SM-Project/E3SM or git@github.com:owner/name.git")
+    ap.add_argument("--profile", help="built-in profile (e3sm, generic) or path to a .toml "
+                    "(default: chosen from the addresses; e3sm when none are given)")
     ap.add_argument("--date", default="today", help="testing day to inspect: YYYY-MM-DD, today, yesterday (default: today, UTC)")
     ap.add_argument("--ref", default="-1", help="day to compare against: YYYY-MM-DD, or -N days before --date (default: -1)")
     ap.add_argument("--cdash-url", help="override the profile's CDash server")
     ap.add_argument("--project", help="override the profile's CDash project")
-    ap.add_argument("--repo", help="override the profile's GitHub repository (owner/name)")
+    ap.add_argument("--repo", help="GitHub repository as owner/name or as an address (same as REPO_ADDRESS)")
     ap.add_argument("--github-api", help="override the GitHub API base URL (GitHub Enterprise)")
     ap.add_argument("--branch", help="override the branch assumed when no branch rule matches a build name")
     ap.add_argument("--group", help="regex filter on CDash build group")
@@ -33,6 +41,8 @@ def build_parser():
     ap.add_argument("--build", help="regex filter on build name")
     ap.add_argument("--include-notrun", action="store_true", help="count 'Not Run' tests as failures")
     ap.add_argument("--top", type=int, default=5, help="suspects kept per failing test (default: 5)")
+    ap.add_argument("--max-logs", type=int, default=200,
+                    help="read the CDash output of at most this many failing tests to find error lines; 0 disables (default: 200)")
     ap.add_argument("--no-github", action="store_true", help="only diff failures; skip attribution")
     ap.add_argument("--out", default="cdash-tracker-out", help="directory for reports (default: cdash-tracker-out)")
     ap.add_argument("--format", default="html,md,json", help="comma list of html, md, json (default: all)")
@@ -51,18 +61,60 @@ def build_parser():
     return ap
 
 
+def parse_cdash_address(addr: str):
+    """'https://host/sub/index.php?project=X' -> ('https://host/sub', 'X')."""
+    u = urllib.parse.urlsplit(addr if "://" in addr else "https://" + addr)
+    project = (urllib.parse.parse_qs(u.query).get("project") or [""])[0]
+    path = re.sub(r"/[^/]*\.php$", "", u.path).rstrip("/")
+    path = re.sub(r"/api/v1$", "", path)
+    return f"{u.scheme}://{u.netloc}{path}", project
+
+
+def parse_repo_address(addr: str) -> str:
+    """Accept https, ssh or owner/name forms and return 'owner/name'."""
+    m = re.search(r"(?:github\.com[:/])?([\w.\-]+)/([\w.\-]+?)(?:\.git)?/?$", addr.strip())
+    if not m:
+        raise SystemExit(f"Cannot read a GitHub repository from '{addr}'.")
+    return f"{m.group(1)}/{m.group(2)}"
+
+
+def pick_profile(project: str, repo: str) -> str:
+    """Choose the built-in profile written for this project, else the generic one."""
+    for name in BUILTIN:
+        p = Profile.load(name)
+        if (repo and p.repo.lower() == repo.lower()) or (project and not repo and p.cdash_project.lower() == project.lower()):
+            return name
+    return "generic"
+
+
 def load_profile(args) -> Profile:
-    p = Profile.load(args.profile)
-    over = {"cdash_url": args.cdash_url, "cdash_project": args.project, "repo": args.repo,
+    url = project = repo = None
+    if args.cdash:
+        url, project = parse_cdash_address(args.cdash)
+    if args.source:
+        repo = parse_repo_address(args.source)
+    url, project = args.cdash_url or url, args.project or project
+    repo = parse_repo_address(args.repo) if args.repo else repo
+    name = args.profile or (pick_profile(project or "", repo or "") if (project or repo) else "e3sm")
+    p = Profile.load(name)
+    over = {"cdash_url": url, "cdash_project": project, "repo": repo,
             "default_branch": args.branch, "github_api": args.github_api}
-    if any(over.values()):
-        d = dict(p.d)
-        d["project"] = dict(d["project"]) | {k: v for k, v in over.items() if v}
-        if args.project and not args.profile.startswith("e3sm"):
-            d["project"]["name"] = d["project"].get("name") or args.project
-        p = Profile(d, p.source)
+    d = dict(p.d)
+    d["project"] = dict(d["project"]) | {k: v for k, v in over.items() if v}
+    if not d["project"]["name"]:
+        d["project"]["name"] = d["project"]["cdash_project"]
+    p = Profile(d, p.source)
     if not p.cdash_project:
-        raise SystemExit("No CDash project configured: pass --project or use a profile that sets it.")
+        raise SystemExit("No CDash project: give the dashboard address (with ?project=NAME) or pass --project.")
+    if p.repo and not args.branch and p.source == "builtin:generic":
+        try:  # ask GitHub which branch is the default instead of assuming "main"
+            info = Http().get_json(f"{p.github_api.rstrip('/')}/repos/{p.repo}",
+                                   headers={"Authorization": f"Bearer {t}"} if (t := github_token()) else None)
+            if info.get("default_branch"):
+                d["project"]["default_branch"] = info["default_branch"]
+                p = Profile(d, p.source)
+        except Exception:  # noqa: BLE001 - the configured default still works
+            pass
     return p
 
 
@@ -89,6 +141,16 @@ def probe(profile: Profile, args) -> int:
     print(json.dumps(shape({k: v for k, v in vt.items() if k == "tests"} or vt), indent=1))
     print(f"parsed failed tests: {len(cd.failed_tests(target))} (CDash reports {target['fail']})")
     print(f"revision: {cd.revision(target)}")
+    ft = cd.failed_tests(target)
+    ids = [t["btid"] for t in ft.values() if t["btid"]][:5]
+    outs = [(i, cd.test_output(i)) for i in ids]
+    one = next(((i, o) for i, o in outs if o), None)
+    if one:
+        print(f"test output for buildtestid {one[0]}: {len(one[1])} characters; signature: {profile.error_signature(one[1])}")
+    elif ids:
+        print(f"test output: empty for buildtestids {ids}; testDetails.php may use other field names")
+    if not ids:
+        print("test output: no buildtestid found in the failed-test list, so logs cannot be read")
     for page in ("buildSummary.php", "viewUpdate.php"):
         try:
             data = cd.http.get_json(cd.url(page, buildid=target["id"]))
@@ -108,7 +170,7 @@ def main(argv=None) -> int:
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
     if args.state:
-        apply_state(res, Path(args.state))
+        apply_state(res, Path(args.state), profile)
     stem = f"report-{res['meta']['date']}-vs-{res['meta']['ref']}"
     writers = {"json": lambda: json.dumps(res, indent=1), "md": lambda: to_markdown(res), "html": lambda: to_html(res)}
     formats = [f.strip() for f in args.format.split(",") if f.strip()]
@@ -122,6 +184,8 @@ def main(argv=None) -> int:
     if args.summary:
         with open(args.summary, "a") as fh:
             fh.write(to_markdown(res, max_list=25) + "\n")
+    for g in res["causes"][:8]:
+        print(f"  cause [{g['label']}] {g['group'][:70]}: {g['n']} tests", file=sys.stderr)
     c = res["meta"]["counts"]
     print(f"{c['new']} new, {c['persist']} still failing, {c['fixed']} fixed ({res['meta']['api_calls']} API calls)",
           file=sys.stderr)
