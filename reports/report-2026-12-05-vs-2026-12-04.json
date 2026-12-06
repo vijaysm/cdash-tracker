@@ -7,8 +7,8 @@
   "cdash_url": "https://my.cdash.org",
   "cdash_project": "E3SM",
   "profile": "builtin:e3sm",
-  "generated": "2026-12-06T06:16:49+00:00",
-  "version": "0.8.0",
+  "generated": "2026-12-06T06:56:12+00:00",
+  "version": "0.9.0",
   "notes": [],
   "api_calls": 601,
   "days": [
@@ -63,7 +63,7 @@
     "notrun": 0,
     "pass": 32,
     "revision": "11f0a8b83585cf87f0d655229a3075d9d6c6d7c1",
-    "builddate": "16 hours ago",
+    "builddate": "17 hours ago",
     "start": 1796477515
    },
    "ref": {
@@ -92,7 +92,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": null,
-    "builddate": "14 hours ago",
+    "builddate": "15 hours ago",
     "start": 1796485412
    },
    "ref": {
@@ -121,7 +121,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": "3c87c4fa992e43c14e8c3e7bde649fc099091383",
-    "builddate": "21 hours ago",
+    "builddate": "22 hours ago",
     "start": 1796459289
    },
    "ref": {
@@ -150,7 +150,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "21 hours ago",
+    "builddate": "22 hours ago",
     "start": 1796458875
    },
    "ref": {
@@ -179,7 +179,7 @@
     "notrun": 0,
     "pass": 15,
     "revision": null,
-    "builddate": "18 hours ago",
+    "builddate": "19 hours ago",
     "start": 1796471316
    },
    "ref": {
@@ -208,7 +208,7 @@
     "notrun": 0,
     "pass": 1,
     "revision": null,
-    "builddate": "16 hours ago",
+    "builddate": "17 hours ago",
     "start": 1796477498
    },
    "ref": {
@@ -237,7 +237,7 @@
     "notrun": 0,
     "pass": 14,
     "revision": null,
-    "builddate": "22 hours ago",
+    "builddate": "23 hours ago",
     "start": 1796455530
    },
    "ref": {
@@ -382,7 +382,7 @@
     "notrun": 0,
     "pass": 265,
     "revision": null,
-    "builddate": "22 hours ago",
+    "builddate": "23 hours ago",
     "start": 1796455771
    },
    "ref": {
@@ -440,7 +440,7 @@
     "notrun": 0,
     "pass": 309,
     "revision": null,
-    "builddate": "22 hours ago",
+    "builddate": "23 hours ago",
     "start": 1796456706
    },
    "ref": {
@@ -469,7 +469,7 @@
     "notrun": 0,
     "pass": 393,
     "revision": null,
-    "builddate": "22 hours ago",
+    "builddate": "23 hours ago",
     "start": 1796455876
    },
    "ref": {
@@ -498,7 +498,7 @@
     "notrun": 0,
     "pass": 530,
     "revision": null,
-    "builddate": "22 hours ago",
+    "builddate": "23 hours ago",
     "start": 1796456941
    },
    "ref": {
@@ -527,7 +527,7 @@
     "notrun": 0,
     "pass": 849,
     "revision": null,
-    "builddate": "18 hours ago",
+    "builddate": "19 hours ago",
     "start": 1796470904
    },
    "ref": {
@@ -585,7 +585,7 @@
     "notrun": 0,
     "pass": 631,
     "revision": null,
-    "builddate": "17 hours ago",
+    "builddate": "18 hours ago",
     "start": 1796473324
    },
    "ref": {
@@ -701,7 +701,7 @@
     "notrun": 0,
     "pass": 696,
     "revision": null,
-    "builddate": "22 hours ago",
+    "builddate": "23 hours ago",
     "start": 1796455764
    },
    "ref": {
@@ -846,7 +846,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": "3c87c4fa992e43c14e8c3e7bde649fc099091383",
-    "builddate": "7 hours ago",
+    "builddate": "8 hours ago",
     "start": 1796510531
    },
    "ref": {
@@ -875,7 +875,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "10 hours ago",
+    "builddate": "11 hours ago",
     "start": 1796498657
    },
    "ref": {
@@ -1310,7 +1310,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": null,
-    "builddate": "5 hours ago",
+    "builddate": "6 hours ago",
     "start": 1796516832
    },
    "ref": {
@@ -1368,7 +1368,7 @@
     "notrun": 0,
     "pass": 162,
     "revision": null,
-    "builddate": "16 hours ago",
+    "builddate": "17 hours ago",
     "start": 1796478265
    },
    "ref": {
@@ -1397,7 +1397,7 @@
     "notrun": 0,
     "pass": 162,
     "revision": null,
-    "builddate": "17 hours ago",
+    "builddate": "18 hours ago",
     "start": 1796473008
    },
    "ref": {
@@ -1426,7 +1426,7 @@
     "notrun": 0,
     "pass": 6,
     "revision": null,
-    "builddate": "21 hours ago",
+    "builddate": "22 hours ago",
     "start": 1796458857
    },
    "ref": {
@@ -1455,7 +1455,7 @@
     "notrun": 0,
     "pass": 4,
     "revision": null,
-    "builddate": "20 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796463977
    },
    "ref": {
@@ -1513,7 +1513,7 @@
     "notrun": 0,
     "pass": 13,
     "revision": null,
-    "builddate": "23 hours ago",
+    "builddate": "Dec 05, 2026 - 01:16 EST",
     "start": 1796451371
    },
    "ref": {
@@ -1542,7 +1542,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": null,
-    "builddate": "23 hours ago",
+    "builddate": "Dec 05, 2026 - 01:40 EST",
     "start": 1796452857
    },
    "ref": {
@@ -1571,7 +1571,7 @@
     "notrun": 1,
     "pass": 8,
     "revision": null,
-    "builddate": "22 hours ago",
+    "builddate": "23 hours ago",
     "start": 1796455602
    },
    "ref": {
@@ -1658,7 +1658,7 @@
     "notrun": 0,
     "pass": 104,
     "revision": null,
-    "builddate": "17 hours ago",
+    "builddate": "18 hours ago",
     "start": 1796473231
    },
    "ref": {
@@ -1745,7 +1745,7 @@
     "notrun": 0,
     "pass": 130,
     "revision": "11f0a8b83585cf87f0d655229a3075d9d6c6d7c1",
-    "builddate": "5 hours ago",
+    "builddate": "6 hours ago",
     "start": 1796518081
    },
    "ref": {
@@ -1774,7 +1774,7 @@
     "notrun": 0,
     "pass": 6,
     "revision": null,
-    "builddate": "6 hours ago",
+    "builddate": "7 hours ago",
     "start": 1796512622
    },
    "ref": {
@@ -1977,7 +1977,7 @@
     "notrun": 0,
     "pass": 3,
     "revision": null,
-    "builddate": "23 hours ago",
+    "builddate": "Dec 05, 2026 - 01:43 EST",
     "start": 1796452988
    },
    "ref": null,
@@ -1997,7 +1997,7 @@
     "notrun": 0,
     "pass": 260,
     "revision": null,
-    "builddate": "22 hours ago",
+    "builddate": "23 hours ago",
     "start": 1796455063
    },
    "ref": null,
@@ -2017,7 +2017,7 @@
     "notrun": 0,
     "pass": 221,
     "revision": null,
-    "builddate": "22 hours ago",
+    "builddate": "23 hours ago",
     "start": 1796456309
    },
    "ref": {
@@ -2046,7 +2046,7 @@
     "notrun": 0,
     "pass": 257,
     "revision": null,
-    "builddate": "22 hours ago",
+    "builddate": "23 hours ago",
     "start": 1796455447
    },
    "ref": {
@@ -2133,7 +2133,7 @@
     "notrun": 0,
     "pass": 86,
     "revision": null,
-    "builddate": "22 hours ago",
+    "builddate": "23 hours ago",
     "start": 1796455901
    },
    "ref": {
@@ -2376,8 +2376,8 @@
   }
  ],
  "ranges": {
-  "next@Dec 03, 2026 - 08:56 EST..16 hours ago": {
-   "id": "next@Dec 03, 2026 - 08:56 EST..16 hours ago",
+  "next@Dec 03, 2026 - 08:56 EST..17 hours ago": {
+   "id": "next@Dec 03, 2026 - 08:56 EST..17 hours ago",
    "branch": "next",
    "base": null,
    "head": "11f0a8b83585cf87f0d655229a3075d9d6c6d7c1",
@@ -2576,8 +2576,8 @@
    "good_build": 4707947,
    "onset_build": 4721469
   },
-  "master@Dec 04, 2026 - 02:30 EST..22 hours ago": {
-   "id": "master@Dec 04, 2026 - 02:30 EST..22 hours ago",
+  "master@Dec 04, 2026 - 02:30 EST..23 hours ago": {
+   "id": "master@Dec 04, 2026 - 02:30 EST..23 hours ago",
    "branch": "master",
    "base": null,
    "head": null,
@@ -2638,8 +2638,8 @@
    "good_build": 4697053,
    "onset_build": 4707691
   },
-  "master@Dec 04, 2026 - 02:43 EST..22 hours ago": {
-   "id": "master@Dec 04, 2026 - 02:43 EST..22 hours ago",
+  "master@Dec 04, 2026 - 02:43 EST..23 hours ago": {
+   "id": "master@Dec 04, 2026 - 02:43 EST..23 hours ago",
    "branch": "master",
    "base": null,
    "head": null,
@@ -2788,8 +2788,8 @@
    "good_build": 4698912,
    "onset_build": 4710960
   },
-  "master@Dec 04, 2026 - 10:56 EST..17 hours ago": {
-   "id": "master@Dec 04, 2026 - 10:56 EST..17 hours ago",
+  "master@Dec 04, 2026 - 10:56 EST..18 hours ago": {
+   "id": "master@Dec 04, 2026 - 10:56 EST..18 hours ago",
    "branch": "master",
    "base": null,
    "head": null,
@@ -2907,8 +2907,8 @@
    "good_build": 4696934,
    "onset_build": 4707562
   },
-  "master@Dec 04, 2026 - 02:20 EST..22 hours ago": {
-   "id": "master@Dec 04, 2026 - 02:20 EST..22 hours ago",
+  "master@Dec 04, 2026 - 02:20 EST..23 hours ago": {
+   "id": "master@Dec 04, 2026 - 02:20 EST..23 hours ago",
    "branch": "master",
    "base": null,
    "head": null,
@@ -3331,8 +3331,8 @@
    "onset_build": 4719271,
    "already_present": 1
   },
-  "master@Dec 03, 2026 - 03:06 EST..22 hours ago": {
-   "id": "master@Dec 03, 2026 - 03:06 EST..22 hours ago",
+  "master@Dec 03, 2026 - 03:06 EST..23 hours ago": {
+   "id": "master@Dec 03, 2026 - 03:06 EST..23 hours ago",
    "branch": "master",
    "base": null,
    "head": null,
@@ -3368,8 +3368,8 @@
    "good_build": 4697160,
    "onset_build": 4721302
   },
-  "master@Dec 04, 2026 - 02:40 EST..22 hours ago": {
-   "id": "master@Dec 04, 2026 - 02:40 EST..22 hours ago",
+  "master@Dec 04, 2026 - 02:40 EST..23 hours ago": {
+   "id": "master@Dec 04, 2026 - 02:40 EST..23 hours ago",
    "branch": "master",
    "base": null,
    "head": null,
@@ -3430,8 +3430,8 @@
    "good_build": 4697047,
    "onset_build": 4707592
   },
-  "master@Dec 04, 2026 - 02:21 EST..22 hours ago": {
-   "id": "master@Dec 04, 2026 - 02:21 EST..22 hours ago",
+  "master@Dec 04, 2026 - 02:21 EST..23 hours ago": {
+   "id": "master@Dec 04, 2026 - 02:21 EST..23 hours ago",
    "branch": "master",
    "base": null,
    "head": null,
@@ -3710,8 +3710,8 @@
    "n_files": 12,
    "areas": [
     "eamxx",
-    "homme",
-    "eam"
+    "eam",
+    "homme"
    ],
    "sample_files": [
     "components/eamxx/cime_config/eamxx_buildnml.py",
@@ -3856,9 +3856,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9269",
    "n_files": 6,
    "areas": [
-    "homme",
     "eam",
-    "eamxx"
+    "eamxx",
+    "homme"
    ],
    "sample_files": [
     "components/homme/cmake/machineFiles/cech-bfb.cmake",
@@ -3887,9 +3887,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9262",
    "n_files": 1,
    "areas": [
-    "homme",
     "eam",
-    "eamxx"
+    "eamxx",
+    "homme"
    ],
    "sample_files": [
     "components/homme/src/share/cxx/utilities/Hash.cpp"
@@ -3916,9 +3916,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9267",
    "n_files": 5,
    "areas": [
-    "homme",
     "eam",
-    "eamxx"
+    "eamxx",
+    "homme"
    ],
    "sample_files": [
     "components/homme/cmake/HommeMacros.cmake",
@@ -4084,8 +4084,8 @@
    "n_files": 41,
    "areas": [
     "mpas-ocean",
-    "mpas-seaice",
-    "mpas-albany-landice"
+    "mpas-albany-landice",
+    "mpas-seaice"
    ],
    "sample_files": [
     "components/mpas-framework/src/framework/Makefile",
@@ -4181,9 +4181,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9271",
    "n_files": 1,
    "areas": [
-    "homme",
     "eam",
-    "eamxx"
+    "eamxx",
+    "homme"
    ],
    "sample_files": [
     "components/homme/CMakeLists.txt"
@@ -4591,9 +4591,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9258",
    "n_files": 1,
    "areas": [
-    "homme",
     "eam",
-    "eamxx"
+    "eamxx",
+    "homme"
    ],
    "sample_files": [
     "components/homme/cmake/machineFiles/chrysalis.cmake"
@@ -4644,9 +4644,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9154",
    "n_files": 8,
    "areas": [
-    "homme",
     "eam",
-    "eamxx"
+    "eamxx",
+    "homme"
    ],
    "sample_files": [
     "components/homme/src/preqx/share/prim_state_mod.F90",
@@ -4679,9 +4679,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9227",
    "n_files": 7,
    "areas": [
-    "homme",
     "eam",
-    "eamxx"
+    "eamxx",
+    "homme"
    ],
    "sample_files": [
     "components/homme/src/share/compose/cedr_local.cpp",
@@ -4714,8 +4714,8 @@
    "n_files": 16,
    "areas": [
     "eamxx",
-    "homme",
     "eam",
+    "homme",
     "shared infrastructure"
    ],
    "sample_files": [
@@ -4847,7 +4847,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "next@Dec 03, 2026 - 08:56 EST..16 hours ago",
+   "range": "next@Dec 03, 2026 - 08:56 EST..17 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -4867,7 +4867,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "one of #9251 odiazib, #9230 bartgol, #9270 tcclevenger, #9143 whannah1, #8964 whannah1",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9251 by odiazib (E3SM-Project:odiazib/eamxx/convective_transport_options) [touches eamxx (3 files), changes shared infrastructure]; #9230 by bartgol (E3SM-Project:bartgol/eamxx/dexpr-free-functions) [touches eamxx (4 files), changes shared infrastructure]; #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration]; #9143 by whannah1 (E3SM-Project:whannah/eamxx/fix-beta-F-compsets) [touches eamxx (1 files), changes shared infrastructure]; #8964 by whannah1 (whannah1:whannah/eamxx/cosp-cxx-port) [touches eamxx (24 files)]. Not named because its score (4.75) is below the naming threshold (5.0); 15 other change(s) score within 1.5 of it; for a crash or build failure, touching the component alone is not enough, and there is no log, diff or cross-site evidence. Test output: \"2026-12-05 12:23:24: ERROR: RUN FAIL: Command 'mpiexec --label -np 16 -ppn 12 -d 1 --cpu-bind list:1-8:9-16:17-24:25-32:33-40:41-48:53-60:61-68:69-76:77-84:85-92:93-100 --gpu-bind list:0.0:0.1:1.0:1.1:2.0:2.1:3.0:3.1:4.0:4.1:5.0:5.1 --mem-bind list:0:0:0:0:0:0\" The full error is in /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.aurora_intelgpu.eamxx-dpxx-dycomsrf01.JNextEamxx_v1_release20261205_085611/run/e3sm.log.9169659.261205-121934 on aurora.",
-    "action": "Bisect the onset range next@Dec 03, 2026 - 08:56 EST..16 hours ago (25 changes) starting with the candidates, or rerun with each candidate reverted. Read /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.aurora_intelgpu.eamxx-dpxx-dycomsrf01.JNextEamxx_v1_release20261205_085611/run/e3sm.log.9169659.261205-121934 on aurora first: the error message usually settles it."
+    "action": "Bisect the onset range next@Dec 03, 2026 - 08:56 EST..17 hours ago (25 changes) starting with the candidates, or rerun with each candidate reverted. Read /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.aurora_intelgpu.eamxx-dpxx-dycomsrf01.JNextEamxx_v1_release20261205_085611/run/e3sm.log.9169659.261205-121934 on aurora first: the error message usually settles it."
    }
   },
   {
@@ -13585,7 +13585,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 02:30 EST..22 hours ago",
+   "range": "master@Dec 04, 2026 - 02:30 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -13605,7 +13605,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "one of #9251 odiazib, #9230 bartgol, #9270 tcclevenger, #8814 whannah1, #8964 whannah1",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9251 by odiazib (E3SM-Project:odiazib/eamxx/convective_transport_options) [touches eamxx (3 files), changes shared infrastructure]; #9230 by bartgol (E3SM-Project:bartgol/eamxx/dexpr-free-functions) [touches eamxx (4 files), changes shared infrastructure]; #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration]; #8814 by whannah1 (E3SM-Project:whannah/eamxx/add-rayleigh-friction) [touches eamxx (27 files)]; #8964 by whannah1 (whannah1:whannah/eamxx/cosp-cxx-port) [touches eamxx (24 files)]. Not named because its score (4.75) is below the naming threshold (5.0); 9 other change(s) score within 1.5 of it; for a crash or build failure, touching the component alone is not enough, and there is no log, diff or cross-site evidence.",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 02:30 EST..22 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 02:30 EST..23 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -14097,7 +14097,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 02:43 EST..22 hours ago",
+   "range": "master@Dec 04, 2026 - 02:43 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -14117,7 +14117,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "one of #9251 odiazib, #9230 bartgol, #9270 tcclevenger, #8814 whannah1, #8964 whannah1",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9251 by odiazib (E3SM-Project:odiazib/eamxx/convective_transport_options) [touches eamxx (3 files), changes shared infrastructure]; #9230 by bartgol (E3SM-Project:bartgol/eamxx/dexpr-free-functions) [touches eamxx (4 files), changes shared infrastructure]; #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration]; #8814 by whannah1 (E3SM-Project:whannah/eamxx/add-rayleigh-friction) [touches eamxx (27 files)]; #8964 by whannah1 (whannah1:whannah/eamxx/cosp-cxx-port) [touches eamxx (24 files)]. Not named because its score (4.75) is below the naming threshold (5.0); 9 other change(s) score within 1.5 of it; for a crash or build failure, touching the component alone is not enough, and there is no log, diff or cross-site evidence.",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 02:43 EST..22 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 02:43 EST..23 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -14609,7 +14609,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 02:43 EST..22 hours ago",
+   "range": "master@Dec 04, 2026 - 02:43 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -14629,7 +14629,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "one of #9251 odiazib, #9230 bartgol, #9270 tcclevenger, #8814 whannah1, #8964 whannah1",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9251 by odiazib (E3SM-Project:odiazib/eamxx/convective_transport_options) [touches eamxx (3 files), changes shared infrastructure]; #9230 by bartgol (E3SM-Project:bartgol/eamxx/dexpr-free-functions) [touches eamxx (4 files), changes shared infrastructure]; #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration]; #8814 by whannah1 (E3SM-Project:whannah/eamxx/add-rayleigh-friction) [touches eamxx (27 files)]; #8964 by whannah1 (whannah1:whannah/eamxx/cosp-cxx-port) [touches eamxx (24 files)]. Not named because its score (4.75) is below the naming threshold (5.0); 9 other change(s) score within 1.5 of it; for a crash or build failure, touching the component alone is not enough, and there is no log, diff or cross-site evidence.",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 02:43 EST..22 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 02:43 EST..23 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -14865,7 +14865,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 02:43 EST..22 hours ago",
+   "range": "master@Dec 04, 2026 - 02:43 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -14885,7 +14885,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "one of #9251 odiazib, #9230 bartgol, #9270 tcclevenger, #8814 whannah1, #8964 whannah1",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9251 by odiazib (E3SM-Project:odiazib/eamxx/convective_transport_options) [touches eamxx (3 files), changes shared infrastructure]; #9230 by bartgol (E3SM-Project:bartgol/eamxx/dexpr-free-functions) [touches eamxx (4 files), changes shared infrastructure]; #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration]; #8814 by whannah1 (E3SM-Project:whannah/eamxx/add-rayleigh-friction) [touches eamxx (27 files)]; #8964 by whannah1 (whannah1:whannah/eamxx/cosp-cxx-port) [touches eamxx (24 files)]. Not named because its score (4.75) is below the naming threshold (5.0); 9 other change(s) score within 1.5 of it; for a crash or build failure, touching the component alone is not enough, and there is no log, diff or cross-site evidence.",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 02:43 EST..22 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 02:43 EST..23 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -14993,7 +14993,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 02:43 EST..22 hours ago",
+   "range": "master@Dec 04, 2026 - 02:43 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -15013,7 +15013,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "one of #9251 odiazib, #9230 bartgol, #9270 tcclevenger, #8814 whannah1, #8964 whannah1",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9251 by odiazib (E3SM-Project:odiazib/eamxx/convective_transport_options) [touches eamxx (3 files), changes shared infrastructure]; #9230 by bartgol (E3SM-Project:bartgol/eamxx/dexpr-free-functions) [touches eamxx (4 files), changes shared infrastructure]; #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration]; #8814 by whannah1 (E3SM-Project:whannah/eamxx/add-rayleigh-friction) [touches eamxx (27 files)]; #8964 by whannah1 (whannah1:whannah/eamxx/cosp-cxx-port) [touches eamxx (24 files)]. Not named because its score (4.75) is below the naming threshold (5.0); 9 other change(s) score within 1.5 of it; for a crash or build failure, touching the component alone is not enough, and there is no log, diff or cross-site evidence.",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 02:43 EST..22 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 02:43 EST..23 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -18851,7 +18851,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 10:56 EST..17 hours ago",
+   "range": "master@Dec 04, 2026 - 10:56 EST..18 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -18871,7 +18871,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "one of #9251 odiazib, #9230 bartgol, #9270 tcclevenger, #8814 whannah1, #8964 whannah1",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9251 by odiazib (E3SM-Project:odiazib/eamxx/convective_transport_options) [touches eamxx (3 files), changes shared infrastructure]; #9230 by bartgol (E3SM-Project:bartgol/eamxx/dexpr-free-functions) [touches eamxx (4 files), changes shared infrastructure]; #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration]; #8814 by whannah1 (E3SM-Project:whannah/eamxx/add-rayleigh-friction) [touches eamxx (27 files)]; #8964 by whannah1 (whannah1:whannah/eamxx/cosp-cxx-port) [touches eamxx (24 files)]. Not named because its score (4.75) is below the naming threshold (5.0); 9 other change(s) score within 1.5 of it; for a crash or build failure, touching the component alone is not enough, and there is no log, diff or cross-site evidence.",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 10:56 EST..17 hours ago (14 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 10:56 EST..18 hours ago (14 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -18981,7 +18981,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 10:56 EST..17 hours ago",
+   "range": "master@Dec 04, 2026 - 10:56 EST..18 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -18997,7 +18997,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "#9270 tcclevenger: EAMxx: Update some CI test options",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration, edits the ghci-gnu settings of a component this test builds (ghci-gnu.cmake)]. Not named because the onset range is approximate (CDash has no source revision for one of the two builds).",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 10:56 EST..17 hours ago (14 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 10:56 EST..18 hours ago (14 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -19107,7 +19107,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 10:56 EST..17 hours ago",
+   "range": "master@Dec 04, 2026 - 10:56 EST..18 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -19123,7 +19123,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "#9270 tcclevenger: EAMxx: Update some CI test options",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration, edits the ghci-gnu settings of a component this test builds (ghci-gnu.cmake)]. Not named because the onset range is approximate (CDash has no source revision for one of the two builds).",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 10:56 EST..17 hours ago (14 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 10:56 EST..18 hours ago (14 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -19233,7 +19233,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 10:56 EST..17 hours ago",
+   "range": "master@Dec 04, 2026 - 10:56 EST..18 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -19249,7 +19249,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "#9270 tcclevenger: EAMxx: Update some CI test options",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration, edits the ghci-gnu settings of a component this test builds (ghci-gnu.cmake)]. Not named because the onset range is approximate (CDash has no source revision for one of the two builds).",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 10:56 EST..17 hours ago (14 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 10:56 EST..18 hours ago (14 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -19359,7 +19359,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 10:56 EST..17 hours ago",
+   "range": "master@Dec 04, 2026 - 10:56 EST..18 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -19375,7 +19375,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "#9270 tcclevenger: EAMxx: Update some CI test options",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration, edits the ghci-gnu settings of a component this test builds (ghci-gnu.cmake)]. Not named because the onset range is approximate (CDash has no source revision for one of the two builds).",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 10:56 EST..17 hours ago (14 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 10:56 EST..18 hours ago (14 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -19485,7 +19485,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 10:56 EST..17 hours ago",
+   "range": "master@Dec 04, 2026 - 10:56 EST..18 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -19501,7 +19501,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "#9270 tcclevenger: EAMxx: Update some CI test options",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration, edits the ghci-gnu settings of a component this test builds (ghci-gnu.cmake)]. Not named because the onset range is approximate (CDash has no source revision for one of the two builds).",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 10:56 EST..17 hours ago (14 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 10:56 EST..18 hours ago (14 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -19611,7 +19611,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 10:56 EST..17 hours ago",
+   "range": "master@Dec 04, 2026 - 10:56 EST..18 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -19627,7 +19627,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "#9270 tcclevenger: EAMxx: Update some CI test options",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration, edits the ghci-gnu settings of a component this test builds (ghci-gnu.cmake)]. Not named because the onset range is approximate (CDash has no source revision for one of the two builds).",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 10:56 EST..17 hours ago (14 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 10:56 EST..18 hours ago (14 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -19737,7 +19737,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 10:56 EST..17 hours ago",
+   "range": "master@Dec 04, 2026 - 10:56 EST..18 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -19753,7 +19753,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "#9270 tcclevenger: EAMxx: Update some CI test options",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration, edits the ghci-gnu settings of a component this test builds (ghci-gnu.cmake)]. Not named because the onset range is approximate (CDash has no source revision for one of the two builds).",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 10:56 EST..17 hours ago (14 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 10:56 EST..18 hours ago (14 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -19863,7 +19863,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 10:56 EST..17 hours ago",
+   "range": "master@Dec 04, 2026 - 10:56 EST..18 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -19879,7 +19879,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "#9270 tcclevenger: EAMxx: Update some CI test options",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration, edits the ghci-gnu settings of a component this test builds (ghci-gnu.cmake)]. Not named because the onset range is approximate (CDash has no source revision for one of the two builds).",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 10:56 EST..17 hours ago (14 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 10:56 EST..18 hours ago (14 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -19989,7 +19989,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 10:56 EST..17 hours ago",
+   "range": "master@Dec 04, 2026 - 10:56 EST..18 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -20005,7 +20005,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "#9270 tcclevenger: EAMxx: Update some CI test options",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration, edits the ghci-gnu settings of a component this test builds (ghci-gnu.cmake)]. Not named because the onset range is approximate (CDash has no source revision for one of the two builds).",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 10:56 EST..17 hours ago (14 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 10:56 EST..18 hours ago (14 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -20115,7 +20115,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 10:56 EST..17 hours ago",
+   "range": "master@Dec 04, 2026 - 10:56 EST..18 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -20131,7 +20131,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "#9270 tcclevenger: EAMxx: Update some CI test options",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration, edits the ghci-gnu settings of a component this test builds (ghci-gnu.cmake)]. Not named because the onset range is approximate (CDash has no source revision for one of the two builds).",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 10:56 EST..17 hours ago (14 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 10:56 EST..18 hours ago (14 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -20241,7 +20241,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 10:56 EST..17 hours ago",
+   "range": "master@Dec 04, 2026 - 10:56 EST..18 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -20257,7 +20257,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "#9270 tcclevenger: EAMxx: Update some CI test options",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration, edits the ghci-gnu settings of a component this test builds (ghci-gnu.cmake)]. Not named because the onset range is approximate (CDash has no source revision for one of the two builds).",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 10:56 EST..17 hours ago (14 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 10:56 EST..18 hours ago (14 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -20367,7 +20367,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 10:56 EST..17 hours ago",
+   "range": "master@Dec 04, 2026 - 10:56 EST..18 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -20383,7 +20383,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "#9270 tcclevenger: EAMxx: Update some CI test options",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration, edits the ghci-gnu settings of a component this test builds (ghci-gnu.cmake)]. Not named because the onset range is approximate (CDash has no source revision for one of the two builds).",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 10:56 EST..17 hours ago (14 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 10:56 EST..18 hours ago (14 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -20493,7 +20493,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 10:56 EST..17 hours ago",
+   "range": "master@Dec 04, 2026 - 10:56 EST..18 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -20509,7 +20509,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "#9270 tcclevenger: EAMxx: Update some CI test options",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration, edits the ghci-gnu settings of a component this test builds (ghci-gnu.cmake)]. Not named because the onset range is approximate (CDash has no source revision for one of the two builds).",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 10:56 EST..17 hours ago (14 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 10:56 EST..18 hours ago (14 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -20619,7 +20619,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 10:56 EST..17 hours ago",
+   "range": "master@Dec 04, 2026 - 10:56 EST..18 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -20635,7 +20635,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "#9270 tcclevenger: EAMxx: Update some CI test options",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration, edits the ghci-gnu settings of a component this test builds (ghci-gnu.cmake)]. Not named because the onset range is approximate (CDash has no source revision for one of the two builds).",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 10:56 EST..17 hours ago (14 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 10:56 EST..18 hours ago (14 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -20745,7 +20745,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 10:56 EST..17 hours ago",
+   "range": "master@Dec 04, 2026 - 10:56 EST..18 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -20761,7 +20761,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "#9270 tcclevenger: EAMxx: Update some CI test options",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration, edits the ghci-gnu settings of a component this test builds (ghci-gnu.cmake)]. Not named because the onset range is approximate (CDash has no source revision for one of the two builds).",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 10:56 EST..17 hours ago (14 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 10:56 EST..18 hours ago (14 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -24575,7 +24575,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 02:20 EST..22 hours ago",
+   "range": "master@Dec 04, 2026 - 02:20 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -24595,7 +24595,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "one of #9251 odiazib, #9230 bartgol, #9270 tcclevenger, #8814 whannah1, #8964 whannah1",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9251 by odiazib (E3SM-Project:odiazib/eamxx/convective_transport_options) [touches eamxx (3 files), changes shared infrastructure]; #9230 by bartgol (E3SM-Project:bartgol/eamxx/dexpr-free-functions) [touches eamxx (4 files), changes shared infrastructure]; #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration]; #8814 by whannah1 (E3SM-Project:whannah/eamxx/add-rayleigh-friction) [touches eamxx (27 files)]; #8964 by whannah1 (whannah1:whannah/eamxx/cosp-cxx-port) [touches eamxx (24 files)]. Not named because its score (4.75) is below the naming threshold (5.0); 9 other change(s) score within 1.5 of it; for a crash or build failure, touching the component alone is not enough, and there is no log, diff or cross-site evidence.",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 02:20 EST..22 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 02:20 EST..23 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -25087,7 +25087,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 02:20 EST..22 hours ago",
+   "range": "master@Dec 04, 2026 - 02:20 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -25107,7 +25107,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "one of #9251 odiazib, #9230 bartgol, #9270 tcclevenger, #8814 whannah1, #8964 whannah1",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9251 by odiazib (E3SM-Project:odiazib/eamxx/convective_transport_options) [touches eamxx (3 files), changes shared infrastructure]; #9230 by bartgol (E3SM-Project:bartgol/eamxx/dexpr-free-functions) [touches eamxx (4 files), changes shared infrastructure]; #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration]; #8814 by whannah1 (E3SM-Project:whannah/eamxx/add-rayleigh-friction) [touches eamxx (27 files)]; #8964 by whannah1 (whannah1:whannah/eamxx/cosp-cxx-port) [touches eamxx (24 files)]. Not named because its score (4.75) is below the naming threshold (5.0); 9 other change(s) score within 1.5 of it; for a crash or build failure, touching the component alone is not enough, and there is no log, diff or cross-site evidence.",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 02:20 EST..22 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 02:20 EST..23 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -25343,7 +25343,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 02:20 EST..22 hours ago",
+   "range": "master@Dec 04, 2026 - 02:20 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -25363,7 +25363,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "one of #9251 odiazib, #9230 bartgol, #9270 tcclevenger, #8814 whannah1, #8964 whannah1",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9251 by odiazib (E3SM-Project:odiazib/eamxx/convective_transport_options) [touches eamxx (3 files), changes shared infrastructure]; #9230 by bartgol (E3SM-Project:bartgol/eamxx/dexpr-free-functions) [touches eamxx (4 files), changes shared infrastructure]; #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration]; #8814 by whannah1 (E3SM-Project:whannah/eamxx/add-rayleigh-friction) [touches eamxx (27 files)]; #8964 by whannah1 (whannah1:whannah/eamxx/cosp-cxx-port) [touches eamxx (24 files)]. Not named because its score (4.75) is below the naming threshold (5.0); 9 other change(s) score within 1.5 of it; for a crash or build failure, touching the component alone is not enough, and there is no log, diff or cross-site evidence.",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 02:20 EST..22 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 02:20 EST..23 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -25471,7 +25471,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 02:20 EST..22 hours ago",
+   "range": "master@Dec 04, 2026 - 02:20 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -25491,7 +25491,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "one of #9251 odiazib, #9230 bartgol, #9270 tcclevenger, #8814 whannah1, #8964 whannah1",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9251 by odiazib (E3SM-Project:odiazib/eamxx/convective_transport_options) [touches eamxx (3 files), changes shared infrastructure]; #9230 by bartgol (E3SM-Project:bartgol/eamxx/dexpr-free-functions) [touches eamxx (4 files), changes shared infrastructure]; #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration]; #8814 by whannah1 (E3SM-Project:whannah/eamxx/add-rayleigh-friction) [touches eamxx (27 files)]; #8964 by whannah1 (whannah1:whannah/eamxx/cosp-cxx-port) [touches eamxx (24 files)]. Not named because its score (4.75) is below the naming threshold (5.0); 9 other change(s) score within 1.5 of it; for a crash or build failure, touching the component alone is not enough, and there is no log, diff or cross-site evidence.",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 02:20 EST..22 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 02:20 EST..23 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -25601,7 +25601,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 02:20 EST..22 hours ago",
+   "range": "master@Dec 04, 2026 - 02:20 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -25617,7 +25617,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "#9270 tcclevenger: EAMxx: Update some CI test options",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration, edits the ghci-gnu settings of a component this test builds (ghci-gnu.cmake)]. Not named because the onset range is approximate (CDash has no source revision for one of the two builds).",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 02:20 EST..22 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 02:20 EST..23 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -25727,7 +25727,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 02:20 EST..22 hours ago",
+   "range": "master@Dec 04, 2026 - 02:20 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -25743,7 +25743,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "#9270 tcclevenger: EAMxx: Update some CI test options",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration, edits the ghci-gnu settings of a component this test builds (ghci-gnu.cmake)]. Not named because the onset range is approximate (CDash has no source revision for one of the two builds).",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 02:20 EST..22 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 02:20 EST..23 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -25853,7 +25853,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 02:20 EST..22 hours ago",
+   "range": "master@Dec 04, 2026 - 02:20 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -25869,7 +25869,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "#9270 tcclevenger: EAMxx: Update some CI test options",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration, edits the ghci-gnu settings of a component this test builds (ghci-gnu.cmake)]. Not named because the onset range is approximate (CDash has no source revision for one of the two builds).",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 02:20 EST..22 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 02:20 EST..23 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -39926,12 +39926,12 @@
    "missing": [],
    "peers": [
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -40143,12 +40143,12 @@
    "missing": [],
    "peers": [
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -40278,12 +40278,12 @@
    "missing": [],
    "peers": [
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -40413,12 +40413,12 @@
    "missing": [],
    "peers": [
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -40610,12 +40610,12 @@
    "missing": [],
    "peers": [
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -41863,13 +41863,13 @@
    "peers": [
     {
      "site": "chrysalis",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
+     "day": "2026-12-02",
+     "range": "29181720712f..f2708b1eead2"
     },
     {
      "site": "chrysalis",
-     "day": "2026-12-02",
-     "range": "29181720712f..f2708b1eead2"
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
     }
    ],
    "cause": {
@@ -42018,11 +42018,6 @@
    "peers": [
     {
      "site": "chrysalis",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
-    },
-    {
-     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
@@ -42030,6 +42025,11 @@
      "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
+    },
+    {
+     "site": "chrysalis",
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
     }
    ],
    "cause": {
@@ -42177,14 +42177,14 @@
    "missing": [],
    "peers": [
     {
-     "site": "mappy",
-     "day": "2026-12-03",
-     "range": "f2708b1eead2..b6f26158f809"
-    },
-    {
      "site": "chrysalis",
      "day": "2026-12-04",
      "range": "fb1596f32c70..87a98836ef6c"
+    },
+    {
+     "site": "mappy",
+     "day": "2026-12-03",
+     "range": "f2708b1eead2..b6f26158f809"
     },
     {
      "site": "chrysalis",
@@ -42694,12 +42694,12 @@
    "missing": [],
    "peers": [
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -42975,12 +42975,12 @@
    "missing": [],
    "peers": [
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -43080,12 +43080,12 @@
    "missing": [],
    "peers": [
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -43185,12 +43185,12 @@
    "missing": [],
    "peers": [
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -43556,12 +43556,12 @@
    "missing": [],
    "peers": [
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -44544,12 +44544,12 @@
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "pm-cpu",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "pm-cpu",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -45788,12 +45788,12 @@
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "mappy",
+     "site": "pm-cpu",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "pm-cpu",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -47660,7 +47660,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 03, 2026 - 03:06 EST..22 hours ago",
+   "range": "master@Dec 03, 2026 - 03:06 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -47680,7 +47680,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "one of #9251 odiazib, #9230 bartgol, #9270 tcclevenger, #9143 whannah1, #8814 whannah1",
     "why": "Failing since 2026-12-05 (last passed 2026-12-03). Candidates in the onset range: #9251 by odiazib (E3SM-Project:odiazib/eamxx/convective_transport_options) [touches eamxx (3 files), changes shared infrastructure]; #9230 by bartgol (E3SM-Project:bartgol/eamxx/dexpr-free-functions) [touches eamxx (4 files), changes shared infrastructure]; #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration]; #9143 by whannah1 (E3SM-Project:whannah/eamxx/fix-beta-F-compsets) [touches eamxx (1 files), changes shared infrastructure]; #8814 by whannah1 (E3SM-Project:whannah/eamxx/add-rayleigh-friction) [touches eamxx (27 files)]. Not named because its score (4.75) is below the naming threshold (5.0); 13 other change(s) score within 1.5 of it; for a crash or build failure, touching the component alone is not enough, and there is no log, diff or cross-site evidence.",
-    "action": "Bisect the onset range master@Dec 03, 2026 - 03:06 EST..22 hours ago (22 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 03, 2026 - 03:06 EST..23 hours ago (22 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -47789,7 +47789,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 03, 2026 - 03:06 EST..22 hours ago",
+   "range": "master@Dec 03, 2026 - 03:06 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -47809,7 +47809,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "one of #9251 odiazib, #9230 bartgol, #9270 tcclevenger, #9143 whannah1, #8814 whannah1",
     "why": "Failing since 2026-12-05 (last passed 2026-12-03). Candidates in the onset range: #9251 by odiazib (E3SM-Project:odiazib/eamxx/convective_transport_options) [touches eamxx (3 files), changes shared infrastructure]; #9230 by bartgol (E3SM-Project:bartgol/eamxx/dexpr-free-functions) [touches eamxx (4 files), changes shared infrastructure]; #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration]; #9143 by whannah1 (E3SM-Project:whannah/eamxx/fix-beta-F-compsets) [touches eamxx (1 files), changes shared infrastructure]; #8814 by whannah1 (E3SM-Project:whannah/eamxx/add-rayleigh-friction) [touches eamxx (27 files)]. Not named because its score (4.75) is below the naming threshold (5.0); 13 other change(s) score within 1.5 of it; for a crash or build failure, touching the component alone is not enough, and there is no log, diff or cross-site evidence.",
-    "action": "Bisect the onset range master@Dec 03, 2026 - 03:06 EST..22 hours ago (22 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 03, 2026 - 03:06 EST..23 hours ago (22 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -47918,7 +47918,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 03, 2026 - 03:06 EST..22 hours ago",
+   "range": "master@Dec 03, 2026 - 03:06 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -47938,7 +47938,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "one of #9251 odiazib, #9230 bartgol, #9270 tcclevenger, #9143 whannah1, #8814 whannah1",
     "why": "Failing since 2026-12-05 (last passed 2026-12-03). Candidates in the onset range: #9251 by odiazib (E3SM-Project:odiazib/eamxx/convective_transport_options) [touches eamxx (3 files), changes shared infrastructure]; #9230 by bartgol (E3SM-Project:bartgol/eamxx/dexpr-free-functions) [touches eamxx (4 files), changes shared infrastructure]; #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration]; #9143 by whannah1 (E3SM-Project:whannah/eamxx/fix-beta-F-compsets) [touches eamxx (1 files), changes shared infrastructure]; #8814 by whannah1 (E3SM-Project:whannah/eamxx/add-rayleigh-friction) [touches eamxx (27 files)]. Not named because its score (4.75) is below the naming threshold (5.0); 13 other change(s) score within 1.5 of it; for a crash or build failure, touching the component alone is not enough, and there is no log, diff or cross-site evidence.",
-    "action": "Bisect the onset range master@Dec 03, 2026 - 03:06 EST..22 hours ago (22 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 03, 2026 - 03:06 EST..23 hours ago (22 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -48047,7 +48047,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 03, 2026 - 03:06 EST..22 hours ago",
+   "range": "master@Dec 03, 2026 - 03:06 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -48067,7 +48067,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "one of #9251 odiazib, #9230 bartgol, #9270 tcclevenger, #9143 whannah1, #8814 whannah1",
     "why": "Failing since 2026-12-05 (last passed 2026-12-03). Candidates in the onset range: #9251 by odiazib (E3SM-Project:odiazib/eamxx/convective_transport_options) [touches eamxx (3 files), changes shared infrastructure]; #9230 by bartgol (E3SM-Project:bartgol/eamxx/dexpr-free-functions) [touches eamxx (4 files), changes shared infrastructure]; #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration]; #9143 by whannah1 (E3SM-Project:whannah/eamxx/fix-beta-F-compsets) [touches eamxx (1 files), changes shared infrastructure]; #8814 by whannah1 (E3SM-Project:whannah/eamxx/add-rayleigh-friction) [touches eamxx (27 files)]. Not named because its score (4.75) is below the naming threshold (5.0); 13 other change(s) score within 1.5 of it; for a crash or build failure, touching the component alone is not enough, and there is no log, diff or cross-site evidence.",
-    "action": "Bisect the onset range master@Dec 03, 2026 - 03:06 EST..22 hours ago (22 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 03, 2026 - 03:06 EST..23 hours ago (22 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -48176,7 +48176,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 03, 2026 - 03:06 EST..22 hours ago",
+   "range": "master@Dec 03, 2026 - 03:06 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -48196,7 +48196,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "one of #9251 odiazib, #9230 bartgol, #9270 tcclevenger, #9143 whannah1, #8814 whannah1",
     "why": "Failing since 2026-12-05 (last passed 2026-12-03). Candidates in the onset range: #9251 by odiazib (E3SM-Project:odiazib/eamxx/convective_transport_options) [touches eamxx (3 files), changes shared infrastructure]; #9230 by bartgol (E3SM-Project:bartgol/eamxx/dexpr-free-functions) [touches eamxx (4 files), changes shared infrastructure]; #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration]; #9143 by whannah1 (E3SM-Project:whannah/eamxx/fix-beta-F-compsets) [touches eamxx (1 files), changes shared infrastructure]; #8814 by whannah1 (E3SM-Project:whannah/eamxx/add-rayleigh-friction) [touches eamxx (27 files)]. Not named because its score (4.75) is below the naming threshold (5.0); 13 other change(s) score within 1.5 of it; for a crash or build failure, touching the component alone is not enough, and there is no log, diff or cross-site evidence.",
-    "action": "Bisect the onset range master@Dec 03, 2026 - 03:06 EST..22 hours ago (22 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 03, 2026 - 03:06 EST..23 hours ago (22 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -48305,7 +48305,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 03, 2026 - 03:06 EST..22 hours ago",
+   "range": "master@Dec 03, 2026 - 03:06 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -48325,7 +48325,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "one of #9251 odiazib, #9230 bartgol, #9270 tcclevenger, #9143 whannah1, #8814 whannah1",
     "why": "Failing since 2026-12-05 (last passed 2026-12-03). Candidates in the onset range: #9251 by odiazib (E3SM-Project:odiazib/eamxx/convective_transport_options) [touches eamxx (3 files), changes shared infrastructure]; #9230 by bartgol (E3SM-Project:bartgol/eamxx/dexpr-free-functions) [touches eamxx (4 files), changes shared infrastructure]; #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration]; #9143 by whannah1 (E3SM-Project:whannah/eamxx/fix-beta-F-compsets) [touches eamxx (1 files), changes shared infrastructure]; #8814 by whannah1 (E3SM-Project:whannah/eamxx/add-rayleigh-friction) [touches eamxx (27 files)]. Not named because its score (4.75) is below the naming threshold (5.0); 13 other change(s) score within 1.5 of it; for a crash or build failure, touching the component alone is not enough, and there is no log, diff or cross-site evidence.",
-    "action": "Bisect the onset range master@Dec 03, 2026 - 03:06 EST..22 hours ago (22 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 03, 2026 - 03:06 EST..23 hours ago (22 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -48434,7 +48434,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 03, 2026 - 03:06 EST..22 hours ago",
+   "range": "master@Dec 03, 2026 - 03:06 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -48454,7 +48454,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "one of #9251 odiazib, #9230 bartgol, #9270 tcclevenger, #9143 whannah1, #8814 whannah1",
     "why": "Failing since 2026-12-05 (last passed 2026-12-03). Candidates in the onset range: #9251 by odiazib (E3SM-Project:odiazib/eamxx/convective_transport_options) [touches eamxx (3 files), changes shared infrastructure]; #9230 by bartgol (E3SM-Project:bartgol/eamxx/dexpr-free-functions) [touches eamxx (4 files), changes shared infrastructure]; #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration]; #9143 by whannah1 (E3SM-Project:whannah/eamxx/fix-beta-F-compsets) [touches eamxx (1 files), changes shared infrastructure]; #8814 by whannah1 (E3SM-Project:whannah/eamxx/add-rayleigh-friction) [touches eamxx (27 files)]. Not named because its score (4.75) is below the naming threshold (5.0); 13 other change(s) score within 1.5 of it; for a crash or build failure, touching the component alone is not enough, and there is no log, diff or cross-site evidence.",
-    "action": "Bisect the onset range master@Dec 03, 2026 - 03:06 EST..22 hours ago (22 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 03, 2026 - 03:06 EST..23 hours ago (22 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -48563,7 +48563,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 03, 2026 - 03:06 EST..22 hours ago",
+   "range": "master@Dec 03, 2026 - 03:06 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -48583,7 +48583,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "one of #9251 odiazib, #9230 bartgol, #9270 tcclevenger, #9143 whannah1, #8814 whannah1",
     "why": "Failing since 2026-12-05 (last passed 2026-12-03). Candidates in the onset range: #9251 by odiazib (E3SM-Project:odiazib/eamxx/convective_transport_options) [touches eamxx (3 files), changes shared infrastructure]; #9230 by bartgol (E3SM-Project:bartgol/eamxx/dexpr-free-functions) [touches eamxx (4 files), changes shared infrastructure]; #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration]; #9143 by whannah1 (E3SM-Project:whannah/eamxx/fix-beta-F-compsets) [touches eamxx (1 files), changes shared infrastructure]; #8814 by whannah1 (E3SM-Project:whannah/eamxx/add-rayleigh-friction) [touches eamxx (27 files)]. Not named because its score (4.75) is below the naming threshold (5.0); 13 other change(s) score within 1.5 of it; for a crash or build failure, touching the component alone is not enough, and there is no log, diff or cross-site evidence.",
-    "action": "Bisect the onset range master@Dec 03, 2026 - 03:06 EST..22 hours ago (22 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 03, 2026 - 03:06 EST..23 hours ago (22 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -48692,7 +48692,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 03, 2026 - 03:06 EST..22 hours ago",
+   "range": "master@Dec 03, 2026 - 03:06 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -48712,7 +48712,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "one of #9251 odiazib, #9230 bartgol, #9270 tcclevenger, #9143 whannah1, #8814 whannah1",
     "why": "Failing since 2026-12-05 (last passed 2026-12-03). Candidates in the onset range: #9251 by odiazib (E3SM-Project:odiazib/eamxx/convective_transport_options) [touches eamxx (3 files), changes shared infrastructure]; #9230 by bartgol (E3SM-Project:bartgol/eamxx/dexpr-free-functions) [touches eamxx (4 files), changes shared infrastructure]; #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration]; #9143 by whannah1 (E3SM-Project:whannah/eamxx/fix-beta-F-compsets) [touches eamxx (1 files), changes shared infrastructure]; #8814 by whannah1 (E3SM-Project:whannah/eamxx/add-rayleigh-friction) [touches eamxx (27 files)]. Not named because its score (4.75) is below the naming threshold (5.0); 13 other change(s) score within 1.5 of it; for a crash or build failure, touching the component alone is not enough, and there is no log, diff or cross-site evidence.",
-    "action": "Bisect the onset range master@Dec 03, 2026 - 03:06 EST..22 hours ago (22 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 03, 2026 - 03:06 EST..23 hours ago (22 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -48821,7 +48821,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 03, 2026 - 03:06 EST..22 hours ago",
+   "range": "master@Dec 03, 2026 - 03:06 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -48841,7 +48841,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "one of #9251 odiazib, #9230 bartgol, #9270 tcclevenger, #9143 whannah1, #8814 whannah1",
     "why": "Failing since 2026-12-05 (last passed 2026-12-03). Candidates in the onset range: #9251 by odiazib (E3SM-Project:odiazib/eamxx/convective_transport_options) [touches eamxx (3 files), changes shared infrastructure]; #9230 by bartgol (E3SM-Project:bartgol/eamxx/dexpr-free-functions) [touches eamxx (4 files), changes shared infrastructure]; #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration]; #9143 by whannah1 (E3SM-Project:whannah/eamxx/fix-beta-F-compsets) [touches eamxx (1 files), changes shared infrastructure]; #8814 by whannah1 (E3SM-Project:whannah/eamxx/add-rayleigh-friction) [touches eamxx (27 files)]. Not named because its score (4.75) is below the naming threshold (5.0); 13 other change(s) score within 1.5 of it; for a crash or build failure, touching the component alone is not enough, and there is no log, diff or cross-site evidence.",
-    "action": "Bisect the onset range master@Dec 03, 2026 - 03:06 EST..22 hours ago (22 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 03, 2026 - 03:06 EST..23 hours ago (22 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -48950,7 +48950,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 03, 2026 - 03:06 EST..22 hours ago",
+   "range": "master@Dec 03, 2026 - 03:06 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -48970,7 +48970,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "one of #9251 odiazib, #9230 bartgol, #9270 tcclevenger, #9143 whannah1, #8814 whannah1",
     "why": "Failing since 2026-12-05 (last passed 2026-12-03). Candidates in the onset range: #9251 by odiazib (E3SM-Project:odiazib/eamxx/convective_transport_options) [touches eamxx (3 files), changes shared infrastructure]; #9230 by bartgol (E3SM-Project:bartgol/eamxx/dexpr-free-functions) [touches eamxx (4 files), changes shared infrastructure]; #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration]; #9143 by whannah1 (E3SM-Project:whannah/eamxx/fix-beta-F-compsets) [touches eamxx (1 files), changes shared infrastructure]; #8814 by whannah1 (E3SM-Project:whannah/eamxx/add-rayleigh-friction) [touches eamxx (27 files)]. Not named because its score (4.75) is below the naming threshold (5.0); 13 other change(s) score within 1.5 of it; for a crash or build failure, touching the component alone is not enough, and there is no log, diff or cross-site evidence.",
-    "action": "Bisect the onset range master@Dec 03, 2026 - 03:06 EST..22 hours ago (22 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 03, 2026 - 03:06 EST..23 hours ago (22 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -49078,7 +49078,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 02:40 EST..22 hours ago",
+   "range": "master@Dec 04, 2026 - 02:40 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -49098,7 +49098,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "one of #9251 odiazib, #9230 bartgol, #9270 tcclevenger, #8814 whannah1, #8964 whannah1",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9251 by odiazib (E3SM-Project:odiazib/eamxx/convective_transport_options) [touches eamxx (3 files), changes shared infrastructure]; #9230 by bartgol (E3SM-Project:bartgol/eamxx/dexpr-free-functions) [touches eamxx (4 files), changes shared infrastructure]; #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration]; #8814 by whannah1 (E3SM-Project:whannah/eamxx/add-rayleigh-friction) [touches eamxx (27 files)]; #8964 by whannah1 (whannah1:whannah/eamxx/cosp-cxx-port) [touches eamxx (24 files)]. Not named because its score (4.75) is below the naming threshold (5.0); 9 other change(s) score within 1.5 of it; for a crash or build failure, touching the component alone is not enough, and there is no log, diff or cross-site evidence.",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 02:40 EST..22 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 02:40 EST..23 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -49590,7 +49590,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 02:21 EST..22 hours ago",
+   "range": "master@Dec 04, 2026 - 02:21 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -49610,7 +49610,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "one of #9251 odiazib, #9230 bartgol, #9270 tcclevenger, #8814 whannah1, #8964 whannah1",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9251 by odiazib (E3SM-Project:odiazib/eamxx/convective_transport_options) [touches eamxx (3 files), changes shared infrastructure]; #9230 by bartgol (E3SM-Project:bartgol/eamxx/dexpr-free-functions) [touches eamxx (4 files), changes shared infrastructure]; #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration]; #8814 by whannah1 (E3SM-Project:whannah/eamxx/add-rayleigh-friction) [touches eamxx (27 files)]; #8964 by whannah1 (whannah1:whannah/eamxx/cosp-cxx-port) [touches eamxx (24 files)]. Not named because its score (4.75) is below the naming threshold (5.0); 9 other change(s) score within 1.5 of it; for a crash or build failure, touching the component alone is not enough, and there is no log, diff or cross-site evidence.",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 02:21 EST..22 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 02:21 EST..23 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -50102,7 +50102,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 02:21 EST..22 hours ago",
+   "range": "master@Dec 04, 2026 - 02:21 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -50122,7 +50122,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "one of #9251 odiazib, #9230 bartgol, #9270 tcclevenger, #8814 whannah1, #8964 whannah1",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9251 by odiazib (E3SM-Project:odiazib/eamxx/convective_transport_options) [touches eamxx (3 files), changes shared infrastructure]; #9230 by bartgol (E3SM-Project:bartgol/eamxx/dexpr-free-functions) [touches eamxx (4 files), changes shared infrastructure]; #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration]; #8814 by whannah1 (E3SM-Project:whannah/eamxx/add-rayleigh-friction) [touches eamxx (27 files)]; #8964 by whannah1 (whannah1:whannah/eamxx/cosp-cxx-port) [touches eamxx (24 files)]. Not named because its score (4.75) is below the naming threshold (5.0); 9 other change(s) score within 1.5 of it; for a crash or build failure, touching the component alone is not enough, and there is no log, diff or cross-site evidence.",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 02:21 EST..22 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 02:21 EST..23 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -50358,7 +50358,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 02:21 EST..22 hours ago",
+   "range": "master@Dec 04, 2026 - 02:21 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -50378,7 +50378,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "one of #9251 odiazib, #9230 bartgol, #9270 tcclevenger, #8814 whannah1, #8964 whannah1",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9251 by odiazib (E3SM-Project:odiazib/eamxx/convective_transport_options) [touches eamxx (3 files), changes shared infrastructure]; #9230 by bartgol (E3SM-Project:bartgol/eamxx/dexpr-free-functions) [touches eamxx (4 files), changes shared infrastructure]; #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration]; #8814 by whannah1 (E3SM-Project:whannah/eamxx/add-rayleigh-friction) [touches eamxx (27 files)]; #8964 by whannah1 (whannah1:whannah/eamxx/cosp-cxx-port) [touches eamxx (24 files)]. Not named because its score (4.75) is below the naming threshold (5.0); 9 other change(s) score within 1.5 of it; for a crash or build failure, touching the component alone is not enough, and there is no log, diff or cross-site evidence.",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 02:21 EST..22 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 02:21 EST..23 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -50486,7 +50486,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 02:21 EST..22 hours ago",
+   "range": "master@Dec 04, 2026 - 02:21 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -50506,7 +50506,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "one of #9251 odiazib, #9230 bartgol, #9270 tcclevenger, #8814 whannah1, #8964 whannah1",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9251 by odiazib (E3SM-Project:odiazib/eamxx/convective_transport_options) [touches eamxx (3 files), changes shared infrastructure]; #9230 by bartgol (E3SM-Project:bartgol/eamxx/dexpr-free-functions) [touches eamxx (4 files), changes shared infrastructure]; #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration]; #8814 by whannah1 (E3SM-Project:whannah/eamxx/add-rayleigh-friction) [touches eamxx (27 files)]; #8964 by whannah1 (whannah1:whannah/eamxx/cosp-cxx-port) [touches eamxx (24 files)]. Not named because its score (4.75) is below the naming threshold (5.0); 9 other change(s) score within 1.5 of it; for a crash or build failure, touching the component alone is not enough, and there is no log, diff or cross-site evidence.",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 02:21 EST..22 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 02:21 EST..23 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -51031,12 +51031,12 @@
    "missing": [],
    "peers": [
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -51232,12 +51232,12 @@
    "missing": [],
    "peers": [
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -51337,12 +51337,12 @@
    "missing": [],
    "peers": [
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -51442,12 +51442,12 @@
    "missing": [],
    "peers": [
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -51696,12 +51696,12 @@
    "missing": [],
    "peers": [
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -52539,12 +52539,12 @@
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "pm-cpu",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "pm-cpu",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -53644,12 +53644,12 @@
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "mappy",
+     "site": "pm-cpu",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "pm-cpu",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -54553,6 +54553,31 @@
     "ghci-intel"
    ],
    "new": 48,
+   "key": "suspected|#9270",
+   "n_tests": 16,
+   "builds": [
+    "ghci-gnu / scream_unit_tests_debug_nopack_fpe",
+    "ghci-gnu / scream_unit_tests_full_debug",
+    "ghci-gnu / scream_unit_tests_full_sp_debug",
+    "ghci-gnu / scream_unit_tests_release",
+    "ghci-intel / scream_unit_tests_release"
+   ],
+   "kinds": {
+    "unknown": 51
+   },
+   "first_onset": "2026-12-04",
+   "last_onset": "2026-12-05",
+   "ids": [
+    "#9270"
+   ],
+   "confidence": "low",
+   "evidence": [
+    "touches eamxx (1 files)",
+    "edits machine configuration",
+    "edits the ghci-gnu settings of a component this test builds (ghci-gnu.cmake)"
+   ],
+   "against": [],
+   "log_paths": [],
    "n": 51
   },
   {
@@ -54597,6 +54622,38 @@
     "ghci-intel"
    ],
    "new": 27,
+   "key": "suspected|#8814|#8964|#9230|#9251|#9270",
+   "n_tests": 4,
+   "builds": [
+    "ghci-cuda / scream_unit_tests_full_debug",
+    "ghci-cuda / scream_unit_tests_full_sp_debug",
+    "ghci-cuda / scream_unit_tests_release",
+    "ghci-gnu / scream_unit_tests_full_debug",
+    "ghci-gnu / scream_unit_tests_full_sp_debug",
+    "ghci-gnu / scream_unit_tests_release",
+    "ghci-hip / scream_unit_tests_full_sp_debug",
+    "ghci-hip / scream_unit_tests_release",
+    "ghci-intel / scream_unit_tests_release"
+   ],
+   "kinds": {
+    "unknown": 27
+   },
+   "first_onset": "2026-12-05",
+   "last_onset": "2026-12-05",
+   "ids": [
+    "#9251",
+    "#9230",
+    "#9270",
+    "#8814",
+    "#8964"
+   ],
+   "confidence": "low",
+   "evidence": [
+    "touches eamxx (3 files)",
+    "changes shared infrastructure"
+   ],
+   "against": [],
+   "log_paths": [],
    "n": 27
   },
   {
@@ -54670,6 +54727,29 @@
     "pm-cpu"
    ],
    "new": 23,
+   "key": "expected|#9208",
+   "n_tests": 25,
+   "builds": [
+    "pm-cpu / e3sm_developer_next_gnu",
+    "pm-cpu / e3sm_integration_next_intel"
+   ],
+   "kinds": {
+    "diff": 59
+   },
+   "first_onset": "2026-12-03",
+   "last_onset": "2026-12-05",
+   "ids": [
+    "#9208"
+   ],
+   "confidence": "high",
+   "evidence": [
+    "declared non-BFB and the test shows a baseline DIFF",
+    "touches mpas-ocean, mpas-seaice (46 files)",
+    "also merged just before the same test started failing on chrysalis (2026-12-03), mappy (2026-12-03)",
+    "its diff mentions oQU240wLI"
+   ],
+   "against": [],
+   "log_paths": [],
    "n": 59
   },
   {
@@ -54707,6 +54787,29 @@
     "aurora"
    ],
    "new": 22,
+   "key": "input|aurora",
+   "n_tests": 23,
+   "builds": [
+    "aurora / e3sm_eamxx_v1_release_next_intelgpu",
+    "aurora / e3sm_integration_next_intel"
+   ],
+   "kinds": {
+    "run": 23
+   },
+   "first_onset": "2026-12-03",
+   "last_onset": "2026-12-05",
+   "ids": [
+    "#9208"
+   ],
+   "confidence": "exact file match",
+   "evidence": [
+    "touches mpas-ocean, mpas-seaice (46 files)",
+    "its diff mentions IcoswISC30E3r5",
+    "also merged just before the same test started failing on pm-cpu (2026-12-03)",
+    "its diff mentions oQU240wLI"
+   ],
+   "against": [],
+   "log_paths": [],
    "n": 23
   },
   {
@@ -54731,6 +54834,28 @@
     "pm-cpu"
    ],
    "new": 9,
+   "key": "expected|#8814",
+   "n_tests": 9,
+   "builds": [
+    "chrysalis / e3sm_eamxx_mam4xx_lowres_debug_master_intel",
+    "pm-cpu / e3sm_prod_next_intel"
+   ],
+   "kinds": {
+    "diff": 9
+   },
+   "first_onset": "2026-12-05",
+   "last_onset": "2026-12-05",
+   "ids": [
+    "#8814"
+   ],
+   "confidence": "medium",
+   "evidence": [
+    "touches eamxx (27 files)",
+    "declared non-BFB and the test shows a baseline DIFF",
+    "also merged just before the same test started failing on chrysalis (2026-12-04)"
+   ],
+   "against": [],
+   "log_paths": [],
    "n": 9
   },
   {
@@ -54748,6 +54873,29 @@
     "pm-gpu"
    ],
    "new": 3,
+   "key": "expected|#8799|#8814|#8870|#9106",
+   "n_tests": 3,
+   "builds": [
+    "pm-gpu / e3sm_eamxx_v1_long_master_gnugpu"
+   ],
+   "kinds": {
+    "diff": 3
+   },
+   "first_onset": "2026-12-05",
+   "last_onset": "2026-12-05",
+   "ids": [
+    "#8814",
+    "#9106",
+    "#8870",
+    "#8799"
+   ],
+   "confidence": "",
+   "evidence": [
+    "touches eamxx (27 files)",
+    "declared non-BFB and the test shows a baseline DIFF"
+   ],
+   "against": [],
+   "log_paths": [],
    "n": 3
   },
   {
@@ -54766,6 +54914,36 @@
     "polaris"
    ],
    "new": 2,
+   "key": "suspected|#8047|#9208",
+   "n_tests": 1,
+   "builds": [
+    "pm-cpu / e3sm_integration_next_intel",
+    "polaris / e3sm_integration_next_gnu"
+   ],
+   "kinds": {
+    "run": 3
+   },
+   "first_onset": "2026-12-05",
+   "last_onset": "2026-12-05",
+   "ids": [
+    "#8047",
+    "#9208"
+   ],
+   "confidence": "low",
+   "evidence": [
+    "touches mpas-ocean (25 files)",
+    "changes shared infrastructure",
+    "its diff mentions IcoswISC30E3r5",
+    "also merged just before the same test started failing on polaris (2026-12-05)"
+   ],
+   "against": [
+    "the same test passes on chrysalis with this change included"
+   ],
+   "log_paths": [
+    "/eagle/E3SMinput/azamat/scratch/polaris/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.polaris_gnu.allactive-wcprodssp.JNextIntegration20261204_070806/run/e3sm.log.7948230.261204-102613",
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.pm-cpu_intel.allactive-wcprodssp.C.JNextIntegration20261203_191055/run/e3sm.log.62584074.261203-220440",
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.pm-cpu_intel.allactive-wcprodssp.C.JNextIntegration20261204_185229/run/e3sm.log.62663810.261205-085940"
+   ],
    "n": 3
   },
   {
@@ -54773,7 +54951,7 @@
    "label": "Probably a code change (not pinned to one change)",
    "group": "one of #9251 odiazib, #9230 bartgol, #9270 tcclevenger, #9143 whannah1, #8964 whannah1",
    "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9251 by odiazib (E3SM-Project:odiazib/eamxx/convective_transport_options) [touches eamxx (3 files), changes shared infrastructure]; #9230 by bartgol (E3SM-Project:bartgol/eamxx/dexpr-free-functions) [touches eamxx (4 files), changes shared infrastructure]; #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration]; #9143 by whannah1 (E3SM-Project:whannah/eamxx/fix-beta-F-compsets) [touches eamxx (1 files), changes shared infrastructure]; #8964 by whannah1 (whannah1:whannah/eamxx/cosp-cxx-port) [touches eamxx (24 files)]. Not named because its score (4.75) is below the naming threshold (5.0); 15 other change(s) score within 1.5 of it; for a crash or build failure, touching the component alone is not enough, and there is no log, diff or cross-site evidence. Test output: \"2026-12-05 12:23:24: ERROR: RUN FAIL: Command 'mpiexec --label -np 16 -ppn 12 -d 1 --cpu-bind list:1-8:9-16:17-24:25-32:33-40:41-48:53-60:61-68:69-76:77-84:85-92:93-100 --gpu-bind list:0.0:0.1:1.0:1.1:2.0:2.1:3.0:3.1:4.0:4.1:5.0:5.1 --mem-bind list:0:0:0:0:0:0\" The full error is in /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.aurora_intelgpu.eamxx-dpxx-dycomsrf01.JNextEamxx_v1_release20261205_085611/run/e3sm.log.9169659.261205-121934 on aurora.",
-   "action": "Bisect the onset range next@Dec 03, 2026 - 08:56 EST..16 hours ago (25 changes) starting with the candidates, or rerun with each candidate reverted. Read /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.aurora_intelgpu.eamxx-dpxx-dycomsrf01.JNextEamxx_v1_release20261205_085611/run/e3sm.log.9169659.261205-121934 on aurora first: the error message usually settles it.",
+   "action": "Bisect the onset range next@Dec 03, 2026 - 08:56 EST..17 hours ago (25 changes) starting with the candidates, or rerun with each candidate reverted. Read /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.aurora_intelgpu.eamxx-dpxx-dycomsrf01.JNextEamxx_v1_release20261205_085611/run/e3sm.log.9169659.261205-121934 on aurora first: the error message usually settles it.",
    "members": [
     0
    ],
@@ -54781,6 +54959,32 @@
     "aurora"
    ],
    "new": 1,
+   "key": "suspected|#8964|#9143|#9230|#9251|#9270",
+   "n_tests": 1,
+   "builds": [
+    "aurora / e3sm_eamxx_v1_release_next_intelgpu"
+   ],
+   "kinds": {
+    "run": 1
+   },
+   "first_onset": "2026-12-05",
+   "last_onset": "2026-12-05",
+   "ids": [
+    "#9251",
+    "#9230",
+    "#9270",
+    "#9143",
+    "#8964"
+   ],
+   "confidence": "low",
+   "evidence": [
+    "touches eamxx (3 files)",
+    "changes shared infrastructure"
+   ],
+   "against": [],
+   "log_paths": [
+    "/lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.aurora_intelgpu.eamxx-dpxx-dycomsrf01.JNextEamxx_v1_release20261205_085611/run/e3sm.log.9169659.261205-121934"
+   ],
    "n": 1
   },
   {
@@ -54796,6 +55000,23 @@
     "aurora"
    ],
    "new": 1,
+   "key": "machine|aurora",
+   "n_tests": 1,
+   "builds": [
+    "aurora / e3sm_integration_next_intel"
+   ],
+   "kinds": {
+    "run": 1
+   },
+   "first_onset": "2026-12-05",
+   "last_onset": "2026-12-05",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [
+    "/lus/flare/projects/E3SM_Dec/azamat/scratch/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.aurora_intel.JNextIntegration20261204_085648/run/case2run/e3sm.log.9159781.261204-094111"
+   ],
    "n": 1
   },
   {
@@ -54811,6 +55032,27 @@
     "pm-cpu"
    ],
    "new": 0,
+   "key": "code|#9077",
+   "n_tests": 1,
+   "builds": [
+    "pm-cpu / homme_integration_next_gnu"
+   ],
+   "kinds": {
+    "unknown": 1
+   },
+   "first_onset": "2026-12-03",
+   "last_onset": "2026-12-03",
+   "ids": [
+    "#9077"
+   ],
+   "confidence": "high",
+   "evidence": [
+    "touches homme (14 files)",
+    "changes shared infrastructure",
+    "edits the pm-cpu settings of a component this test builds (pm-cpu-bfb.cmake)"
+   ],
+   "against": [],
+   "log_paths": [],
    "n": 1
   },
   {
@@ -54826,6 +55068,26 @@
     "pm-cpu"
    ],
    "new": 0,
+   "key": "code|#9208",
+   "n_tests": 1,
+   "builds": [
+    "pm-cpu / e3sm_developer_next_gnu"
+   ],
+   "kinds": {
+    "unknown": 1
+   },
+   "first_onset": "2026-12-03",
+   "last_onset": "2026-12-03",
+   "ids": [
+    "#9208"
+   ],
+   "confidence": "high",
+   "evidence": [
+    "touches mpas-albany-landice, mpas-ocean (46 files)",
+    "its diff mentions oQU240wLI"
+   ],
+   "against": [],
+   "log_paths": [],
    "n": 1
   },
   {
@@ -54908,6 +55170,34 @@
     "pm-gpu"
    ],
    "new": 0,
+   "key": "expected|#8799|#8870|#9106",
+   "n_tests": 36,
+   "builds": [
+    "chrysalis / e3sm_eamxx_mam4xx_lowres_debug_master_intel",
+    "chrysalis / e3sm_eamxx_v1_master_intel",
+    "pm-cpu / e3sm_developer_next_gnu",
+    "pm-gpu / e3sm_eamxx_v1_long_master_gnugpu",
+    "pm-gpu / e3sm_eamxx_v1_master_gnugpu"
+   ],
+   "kinds": {
+    "diff": 66
+   },
+   "first_onset": "2026-12-03",
+   "last_onset": "2026-12-05",
+   "ids": [
+    "#9106",
+    "#8870",
+    "#8799"
+   ],
+   "confidence": "",
+   "evidence": [
+    "touches eamxx (5 files)",
+    "declared non-BFB and the test shows a baseline DIFF",
+    "also merged just before the same test started failing on pm-gpu (2026-12-04)",
+    "also merged just before the same test started failing on chrysalis (2026-12-04)"
+   ],
+   "against": [],
+   "log_paths": [],
    "n": 66
   },
   {
@@ -54928,6 +55218,31 @@
     "pm-gpu"
    ],
    "new": 0,
+   "key": "expected|#9177|#9256",
+   "n_tests": 6,
+   "builds": [
+    "pm-gpu / e3sm_eamxx_v1_master_gnugpu"
+   ],
+   "kinds": {
+    "diff": 6
+   },
+   "first_onset": "2026-12-03",
+   "last_onset": "2026-12-03",
+   "ids": [
+    "#9177",
+    "#9256"
+   ],
+   "confidence": "",
+   "evidence": [
+    "touches eamxx (12 files)",
+    "changes shared infrastructure",
+    "edits machine configuration",
+    "declared non-BFB and the test shows a baseline DIFF"
+   ],
+   "against": [
+    "the same test started failing on chrysalis (2026-12-04) without this change (it was not in that build's onset range)"
+   ],
+   "log_paths": [],
    "n": 6
   },
   {
@@ -54947,6 +55262,35 @@
     "pm-gpu"
    ],
    "new": 0,
+   "key": "expected|#8799|#8870|#9106|#9208",
+   "n_tests": 2,
+   "builds": [
+    "chrysalis / e3sm_eamxx_v1_master_intel",
+    "pm-cpu / e3sm_developer_next_gnu",
+    "pm-gpu / e3sm_eamxx_v1_master_gnugpu"
+   ],
+   "kinds": {
+    "diff": 3
+   },
+   "first_onset": "2026-12-03",
+   "last_onset": "2026-12-04",
+   "ids": [
+    "#9208",
+    "#9106",
+    "#8870",
+    "#8799"
+   ],
+   "confidence": "",
+   "evidence": [
+    "touches mpas-ocean, mpas-seaice (46 files)",
+    "declared non-BFB and the test shows a baseline DIFF",
+    "its diff mentions EC30to60E2r2",
+    "also merged just before the same test started failing on pm-gpu (2026-12-04)"
+   ],
+   "against": [
+    "the same test started failing on chrysalis (2026-12-02) without this change (it was not in that build's onset range)"
+   ],
+   "log_paths": [],
    "n": 3
   },
   {
@@ -54964,6 +55308,31 @@
     "pm-gpu"
    ],
    "new": 0,
+   "key": "expected|#9177",
+   "n_tests": 2,
+   "builds": [
+    "pm-gpu / e3sm_eamxx_v1_long_master_gnugpu",
+    "pm-gpu / e3sm_eamxx_v1_master_gnugpu"
+   ],
+   "kinds": {
+    "diff": 3
+   },
+   "first_onset": "2026-12-03",
+   "last_onset": "2026-12-03",
+   "ids": [
+    "#9177"
+   ],
+   "confidence": "",
+   "evidence": [
+    "touches eamxx (12 files)",
+    "changes shared infrastructure",
+    "edits machine configuration",
+    "declared non-BFB and the test shows a baseline DIFF"
+   ],
+   "against": [
+    "the same test started failing on chrysalis (2026-12-04) without this change (it was not in that build's onset range)"
+   ],
+   "log_paths": [],
    "n": 3
   },
   {
@@ -54980,6 +55349,29 @@
     "pm-cpu"
    ],
    "new": 0,
+   "key": "expected|#8870|#9106|#9208",
+   "n_tests": 2,
+   "builds": [
+    "pm-cpu / e3sm_integration_next_intel"
+   ],
+   "kinds": {
+    "diff": 2
+   },
+   "first_onset": "2026-12-03",
+   "last_onset": "2026-12-03",
+   "ids": [
+    "#9208",
+    "#9106",
+    "#8870"
+   ],
+   "confidence": "",
+   "evidence": [
+    "touches mpas-ocean, mpas-seaice (46 files)",
+    "declared non-BFB and the test shows a baseline DIFF",
+    "its diff mentions oQU240"
+   ],
+   "against": [],
+   "log_paths": [],
    "n": 2
   },
   {
@@ -54996,6 +55388,28 @@
     "pm-cpu"
    ],
    "new": 0,
+   "key": "expected|#8047",
+   "n_tests": 2,
+   "builds": [
+    "pm-cpu / e3sm_prod_next_intel"
+   ],
+   "kinds": {
+    "diff": 2
+   },
+   "first_onset": "2026-12-04",
+   "last_onset": "2026-12-04",
+   "ids": [
+    "#8047"
+   ],
+   "confidence": "high",
+   "evidence": [
+    "touches mpas-ocean (25 files)",
+    "changes shared infrastructure",
+    "declared non-BFB and the test shows a baseline DIFF",
+    "its diff mentions IcoswISC30E3r5"
+   ],
+   "against": [],
+   "log_paths": [],
    "n": 2
   },
   {
@@ -55011,6 +55425,27 @@
     "pm-cpu"
    ],
    "new": 0,
+   "key": "expected|#8870|#9106",
+   "n_tests": 1,
+   "builds": [
+    "pm-cpu / e3sm_integration_next_intel"
+   ],
+   "kinds": {
+    "diff": 1
+   },
+   "first_onset": "2026-12-03",
+   "last_onset": "2026-12-03",
+   "ids": [
+    "#9106",
+    "#8870"
+   ],
+   "confidence": "",
+   "evidence": [
+    "touches eamxx (5 files)",
+    "declared non-BFB and the test shows a baseline DIFF"
+   ],
+   "against": [],
+   "log_paths": [],
    "n": 1
   },
   {
@@ -55054,6 +55489,33 @@
     "ghci-intel"
    ],
    "new": 0,
+   "key": "suspected|#9143|#9230|#9262|#9270|#9271",
+   "n_tests": 8,
+   "builds": [
+    "ghci-cuda / scream_unit_tests_full_debug",
+    "ghci-cuda / scream_unit_tests_release",
+    "ghci-hip / scream_unit_tests_release",
+    "ghci-intel / scream_unit_tests_release"
+   ],
+   "kinds": {
+    "unknown": 27
+   },
+   "first_onset": "2026-12-04",
+   "last_onset": "2026-12-04",
+   "ids": [
+    "#9230",
+    "#9270",
+    "#9143",
+    "#9271",
+    "#9262"
+   ],
+   "confidence": "low",
+   "evidence": [
+    "touches eamxx (4 files)",
+    "changes shared infrastructure"
+   ],
+   "against": [],
+   "log_paths": [],
    "n": 27
   },
   {
@@ -55082,6 +55544,31 @@
     "ghci-gnu"
    ],
    "new": 0,
+   "key": "suspected|#9106|#9230|#9262|#9270|#9271",
+   "n_tests": 7,
+   "builds": [
+    "ghci-gnu / scream_unit_tests_full_debug",
+    "ghci-gnu / scream_unit_tests_release"
+   ],
+   "kinds": {
+    "unknown": 14
+   },
+   "first_onset": "2026-12-04",
+   "last_onset": "2026-12-04",
+   "ids": [
+    "#9230",
+    "#9270",
+    "#9271",
+    "#9262",
+    "#9106"
+   ],
+   "confidence": "low",
+   "evidence": [
+    "touches eamxx (4 files)",
+    "changes shared infrastructure"
+   ],
+   "against": [],
+   "log_paths": [],
    "n": 14
   },
   {
@@ -55089,7 +55576,7 @@
    "label": "Probably a code change (not pinned to one change)",
    "group": "one of #9251 odiazib, #9230 bartgol, #9270 tcclevenger, #9143 whannah1, #8814 whannah1",
    "why": "Failing since 2026-12-05 (last passed 2026-12-03). Candidates in the onset range: #9251 by odiazib (E3SM-Project:odiazib/eamxx/convective_transport_options) [touches eamxx (3 files), changes shared infrastructure]; #9230 by bartgol (E3SM-Project:bartgol/eamxx/dexpr-free-functions) [touches eamxx (4 files), changes shared infrastructure]; #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration]; #9143 by whannah1 (E3SM-Project:whannah/eamxx/fix-beta-F-compsets) [touches eamxx (1 files), changes shared infrastructure]; #8814 by whannah1 (E3SM-Project:whannah/eamxx/add-rayleigh-friction) [touches eamxx (27 files)]. Not named because its score (4.75) is below the naming threshold (5.0); 13 other change(s) score within 1.5 of it; for a crash or build failure, touching the component alone is not enough, and there is no log, diff or cross-site evidence.",
-   "action": "Bisect the onset range master@Dec 03, 2026 - 03:06 EST..22 hours ago (22 changes) starting with the candidates, or rerun with each candidate reverted.",
+   "action": "Bisect the onset range master@Dec 03, 2026 - 03:06 EST..23 hours ago (22 changes) starting with the candidates, or rerun with each candidate reverted.",
    "members": [
     402,
     403,
@@ -55107,6 +55594,30 @@
     "ghci-hip"
    ],
    "new": 0,
+   "key": "suspected|#8814|#9143|#9230|#9251|#9270",
+   "n_tests": 11,
+   "builds": [
+    "ghci-hip / scream_unit_tests_full_debug"
+   ],
+   "kinds": {
+    "unknown": 11
+   },
+   "first_onset": "2026-12-05",
+   "last_onset": "2026-12-05",
+   "ids": [
+    "#9251",
+    "#9230",
+    "#9270",
+    "#9143",
+    "#8814"
+   ],
+   "confidence": "low",
+   "evidence": [
+    "touches eamxx (3 files)",
+    "changes shared infrastructure"
+   ],
+   "against": [],
+   "log_paths": [],
    "n": 11
   },
   {
@@ -55122,6 +55633,30 @@
     "chrysalis"
    ],
    "new": 0,
+   "key": "suspected|#9177|#9256",
+   "n_tests": 1,
+   "builds": [
+    "chrysalis / e3sm_eamxx_mam4xx_long_runtime_master_intel"
+   ],
+   "kinds": {
+    "run": 1
+   },
+   "first_onset": "2026-12-02",
+   "last_onset": "2026-12-02",
+   "ids": [
+    "#9177",
+    "#9256"
+   ],
+   "confidence": "low",
+   "evidence": [
+    "touches eamxx (12 files)",
+    "changes shared infrastructure",
+    "edits machine configuration"
+   ],
+   "against": [],
+   "log_paths": [
+    "/lcrc/group/e3sm/e3smtest/scratch/chrys/SMS_D_Ld40.ne4pg2_oQU480.F2010-EAMxx-MAM4xx-MPASSI.chrysalis_intel.eamxx-L72.JMasterEamxx_mam4xx_long_runtime20261205_075623/run/e3sm.log.1341371.261205-080507"
+   ],
    "n": 1
   },
   {
@@ -55137,6 +55672,30 @@
     "mappy"
    ],
    "new": 0,
+   "key": "suspected|#9208|#9274",
+   "n_tests": 1,
+   "builds": [
+    "mappy / e3sm_developer_next_gnu"
+   ],
+   "kinds": {
+    "unknown": 1
+   },
+   "first_onset": "2026-12-03",
+   "last_onset": "2026-12-03",
+   "ids": [
+    "#9208",
+    "#9274"
+   ],
+   "confidence": "low",
+   "evidence": [
+    "touches mpas-albany-landice, mpas-ocean (46 files)",
+    "its diff mentions oQU240wLI",
+    "also merged just before the same test started failing on pm-cpu (2026-12-03)"
+   ],
+   "against": [
+    "the same test passes on pm-cpu with this change included"
+   ],
+   "log_paths": [],
    "n": 1
   },
   {
@@ -55152,6 +55711,29 @@
     "pm-cpu"
    ],
    "new": 0,
+   "key": "suspected|#8870|#9210|#9271",
+   "n_tests": 1,
+   "builds": [
+    "pm-cpu / e3sm_integration_next_intel"
+   ],
+   "kinds": {
+    "diff": 1
+   },
+   "first_onset": "2026-12-03",
+   "last_onset": "2026-12-03",
+   "ids": [
+    "#8870",
+    "#9271",
+    "#9210"
+   ],
+   "confidence": "low",
+   "evidence": [
+    "declared non-BFB and the test shows a baseline DIFF",
+    "label matches eam",
+    "also merged just before the same test started failing on chrysalis (2026-12-03)"
+   ],
+   "against": [],
+   "log_paths": [],
    "n": 1
   },
   {
@@ -55173,6 +55755,21 @@
     "chrysalis"
    ],
    "new": 0,
+   "key": "machine|chrysalis",
+   "n_tests": 7,
+   "builds": [
+    "chrysalis / e3sm_eamxx_v1_master_intel"
+   ],
+   "kinds": {
+    "diff": 7
+   },
+   "first_onset": "2026-12-04",
+   "last_onset": "2026-12-04",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
    "n": 7
   },
   {
@@ -55194,6 +55791,21 @@
     "pm-cpu"
    ],
    "new": 0,
+   "key": "machine|pm-cpu",
+   "n_tests": 7,
+   "builds": [
+    "pm-cpu / e3sm_prod_next_intel"
+   ],
+   "kinds": {
+    "diff": 7
+   },
+   "first_onset": "2026-12-04",
+   "last_onset": "2026-12-04",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
    "n": 7
   },
   {
@@ -55213,6 +55825,21 @@
     "pm-gpu"
    ],
    "new": 0,
+   "key": "machine|pm-gpu",
+   "n_tests": 5,
+   "builds": [
+    "pm-gpu / e3sm_eamxx_large_master_gnugpu"
+   ],
+   "kinds": {
+    "diff": 5
+   },
+   "first_onset": "2026-12-04",
+   "last_onset": "2026-12-04",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
    "n": 5
   },
   {
@@ -55229,6 +55856,22 @@
     "ghci-cuda"
    ],
    "new": 0,
+   "key": "intermittent|homme_shoc_cld_spa_p3_rrtmgp_zm_mam4_wetscav_baseline_cmp",
+   "n_tests": 1,
+   "builds": [
+    "ghci-cuda / scream_unit_tests_full_debug",
+    "ghci-cuda / scream_unit_tests_release"
+   ],
+   "kinds": {
+    "unknown": 2
+   },
+   "first_onset": "2026-12-04",
+   "last_onset": "2026-12-04",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
    "n": 2
   },
   {
@@ -55244,6 +55887,23 @@
     "polaris"
    ],
    "new": 1,
+   "key": "preexisting|known failure: PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA",
+   "n_tests": 1,
+   "builds": [
+    "polaris / e3sm_integration_next_gnu"
+   ],
+   "kinds": {
+    "run": 1
+   },
+   "first_onset": "2026-12-05",
+   "last_onset": "2026-12-05",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [
+    "/eagle/E3SMinput/azamat/scratch/polaris/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.polaris_gnu.JNextIntegration20261204_070806/run/case2run/e3sm.log.7949331.261204-163720"
+   ],
    "n": 1
   },
   {
@@ -55259,6 +55919,23 @@
     "pm-cpu"
    ],
    "new": 1,
+   "key": "unknown|pm-cpu: 2026-12-04 19:14:43: ERROR: RUN FAIL: Command 'srun --label -n 128 -N 1 --kill-on-bad-exit -c 2 --cpu-bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ly2_P1x1.1x1_smallvilleIA.I20TRGSWCNPCROP.pm-cpu_nvidia.elm-lulcc_sville.JNextDevelope",
+   "n_tests": 1,
+   "builds": [
+    "pm-cpu / e3sm_developer_next_nvidia"
+   ],
+   "kinds": {
+    "run": 1
+   },
+   "first_onset": "2026-12-05",
+   "last_onset": "2026-12-05",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS.f19_g16.I1850CNECACTCBC.pm-cpu_nvidia.elm-eca.JNextDeveloper20261203_211614/run/e3sm.log.62594464.261204-191352"
+   ],
    "n": 1
   },
   {
@@ -55274,6 +55951,23 @@
     "pm-cpu"
    ],
    "new": 1,
+   "key": "unknown|pm-cpu: 2026-12-04 20:35:47: ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld2.ne30pg2_r05_IcoswISC30E3r5.BGCEXP_CNTL_CNPECACNT_1850.pm-cpu_intel.elm-bgcexp.C.JNextIntegration20261204_185229/bld/e3sm.bldlog.261204-195331",
+   "n_tests": 1,
+   "builds": [
+    "pm-cpu / e3sm_integration_next_intel"
+   ],
+   "kinds": {
+    "build": 1
+   },
+   "first_onset": "2026-12-05",
+   "last_onset": "2026-12-05",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld2.ne30pg2_r05_IcoswISC30E3r5.BGCEXP_CNTL_CNPECACNT_1850.pm-cpu_intel.elm-bgcexp.C.JNextIntegration20261204_185229/bld/e3sm.bldlog.261204-195331"
+   ],
    "n": 1
   },
   {
@@ -55302,6 +55996,22 @@
     "pm-cpu"
    ],
    "new": 0,
+   "key": "preexisting|pm-cpu / e3sm_eamxx_v1_medres_master_gnu",
+   "n_tests": 14,
+   "builds": [
+    "pm-cpu / e3sm_eamxx_v1_medres_master_gnu"
+   ],
+   "kinds": {
+    "diff": 6,
+    "unknown": 8
+   },
+   "first_onset": "",
+   "last_onset": "",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
    "n": 14
   },
   {
@@ -55328,6 +56038,21 @@
     "pm-cpu"
    ],
    "new": 0,
+   "key": "preexisting|pm-cpu / e3sm_developer_next_nvidia",
+   "n_tests": 12,
+   "builds": [
+    "pm-cpu / e3sm_developer_next_nvidia"
+   ],
+   "kinds": {
+    "unknown": 12
+   },
+   "first_onset": "",
+   "last_onset": "",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
    "n": 12
   },
   {
@@ -55347,6 +56072,25 @@
     "pm-cpu"
    ],
    "new": 0,
+   "key": "preexisting|pm-cpu / e3sm_integration_next_intel",
+   "n_tests": 5,
+   "builds": [
+    "pm-cpu / e3sm_integration_next_intel"
+   ],
+   "kinds": {
+    "diff": 3,
+    "run": 2
+   },
+   "first_onset": "",
+   "last_onset": "",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.pm-cpu_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.C.JNextIntegration20261203_191055/run/e3sm.log.62578570.261204-051919",
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JNextIntegration20261203_191055/run/e3sm.log.62578735.261204-150309"
+   ],
    "n": 5
   },
   {
@@ -55364,6 +56108,21 @@
     "aurora"
    ],
    "new": 0,
+   "key": "preexisting|aurora / e3sm_integration_next_intel",
+   "n_tests": 3,
+   "builds": [
+    "aurora / e3sm_integration_next_intel"
+   ],
+   "kinds": {
+    "unknown": 3
+   },
+   "first_onset": "",
+   "last_onset": "",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
    "n": 3
   },
   {
@@ -55381,6 +56140,21 @@
     "improv"
    ],
    "new": 0,
+   "key": "preexisting|improv / e3sm_extra_coverage_next_gnu",
+   "n_tests": 3,
+   "builds": [
+    "improv / e3sm_extra_coverage_next_gnu"
+   ],
+   "kinds": {
+    "unknown": 3
+   },
+   "first_onset": "",
+   "last_onset": "",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
    "n": 3
   },
   {
@@ -55398,6 +56172,21 @@
     "polaris"
    ],
    "new": 0,
+   "key": "preexisting|polaris / e3sm_integration_next_gnu",
+   "n_tests": 3,
+   "builds": [
+    "polaris / e3sm_integration_next_gnu"
+   ],
+   "kinds": {
+    "unknown": 3
+   },
+   "first_onset": "",
+   "last_onset": "",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
    "n": 3
   },
   {
@@ -55414,6 +56203,21 @@
     "chrysalis"
    ],
    "new": 0,
+   "key": "preexisting|chrysalis / e3sm_integration_master_intel",
+   "n_tests": 2,
+   "builds": [
+    "chrysalis / e3sm_integration_master_intel"
+   ],
+   "kinds": {
+    "unknown": 2
+   },
+   "first_onset": "",
+   "last_onset": "",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
    "n": 2
   },
   {
@@ -55430,6 +56234,21 @@
     "chrysalis"
    ],
    "new": 0,
+   "key": "preexisting|chrysalis / e3sm_integration_next_intel",
+   "n_tests": 2,
+   "builds": [
+    "chrysalis / e3sm_integration_next_intel"
+   ],
+   "kinds": {
+    "unknown": 2
+   },
+   "first_onset": "",
+   "last_onset": "",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
    "n": 2
   },
   {
@@ -55446,6 +56265,21 @@
     "pm-cpu"
    ],
    "new": 0,
+   "key": "preexisting|pm-cpu / e3sm_developer_next_gnu",
+   "n_tests": 2,
+   "builds": [
+    "pm-cpu / e3sm_developer_next_gnu"
+   ],
+   "kinds": {
+    "diff": 2
+   },
+   "first_onset": "",
+   "last_onset": "",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
    "n": 2
   },
   {
@@ -55462,6 +56296,21 @@
     "pm-cpu"
    ],
    "new": 0,
+   "key": "preexisting|pm-cpu / e3sm_landice_developer_next_gnu",
+   "n_tests": 1,
+   "builds": [
+    "pm-cpu / e3sm_landice_developer_next_gnu"
+   ],
+   "kinds": {
+    "unknown": 2
+   },
+   "first_onset": "",
+   "last_onset": "",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
    "n": 2
   },
   {
@@ -55478,6 +56327,21 @@
     "pm-cpu"
    ],
    "new": 0,
+   "key": "preexisting|pm-cpu / e3sm_bench_hires_tiny_next_intel",
+   "n_tests": 2,
+   "builds": [
+    "pm-cpu / e3sm_bench_hires_tiny_next_intel"
+   ],
+   "kinds": {
+    "unknown": 2
+   },
+   "first_onset": "",
+   "last_onset": "",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
    "n": 2
   },
   {
@@ -55493,6 +56357,21 @@
     "pm-cpu"
    ],
    "new": 0,
+   "key": "preexisting|pm-cpu / e3sm_superbfb_next_intel",
+   "n_tests": 1,
+   "builds": [
+    "pm-cpu / e3sm_superbfb_next_intel"
+   ],
+   "kinds": {
+    "unknown": 1
+   },
+   "first_onset": "",
+   "last_onset": "",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
    "n": 1
   },
   {
@@ -55508,6 +56387,21 @@
     "chrysalis"
    ],
    "new": 0,
+   "key": "preexisting|chrysalis / e3sm_landice_developer_next_gnu",
+   "n_tests": 1,
+   "builds": [
+    "chrysalis / e3sm_landice_developer_next_gnu"
+   ],
+   "kinds": {
+    "unknown": 1
+   },
+   "first_onset": "",
+   "last_onset": "",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
    "n": 1
   },
   {
@@ -55523,6 +56417,21 @@
     "mappy"
    ],
    "new": 0,
+   "key": "preexisting|mappy / e3sm_developer_master_gnu",
+   "n_tests": 1,
+   "builds": [
+    "mappy / e3sm_developer_master_gnu"
+   ],
+   "kinds": {
+    "unknown": 1
+   },
+   "first_onset": "",
+   "last_onset": "",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
    "n": 1
   },
   {
@@ -55538,6 +56447,21 @@
     "mappy"
    ],
    "new": 0,
+   "key": "preexisting|mappy / e3sm_developer_next_gnu",
+   "n_tests": 1,
+   "builds": [
+    "mappy / e3sm_developer_next_gnu"
+   ],
+   "kinds": {
+    "unknown": 1
+   },
+   "first_onset": "",
+   "last_onset": "",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
    "n": 1
   },
   {
@@ -55553,6 +56477,21 @@
     "pm-cpu"
    ],
    "new": 0,
+   "key": "preexisting|known failure: ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.elm-elm_gsw_I1850GSWCNPPHSWFMCROP",
+   "n_tests": 1,
+   "builds": [
+    "pm-cpu / e3sm_integration_next_intel"
+   ],
+   "kinds": {
+    "unknown": 1
+   },
+   "first_onset": "2026-12-03",
+   "last_onset": "2026-12-03",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
    "n": 1
   },
   {
@@ -55568,6 +56507,21 @@
     "pm-cpu"
    ],
    "new": 0,
+   "key": "preexisting|known failure: ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.elm-elm_wc_I1850WCCNPPHSWFMCROP",
+   "n_tests": 1,
+   "builds": [
+    "pm-cpu / e3sm_integration_next_intel"
+   ],
+   "kinds": {
+    "unknown": 1
+   },
+   "first_onset": "2026-12-03",
+   "last_onset": "2026-12-03",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
    "n": 1
   },
   {
@@ -55583,6 +56537,21 @@
     "pm-cpu"
    ],
    "new": 0,
+   "key": "unknown|pm-cpu: unknown",
+   "n_tests": 1,
+   "builds": [
+    "pm-cpu / e3sm_prod_maint-3_0_intel"
+   ],
+   "kinds": {
+    "unknown": 1
+   },
+   "first_onset": "2026-12-04",
+   "last_onset": "2026-12-04",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
    "n": 1
   },
   {
@@ -55598,6 +56567,23 @@
     "pm-cpu"
    ],
    "new": 0,
+   "key": "unknown|pm-cpu: 2026-12-04 00:47:49: ERROR: RUN FAIL: Command 'srun --label -n 1024 -N 8 --kill-on-bad-exit -c 2 --cpu-bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld2.ne30pg2_r05_IcoswISC30E3r5.BGCEXP_CNTL_CNPECACNT_1850.pm-cpu_intel.elm-bgcexp.C.J",
+   "n_tests": 1,
+   "builds": [
+    "pm-cpu / e3sm_integration_next_intel"
+   ],
+   "kinds": {
+    "run": 1
+   },
+   "first_onset": "2026-12-05",
+   "last_onset": "2026-12-05",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld2.ne30pg2_r05_IcoswISC30E3r5.BGCEXP_CNTL_CNPECACNT_1850.pm-cpu_intel.elm-bgcexp.C.JNextIntegration20261203_191055/run/e3sm.log.62588270.261204-001732"
+   ],
    "n": 1
   }
  ]

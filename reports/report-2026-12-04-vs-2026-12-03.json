@@ -7,8 +7,8 @@
   "cdash_url": "https://my.cdash.org",
   "cdash_project": "E3SM",
   "profile": "builtin:e3sm",
-  "generated": "2026-12-06T06:14:45+00:00",
-  "version": "0.8.0",
+  "generated": "2026-12-06T06:54:01+00:00",
+  "version": "0.9.0",
   "notes": [],
   "api_calls": 563,
   "days": [
@@ -2939,8 +2939,8 @@
    "n_files": 41,
    "areas": [
     "mpas-ocean",
-    "mpas-seaice",
-    "mpas-albany-landice"
+    "mpas-albany-landice",
+    "mpas-seaice"
    ],
    "sample_files": [
     "components/mpas-framework/src/framework/Makefile",
@@ -23786,14 +23786,14 @@
    "missing": [],
    "peers": [
     {
-     "site": "chrysalis",
-     "day": "2026-12-03",
-     "range": "f2708b1eead2..b6f26158f809"
-    },
-    {
      "site": "pm-cpu",
      "day": "2026-12-03",
      "range": "013cccb20653..f203348d4571"
+    },
+    {
+     "site": "chrysalis",
+     "day": "2026-12-03",
+     "range": "f2708b1eead2..b6f26158f809"
     }
    ],
    "cause": {
@@ -23952,14 +23952,14 @@
    "missing": [],
    "peers": [
     {
-     "site": "chrysalis",
-     "day": "2026-12-02",
-     "range": "29181720712f..f2708b1eead2"
-    },
-    {
      "site": "pm-cpu",
      "day": "2026-12-03",
      "range": "013cccb20653..f203348d4571"
+    },
+    {
+     "site": "chrysalis",
+     "day": "2026-12-02",
+     "range": "29181720712f..f2708b1eead2"
     }
    ],
    "cause": {
@@ -24118,6 +24118,11 @@
    "missing": [],
    "peers": [
     {
+     "site": "pm-cpu",
+     "day": "2026-12-03",
+     "range": "013cccb20653..f203348d4571"
+    },
+    {
      "site": "chrysalis",
      "day": "2026-12-02",
      "range": "29181720712f..f2708b1eead2"
@@ -24126,11 +24131,6 @@
      "site": "pm-cpu",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
-    },
-    {
-     "site": "pm-cpu",
-     "day": "2026-12-03",
-     "range": "013cccb20653..f203348d4571"
     }
    ],
    "cause": {
@@ -24278,17 +24278,17 @@
    "missing": [],
    "peers": [
     {
-     "site": "chrysalis",
-     "day": "2026-12-03",
-     "range": "f2708b1eead2..b6f26158f809"
-    },
-    {
      "site": "pm-cpu",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
      "site": "mappy",
+     "day": "2026-12-03",
+     "range": "f2708b1eead2..b6f26158f809"
+    },
+    {
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -24438,7 +24438,7 @@
    "missing": [],
    "peers": [
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
@@ -24448,7 +24448,7 @@
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -25148,14 +25148,14 @@
    "missing": [],
    "peers": [
     {
-     "site": "chrysalis",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
-    },
-    {
      "site": "pm-cpu",
      "day": "2026-12-03",
      "range": "013cccb20653..f203348d4571"
+    },
+    {
+     "site": "chrysalis",
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
     }
    ],
    "cause": {
@@ -26541,12 +26541,12 @@
     {
      "site": "pm-cpu",
      "day": "2026-12-03",
-     "range": "f2708b1eead2..b6f26158f809"
+     "range": "013cccb20653..f203348d4571"
     },
     {
      "site": "pm-cpu",
      "day": "2026-12-03",
-     "range": "013cccb20653..f203348d4571"
+     "range": "f2708b1eead2..b6f26158f809"
     }
    ],
    "cause": {
@@ -26798,14 +26798,14 @@
    "missing": [],
    "peers": [
     {
-     "site": "chrysalis",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
-    },
-    {
      "site": "pm-cpu",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
+    },
+    {
+     "site": "chrysalis",
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
     },
     {
      "site": "mappy",
@@ -26958,17 +26958,17 @@
    "missing": [],
    "peers": [
     {
-     "site": "mappy",
-     "day": "2026-12-03",
-     "range": "f2708b1eead2..b6f26158f809"
-    },
-    {
      "site": "chrysalis",
      "day": "2026-12-04",
      "range": "fb1596f32c70..87a98836ef6c"
     },
     {
      "site": "pm-cpu",
+     "day": "2026-12-03",
+     "range": "f2708b1eead2..b6f26158f809"
+    },
+    {
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -30154,7 +30154,7 @@
    "missing": [],
    "peers": [
     {
-     "site": "chrysalis",
+     "site": "pm-cpu",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
@@ -30164,7 +30164,7 @@
      "range": "fb1596f32c70..87a98836ef6c"
     },
     {
-     "site": "pm-cpu",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -30319,12 +30319,12 @@
      "range": "fb1596f32c70..87a98836ef6c"
     },
     {
-     "site": "pm-cpu",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "pm-cpu",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -31956,12 +31956,12 @@
    "missing": [],
    "peers": [
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -32358,11 +32358,6 @@
    "peers": [
     {
      "site": "chrysalis",
-     "day": "2026-12-02",
-     "range": "29181720712f..f2708b1eead2"
-    },
-    {
-     "site": "chrysalis",
      "day": "2026-12-04",
      "range": "fb1596f32c70..87a98836ef6c"
     },
@@ -32370,6 +32365,11 @@
      "site": "pm-cpu",
      "day": "2026-12-03",
      "range": "013cccb20653..f203348d4571"
+    },
+    {
+     "site": "chrysalis",
+     "day": "2026-12-02",
+     "range": "29181720712f..f2708b1eead2"
     }
    ],
    "cause": {
@@ -32518,16 +32518,16 @@
    "peers": [
     {
      "site": "chrysalis",
-     "day": "2026-12-03",
-     "range": "f2708b1eead2..b6f26158f809"
-    },
-    {
-     "site": "chrysalis",
      "day": "2026-12-04",
      "range": "fb1596f32c70..87a98836ef6c"
     },
     {
      "site": "mappy",
+     "day": "2026-12-03",
+     "range": "f2708b1eead2..b6f26158f809"
+    },
+    {
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -32677,17 +32677,17 @@
    "missing": [],
    "peers": [
     {
-     "site": "mappy",
-     "day": "2026-12-03",
-     "range": "f2708b1eead2..b6f26158f809"
-    },
-    {
      "site": "chrysalis",
      "day": "2026-12-04",
      "range": "fb1596f32c70..87a98836ef6c"
     },
     {
      "site": "chrysalis",
+     "day": "2026-12-03",
+     "range": "f2708b1eead2..b6f26158f809"
+    },
+    {
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -33644,13 +33644,13 @@
    "peers": [
     {
      "site": "chrysalis",
-     "day": "2026-12-02",
-     "range": "29181720712f..f2708b1eead2"
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
     },
     {
      "site": "chrysalis",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
+     "day": "2026-12-02",
+     "range": "29181720712f..f2708b1eead2"
     },
     {
      "site": "pm-cpu",
@@ -36785,6 +36785,40 @@
     "pm-gpu"
    ],
    "new": 64,
+   "key": "expected|#8799|#8870|#9106",
+   "n_tests": 37,
+   "builds": [
+    "chrysalis / e3sm_eamxx_mam4xx_lowres_debug_master_intel",
+    "chrysalis / e3sm_eamxx_v1_master_intel",
+    "chrysalis / e3sm_integration_master_intel",
+    "chrysalis / e3sm_integration_next_intel",
+    "chrysalis / e3sm_prod_next_intel",
+    "mappy / e3sm_developer_next_gnu",
+    "pm-cpu / e3sm_developer_next_gnu",
+    "pm-cpu / e3sm_integration_next_intel",
+    "pm-gpu / e3sm_eamxx_v1_master_gnugpu"
+   ],
+   "kinds": {
+    "diff": 75
+   },
+   "first_onset": "2026-12-03",
+   "last_onset": "2026-12-04",
+   "ids": [
+    "#9106",
+    "#8870",
+    "#8799"
+   ],
+   "confidence": "",
+   "evidence": [
+    "touches eamxx (5 files)",
+    "declared non-BFB and the test shows a baseline DIFF",
+    "also merged just before the same test started failing on chrysalis (2026-12-03), mappy (2026-12-03), pm-cpu (2026-12-03)",
+    "also merged just before the same test started failing on chrysalis (2026-12-04), mappy (2026-12-03), pm-cpu (2026-12-03)"
+   ],
+   "against": [
+    "the same test started failing on chrysalis (2026-12-02) without this change (it was not in that build's onset range)"
+   ],
+   "log_paths": [],
    "n": 75
   },
   {
@@ -36831,6 +36865,33 @@
     "ghci-intel"
    ],
    "new": 30,
+   "key": "suspected|#9143|#9230|#9262|#9270|#9271",
+   "n_tests": 8,
+   "builds": [
+    "ghci-cuda / scream_unit_tests_full_debug",
+    "ghci-cuda / scream_unit_tests_release",
+    "ghci-hip / scream_unit_tests_release",
+    "ghci-intel / scream_unit_tests_release"
+   ],
+   "kinds": {
+    "unknown": 30
+   },
+   "first_onset": "2026-12-04",
+   "last_onset": "2026-12-04",
+   "ids": [
+    "#9230",
+    "#9270",
+    "#9143",
+    "#9271",
+    "#9262"
+   ],
+   "confidence": "low",
+   "evidence": [
+    "touches eamxx (4 files)",
+    "changes shared infrastructure"
+   ],
+   "against": [],
+   "log_paths": [],
    "n": 30
   },
   {
@@ -36863,6 +36924,35 @@
     "ghci-gnu"
    ],
    "new": 17,
+   "key": "suspected|#9106|#9230|#9262|#9270|#9271",
+   "n_tests": 9,
+   "builds": [
+    "aurora / e3sm_gpucxx_master_intelgpu",
+    "ghci-gnu / scream_unit_tests_full_debug",
+    "ghci-gnu / scream_unit_tests_release"
+   ],
+   "kinds": {
+    "unknown": 16,
+    "run": 1
+   },
+   "first_onset": "2026-12-04",
+   "last_onset": "2026-12-04",
+   "ids": [
+    "#9230",
+    "#9270",
+    "#9271",
+    "#9262",
+    "#9106"
+   ],
+   "confidence": "low",
+   "evidence": [
+    "touches eamxx (4 files)",
+    "changes shared infrastructure"
+   ],
+   "against": [],
+   "log_paths": [
+    "/lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/run/e3sm.log.9159652.261204-074114"
+   ],
    "n": 17
   },
   {
@@ -36907,6 +36997,34 @@
     "pm-gpu"
    ],
    "new": 9,
+   "key": "expected|#9208",
+   "n_tests": 18,
+   "builds": [
+    "chrysalis / e3sm_eamxx_v1_master_intel",
+    "chrysalis / e3sm_integration_next_intel",
+    "chrysalis / e3sm_prod_next_intel",
+    "mappy / e3sm_developer_next_gnu",
+    "pm-cpu / e3sm_developer_next_gnu",
+    "pm-cpu / e3sm_prod_next_intel",
+    "pm-gpu / e3sm_eamxx_v1_master_gnugpu"
+   ],
+   "kinds": {
+    "diff": 27
+   },
+   "first_onset": "2026-12-03",
+   "last_onset": "2026-12-04",
+   "ids": [
+    "#9208"
+   ],
+   "confidence": "high",
+   "evidence": [
+    "declared non-BFB and the test shows a baseline DIFF",
+    "touches mpas-ocean, mpas-seaice (46 files)",
+    "also merged just before the same test started failing on chrysalis (2026-12-03)",
+    "its diff mentions oQU240wLI"
+   ],
+   "against": [],
+   "log_paths": [],
    "n": 27
   },
   {
@@ -36928,6 +37046,21 @@
     "chrysalis"
    ],
    "new": 7,
+   "key": "machine|chrysalis",
+   "n_tests": 7,
+   "builds": [
+    "chrysalis / e3sm_eamxx_v1_master_intel"
+   ],
+   "kinds": {
+    "diff": 7
+   },
+   "first_onset": "2026-12-04",
+   "last_onset": "2026-12-04",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
    "n": 7
   },
   {
@@ -36947,6 +37080,24 @@
     "pm-gpu"
    ],
    "new": 5,
+   "key": "machine|pm-gpu",
+   "n_tests": 5,
+   "builds": [
+    "pm-gpu / e3sm_eamxx_large_master_gnugpu"
+   ],
+   "kinds": {
+    "diff": 4,
+    "run": 1
+   },
+   "first_onset": "2026-12-04",
+   "last_onset": "2026-12-04",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-gpu/SMS.ne256pg2_ne256pg2.F2010-SCREAMv1.pm-gpu_gnugpu.C.JMasterEamxx_large20261203_210041/run/e3sm.log.62584301.261204-113540"
+   ],
    "n": 5
   },
   {
@@ -36964,6 +37115,29 @@
     "ghci-gnu"
    ],
    "new": 3,
+   "key": "suspected|#9270",
+   "n_tests": 1,
+   "builds": [
+    "ghci-gnu / scream_unit_tests_debug_nopack_fpe",
+    "ghci-gnu / scream_unit_tests_full_debug",
+    "ghci-gnu / scream_unit_tests_full_sp_debug"
+   ],
+   "kinds": {
+    "unknown": 3
+   },
+   "first_onset": "2026-12-04",
+   "last_onset": "2026-12-04",
+   "ids": [
+    "#9270"
+   ],
+   "confidence": "low",
+   "evidence": [
+    "touches eamxx (1 files)",
+    "edits machine configuration",
+    "edits the ghci-gnu settings of a component this test builds (ghci-gnu.cmake)"
+   ],
+   "against": [],
+   "log_paths": [],
    "n": 3
   },
   {
@@ -36980,6 +37154,22 @@
     "ghci-cuda"
    ],
    "new": 2,
+   "key": "intermittent|homme_shoc_cld_spa_p3_rrtmgp_zm_mam4_wetscav_baseline_cmp",
+   "n_tests": 1,
+   "builds": [
+    "ghci-cuda / scream_unit_tests_full_debug",
+    "ghci-cuda / scream_unit_tests_release"
+   ],
+   "kinds": {
+    "unknown": 2
+   },
+   "first_onset": "2026-12-04",
+   "last_onset": "2026-12-04",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
    "n": 2
   },
   {
@@ -37002,6 +37192,35 @@
     "pm-cpu"
    ],
    "new": 1,
+   "key": "code|#9208",
+   "n_tests": 8,
+   "builds": [
+    "pm-cpu / e3sm_developer_next_gnu",
+    "pm-cpu / e3sm_prod_next_intel"
+   ],
+   "kinds": {
+    "build": 6,
+    "unknown": 1,
+    "run": 1
+   },
+   "first_onset": "2026-12-03",
+   "last_onset": "2026-12-04",
+   "ids": [
+    "#9208"
+   ],
+   "confidence": "high",
+   "evidence": [
+    "touches mpas-ocean, mpas-seaice (46 files)",
+    "its diff mentions oQU240wLI",
+    "its diff mentions IcoswISC30E3r5",
+    "touches mpas-albany-landice, mpas-ocean (46 files)"
+   ],
+   "against": [],
+   "log_paths": [
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ld5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222052",
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.GMPAS-JRA1p5-DIB-PISMF-DIS.pm-cpu_gnu.mpaso-ocn_glcshelf.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222341",
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.GMPAS-JRA1p5-DIB-PISMF-SIS.pm-cpu_gnu.mpaso-ocn_glcshelf.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222511"
+   ],
    "n": 8
   },
   {
@@ -37017,6 +37236,28 @@
     "chrysalis"
    ],
    "new": 1,
+   "key": "expected|#8047",
+   "n_tests": 1,
+   "builds": [
+    "chrysalis / e3sm_prod_bench_next_intel"
+   ],
+   "kinds": {
+    "diff": 1
+   },
+   "first_onset": "2026-12-04",
+   "last_onset": "2026-12-04",
+   "ids": [
+    "#8047"
+   ],
+   "confidence": "high",
+   "evidence": [
+    "touches mpas-ocean (25 files)",
+    "changes shared infrastructure",
+    "declared non-BFB and the test shows a baseline DIFF",
+    "its diff mentions IcoswISC30E3r5"
+   ],
+   "against": [],
+   "log_paths": [],
    "n": 1
   },
   {
@@ -37034,6 +37275,25 @@
     "pm-cpu"
    ],
    "new": 1,
+   "key": "machine|pm-cpu",
+   "n_tests": 3,
+   "builds": [
+    "pm-cpu / e3sm_developer_next_nvidia",
+    "pm-cpu / e3sm_prod_next_intel"
+   ],
+   "kinds": {
+    "build": 2,
+    "run": 1
+   },
+   "first_onset": "2026-12-01",
+   "last_onset": "2026-12-04",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-4xCO2.pm-cpu_intel.allactive-wcprod_1850_4xCO2.C.JNextProd20261203_194141/run/e3sm.log.62575310.261204-030753"
+   ],
    "n": 3
   },
   {
@@ -37049,6 +37309,27 @@
     "pm-cpu"
    ],
    "new": 0,
+   "key": "code|#9077",
+   "n_tests": 1,
+   "builds": [
+    "pm-cpu / homme_integration_next_gnu"
+   ],
+   "kinds": {
+    "unknown": 1
+   },
+   "first_onset": "2026-12-03",
+   "last_onset": "2026-12-03",
+   "ids": [
+    "#9077"
+   ],
+   "confidence": "high",
+   "evidence": [
+    "touches homme (14 files)",
+    "changes shared infrastructure",
+    "edits the pm-cpu settings of a component this test builds (pm-cpu-bfb.cmake)"
+   ],
+   "against": [],
+   "log_paths": [],
    "n": 1
   },
   {
@@ -37069,6 +37350,29 @@
     "pm-gpu"
    ],
    "new": 0,
+   "key": "expected|#9177|#9256",
+   "n_tests": 6,
+   "builds": [
+    "pm-gpu / e3sm_eamxx_v1_master_gnugpu"
+   ],
+   "kinds": {
+    "diff": 6
+   },
+   "first_onset": "2026-12-03",
+   "last_onset": "2026-12-03",
+   "ids": [
+    "#9177",
+    "#9256"
+   ],
+   "confidence": "",
+   "evidence": [
+    "touches eamxx (12 files)",
+    "changes shared infrastructure",
+    "edits machine configuration",
+    "declared non-BFB and the test shows a baseline DIFF"
+   ],
+   "against": [],
+   "log_paths": [],
    "n": 6
   },
   {
@@ -37087,6 +37391,32 @@
     "pm-gpu"
    ],
    "new": 0,
+   "key": "expected|#9177",
+   "n_tests": 3,
+   "builds": [
+    "chrysalis / e3sm_prod_next_intel",
+    "pm-gpu / e3sm_eamxx_v1_long_master_gnugpu",
+    "pm-gpu / e3sm_eamxx_v1_master_gnugpu"
+   ],
+   "kinds": {
+    "diff": 3
+   },
+   "first_onset": "2026-12-01",
+   "last_onset": "2026-12-03",
+   "ids": [
+    "#9177"
+   ],
+   "confidence": "medium",
+   "evidence": [
+    "touches eamxx (12 files)",
+    "changes shared infrastructure",
+    "edits machine configuration",
+    "declared non-BFB and the test shows a baseline DIFF"
+   ],
+   "against": [
+    "the same test started failing on pm-cpu (2026-12-03) without this change (it was not in that build's onset range)"
+   ],
+   "log_paths": [],
    "n": 3
   },
   {
@@ -37104,6 +37434,28 @@
     "pm-cpu"
    ],
    "new": 0,
+   "key": "expected|#9210",
+   "n_tests": 3,
+   "builds": [
+    "pm-cpu / e3sm_landice_developer_next_gnu"
+   ],
+   "kinds": {
+    "diff": 3
+   },
+   "first_onset": "2026-12-02",
+   "last_onset": "2026-12-02",
+   "ids": [
+    "#9210"
+   ],
+   "confidence": "",
+   "evidence": [
+    "edits machine files for pm-cpu",
+    "declared non-BFB and the test shows a baseline DIFF",
+    "its labels concern mpas-albany-landice only",
+    "also merged just before the same test started failing on chrysalis (2026-12-02)"
+   ],
+   "against": [],
+   "log_paths": [],
    "n": 3
   },
   {
@@ -37119,6 +37471,32 @@
     "pm-cpu"
    ],
    "new": 0,
+   "key": "expected|#8799|#8870|#9106|#9208",
+   "n_tests": 1,
+   "builds": [
+    "pm-cpu / e3sm_developer_next_gnu"
+   ],
+   "kinds": {
+    "diff": 1
+   },
+   "first_onset": "2026-12-03",
+   "last_onset": "2026-12-03",
+   "ids": [
+    "#9208",
+    "#9106",
+    "#8870",
+    "#8799"
+   ],
+   "confidence": "",
+   "evidence": [
+    "touches mpas-ocean, mpas-seaice (46 files)",
+    "declared non-BFB and the test shows a baseline DIFF",
+    "its diff mentions oQU240"
+   ],
+   "against": [
+    "the same test started failing on chrysalis (2026-12-02), pm-cpu (2026-12-03) without this change (it was not in that build's onset range)"
+   ],
+   "log_paths": [],
    "n": 1
   },
   {
@@ -37136,6 +37514,33 @@
     "pm-cpu"
    ],
    "new": 0,
+   "key": "suspected|#9208",
+   "n_tests": 3,
+   "builds": [
+    "pm-cpu / e3sm_developer_next_gnu"
+   ],
+   "kinds": {
+    "build": 3
+   },
+   "first_onset": "2026-12-03",
+   "last_onset": "2026-12-03",
+   "ids": [
+    "#9208"
+   ],
+   "confidence": "low",
+   "evidence": [
+    "touches mpas-ocean, mpas-seaice (46 files)",
+    "its diff mentions oQU240wLI",
+    "its diff mentions oQU120"
+   ],
+   "against": [
+    "the same test passes on mappy with this change included"
+   ],
+   "log_paths": [
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ld5.T62_oQU120.CMPASO-NYF.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222114",
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ld5.T62_oQU240wLI.GMPAS-DIB-IAF-DISMF.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-221817",
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PEM_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-DISMF.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222615"
+   ],
    "n": 3
   },
   {
@@ -37151,6 +37556,30 @@
     "chrysalis"
    ],
    "new": 0,
+   "key": "suspected|#9177|#9256",
+   "n_tests": 1,
+   "builds": [
+    "chrysalis / e3sm_eamxx_mam4xx_long_runtime_master_intel"
+   ],
+   "kinds": {
+    "run": 1
+   },
+   "first_onset": "2026-12-02",
+   "last_onset": "2026-12-02",
+   "ids": [
+    "#9177",
+    "#9256"
+   ],
+   "confidence": "low",
+   "evidence": [
+    "touches eamxx (12 files)",
+    "changes shared infrastructure",
+    "edits machine configuration"
+   ],
+   "against": [],
+   "log_paths": [
+    "/lcrc/group/e3sm/e3smtest/scratch/chrys/SMS_D_Ld40.ne4pg2_oQU480.F2010-EAMxx-MAM4xx-MPASSI.chrysalis_intel.eamxx-L72.JMasterEamxx_mam4xx_long_runtime20261204_075804/run/e3sm.log.1340686.261204-080910"
+   ],
    "n": 1
   },
   {
@@ -37166,6 +37595,27 @@
     "aurora"
    ],
    "new": 0,
+   "key": "input|aurora",
+   "n_tests": 1,
+   "builds": [
+    "aurora / e3sm_eamxx_v1_release_next_intelgpu"
+   ],
+   "kinds": {
+    "run": 1
+   },
+   "first_onset": "2026-12-03",
+   "last_onset": "2026-12-03",
+   "ids": [
+    "#9208"
+   ],
+   "confidence": "exact file match",
+   "evidence": [
+    "touches mpas-ocean, mpas-seaice (46 files)",
+    "its diff mentions EC30to60E2r2",
+    "its diff introduces the dated file version (20261118) of ocean.EC30to60E2r2.20261118.nc, which the test reports missing"
+   ],
+   "against": [],
+   "log_paths": [],
    "n": 1
   },
   {
@@ -37182,6 +37632,22 @@
     "chrysalis"
    ],
    "new": 1,
+   "key": "preexisting|known failure: ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA",
+   "n_tests": 1,
+   "builds": [
+    "chrysalis / e3sm_integration_master_intel",
+    "chrysalis / e3sm_integration_next_intel"
+   ],
+   "kinds": {
+    "diff": 2
+   },
+   "first_onset": "2026-12-01",
+   "last_onset": "2026-12-04",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
    "n": 2
   },
   {
@@ -37198,6 +37664,22 @@
     "chrysalis"
    ],
    "new": 1,
+   "key": "preexisting|known failure: PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA",
+   "n_tests": 1,
+   "builds": [
+    "chrysalis / e3sm_integration_master_intel",
+    "chrysalis / e3sm_integration_next_intel"
+   ],
+   "kinds": {
+    "diff": 2
+   },
+   "first_onset": "2026-12-02",
+   "last_onset": "2026-12-04",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
    "n": 2
   },
   {
@@ -37214,6 +37696,22 @@
     "chrysalis"
    ],
    "new": 1,
+   "key": "preexisting|known failure: SMS_D_Ld1.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA",
+   "n_tests": 1,
+   "builds": [
+    "chrysalis / e3sm_integration_master_intel",
+    "chrysalis / e3sm_integration_next_intel"
+   ],
+   "kinds": {
+    "diff": 2
+   },
+   "first_onset": "2026-12-02",
+   "last_onset": "2026-12-04",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
    "n": 2
   },
   {
@@ -37229,6 +37727,23 @@
     "pm-cpu"
    ],
    "new": 1,
+   "key": "unknown|pm-cpu: 2026-12-03 19:43:34: ERROR: RUN FAIL: Command 'srun --label -n 1024 -N 8 -c 2 --cpu_bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1_PS.northamericax4v1pg2_r025_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.allactive-wcprodrrm_1850.C.JMaint-",
+   "n_tests": 1,
+   "builds": [
+    "pm-cpu / e3sm_prod_maint-3_0_intel"
+   ],
+   "kinds": {
+    "run": 1
+   },
+   "first_onset": "2026-12-04",
+   "last_onset": "2026-12-04",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1_PS.northamericax4v1pg2_r025_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.allactive-wcprodrrm_1850.C.JMaint-3_0Prod20261203_152329/run/e3sm.log.62552953.261203-190942"
+   ],
    "n": 1
   },
   {
@@ -37260,6 +37775,21 @@
     "pm-cpu"
    ],
    "new": 0,
+   "key": "preexisting|pm-cpu / e3sm_developer_next_nvidia",
+   "n_tests": 17,
+   "builds": [
+    "pm-cpu / e3sm_developer_next_nvidia"
+   ],
+   "kinds": {
+    "unknown": 17
+   },
+   "first_onset": "",
+   "last_onset": "",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
    "n": 17
   },
   {
@@ -37288,6 +37818,21 @@
     "pm-cpu"
    ],
    "new": 0,
+   "key": "preexisting|pm-cpu / e3sm_eamxx_v1_medres_master_gnu",
+   "n_tests": 14,
+   "builds": [
+    "pm-cpu / e3sm_eamxx_v1_medres_master_gnu"
+   ],
+   "kinds": {
+    "unknown": 14
+   },
+   "first_onset": "",
+   "last_onset": "",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
    "n": 14
   },
   {
@@ -37305,6 +37850,21 @@
     "aurora"
    ],
    "new": 0,
+   "key": "preexisting|aurora / e3sm_integration_next_intel",
+   "n_tests": 3,
+   "builds": [
+    "aurora / e3sm_integration_next_intel"
+   ],
+   "kinds": {
+    "unknown": 3
+   },
+   "first_onset": "",
+   "last_onset": "",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
    "n": 3
   },
   {
@@ -37322,6 +37882,21 @@
     "improv"
    ],
    "new": 0,
+   "key": "preexisting|improv / e3sm_extra_coverage_next_gnu",
+   "n_tests": 3,
+   "builds": [
+    "improv / e3sm_extra_coverage_next_gnu"
+   ],
+   "kinds": {
+    "unknown": 3
+   },
+   "first_onset": "",
+   "last_onset": "",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
    "n": 3
   },
   {
@@ -37339,6 +37914,21 @@
     "polaris"
    ],
    "new": 0,
+   "key": "preexisting|polaris / e3sm_integration_next_gnu",
+   "n_tests": 3,
+   "builds": [
+    "polaris / e3sm_integration_next_gnu"
+   ],
+   "kinds": {
+    "unknown": 3
+   },
+   "first_onset": "",
+   "last_onset": "",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
    "n": 3
   },
   {
@@ -37356,6 +37946,22 @@
     "mappy"
    ],
    "new": 0,
+   "key": "preexisting|mappy / e3sm_developer_next_gnu",
+   "n_tests": 3,
+   "builds": [
+    "mappy / e3sm_developer_next_gnu"
+   ],
+   "kinds": {
+    "diff": 2,
+    "unknown": 1
+   },
+   "first_onset": "",
+   "last_onset": "",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
    "n": 3
   },
   {
@@ -37373,6 +37979,21 @@
     "pm-cpu"
    ],
    "new": 0,
+   "key": "preexisting|pm-cpu / e3sm_developer_next_gnu",
+   "n_tests": 3,
+   "builds": [
+    "pm-cpu / e3sm_developer_next_gnu"
+   ],
+   "kinds": {
+    "diff": 3
+   },
+   "first_onset": "",
+   "last_onset": "",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
    "n": 3
   },
   {
@@ -37390,6 +38011,21 @@
     "pm-cpu"
    ],
    "new": 0,
+   "key": "preexisting|pm-cpu / e3sm_integration_next_intel",
+   "n_tests": 3,
+   "builds": [
+    "pm-cpu / e3sm_integration_next_intel"
+   ],
+   "kinds": {
+    "diff": 3
+   },
+   "first_onset": "",
+   "last_onset": "",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
    "n": 3
   },
   {
@@ -37406,6 +38042,21 @@
     "chrysalis"
    ],
    "new": 0,
+   "key": "preexisting|chrysalis / e3sm_integration_master_intel",
+   "n_tests": 2,
+   "builds": [
+    "chrysalis / e3sm_integration_master_intel"
+   ],
+   "kinds": {
+    "unknown": 2
+   },
+   "first_onset": "",
+   "last_onset": "",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
    "n": 2
   },
   {
@@ -37422,6 +38073,21 @@
     "chrysalis"
    ],
    "new": 0,
+   "key": "preexisting|chrysalis / e3sm_integration_next_intel",
+   "n_tests": 2,
+   "builds": [
+    "chrysalis / e3sm_integration_next_intel"
+   ],
+   "kinds": {
+    "unknown": 2
+   },
+   "first_onset": "",
+   "last_onset": "",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
    "n": 2
   },
   {
@@ -37438,6 +38104,21 @@
     "pm-cpu"
    ],
    "new": 0,
+   "key": "preexisting|pm-cpu / e3sm_bench_hires_tiny_next_intel",
+   "n_tests": 2,
+   "builds": [
+    "pm-cpu / e3sm_bench_hires_tiny_next_intel"
+   ],
+   "kinds": {
+    "unknown": 2
+   },
+   "first_onset": "",
+   "last_onset": "",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
    "n": 2
   },
   {
@@ -37453,6 +38134,21 @@
     "pm-cpu"
    ],
    "new": 0,
+   "key": "preexisting|pm-cpu / e3sm_superbfb_next_intel",
+   "n_tests": 1,
+   "builds": [
+    "pm-cpu / e3sm_superbfb_next_intel"
+   ],
+   "kinds": {
+    "unknown": 1
+   },
+   "first_onset": "",
+   "last_onset": "",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
    "n": 1
   },
   {
@@ -37468,6 +38164,21 @@
     "chrysalis"
    ],
    "new": 0,
+   "key": "preexisting|chrysalis / e3sm_landice_developer_next_gnu",
+   "n_tests": 1,
+   "builds": [
+    "chrysalis / e3sm_landice_developer_next_gnu"
+   ],
+   "kinds": {
+    "unknown": 1
+   },
+   "first_onset": "",
+   "last_onset": "",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
    "n": 1
   },
   {
@@ -37483,6 +38194,21 @@
     "mappy"
    ],
    "new": 0,
+   "key": "preexisting|mappy / e3sm_developer_master_gnu",
+   "n_tests": 1,
+   "builds": [
+    "mappy / e3sm_developer_master_gnu"
+   ],
+   "kinds": {
+    "unknown": 1
+   },
+   "first_onset": "",
+   "last_onset": "",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
    "n": 1
   },
   {
@@ -37498,6 +38224,21 @@
     "pm-cpu"
    ],
    "new": 0,
+   "key": "preexisting|known failure: ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.elm-elm_gsw_I1850GSWCNPPHSWFMCROP",
+   "n_tests": 1,
+   "builds": [
+    "pm-cpu / e3sm_integration_next_intel"
+   ],
+   "kinds": {
+    "unknown": 1
+   },
+   "first_onset": "2026-12-03",
+   "last_onset": "2026-12-03",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
    "n": 1
   },
   {
@@ -37513,6 +38254,21 @@
     "pm-cpu"
    ],
    "new": 0,
+   "key": "preexisting|known failure: ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.elm-elm_wc_I1850WCCNPPHSWFMCROP",
+   "n_tests": 1,
+   "builds": [
+    "pm-cpu / e3sm_integration_next_intel"
+   ],
+   "kinds": {
+    "unknown": 1
+   },
+   "first_onset": "2026-12-03",
+   "last_onset": "2026-12-03",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
    "n": 1
   },
   {
@@ -37528,6 +38284,21 @@
     "pm-cpu"
    ],
    "new": 0,
+   "key": "preexisting|pm-cpu / e3sm_landice_developer_next_gnu",
+   "n_tests": 1,
+   "builds": [
+    "pm-cpu / e3sm_landice_developer_next_gnu"
+   ],
+   "kinds": {
+    "unknown": 1
+   },
+   "first_onset": "",
+   "last_onset": "",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
    "n": 1
   },
   {
@@ -37546,6 +38317,22 @@
     "pm-cpu"
    ],
    "new": 0,
+   "key": "unknown|pm-cpu: unknown",
+   "n_tests": 4,
+   "builds": [
+    "pm-cpu / e3sm_developer_next_gnu",
+    "pm-cpu / e3sm_integration_next_intel"
+   ],
+   "kinds": {
+    "unknown": 4
+   },
+   "first_onset": "2026-12-03",
+   "last_onset": "2026-12-03",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
    "n": 4
   },
   {
@@ -37561,6 +38348,23 @@
     "pm-cpu"
    ],
    "new": 0,
+   "key": "unknown|pm-cpu: 2026-12-03 00:00:10: ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS.ne4pg2_u03-oi240-lr240.WCYCL1850NS.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222122",
+   "n_tests": 1,
+   "builds": [
+    "pm-cpu / e3sm_developer_next_gnu"
+   ],
+   "kinds": {
+    "build": 1
+   },
+   "first_onset": "2026-12-03",
+   "last_onset": "2026-12-03",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS.ne4pg2_u03-oi240-lr240.WCYCL1850NS.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222122"
+   ],
    "n": 1
   },
   {
@@ -37576,6 +38380,23 @@
     "pm-cpu"
    ],
    "new": 0,
+   "key": "unknown|pm-cpu: 2026-12-02 23:37:24: ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_D.ne4pg2_oQU480.F2010.pm-cpu_gnu.eam-hommexx.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222750",
+   "n_tests": 1,
+   "builds": [
+    "pm-cpu / e3sm_developer_next_gnu"
+   ],
+   "kinds": {
+    "build": 1
+   },
+   "first_onset": "2026-12-03",
+   "last_onset": "2026-12-03",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_D.ne4pg2_oQU480.F2010.pm-cpu_gnu.eam-hommexx.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222750"
+   ],
    "n": 1
   },
   {
@@ -37591,6 +38412,23 @@
     "pm-cpu"
    ],
    "new": 0,
+   "key": "unknown|pm-cpu: 2026-12-02 23:13:28: ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ln9.TL319_EC30to60E2r2.GOMEGA-JRA1p5.pm-cpu_gnu.omega-jra_1958.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222350",
+   "n_tests": 1,
+   "builds": [
+    "pm-cpu / e3sm_developer_next_gnu"
+   ],
+   "kinds": {
+    "build": 1
+   },
+   "first_onset": "2026-12-03",
+   "last_onset": "2026-12-03",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ln9.TL319_EC30to60E2r2.GOMEGA-JRA1p5.pm-cpu_gnu.omega-jra_1958.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222350"
+   ],
    "n": 1
   },
   {
@@ -37606,6 +38444,23 @@
     "pm-cpu"
    ],
    "new": 0,
+   "key": "unknown|pm-cpu: 2026-12-02 23:59:39: ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Vmoab.ne4pg2_oQU480.WCYCL1850NS.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222123",
+   "n_tests": 1,
+   "builds": [
+    "pm-cpu / e3sm_developer_next_gnu"
+   ],
+   "kinds": {
+    "build": 1
+   },
+   "first_onset": "2026-12-03",
+   "last_onset": "2026-12-03",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Vmoab.ne4pg2_oQU480.WCYCL1850NS.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222123"
+   ],
    "n": 1
   },
   {
@@ -37621,6 +38476,23 @@
     "pm-cpu"
    ],
    "new": 0,
+   "key": "unknown|pm-cpu: 2026-12-02 22:59:06: ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PEM.T62_oQU240.COMEGA-IAF.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222612",
+   "n_tests": 1,
+   "builds": [
+    "pm-cpu / e3sm_developer_next_gnu"
+   ],
+   "kinds": {
+    "build": 1
+   },
+   "first_onset": "2026-12-03",
+   "last_onset": "2026-12-03",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PEM.T62_oQU240.COMEGA-IAF.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222612"
+   ],
    "n": 1
   },
   {
@@ -37636,6 +38508,23 @@
     "pm-cpu"
    ],
    "new": 0,
+   "key": "unknown|pm-cpu: 2026-12-02 23:13:40: ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PEM.T62_oQU240.GOMEGA-IAF.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222615",
+   "n_tests": 1,
+   "builds": [
+    "pm-cpu / e3sm_developer_next_gnu"
+   ],
+   "kinds": {
+    "build": 1
+   },
+   "first_onset": "2026-12-03",
+   "last_onset": "2026-12-03",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PEM.T62_oQU240.GOMEGA-IAF.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222615"
+   ],
    "n": 1
   },
   {
@@ -37651,6 +38540,23 @@
     "pm-cpu"
    ],
    "new": 0,
+   "key": "unknown|pm-cpu: 2026-12-02 23:13:45: ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PEM_Ln9.TL319_EC30to60E2r2.COMEGA-JRA1p5.pm-cpu_gnu.omega-jra_1958.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222812",
+   "n_tests": 1,
+   "builds": [
+    "pm-cpu / e3sm_developer_next_gnu"
+   ],
+   "kinds": {
+    "build": 1
+   },
+   "first_onset": "2026-12-03",
+   "last_onset": "2026-12-03",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PEM_Ln9.TL319_EC30to60E2r2.COMEGA-JRA1p5.pm-cpu_gnu.omega-jra_1958.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222812"
+   ],
    "n": 1
   }
  ]
