@@ -159,18 +159,45 @@ def probe(profile: Profile, args) -> int:
             print(f"OK   {url}\n{json.dumps(shape(data, 4), indent=1)[:3500]}")
         except Exception as e:  # noqa: BLE001 - diagnostic output
             print(f"FAIL {url}: {e}")
-    queries = {
-        "build": "{ build(id: \"%d\") { id name stamp startTime tests(first: 3, filters: {eq: {status: FAILED}}) "
-                 "{ edges { node { id name status details runningTime } } } } }" % bid,
-        "schema": "{ __type(name: \"Build\") { fields { name } } }",
-        "test": "{ __type(name: \"Test\") { fields { name } } }",
-    }
-    for name, q in queries.items():
+    def gql(label, q, limit=3000):
         try:
             data = cd.http.post_json(f"{base}/graphql", {"query": q})
-            print(f"OK   graphql {name}\n{json.dumps(data, indent=1)[:3000]}")
+            print(f"OK   graphql {label}\n{json.dumps(data, indent=1)[:limit]}")
+            return data.get("data") or {}
         except Exception as e:  # noqa: BLE001
-            print(f"FAIL graphql {name}: {e}")
+            print(f"FAIL graphql {label}: {e}")
+            return {}
+
+    tref = "type { name kind ofType { name kind ofType { name kind ofType { name } } } }"
+    gql("query fields", "{ __schema { queryType { fields { name args { name } } } } }", 2500)
+    d = gql("Build field types", "{ __type(name: \"Build\") { fields { name args { name %s } %s } } }" % (tref, tref), 200)
+
+    def leaf(t):
+        while t and not t.get("name"):
+            t = t.get("ofType")
+        return (t or {}).get("name")
+
+    types = {f["name"]: leaf(f["type"]) for f in ((d.get("__type") or {}).get("fields") or [])}
+    print("Build field -> type:", types)
+    for fld in ("updateStep", "notes", "tests", "site", "labels"):
+        if types.get(fld):
+            gql(f"type {types[fld]}", "{ __type(name: \"%s\") { fields { name args { name %s } %s } inputFields { name } } }"
+                % (types[fld], tref, tref), 1800)
+    for tname in ("TestStatus", "BuildTestsFilterInput", "BuildTestsFilterInputMultiFilterInput", "Update", "UpdateStep", "Note"):
+        gql(f"type {tname}", "{ __type(name: \"%s\") { kind enumValues { name } fields { name } inputFields { name %s } } }" % (tname, tref), 1500)
+    raw = [b for g in groups for b in g.get("builds", [])]
+    upd = next((b for b in raw if b.get("hasupdate")), None)
+    print("builds with hasupdate:", sum(1 for b in raw if b.get("hasupdate")), "of", len(raw),
+          "| example:", upd and (upd.get("id"), upd.get("site"), upd.get("buildname")))
+    for label, b in (("failing build", bid), ("build with update", upd and upd.get("id"))):
+        if not b:
+            continue
+        gql(f"{label} {b}: update and notes",
+            "{ build(id: \"%s\") { name startTime endTime submissionTime sourceDirectory command "
+            "updateStep { revision priorRevision command type } notes(first: 3) { edges { node { name text } } } } }" % b, 4000)
+    gql("failed tests with output",
+        "{ build(id: \"%d\") { failedTestsCount notRunTestsCount tests(first: 2, filters: {eq: {status: FAILED}}) "
+        "{ pageInfo { hasNextPage endCursor } edges { node { id name status details output } } } } }" % bid, 5000)
     return 0
 
 
