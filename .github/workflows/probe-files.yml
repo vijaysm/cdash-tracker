@@ -1,7 +1,8 @@
 name: Probe build files
 
 # Finds how CDash exposes the files uploaded with a build, downloads samples within
-# a size cap, and attaches them to the run as an artifact (nothing is committed).
+# a size cap, and pushes the findings (and gzipped samples, capped) to the
+# throwaway branch "probe-data", replacing what was there.
 
 on:
   workflow_dispatch:
@@ -17,7 +18,7 @@ on:
         default: "400"
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   probe:
@@ -32,10 +33,20 @@ jobs:
           python tools/probe_files.py --cdash "${{ inputs.cdash }}" --builds "${{ inputs.builds }}" \
             --max-mb "${{ inputs.max_mb }}" --out probe-out 2>&1 | tee probe-out.log
           du -sh probe-out || true
-      - uses: actions/upload-artifact@v4
-        with:
-          name: probe-files
-          path: |
-            probe-out
-            probe-out.log
-          retention-days: 7
+      - name: Push findings to the probe-data branch
+        run: |
+          mkdir -p pub && cp probe-out.log probe-out/probe.json pub/
+          total=0
+          find probe-out/files -type f | while read f; do
+            rel=${f#probe-out/files/}; mkdir -p "pub/files/$(dirname "$rel")"
+            case "$f" in *.gz|*.tgz) cp "$f" "pub/files/$rel" ;; *) gzip -c "$f" > "pub/files/$rel.gz" ;; esac
+          done
+          # keep the branch small: drop the largest samples beyond 90 MB in total
+          find pub/files -type f -printf '%s %p\n' | sort -n | awk '{t+=$1; if (t > 90000000) print $2}' | xargs -r rm -f
+          du -sh pub
+          cd pub
+          git init -q -b probe-data
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -q -m "Probe of CDash build files"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" probe-data
