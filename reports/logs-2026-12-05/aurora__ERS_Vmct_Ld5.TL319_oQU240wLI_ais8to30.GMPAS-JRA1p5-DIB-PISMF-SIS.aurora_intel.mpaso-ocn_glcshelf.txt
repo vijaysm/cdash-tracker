@@ -1,0 +1,609 @@
+2026-12-04 20:47:37: CREATE_NEWCASE PASSED for test 'ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.GMPAS-JRA1p5-DIB-PISMF-SIS.aurora_intel.mpaso-ocn_glcshelf'.
+Command: /opt/aurora/26.181.0/spack/unified/1.1.1/install/linux-x86_64/python-3.12.12-nfnvk7c/bin/python3 /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime/CIME/scripts/create_newcase.py --case /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.GMPAS-JRA1p5-DIB-PISMF-SIS.aurora_intel.mpaso-ocn_glcshelf.JNextIntegration20261204_085648 --res TL319_oQU240wLI_ais8to30 --compset GMPAS-JRA1p5-DIB-PISMF-SIS --test --machine aurora --compiler intel --project E3SM_Dec  --output-root /lus/flare/projects/E3SM_Dec/azamat/scratch  --workflow default --srcroot /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next --driver mct --user-mods-dir /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/mpas-ocean/cime_config/testdefs/testmods_dirs/mpaso/ocn_glcshelf --walltime 00:31:40
+Output: Compset longname is 2000_DATM%JRA-1p5_SLND_MPASSI%DIB_MPASO%IBPISMFDATMFORCED_DROF%JRA-1p5_MALI%SIASTATIC_SWAV
+Compset specification file is /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/mpas-ocean/cime_config/config_compsets.xml
+Automatically adding SIAC to compset
+Automatically adding SESP to compset
+Compset forcing is 
+Com forcing is present day:
+ATM component is  Data driven ATM interannual JRA55 forcing, v1.5, through 2020
+LND component is Stub land component
+ICE component is MPAS seaice:
+OCN component is mpas ocean default:
+ROF component is Data runoff modelJRA55 interannual forcing, v1.5, through 2020
+GLC component is MPAS-Albany Land Ice default (Albany-FO solver):MPAS-Albany Land Ice (shallow ice solver):
+WAV component is Stub wave component
+IAC component is Stub iac component
+ESP component is Stub external system processing (ESP) component
+Pes     specification file is /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/mpas-ocean/cime_config/config_pes.xml
+Machine is aurora
+Pes setting: grid          is a%TL319_l%null_oi%oQU240wLI_r%JRA025_g%mpas.ais8to30km_w%null_z%null_m%oQU240wLI 
+Pes setting: compset       is 2000_DATM%JRA-1p5_SLND_MPASSI%DIB_MPASO%IBPISMFDATMFORCED_DROF%JRA-1p5_MALI%SIASTATIC_SWAV_SIAC_SESP 
+Pes setting: tasks       is {'NTASKS_ATM': -1, 'NTASKS_LND': -1, 'NTASKS_ROF': -1, 'NTASKS_ICE': -1, 'NTASKS_OCN': -1, 'NTASKS_GLC': -1, 'NTASKS_WAV': -1, 'NTASKS_CPL': -1} 
+Pes setting: threads     is {} 
+Pes setting: rootpe      is {} 
+Pes setting: pstrid      is {} 
+Pes setting: excl_stride is {} 
+Pes other settings: {}
+Pes other settings append: {}
+Pes comments: mpas-ocean: any grid, any compset, any machine, 1 node
+setting additional fields from config_pes: {}, append {}
+ Compset is: 2000_DATM%JRA-1p5_SLND_MPASSI%DIB_MPASO%IBPISMFDATMFORCED_DROF%JRA-1p5_MALI%SIASTATIC_SWAV_SIAC_SESP 
+ Grid is: a%TL319_l%null_oi%oQU240wLI_r%JRA025_g%mpas.ais8to30km_w%null_z%null_m%oQU240wLI 
+ Components in compset are: ['datm', 'slnd', 'mpassi', 'mpaso', 'drof', 'mali', 'swav', 'siac', 'sesp'] 
+No charge_account info available, using value from PROJECT
+e3sm model version found: c2c9ad6723
+Batch_system_type is pbspro
+job is case.build USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.test USER_REQUESTED_WALLTIME 00:31:40 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.post_run_io USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.st_archive USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+ Creating Case directory /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.GMPAS-JRA1p5-DIB-PISMF-SIS.aurora_intel.mpaso-ocn_glcshelf.JNextIntegration20261204_085648
+Adding user mods directory /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/mpas-ocean/cime_config/testdefs/testmods_dirs/mpaso/ocn_glcshelf
+RUN: /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.GMPAS-JRA1p5-DIB-PISMF-SIS.aurora_intel.mpaso-ocn_glcshelf.JNextIntegration20261204_085648/shell_commands
+FROM: /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.GMPAS-JRA1p5-DIB-PISMF-SIS.aurora_intel.mpaso-ocn_glcshelf.JNextIntegration20261204_085648
+Deprecated "arg" node detected in /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.GMPAS-JRA1p5-DIB-PISMF-SIS.aurora_intel.mpaso-ocn_glcshelf.JNextIntegration20261204_085648/env_batch.xml, check files /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.GMPAS-JRA1p5-DIB-PISMF-SIS.aurora_intel.mpaso-ocn_glcshelf.JNextIntegration20261204_085648/env_batch.xml, check files /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.GMPAS-JRA1p5-DIB-PISMF-SIS.aurora_intel.mpaso-ocn_glcshelf.JNextIntegration20261204_085648/env_batch.xml, check files /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.GMPAS-JRA1p5-DIB-PISMF-SIS.aurora_intel.mpaso-ocn_glcshelf.JNextIntegration20261204_085648/env_batch.xml, check files /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime_config/machines/config_batch.xml
+
+ ---------------------------------------------------
+2026-12-04 20:47:41: SETUP PASSED for test 'ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.GMPAS-JRA1p5-DIB-PISMF-SIS.aurora_intel.mpaso-ocn_glcshelf'.
+Command: ./case.setup
+Output: WARNING: Found difference in test SAVE_TIMING: case: False original value True
+Setting resource.RLIMIT_STACK to -1 from (-1, -1)
+job is case.test USER_REQUESTED_WALLTIME 00:31:40 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+Creating batch scripts
+Writing case.build script from input template /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime_config/machines/template.case.build
+Creating file .case.build
+Writing case.test script from input template /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime_config/machines/template.case.test
+Creating file .case.test
+Writing case.post_run_io script from input template /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime_config/machines/template.post_run_io
+Creating file .case.post_run_io
+Writing case.st_archive script from input template /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime_config/machines/template.st_archive
+Creating file case.st_archive
+Creating user_nl_xxx files for components and cpl
+If an old case build already exists, might want to run 'case.build --clean' before building
+Generating component namelists as part of setup
+  2026-12-04 20:47:39 atm 
+Create namelist for component datm
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/data_comps/datm/cime_config/buildnml
+  2026-12-04 20:47:39 lnd 
+Create namelist for component slnd
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/stub_comps/slnd/cime_config/buildnml
+  2026-12-04 20:47:39 ice 
+Create namelist for component mpassi
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/mpas-seaice/cime_config/buildnml
+  2026-12-04 20:47:40 ocn 
+Create namelist for component mpaso
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/mpas-ocean/cime_config/buildnml
+  2026-12-04 20:47:40 rof 
+Create namelist for component drof
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/data_comps/drof/cime_config/buildnml
+Setting remove_ais_rofi to .true.
+Setting remove_ais_rofl to .true.
+  2026-12-04 20:47:40 glc 
+Create namelist for component mali
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/mpas-albany-landice/cime_config/buildnml
+  2026-12-04 20:47:40 wav 
+Create namelist for component swav
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/stub_comps/swav/cime_config/buildnml
+  2026-12-04 20:47:40 iac 
+Create namelist for component siac
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/stub_comps/siac/cime_config/buildnml
+  2026-12-04 20:47:40 esp 
+Create namelist for component sesp
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/stub_comps/sesp/cime_config/buildnml
+  2026-12-04 20:47:40 cpl 
+Create namelist for component drv
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/driver-mct/cime_config/buildnml
+You can now run './preview_run' to get more info on how your case will be run
+Setting up test for ERS in directory /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.GMPAS-JRA1p5-DIB-PISMF-SIS.aurora_intel.mpaso-ocn_glcshelf.JNextIntegration20261204_085648
+WARNING: Should be running with salinity restoring on!
+         But no file available for this grid.
+
+ ---------------------------------------------------
+2026-12-04 20:49:12: SHAREDLIB_BUILD PASSED for test 'ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.GMPAS-JRA1p5-DIB-PISMF-SIS.aurora_intel.mpaso-ocn_glcshelf'.
+Command: ./case.build --sharedlib-only
+Output: WARNING: Found difference in test SAVE_TIMING: case: False original value True
+Building case in directory /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.GMPAS-JRA1p5-DIB-PISMF-SIS.aurora_intel.mpaso-ocn_glcshelf.JNextIntegration20261204_085648
+sharedlib_only is True
+model_only is False
+Setting resource.RLIMIT_STACK to -1 from (-1, -1)
+Generating component namelists as part of build
+  2026-12-04 20:47:43 atm 
+Create namelist for component datm
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/data_comps/datm/cime_config/buildnml
+  2026-12-04 20:47:43 lnd 
+Create namelist for component slnd
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/stub_comps/slnd/cime_config/buildnml
+  2026-12-04 20:47:43 ice 
+Create namelist for component mpassi
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/mpas-seaice/cime_config/buildnml
+  2026-12-04 20:47:43 ocn 
+Create namelist for component mpaso
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/mpas-ocean/cime_config/buildnml
+  2026-12-04 20:47:43 rof 
+Create namelist for component drof
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/data_comps/drof/cime_config/buildnml
+Setting remove_ais_rofi to .true.
+Setting remove_ais_rofl to .true.
+  2026-12-04 20:47:44 glc 
+Create namelist for component mali
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/mpas-albany-landice/cime_config/buildnml
+  2026-12-04 20:47:44 wav 
+Create namelist for component swav
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/stub_comps/swav/cime_config/buildnml
+  2026-12-04 20:47:44 iac 
+Create namelist for component siac
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/stub_comps/siac/cime_config/buildnml
+  2026-12-04 20:47:44 esp 
+Create namelist for component sesp
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/stub_comps/sesp/cime_config/buildnml
+  2026-12-04 20:47:44 cpl 
+Create namelist for component drv
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/driver-mct/cime_config/buildnml
+libs from case_support_libraries ['gptl', 'mct', 'spio', 'csm_share']
+Building gptl with output to file /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.GMPAS-JRA1p5-DIB-PISMF-SIS.aurora_intel.mpaso-ocn_glcshelf.JNextIntegration20261204_085648/bld/gptl.bldlog.261204-204742
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/share/build/buildlib.gptl
+Building mct with output to file /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.GMPAS-JRA1p5-DIB-PISMF-SIS.aurora_intel.mpaso-ocn_glcshelf.JNextIntegration20261204_085648/bld/mct.bldlog.261204-204742
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/share/build/buildlib.mct
+Component mct build complete with 110 warnings
+Building spio with output to file /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.GMPAS-JRA1p5-DIB-PISMF-SIS.aurora_intel.mpaso-ocn_glcshelf.JNextIntegration20261204_085648/bld/spio.bldlog.261204-204742
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/share/build/buildlib.spio
+Component spio build complete with 7 warnings
+Building csm_share with output to file /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.GMPAS-JRA1p5-DIB-PISMF-SIS.aurora_intel.mpaso-ocn_glcshelf.JNextIntegration20261204_085648/bld/csm_share.bldlog.261204-204742
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/share/build/buildlib.csm_share
+Component csm_share build complete with 19 warnings
+build_indv complete
+Building test for ERS in directory /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.GMPAS-JRA1p5-DIB-PISMF-SIS.aurora_intel.mpaso-ocn_glcshelf.JNextIntegration20261204_085648
+WARNING: Should be running with salinity restoring on!
+         But no file available for this grid.
+
+ ---------------------------------------------------
+2026-12-04 20:51:32: MODEL_BUILD PASSED for test 'ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.GMPAS-JRA1p5-DIB-PISMF-SIS.aurora_intel.mpaso-ocn_glcshelf'.
+Command: ./case.build --model-only
+Output: WARNING: Found difference in test SAVE_TIMING: case: False original value True
+Building case in directory /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.GMPAS-JRA1p5-DIB-PISMF-SIS.aurora_intel.mpaso-ocn_glcshelf.JNextIntegration20261204_085648
+sharedlib_only is False
+model_only is True
+Setting resource.RLIMIT_STACK to -1 from (-1, -1)
+Configuring full e3sm model with output to file /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.GMPAS-JRA1p5-DIB-PISMF-SIS.aurora_intel.mpaso-ocn_glcshelf.JNextIntegration20261204_085648/bld/e3sm.bldlog.261204-204912
+   Calling cmake directly, see top of log file for specific call
+Building e3sm model with output to file /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.GMPAS-JRA1p5-DIB-PISMF-SIS.aurora_intel.mpaso-ocn_glcshelf.JNextIntegration20261204_085648/bld/e3sm.bldlog.261204-204912
+   Calling make, see top of log file for specific call
+Total build time: 140.266662 seconds
+MODEL BUILD HAS FINISHED SUCCESSFULLY
+build_indv complete
+Building test for ERS in directory /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.GMPAS-JRA1p5-DIB-PISMF-SIS.aurora_intel.mpaso-ocn_glcshelf.JNextIntegration20261204_085648
+
+ ---------------------------------------------------
+2026-12-04 20:51:39: RUN FAILED for test 'ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.GMPAS-JRA1p5-DIB-PISMF-SIS.aurora_intel.mpaso-ocn_glcshelf'.
+Command: ./case.submit --skip-preview-namelist
+Output: Checking that inputdata is available as part of case submission
+Setting resource.RLIMIT_STACK to -1 from (-1, -1)
+Loading input file list: 'Buildconf/mpassi.input_data_list'
+Loading input file list: 'Buildconf/datm.input_data_list'
+Loading input file list: 'Buildconf/mpaso.input_data_list'
+Model mpaso missing file mesh = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc'
+Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc'
+Loading input file list: 'Buildconf/drof.input_data_list'
+Loading input file list: 'Buildconf/cpl.input_data_list'
+Loading input file list: 'Buildconf/mali.input_data_list'
+Checking server https://web.lcrc.anl.gov/public/e3sm/inputdata/ with protocol wget
+Setting resource.RLIMIT_STACK to -1 from (-1, -1)
+Using protocol wget with user  and passwd 
+Loading input file list: 'Buildconf/mpassi.input_data_list'
+Loading input file list: 'Buildconf/datm.input_data_list'
+Loading input file list: 'Buildconf/mpaso.input_data_list'
+Model mpaso missing file mesh = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc'
+Trying to download file: 'ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc' to path '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc' using WGET protocol.
+Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc'
+Trying to download file: 'ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc' to path '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc' using WGET protocol.
+Loading input file list: 'Buildconf/drof.input_data_list'
+Loading input file list: 'Buildconf/cpl.input_data_list'
+Loading input file list: 'Buildconf/mali.input_data_list'
+Checking server https://svn-ccsm-inputdata.cgd.ucar.edu/trunk/inputdata with protocol svn
+Setting resource.RLIMIT_STACK to -1 from (-1, -1)
+Client protocol svn not enabled
+Checking server None with protocol None
+Setting resource.RLIMIT_STACK to -1 from (-1, -1)
+Connection established with nonzero code 0
+wget failed with output:  and errput --2026-12-04 20:51:35--  https://web.lcrc.anl.gov/public/e3sm/inputdata/ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc
+Resolving web.lcrc.anl.gov (web.lcrc.anl.gov)... 140.221.25.4
+Connecting to web.lcrc.anl.gov (web.lcrc.anl.gov)|140.221.25.4|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 40884076 (39M) [application/x-netcdf]
+Saving to: /lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc.tmp.fcfe4d72c3ce42149e6d6c0a66cca143
+
+     0K .......... .......... .......... .......... ..........  0% 1.79M 22s
+    50K .......... .......... .......... .......... ..........  0%  959K 32s
+   100K .......... .......... .......... .......... ..........  0% 1.51M 30s
+   150K .......... .......... .......... .......... ..........  0%  776K 35s
+   200K .......... .......... .......... .......... ..........  0% 3.42M 30s
+   250K .......... .......... .......... .......... ..........  0% 3.85M 27s
+   300K .......... .......... .......... .......... ..........  0% 4.37M 24s
+   350K .......... .......... .......... .......... ..........  1%  623K 29s
+   400K .......... .......... .......... .......... ..........  1% 1.06M 30s
+   450K .......... .......... .......... .......... ..........  1%  416K 36s
+   500K .......... .......... .......... .......... ..........  1% 3.30M 34s
+   550K .......... .......... .......... .......... ..........  1% 4.04M 32s
+   600K .......... .......... .......... .......... ..........  1% 2.86M 30s
+   650K .......... .......... .......... .......... ..........  1% 2.43M 29s
+   700K .......... .......... .......... .......... ..........  1% 3.18M 28s
+   750K .......... .......... .......... .......... ..........  2% 3.17M 27s
+   800K .......... .......... .......... .......... ..........  2% 1.30M 27s
+   850K .......... .......... .......... .......... ..........  2% 1.83M 27s
+   900K .......... .......... .......... .......... ..........  2% 3.73M 26s
+   950K ..........                                              2% 2.55M=0.6s
+
+
+Cannot write to /lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc.tmp.fcfe4d72c3ce42149e6d6c0a66cca143 (Disk quota exceeded).
+
+wget failed with output:  and errput --2026-12-04 20:51:36--  https://web.lcrc.anl.gov/public/e3sm/inputdata/ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc
+Resolving web.lcrc.anl.gov (web.lcrc.anl.gov)... 140.221.25.4
+Connecting to web.lcrc.anl.gov (web.lcrc.anl.gov)|140.221.25.4|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 40884076 (39M) [application/x-netcdf]
+Saving to: /lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc.tmp.33756161fb5241c296e791e4bf656200
+
+     0K .......... .......... .......... .......... ..........  0% 25.5M 2s
+    50K .......... .......... .......... .......... ..........  0% 80.6M 1s
+   100K .......... .......... .......... .......... ..........  0%  128M 1s
+   150K .......... .......... .......... .......... ..........  0%  417M 1s
+   200K .......... .......... .......... .......... ..........  0%  328M 1s
+   250K .......... .......... .......... .......... ..........  0%  132M 0s
+   300K .......... .......... .......... .......... ..........  0%  393M 0s
+   350K .......... .......... .......... .......... ..........  1%  359M 0s
+   400K .......... .......... .......... .......... ..........  1%  394M 0s
+   450K .......... .......... .......... .......... ..........  1%  343M 0s
+   500K .......... .......... .......... .......... ..........  1%  421M 0s
+   550K .......... .......... .......... .......... ..........  1%  380M 0s
+   600K .......... .......... .......... .......... ..........  1%  367M 0s
+   650K .......... .......... .......... .......... ..........  1%  434M 0s
+   700K .......... .......... .......... .......... ..........  1%  347M 0s
+   750K .......... .......... .......... .......... ..........  2%  122M 0s
+   800K .......... .......... .......... .......... ..........  2% 88.2M 0s
+   850K .......... .......... .......... .......... ..........  2% 53.4M 0s
+   900K .......... .......... .......... .......... ..........  2%  112M 0s
+   950K .......... .......... .......... .......... ..........  2% 70.5M 0s
+  1000K .......... .......... .......... .......... ..........  2% 97.7M 0s
+  1050K .......... .......... .......... .......... ..........  2% 96.7M 0s
+  1100K .......... .......... .......... .......... ..........  2% 65.2M 0s
+  1150K .......... .......... .......... .......... ..........  3% 88.1M 0s
+  1200K .......... .......... .......... .......... ..........  3% 80.6M 0s
+  1250K .......... .......... .......... .......... ..........  3%  113M 0s
+  1300K .......... .......... .......... .......... ..........  3% 85.9M 0s
+  1350K .......... .......... .......... .......... ..........  3% 86.8M 0s
+  1400K .......... .......... .......... .......... ..........  3% 88.5M 0s
+  1450K .......... .......... .......... .......... ..........  3% 85.1M 0s
+  1500K .......... .......... .......... .......... ..........  3% 85.8M 0s
+  1550K .......... .......... .......... .......... ..........  4%  115M 0s
+  1600K .......... .......... .......... .......... ..........  4% 60.4M 0s
+  1650K .......... .......... .......... .......... ..........  4%  114M 0s
+  1700K .......... .......... .......... .......... ..........  4% 63.3M 0s
+  1750K .......... .......... .......... .......... ..........  4%  128M 0s
+  1800K .......... .......... .......... .......... ..........  4% 84.2M 0s
+  1850K .......... .......... .......... .......... ..........  4% 51.8M 0s
+  1900K .......... .......... .......... .......... ..........  4% 95.4M 0s
+  1950K .......... .......... .......... .......... ..........  5% 61.1M 0s
+  2000K .......... .......... .......... .......... ..........  5%  119M 0s
+  2050K .......... .......... .......... .......... ..........  5% 76.8M 0s
+  2100K .......... .......... .......... .......... ..........  5% 71.2M 0s
+  2150K .......... .......... .......... .......... ..........  5% 51.3M 0s
+  2200K .......... .......... .......... .......... ..........  5% 78.1M 0s
+  2250K .......... .......... .......... .......... ..........  5% 69.1M 0s
+  2300K .......... .......... .......... .......... ..........  5% 62.0M 0s
+  2350K .......... .......... .......... .......... ..........  6% 49.7M 0s
+  2400K .......... .......... .......... .......... ..........  6% 68.6M 0s
+  2450K .......... .......... .......... .......... ..........  6% 61.6M 0s
+  2500K .......... .......... .......... .......... ..........  6% 61.7M 0s
+  2550K .......... .......... .......... .......... ..........  6% 69.5M 0s
+  2600K .......... .......... .......... .......... ..........  6%  105M 0s
+  2650K .......... .......... .......... .......... ..........  6% 87.1M 0s
+  2700K .......... .......... .......... .......... ..........  6% 96.1M 0s
+  2750K .......... .......... .......... .......... ..........  7% 80.9M 0s
+  2800K .......... .......... .......... .......... ..........  7% 66.3M 0s
+  2850K .......... .......... .......... .......... ..........  7% 92.7M 0s
+  2900K .......... .......... .......... .......... ..........  7%  144M 0s
+  2950K .......... .......... .......... .......... ..........  7% 63.7M 0s
+  3000K .......... .......... .......... .......... ..........  7% 79.9M 0s
+  3050K .......... .......... .......... .......... ..........  7% 98.1M 0s
+  3100K .......... .......... .......... .......... ..........  7% 65.8M 0s
+  3150K .......... .......... .......... .......... ..........  8% 70.1M 0s
+  3200K .......... .......... .......... .......... ..........  8%  128M 0s
+  3250K .......... .......... .......... .......... ..........  8%  122M 0s
+  3300K .......... .......... .......... .......... ..........  8% 77.3M 0s
+  3350K .......... .......... .......... .......... ..........  8% 85.3M 0s
+  3400K .......... .......... .......... .......... ..........  8% 73.2M 0s
+  3450K .......... .......... .......... .......... ..........  8%  271M 0s
+  3500K .......... .......... .......... .......... ..........  8%  137M 0s
+  3550K .......... .......... .......... .......... ..........  9% 72.1M 0s
+  3600K .......... .......... .......... .......... ..........  9% 86.7M 0s
+  3650K .......... .......... .......... .......... ..........  9%  120M 0s
+  3700K .......... .......... .......... .......... ..........  9% 66.2M 0s
+  3750K .......... .......... .......... .......... ..........  9%  121M 0s
+  3800K .......... .......... .......... .......... ..........  9%  130M 0s
+  3850K .......... .......... .......... .......... ..........  9% 57.0M 0s
+  3900K .......... .......... .......... .......... ..........  9%  112M 0s
+  3950K .......... .......... .......... .......... .......... 10%  122M 0s
+  4000K .......... .......... .......... .......... .......... 10%  107M 0s
+  4050K .......... .......... .......... .......... .......... 10%  168M 0s
+  4100K .......... .......... .......... .......... .......... 10% 58.5M 0s
+  4150K .......... .......... .......... .......... .......... 10%  111M 0s
+  4200K .......... .......... .......... .......... .......... 10% 98.8M 0s
+  4250K .......... .......... .......... .......... .......... 10%  113M 0s
+  4300K .......... .......... .......... .......... .......... 10% 64.1M 0s
+  4350K .......... .......... .......... .......... .......... 11% 68.9M 0s
+  4400K .......... .......... .......... .......... .......... 11%  135M 0s
+  4450K .......... .......... .......... .......... .......... 11% 60.8M 0s
+  4500K .......... .......... .......... .......... .......... 11%  132M 0s
+  4550K .......... .......... .......... .......... .......... 11% 81.5M 0s
+  4600K .......... .......... .......... .......... .......... 11% 87.8M 0s
+  4650K .......... .......... .......... .......... .......... 11% 89.1M 0s
+  4700K .......... .......... .......... .......... .......... 11% 76.9M 0s
+  4750K .......... .......... .......... .......... .......... 12%  157M 0s
+  4800K .......... .......... .......... .......... .......... 12% 82.4M 0s
+  4850K .......... .......... .......... .......... .......... 12% 55.7M 0s
+  4900K .......... .......... .......... .......... .......... 12%  357M 0s
+  4950K .......... .......... .......... .......... .......... 12%  115M 0s
+  5000K .......... .......... .......... .......... .......... 12% 97.7M 0s
+  5050K .......... .......... .......... .......... .......... 12% 68.0M 0s
+  5100K .......... .......... .......... .......... .......... 12%  104M 0s
+  5150K .......... .......... .......... .......... .......... 13%  120M 0s
+  5200K .......... .......... .......... .......... .......... 13% 80.9M 0s
+  5250K .......... .......... .......... .......... .......... 13%  119M 0s
+  5300K .......... .......... .......... .......... .......... 13%  142M 0s
+  5350K .......... .......... .......... .......... .......... 13% 69.6M 0s
+  5400K .......... .......... .......... .......... .......... 13%  188M 0s
+  5450K .......... .......... .......... .......... .......... 13% 52.9M 0s
+  5500K .......... .......... .......... .......... .......... 13%  123M 0s
+  5550K .......... .......... .......... .......... .......... 14%  119M 0s
+  5600K .......... .......... .......... .......... .......... 14%  117M 0s
+  5650K .......... .......... .......... .......... .......... 14%  133M 0s
+  5700K .......... .......... .......... .......... .......... 14%  118M 0s
+  5750K .......... .......... .......... .......... .......... 14% 99.5M 0s
+  5800K .......... .......... .......... .......... .......... 14%  176M 0s
+  5850K .......... .......... .......... .......... .......... 14%  136M 0s
+  5900K .......... .......... .......... .......... .......... 14%  111M 0s
+  5950K .......... .......... .......... .......... .......... 15% 88.2M 0s
+  6000K .......... .......... .......... .......... .......... 15%  129M 0s
+  6050K .......... .......... .......... .......... .......... 15% 68.0M 0s
+  6100K .......... .......... .......... .......... .......... 15%  113M 0s
+  6150K .......... .......... .......... .......... .......... 15%  136M 0s
+  6200K .......... .......... .......... .......... .......... 15% 73.9M 0s
+  6250K .......... .......... .......... .......... .......... 15%  122M 0s
+  6300K .......... .......... .......... .......... .......... 15% 86.5M 0s
+  6350K .......... .......... .......... .......... .......... 16% 90.3M 0s
+  6400K .......... .......... .......... .......... .......... 16% 92.4M 0s
+  6450K .......... .......... .......... .......... .......... 16% 71.1M 0s
+  6500K .......... .......... .......... .......... .......... 16% 80.1M 0s
+  6550K .......... .......... .......... .......... .......... 16% 73.8M 0s
+  6600K .......... .......... .......... .......... .......... 16%  117M 0s
+  6650K .......... .......... .......... .......... .......... 16%  130M 0s
+  6700K .......... .......... .......... .......... .......... 16% 78.9M 0s
+  6750K .......... .......... .......... .......... .......... 17% 73.5M 0s
+  6800K .......... .......... .......... .......... .......... 17% 85.1M 0s
+  6850K .......... .......... .......... .......... .......... 17% 85.9M 0s
+  6900K .......... .......... .......... .......... .......... 17% 73.6M 0s
+  6950K .......... .......... .......... .......... .......... 17%  116M 0s
+  7000K .......... .......... .......... .......... .......... 17% 85.9M 0s
+  7050K .......... .......... .......... .......... .......... 17%  122M 0s
+  7100K .......... .......... .......... .......... .......... 17% 82.5M 0s
+  7150K .......... .......... .......... .......... .......... 18% 66.0M 0s
+  7200K .......... .......... .......... .......... .......... 18%  115M 0s
+  7250K .......... .......... .......... .......... .......... 18% 78.6M 0s
+  7300K .......... .......... .......... .......... .......... 18% 72.5M 0s
+  7350K .......... .......... .......... .......... .......... 18% 72.5M 0s
+  7400K .......... .......... .......... .......... .......... 18% 80.5M 0s
+  7450K .......... .......... .......... .......... .......... 18%  102M 0s
+  7500K .......... .......... .......... .......... .......... 18% 77.0M 0s
+  7550K .......... .......... .......... .......... .......... 19%  122M 0s
+  7600K .......... .......... .......... .......... .......... 19%  100M 0s
+  7650K .......... .......... .......... .......... .......... 19% 96.3M 0s
+  7700K .......... .......... .......... .......... .......... 19% 88.4M 0s
+  7750K .......... .......... .......... .......... .......... 19%  136M 0s
+  7800K .......... .......... .......... .......... .......... 19%  128M 0s
+  7850K .......... .......... .......... .......... .......... 19% 76.5M 0s
+  7900K .......... .......... .......... .......... .......... 19% 60.7M 0s
+  7950K .......... .......... .......... .......... .......... 20%  103M 0s
+  8000K .......... .......... .......... .......... .......... 20% 84.3M 0s
+  8050K .......... .......... .......... .......... .......... 20%  113M 0s
+  8100K .......... .......... .......... .......... .......... 20%  123M 0s
+  8150K .......... .......... .......... .......... .......... 20%  293M 0s
+  8200K .......... .......... .......... .......... .......... 20% 50.5M 0s
+  8250K .......... .......... .......... .......... .......... 20%  113M 0s
+  8300K .......... .......... .......... .......... .......... 20%  133M 0s
+  8350K .......... .......... .......... .......... .......... 21%  117M 0s
+  8400K .......... .......... .......... .......... .......... 21% 84.6M 0s
+  8450K .......... .......... .......... .......... .......... 21%  115M 0s
+  8500K .......... .......... .......... .......... .......... 21% 81.9M 0s
+  8550K .......... .......... .......... .......... .......... 21%  130M 0s
+  8600K .......... .......... .......... .......... .......... 21% 76.5M 0s
+  8650K .......... .......... .......... .......... .......... 21% 83.4M 0s
+  8700K .......... .......... .......... .......... .......... 21% 60.1M 0s
+  8750K .......... .......... .......... .......... .......... 22%  103M 0s
+  8800K .......... .......... .......... .......... .......... 22%  118M 0s
+  8850K .......... .......... .......... .......... .......... 22% 73.5M 0s
+  8900K .......... .......... .......... .......... .......... 22%  132M 0s
+  8950K .......... .......... .......... .......... .......... 22%  132M 0s
+  9000K .......... .......... .......... .......... .......... 22%  365M 0s
+  9050K .......... .......... .......... .......... .......... 22%  109M 0s
+  9100K .......... .......... .......... .......... .......... 22% 71.4M 0s
+  9150K .......... .......... .......... .......... .......... 23%  115M 0s
+  9200K .......... .......... .......... .......... .......... 23%  123M 0s
+  9250K .......... .......... .......... .......... .......... 23% 74.6M 0s
+  9300K .......... .......... .......... .......... .......... 23% 71.4M 0s
+  9350K .......... .......... .......... .......... .......... 23%  104M 0s
+  9400K .......... .......... .......... .......... .......... 23%  119M 0s
+  9450K .......... .......... .......... .......... .......... 23% 95.4M 0s
+  9500K .......... .......... .......... .......... .......... 23%  151M 0s
+  9550K .......... .......... .......... .......... .......... 24% 71.6M 0s
+  9600K .......... .......... .......... .......... .......... 24% 67.5M 0s
+  9650K .......... .......... .......... .......... .......... 24%  136M 0s
+  9700K .......... .......... .......... .......... .......... 24% 59.6M 0s
+  9750K .......... .......... .......... .......... .......... 24%  115M 0s
+  9800K .......... .......... .......... .......... .......... 24%  173M 0s
+  9850K .......... .......... .......... .......... .......... 24%  112M 0s
+  9900K .......... .......... .......... .......... .......... 24% 88.4M 0s
+  9950K .......... .......... .......... .......... .......... 25% 79.5M 0s
+ 10000K .......... .......... .......... .......... .......... 25%  142M 0s
+ 10050K .......... .......... .......... .......... .......... 25% 82.6M 0s
+ 10100K .......... .......... .......... .......... .......... 25% 63.7M 0s
+ 10150K .......... .......... .......... .......... .......... 25% 78.8M 0s
+ 10200K .......... .......... .......... .......... .......... 25% 57.1M 0s
+ 10250K .......... .......... .......... .......... .......... 25% 81.4M 0s
+ 10300K .......... .......... .......... .......... .......... 25%  118M 0s
+ 10350K .......... .......... .......... .......... .......... 26%  314M 0s
+ 10400K .......... .......... .......... .......... .......... 26%  109M 0s
+ 10450K .......... .......... .......... .......... .......... 26%  259M 0s
+ 10500K .......... .......... .......... .......... .......... 26% 67.6M 0s
+ 10550K .......... .......... .......... .......... .......... 26% 75.7M 0s
+ 10600K .......... .......... .......... .......... .......... 26%  133M 0s
+ 10650K .......... .......... .......... .......... .......... 26% 68.9M 0s
+ 10700K .......... .......... .......... .......... .......... 26%  110M 0s
+ 10750K .......... .......... .......... .......... .......... 27% 87.5M 0s
+ 10800K .......... .......... .......... .......... .......... 27%  129M 0s
+ 10850K .......... .......... .......... .......... .......... 27%  113M 0s
+ 10900K .......... .......... .......... .......... .......... 27%  165M 0s
+ 10950K .......... .......... .......... .......... .......... 27% 82.9M 0s
+ 11000K .......... .......... .......... .......... .......... 27%  108M 0s
+ 11050K .......... .......... .......... .......... .......... 27% 88.2M 0s
+ 11100K .......... .......... .......... .......... .......... 27% 76.7M 0s
+ 11150K .......... .......... .......... .......... .......... 28%  118M 0s
+ 11200K .......... .......... .......... .......... .......... 28% 72.7M 0s
+ 11250K .......... .......... .......... .......... .......... 28%  176M 0s
+ 11300K .......... .......... .......... .......... .......... 28%  118M 0s
+ 11350K .......... .......... .......... .......... .......... 28% 84.1M 0s
+ 11400K .......... .......... .......... .......... .......... 28% 89.5M 0s
+ 11450K .......... .......... .......... .......... .......... 28% 86.6M 0s
+ 11500K .......... .......... .......... .......... .......... 28% 75.6M 0s
+ 11550K .......... .......... .......... .......... .......... 29%  123M 0s
+ 11600K .......... .......... .......... .......... .......... 29%  118M 0s
+ 11650K .......... .......... .......... .......... .......... 29%  104M 0s
+ 11700K .......... .......... .......... .......... .......... 29% 66.9M 0s
+ 11750K .......... .......... .......... .......... .......... 29%  314M 0s
+ 11800K .......... .......... .......... .......... .......... 29% 86.3M 0s
+ 11850K .......... .......... .......... .......... .......... 29% 88.9M 0s
+ 11900K .......... .......... .......... .......... .......... 29% 94.5M 0s
+ 11950K .......... .......... .......... .......... .......... 30%  127M 0s
+ 12000K .......... .......... .......... .......... .......... 30%  134M 0s
+ 12050K .......... .......... .......... .......... .......... 30%  117M 0s
+ 12100K .......... .......... .......... .......... .......... 30% 81.0M 0s
+ 12150K .......... .......... .......... .......... .......... 30%  119M 0s
+ 12200K .......... .......... .......... .......... .......... 30%  108M 0s
+ 12250K .......... .......... .......... .......... .......... 30% 92.5M 0s
+ 12300K .......... .......... .......... .......... .......... 30% 70.6M 0s
+ 12350K .......... .......... .......... .......... .......... 31%  102M 0s
+ 12400K .......... .......... .......... .......... .......... 31%  121M 0s
+ 12450K .......... .......... .......... .......... .......... 31%  101M 0s
+ 12500K .......... .......... .......... .......... .......... 31% 78.7M 0s
+ 12550K .......... .......... .......... .......... .......... 31%  101M 0s
+ 12600K .......... .......... .......... .......... .......... 31%  134M 0s
+ 12650K .......... .......... .......... .......... .......... 31% 86.5M 0s
+ 12700K .......... .......... .......... .......... .......... 31%  105M 0s
+ 12750K .......... .......... .......... .......... .......... 32% 69.7M 0s
+ 12800K .......... .......... .......... .......... .......... 32%  113M 0s
+ 12850K .......... .......... .......... .......... .......... 32%  130M 0s
+ 12900K .......... .......... .......... .......... .......... 32%  120M 0s
+ 12950K .......... .......... .......... .......... .......... 32% 52.8M 0s
+ 13000K .......... .......... .......... .......... .......... 32%  208M 0s
+ 13050K .......... .......... .......... .......... .......... 32%  109M 0s
+ 13100K .......... .......... .......... .......... .......... 32% 74.5M 0s
+ 13150K .......... .......... .......... .......... .......... 33%  108M 0s
+ 13200K .......... .......... .......... .......... .......... 33% 68.2M 0s
+ 13250K .......... .......... .......... .......... .......... 33%  312M 0s
+ 13300K .......... .......... .......... .......... .......... 33% 83.8M 0s
+ 13350K .......... .......... .......... .......... .......... 33%  113M 0s
+ 13400K .......... .......... .......... .......... .......... 33%  100M 0s
+ 13450K .......... .......... .......... .......... .......... 33%  152M 0s
+ 13500K .......... .......... .......... .......... .......... 33%  116M 0s
+ 13550K .......... .......... .......... .......... .......... 34%  121M 0s
+ 13600K .......... .......... .......... .......... .......... 34%  126M 0s
+ 13650K .......... .......... .......... .......... .......... 34%  124M 0s
+ 13700K .......... .......... .......... .......... .......... 34%  130M 0s
+ 13750K .......... .......... .......... .......... .......... 34% 64.6M 0s
+ 13800K .......... .......... .......... .......... .......... 34%  107M 0s
+ 13850K .......... .......... .......... .......... .......... 34%  104M 0s
+ 13900K .......... .......... .......... .......... .......... 34%  124M 0s
+ 13950K .......... .......... .......... .......... .......... 35%  108M 0s
+ 14000K .......... .......... .......... .......... .......... 35%  136M 0s
+ 14050K .......... .......... .......... .......... .......... 35% 78.9M 0s
+ 14100K .......... .......... .......... .......... .......... 35%  122M 0s
+ 14150K .......... .......... .......... .......... .......... 35% 91.4M 0s
+ 14200K .......... .......... .......... .......... .......... 35% 78.4M 0s
+ 14250K .......... .......... .......... .......... .......... 35% 97.8M 0s
+ 14300K .......... .......... .......... .......... .......... 35%  158M 0s
+ 14350K .......... .......... .......... .......... .......... 36% 79.6M 0s
+ 14400K .......... .......... .......... .......... .......... 36%  139M 0s
+ 14450K .......... .......... .......... .......... .......... 36%  127M 0s
+ 14500K .......... .......... .......... .......... .......... 36%  124M 0s
+ 14550K .......... .......... .......... .......... .......... 36%  116M 0s
+ 14600K .......... .......... .......... .......... .......... 36%  123M 0s
+ 14650K .......... .......... .......... .......... .......... 36% 69.0M 0s
+ 14700K .......... .......... .......... .......... .......... 36%  102M 0s
+ 14750K .......... .......... .......... .......... .......... 37%  145M 0s
+ 14800K .......... .......... .......... .......... .......... 37% 66.2M 0s
+ 14850K .......... .......... .......... .......... .......... 37%  170M 0s
+ 14900K .......... .......... .......... .......... .......... 37%  130M 0s
+ 14950K .......... .......... .......... .......... .......... 37% 69.2M 0s
+ 15000K .......... .......... .......... .......... .......... 37% 88.8M 0s
+ 15050K .......... .......... .......... .......... .......... 37% 69.2M 0s
+ 15100K .......... .......... .......... .......... .......... 37% 84.6M 0s
+ 15150K .......... .......... .......... .......... .......... 38% 88.6M 0s
+ 15200K .......... .......... .......... .......... .......... 38% 87.8M 0s
+ 15250K .......... .......... .......... .......... .......... 38% 75.6M 0s
+ 15300K .......... .......... .......... .......... .......... 38%  131M 0s
+ 15350K .......... .......... .......... .......... .......... 38% 35.4M 0s
+ 15400K .......... .......... .......... .......... .......... 38%  209M 0s
+ 15450K .......... .......... .......... .......... .......... 38%  332M 0s
+ 15500K .......... .......... .......... .......... .......... 38%  406M 0s
+ 15550K .......... .......... .......... .......... .......... 39%  264M 0s
+ 15600K .......... .......... .......... .......... .......... 39% 69.5M 0s
+ 15650K .......... .......... .......... .......... .......... 39%  104M 0s
+ 15700K .......... .......... .......... .......... .......... 39% 79.1M 0s
+ 15750K .......... .......... .......... .......... .......... 39%  119M 0s
+ 15800K .......... .......... .......... .......... .......... 39% 77.0M 0s
+ 15850K .......... .......... .......... .......... .......... 39%  114M 0s
+ 15900K .......... .......... .......... .......... .......... 39%  116M 0s
+ 15950K .......... .......... .......... .......... .......... 40%  104M 0s
+ 16000K .......... .......... .......... .......... .......... 40%  192M 0s
+ 16050K .......... .......... .......... .......... .......... 40%  131M 0s
+ 16100K .......... .......... .......... .......... .......... 40% 77.5M 0s
+ 16150K .......... .......... .......... .......... .......... 40% 52.3M 0s
+ 16200K .......... .......... .......... .......... .......... 40% 46.9M 0s
+ 16250K .......... .......... .......... .......... .......... 40%  107M 0s
+ 16300K .......... .......... .......... .......... .......... 40% 82.4M 0s
+ 16350K .......... .......... .......... .......... .......... 41% 70.9M 0s
+ 16400K .......... .......... .......... .......... .......... 41%  137M 0s
+ 16450K .......... .......... .......... .......... .......... 41% 73.1M 0s
+ 16500K .......... .......... .......... .......... .......... 41%  368M 0s
+ 16550K .......... .......... .......... .......... .......... 41%  133M 0s
+ 16600K .......... .......... .......... .......... .......... 41% 58.4M 0s
+ 16650K .......... .......... .......... .......... .......... 41%  415M 0s
+ 16700K .......... .......... .......... .......... .......... 41% 59.2M 0s
+ 16750K .......... .......... .......... .......... .......... 42%  110M 0s
+ 16800K .......... .......... .......... .......... .......... 42% 77.7M 0s
+ 16850K .......... .......... .......... .......... .......... 42%  139M 0s
+ 16900K .......... .......... .......... .......... .......... 42%  177M 0s
+ 16950K .......... .......... .......... .......... .......... 42% 86.0M 0s
+ 17000K .......... .......... .......... .......... .......... 42% 88.7M 0s
+ 17050K .......... .......... .......... .......... .......... 42%  103M 0s
+ 17100K .......... .......... .......... .......... .......... 42% 56.2M 0s
+ 17150K .......... .......... .......... .......... .......... 43% 99.0M 0s
+ 17200K .......... .......... .......... .......... .......... 43%  108M 0s
+ 17250K .......... .......... .......... .......... .......... 43% 78.8M 0s
+ 17300K .......... .......... .......... .......... .......... 43% 74.1M 0s
+ 17350K .......... .......... .......... .......... .......... 43% 74.4M 0s
+ 17400K .......... .......... .......... .......... .......... 43%  177M 0s
+ 17450K .......... .......... .......... .......... .......... 43% 80.9M 0s
+ 17500K .......... .......... .......... .......... .......... 43% 95.9M 0s
+ 17550K .......... .......... .......... .......... .......... 44% 56.9M 0s
+ 17600K .                                                      44% 23.0M=0.2s
+
+
+Cannot write to /lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc.tmp.33756161fb5241c296e791e4bf656200 (Disk quota exceeded).
+
+ERROR: Could not find all inputdata on any server
+
+ ---------------------------------------------------

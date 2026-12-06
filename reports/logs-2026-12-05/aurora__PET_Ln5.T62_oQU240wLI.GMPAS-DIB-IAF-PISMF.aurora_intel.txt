@@ -1,0 +1,375 @@
+2026-12-05 02:24:22: CREATE_NEWCASE PASSED for test 'PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.aurora_intel'.
+Command: /opt/aurora/26.181.0/spack/unified/1.1.1/install/linux-x86_64/python-3.12.12-nfnvk7c/bin/python3 /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime/CIME/scripts/create_newcase.py --case /lus/flare/projects/E3SM_Dec/azamat/scratch/J/PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.aurora_intel.JNextIntegration20261204_085648 --res T62_oQU240wLI --compset GMPAS-DIB-IAF-PISMF --test --machine aurora --compiler intel --project E3SM_Dec  --output-root /lus/flare/projects/E3SM_Dec/azamat/scratch  --workflow default --srcroot /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next --driver moab --walltime 00:31:40
+Output: Compset longname is 2000_DATM%IAF_SLND_MPASSI%DIB_MPASO%IBPISMFDATMFORCED_DROF%IAF_SGLC_SWAV
+Compset specification file is /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/mpas-ocean/cime_config/config_compsets.xml
+Automatically adding SIAC to compset
+Automatically adding SESP to compset
+Compset forcing is 
+Com forcing is present day:
+ATM component is  Data driven ATM COREv2 interannual forcing
+LND component is Stub land component
+ICE component is MPAS seaice:
+OCN component is mpas ocean default:
+ROF component is Data runoff modelCOREv2 interannual year forcing:
+GLC component is Stub glacier (land ice) component
+WAV component is Stub wave component
+IAC component is Stub iac component
+ESP component is Stub external system processing (ESP) component
+Pes     specification file is /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/mpas-ocean/cime_config/config_pes.xml
+Machine is aurora
+Pes setting: grid match    is a%T62 
+Pes setting: grid          is a%T62_l%null_oi%oQU240wLI_r%rx1_g%null_w%null_z%null_m%oQU240wLI 
+Pes setting: compset       is 2000_DATM%IAF_SLND_MPASSI%DIB_MPASO%IBPISMFDATMFORCED_DROF%IAF_SGLC_SWAV_SIAC_SESP 
+Pes setting: tasks       is {'NTASKS_ATM': 64, 'NTASKS_LND': 64, 'NTASKS_ROF': 64, 'NTASKS_ICE': 64, 'NTASKS_OCN': 64, 'NTASKS_GLC': 64, 'NTASKS_WAV': 64, 'NTASKS_CPL': 64} 
+Pes setting: threads     is {} 
+Pes setting: rootpe      is {} 
+Pes setting: pstrid      is {} 
+Pes setting: excl_stride is {} 
+Pes other settings: {}
+Pes other settings append: {}
+Pes comments: mpas-ocean: a%T62 grid, any mach, any compset
+setting additional fields from config_pes: {}, append {}
+ Compset is: 2000_DATM%IAF_SLND_MPASSI%DIB_MPASO%IBPISMFDATMFORCED_DROF%IAF_SGLC_SWAV_SIAC_SESP 
+ Grid is: a%T62_l%null_oi%oQU240wLI_r%rx1_g%null_w%null_z%null_m%oQU240wLI 
+ Components in compset are: ['datm', 'slnd', 'mpassi', 'mpaso', 'drof', 'sglc', 'swav', 'siac', 'sesp'] 
+No charge_account info available, using value from PROJECT
+e3sm model version found: c2c9ad6723
+Batch_system_type is pbspro
+job is case.build USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.test USER_REQUESTED_WALLTIME 00:31:40 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.post_run_io USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.st_archive USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+ Creating Case directory /lus/flare/projects/E3SM_Dec/azamat/scratch/J/PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.aurora_intel.JNextIntegration20261204_085648
+Deprecated "arg" node detected in /lus/flare/projects/E3SM_Dec/azamat/scratch/J/PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.aurora_intel.JNextIntegration20261204_085648/env_batch.xml, check files /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /lus/flare/projects/E3SM_Dec/azamat/scratch/J/PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.aurora_intel.JNextIntegration20261204_085648/env_batch.xml, check files /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /lus/flare/projects/E3SM_Dec/azamat/scratch/J/PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.aurora_intel.JNextIntegration20261204_085648/env_batch.xml, check files /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /lus/flare/projects/E3SM_Dec/azamat/scratch/J/PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.aurora_intel.JNextIntegration20261204_085648/env_batch.xml, check files /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime_config/machines/config_batch.xml
+
+ ---------------------------------------------------
+2026-12-05 02:24:26: SETUP PASSED for test 'PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.aurora_intel'.
+Command: ./case.setup
+Output: WARNING: Found difference in test STOP_OPTION: case: nsteps original value ndays
+Setting resource.RLIMIT_STACK to -1 from (-1, -1)
+job is case.test USER_REQUESTED_WALLTIME 00:31:40 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+Creating batch scripts
+Writing case.build script from input template /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime_config/machines/template.case.build
+Creating file .case.build
+Writing case.test script from input template /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime_config/machines/template.case.test
+Creating file .case.test
+Writing case.post_run_io script from input template /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime_config/machines/template.post_run_io
+Creating file .case.post_run_io
+Writing case.st_archive script from input template /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime_config/machines/template.st_archive
+Creating file case.st_archive
+Creating user_nl_xxx files for components and cpl
+If an old case build already exists, might want to run 'case.build --clean' before building
+Generating component namelists as part of setup
+  2026-12-05 02:24:24 atm 
+Create namelist for component datm
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/data_comps/datm/cime_config/buildnml
+  2026-12-05 02:24:24 lnd 
+Create namelist for component slnd
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/stub_comps/slnd/cime_config/buildnml
+  2026-12-05 02:24:24 ice 
+Create namelist for component mpassi
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/mpas-seaice/cime_config/buildnml
+  2026-12-05 02:24:24 ocn 
+Create namelist for component mpaso
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/mpas-ocean/cime_config/buildnml
+  2026-12-05 02:24:24 rof 
+Create namelist for component drof
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/data_comps/drof/cime_config/buildnml
+Setting remove_ais_rofi to .true.
+Setting remove_ais_rofl to .true.
+  2026-12-05 02:24:24 glc 
+Create namelist for component sglc
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/stub_comps/sglc/cime_config/buildnml
+  2026-12-05 02:24:24 wav 
+Create namelist for component swav
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/stub_comps/swav/cime_config/buildnml
+  2026-12-05 02:24:24 iac 
+Create namelist for component siac
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/stub_comps/siac/cime_config/buildnml
+  2026-12-05 02:24:24 esp 
+Create namelist for component sesp
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/stub_comps/sesp/cime_config/buildnml
+  2026-12-05 02:24:24 cpl 
+Create namelist for component drv
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/driver-moab/cime_config/buildnml
+You can now run './preview_run' to get more info on how your case will be run
+Setting up test for PET in directory /lus/flare/projects/E3SM_Dec/azamat/scratch/J/PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.aurora_intel.JNextIntegration20261204_085648
+WARNING: Should be running with salinity restoring on!
+         But no file available for this grid.
+
+ ---------------------------------------------------
+2026-12-05 02:26:12: SHAREDLIB_BUILD PASSED for test 'PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.aurora_intel'.
+Command: ./case.build --sharedlib-only
+Output: WARNING: Found difference in test STOP_OPTION: case: nsteps original value ndays
+ Successfully created new case PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.aurora_intel.JNextIntegration20261204_085648 from clone case PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.aurora_intel.JNextIntegration20261204_085648 
+Setting resource.RLIMIT_STACK to -1 from (-1, -1)
+Successfully cleaned .case.test
+Successfully cleaned env_mach_specific.xml
+Successfully cleaned Macros.cmake
+Successfully cleaned cmake_macros
+job is case.test USER_REQUESTED_WALLTIME 00:31:40 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+Creating batch scripts
+Writing case.build script from input template /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime_config/machines/template.case.build
+Creating file .case.build
+Writing case.test script from input template /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime_config/machines/template.case.test
+Creating file .case.test
+Writing case.post_run_io script from input template /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime_config/machines/template.post_run_io
+Creating file .case.post_run_io
+Writing case.st_archive script from input template /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime_config/machines/template.st_archive
+Creating file case.st_archive
+If an old case build already exists, might want to run 'case.build --clean' before building
+Generating component namelists as part of setup
+  2026-12-05 02:24:28 atm 
+Create namelist for component datm
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/data_comps/datm/cime_config/buildnml
+  2026-12-05 02:24:28 lnd 
+Create namelist for component slnd
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/stub_comps/slnd/cime_config/buildnml
+  2026-12-05 02:24:28 ice 
+Create namelist for component mpassi
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/mpas-seaice/cime_config/buildnml
+  2026-12-05 02:24:28 ocn 
+Create namelist for component mpaso
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/mpas-ocean/cime_config/buildnml
+  2026-12-05 02:24:28 rof 
+Create namelist for component drof
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/data_comps/drof/cime_config/buildnml
+Setting remove_ais_rofi to .true.
+Setting remove_ais_rofl to .true.
+  2026-12-05 02:24:28 glc 
+Create namelist for component sglc
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/stub_comps/sglc/cime_config/buildnml
+  2026-12-05 02:24:28 wav 
+Create namelist for component swav
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/stub_comps/swav/cime_config/buildnml
+  2026-12-05 02:24:28 iac 
+Create namelist for component siac
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/stub_comps/siac/cime_config/buildnml
+  2026-12-05 02:24:28 esp 
+Create namelist for component sesp
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/stub_comps/sesp/cime_config/buildnml
+  2026-12-05 02:24:28 cpl 
+Create namelist for component drv
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/driver-moab/cime_config/buildnml
+You can now run './preview_run' to get more info on how your case will be run
+Setting resource.RLIMIT_STACK to -1 from (-1, -1)
+Successfully cleaned env_mach_specific.xml
+job is case.test USER_REQUESTED_WALLTIME 00:31:40 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+Creating batch scripts
+Writing case.build script from input template /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime_config/machines/template.case.build
+Creating file .case.build
+Writing case.test script from input template /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime_config/machines/template.case.test
+Creating file .case.test
+Writing case.post_run_io script from input template /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime_config/machines/template.post_run_io
+Creating file .case.post_run_io
+Writing case.st_archive script from input template /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime_config/machines/template.st_archive
+Creating file case.st_archive
+If an old case build already exists, might want to run 'case.build --clean' before building
+Generating component namelists as part of setup
+  2026-12-05 02:24:31 atm 
+Create namelist for component datm
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime/../components/data_comps/datm/cime_config/buildnml
+  2026-12-05 02:24:31 lnd 
+Create namelist for component slnd
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime/../components/stub_comps/slnd/cime_config/buildnml
+  2026-12-05 02:24:31 ice 
+Create namelist for component mpassi
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime/../components/mpas-seaice/cime_config/buildnml
+  2026-12-05 02:24:31 ocn 
+Create namelist for component mpaso
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime/../components/mpas-ocean/cime_config/buildnml
+  2026-12-05 02:24:32 rof 
+Create namelist for component drof
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime/../components/data_comps/drof/cime_config/buildnml
+Setting remove_ais_rofi to .true.
+Setting remove_ais_rofl to .true.
+  2026-12-05 02:24:32 glc 
+Create namelist for component sglc
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime/../components/stub_comps/sglc/cime_config/buildnml
+  2026-12-05 02:24:32 wav 
+Create namelist for component swav
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime/../components/stub_comps/swav/cime_config/buildnml
+  2026-12-05 02:24:32 iac 
+Create namelist for component siac
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime/../components/stub_comps/siac/cime_config/buildnml
+  2026-12-05 02:24:32 esp 
+Create namelist for component sesp
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime/../components/stub_comps/sesp/cime_config/buildnml
+  2026-12-05 02:24:32 cpl 
+Create namelist for component drv
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime/../driver-moab/cime_config/buildnml
+You can now run './preview_run' to get more info on how your case will be run
+Setting resource.RLIMIT_STACK to -1 from (-1, -1)
+Setting resource.RLIMIT_STACK to -1 from (-1, -1)
+Building case in directory /lus/flare/projects/E3SM_Dec/azamat/scratch/J/PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.aurora_intel.JNextIntegration20261204_085648
+sharedlib_only is True
+model_only is False
+Generating component namelists as part of build
+  2026-12-05 02:24:35 atm 
+Create namelist for component datm
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/data_comps/datm/cime_config/buildnml
+  2026-12-05 02:24:35 lnd 
+Create namelist for component slnd
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/stub_comps/slnd/cime_config/buildnml
+  2026-12-05 02:24:35 ice 
+Create namelist for component mpassi
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/mpas-seaice/cime_config/buildnml
+  2026-12-05 02:24:36 ocn 
+Create namelist for component mpaso
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/mpas-ocean/cime_config/buildnml
+  2026-12-05 02:24:36 rof 
+Create namelist for component drof
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/data_comps/drof/cime_config/buildnml
+Setting remove_ais_rofi to .true.
+Setting remove_ais_rofl to .true.
+  2026-12-05 02:24:36 glc 
+Create namelist for component sglc
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/stub_comps/sglc/cime_config/buildnml
+  2026-12-05 02:24:36 wav 
+Create namelist for component swav
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/stub_comps/swav/cime_config/buildnml
+  2026-12-05 02:24:36 iac 
+Create namelist for component siac
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/stub_comps/siac/cime_config/buildnml
+  2026-12-05 02:24:36 esp 
+Create namelist for component sesp
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/stub_comps/sesp/cime_config/buildnml
+  2026-12-05 02:24:36 cpl 
+Create namelist for component drv
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/driver-moab/cime_config/buildnml
+libs from case_support_libraries ['gptl', 'mct', 'spio', 'csm_share']
+Building gptl with output to file /lus/flare/projects/E3SM_Dec/azamat/scratch/PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.aurora_intel.JNextIntegration20261204_085648/bld/gptl.bldlog.261205-022435
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/share/build/buildlib.gptl
+Building mct with output to file /lus/flare/projects/E3SM_Dec/azamat/scratch/PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.aurora_intel.JNextIntegration20261204_085648/bld/mct.bldlog.261205-022435
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/share/build/buildlib.mct
+Component mct build complete with 110 warnings
+Building spio with output to file /lus/flare/projects/E3SM_Dec/azamat/scratch/PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.aurora_intel.JNextIntegration20261204_085648/bld/spio.bldlog.261205-022435
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/share/build/buildlib.spio
+Component spio build complete with 7 warnings
+Building csm_share with output to file /lus/flare/projects/E3SM_Dec/azamat/scratch/PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.aurora_intel.JNextIntegration20261204_085648/bld/csm_share.bldlog.261205-022435
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/share/build/buildlib.csm_share
+Component csm_share build complete with 19 warnings
+build_indv complete
+Building test for PET in directory /lus/flare/projects/E3SM_Dec/azamat/scratch/J/PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.aurora_intel.JNextIntegration20261204_085648
+
+WARNING: Creating a clone with --keepexe before building the original case may cause PIO_TYPENAME to be invalid in the clone
+Avoid this message by building case one before you clone.
+
+WARNING: Should be running with salinity restoring on!
+         But no file available for this grid.
+WARNING: Should be running with salinity restoring on!
+         But no file available for this grid.
+WARNING: Should be running with salinity restoring on!
+         But no file available for this grid.
+
+ ---------------------------------------------------
+2026-12-05 02:28:40: MODEL_BUILD PASSED for test 'PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.aurora_intel'.
+Command: ./case.build --model-only
+Output: WARNING: Found difference in test STOP_OPTION: case: nsteps original value ndays
+Setting resource.RLIMIT_STACK to -1 from (-1, -1)
+Building case in directory /lus/flare/projects/E3SM_Dec/azamat/scratch/J/PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.aurora_intel.JNextIntegration20261204_085648
+sharedlib_only is False
+model_only is True
+Configuring full e3sm model with output to file /lus/flare/projects/E3SM_Dec/azamat/scratch/PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.aurora_intel.JNextIntegration20261204_085648/bld/e3sm.bldlog.261205-022613
+   Calling cmake directly, see top of log file for specific call
+Building e3sm model with output to file /lus/flare/projects/E3SM_Dec/azamat/scratch/PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.aurora_intel.JNextIntegration20261204_085648/bld/e3sm.bldlog.261205-022613
+   Calling make, see top of log file for specific call
+Total build time: 146.885433 seconds
+MODEL BUILD HAS FINISHED SUCCESSFULLY
+build_indv complete
+Building test for PET in directory /lus/flare/projects/E3SM_Dec/azamat/scratch/J/PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.aurora_intel.JNextIntegration20261204_085648
+
+ ---------------------------------------------------
+2026-12-05 02:28:48: RUN FAILED for test 'PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.aurora_intel'.
+Command: ./case.submit --skip-preview-namelist
+Output: Checking that inputdata is available as part of case submission
+Setting resource.RLIMIT_STACK to -1 from (-1, -1)
+Loading input file list: 'Buildconf/mpassi.input_data_list'
+Loading input file list: 'Buildconf/datm.input_data_list'
+Loading input file list: 'Buildconf/mpaso.input_data_list'
+Model mpaso missing file mesh = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc'
+Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc'
+Loading input file list: 'Buildconf/drof.input_data_list'
+Loading input file list: 'Buildconf/cpl.input_data_list'
+Checking server https://web.lcrc.anl.gov/public/e3sm/inputdata/ with protocol wget
+Setting resource.RLIMIT_STACK to -1 from (-1, -1)
+Using protocol wget with user  and passwd 
+Loading input file list: 'Buildconf/mpassi.input_data_list'
+Loading input file list: 'Buildconf/datm.input_data_list'
+Loading input file list: 'Buildconf/mpaso.input_data_list'
+Model mpaso missing file mesh = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc'
+Trying to download file: 'ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc' to path '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc' using WGET protocol.
+Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc'
+Trying to download file: 'ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc' to path '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc' using WGET protocol.
+Loading input file list: 'Buildconf/drof.input_data_list'
+Loading input file list: 'Buildconf/cpl.input_data_list'
+Checking server https://svn-ccsm-inputdata.cgd.ucar.edu/trunk/inputdata with protocol svn
+Setting resource.RLIMIT_STACK to -1 from (-1, -1)
+Client protocol svn not enabled
+Checking server None with protocol None
+Setting resource.RLIMIT_STACK to -1 from (-1, -1)
+Connection established with nonzero code 0
+wget failed with output:  and errput --2026-12-05 02:28:44--  https://web.lcrc.anl.gov/public/e3sm/inputdata/ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc
+Resolving web.lcrc.anl.gov (web.lcrc.anl.gov)... 140.221.25.4
+Connecting to web.lcrc.anl.gov (web.lcrc.anl.gov)|140.221.25.4|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 40884076 (39M) [application/x-netcdf]
+Saving to: /lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc.tmp.44611db08a074163ab391fd7e5501dd4
+
+     0K .......... .......... .......... .......... ..........  0% 1.84M 21s
+    50K .......... .......... .......... .......... ..........  0%  777K 36s
+   100K .......... .......... .......... .......... ..........  0% 1.22M 35s
+   150K .......... .......... .......... .......... ..........  0% 4.14M 28s
+   200K .......... .......... .......... .......... ..........  0%  763K 33s
+   250K .......... .......... .......... .......... ..........  0% 1.51M 32s
+   300K .......... .......... .......... .......... ..........  0% 4.64M 28s
+   350K .......... .......... .......... .......... ..........  1% 2.99M 26s
+   400K .......... .......... .......... .......... ..........  1% 3.47M 25s
+   450K .......... .......... .......... .......... ..........  1% 1.33M 25s
+   500K .......... .......... .......... .......... ..........  1% 4.13M 24s
+   550K .......... .......... .......... .......... ..........  1%  442K 29s
+   600K .......... .......... .......... .......... ..........  1% 1.11M 29s
+   650K .......... .......... .......... .......... ..........  1% 4.22M 28s
+   700K .......... .......... .......... .......... ..........  1%  719K 30s
+   750K .......... .......... .......... .......... ..........  2% 4.57M 28s
+   800K .......... .......... .......... .......... ..........  2% 2.10M 28s
+   850K .......... .......... .......... .......... ........    2% 2.96M=0.6s
+
+
+Cannot write to /lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc.tmp.44611db08a074163ab391fd7e5501dd4 (Disk quota exceeded).
+
+wget failed with output:  and errput --2026-12-05 02:28:45--  https://web.lcrc.anl.gov/public/e3sm/inputdata/ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc
+Resolving web.lcrc.anl.gov (web.lcrc.anl.gov)... 140.221.25.4
+Connecting to web.lcrc.anl.gov (web.lcrc.anl.gov)|140.221.25.4|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 40884076 (39M) [application/x-netcdf]
+Saving to: /lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc.tmp.0fcdd62429e549c98d58f856c0fbb242
+
+     0K .......... .......... .......... .......... ..........  0% 1.94M 20s
+    50K .......... .......... .......... .......... ..........  0% 1.40M 24s
+   100K .......... .......... .......... .......... ..........  0% 1.98M 22s
+   150K .......... .......... .......... .......... ..........  0% 3.29M 20s
+   200K .......... .......... .......... .......... ..........  0% 3.04M 18s
+   250K .......... .......... .......... .......... ..........  0% 3.52M 17s
+   300K .......... .......... .......... .......... ..........  0% 3.42M 16s
+   350K .......... .......... .......... .......... ..........  1% 1.68M 17s
+   400K .......... .......... .......... .......... ..........  1% 3.29M 16s
+   450K .......... .......... .......... .......... ..........  1% 3.10M 16s
+   500K .......... .......... .......... .......... ..........  1%  999K 18s
+   550K .......... .......... .......... .......... ..........  1% 3.28M 18s
+   600K .......... .......... .......... .......... ..........  1% 1.30M 18s
+   650K .......... .......... .......... .......... ..........  1% 3.70M 18s
+   700K .......... .......... .......... .......... ..........  1%  312K 25s
+   750K .......... .......... .......... .......... ..........  2%  733K 27s
+   800K .......... .......... .......... .......... ..........  2% 3.76M 26s
+   850K .......... .......... ....                              2% 2.60M=0.6s
+
+
+Cannot write to /lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc.tmp.0fcdd62429e549c98d58f856c0fbb242 (Disk quota exceeded).
+
+ERROR: Could not find all inputdata on any server
+
+ ---------------------------------------------------
