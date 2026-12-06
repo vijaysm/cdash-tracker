@@ -7,7 +7,7 @@
   "cdash_url": "https://my.cdash.org",
   "cdash_project": "E3SM",
   "profile": "builtin:e3sm",
-  "generated": "2026-12-06T07:11:12+00:00",
+  "generated": "2026-12-06T07:14:41+00:00",
   "version": "0.9.0",
   "notes": [],
   "api_calls": 776,
@@ -266,7 +266,7 @@
     "notrun": 0,
     "pass": 229,
     "revision": null,
-    "builddate": "23 hours ago",
+    "builddate": "Dec 05, 2026 - 02:09 EST",
     "start": 1796454588
    },
    "ref": {
@@ -276,7 +276,7 @@
     "notrun": 0,
     "pass": 229,
     "revision": null,
-    "builddate": "23 hours ago",
+    "builddate": "Dec 05, 2026 - 02:09 EST",
     "start": 1796454588
    },
    "status": "matched",
@@ -295,7 +295,7 @@
     "notrun": 0,
     "pass": 229,
     "revision": null,
-    "builddate": "23 hours ago",
+    "builddate": "Dec 05, 2026 - 02:09 EST",
     "start": 1796454577
    },
    "ref": {
@@ -305,7 +305,7 @@
     "notrun": 0,
     "pass": 229,
     "revision": null,
-    "builddate": "23 hours ago",
+    "builddate": "Dec 05, 2026 - 02:09 EST",
     "start": 1796454577
    },
    "status": "matched",
@@ -672,7 +672,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": null,
-    "builddate": "19 hours ago",
+    "builddate": "20 hours ago",
     "start": 1796469001
    },
    "ref": {
@@ -682,7 +682,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": null,
-    "builddate": "19 hours ago",
+    "builddate": "20 hours ago",
     "start": 1796469001
    },
    "status": "matched",
@@ -779,7 +779,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "12 hours ago",
+    "builddate": "13 hours ago",
     "start": 1796494162
    },
    "ref": {
@@ -789,7 +789,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "12 hours ago",
+    "builddate": "13 hours ago",
     "start": 1796494162
    },
    "status": "matched",
@@ -1952,7 +1952,7 @@
     "notrun": 0,
     "pass": 13,
     "revision": null,
-    "builddate": "55 minutes ago",
+    "builddate": "59 minutes ago",
     "start": 1796537577
    },
    "ref": null,
@@ -1972,7 +1972,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": null,
-    "builddate": "29 minutes ago",
+    "builddate": "33 minutes ago",
     "start": 1796539123
    },
    "ref": null,
@@ -2052,7 +2052,7 @@
     "notrun": 0,
     "pass": 48,
     "revision": null,
-    "builddate": "4 minutes ago",
+    "builddate": "8 minutes ago",
     "start": 1796540618
    },
    "ref": {
@@ -2081,7 +2081,7 @@
     "notrun": 0,
     "pass": 42,
     "revision": null,
-    "builddate": "5 minutes ago",
+    "builddate": "8 minutes ago",
     "start": 1796540617
    },
    "ref": {
@@ -2170,7 +2170,7 @@
     "notrun": 0,
     "pass": 42,
     "revision": null,
-    "builddate": "3 minutes ago",
+    "builddate": "6 minutes ago",
     "start": 1796540717
    },
    "ref": {
@@ -2199,7 +2199,7 @@
     "notrun": 0,
     "pass": 86,
     "revision": null,
-    "builddate": "5 minutes ago",
+    "builddate": "8 minutes ago",
     "start": 1796540617
    },
    "ref": {
@@ -2228,7 +2228,7 @@
     "notrun": 0,
     "pass": 74,
     "revision": null,
-    "builddate": "5 minutes ago",
+    "builddate": "8 minutes ago",
     "start": 1796540617
    },
    "ref": {
@@ -3488,8 +3488,8 @@
    "n_files": 12,
    "areas": [
     "eamxx",
-    "homme",
-    "eam"
+    "eam",
+    "homme"
    ],
    "sample_files": [
     "components/eamxx/cime_config/eamxx_buildnml.py",
@@ -3634,9 +3634,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9269",
    "n_files": 6,
    "areas": [
-    "homme",
     "eamxx",
-    "eam"
+    "eam",
+    "homme"
    ],
    "sample_files": [
     "components/homme/cmake/machineFiles/cech-bfb.cmake",
@@ -3665,9 +3665,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9262",
    "n_files": 1,
    "areas": [
-    "homme",
     "eamxx",
-    "eam"
+    "eam",
+    "homme"
    ],
    "sample_files": [
     "components/homme/src/share/cxx/utilities/Hash.cpp"
@@ -3694,9 +3694,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9267",
    "n_files": 5,
    "areas": [
-    "homme",
     "eamxx",
-    "eam"
+    "eam",
+    "homme"
    ],
    "sample_files": [
     "components/homme/cmake/HommeMacros.cmake",
@@ -3959,9 +3959,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9271",
    "n_files": 1,
    "areas": [
-    "homme",
     "eamxx",
-    "eam"
+    "eam",
+    "homme"
    ],
    "sample_files": [
     "components/homme/CMakeLists.txt"
@@ -4369,9 +4369,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9258",
    "n_files": 1,
    "areas": [
-    "homme",
     "eamxx",
-    "eam"
+    "eam",
+    "homme"
    ],
    "sample_files": [
     "components/homme/cmake/machineFiles/chrysalis.cmake"
@@ -4422,9 +4422,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9154",
    "n_files": 8,
    "areas": [
-    "homme",
     "eamxx",
-    "eam"
+    "eam",
+    "homme"
    ],
    "sample_files": [
     "components/homme/src/preqx/share/prim_state_mod.F90",
@@ -4457,9 +4457,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9227",
    "n_files": 7,
    "areas": [
-    "homme",
     "eamxx",
-    "eam"
+    "eam",
+    "homme"
    ],
    "sample_files": [
     "components/homme/src/share/compose/cedr_local.cpp",
@@ -4492,8 +4492,8 @@
    "n_files": 16,
    "areas": [
     "eamxx",
-    "homme",
     "eam",
+    "homme",
     "shared infrastructure"
    ],
    "sample_files": [
@@ -6307,13 +6307,13 @@
    "missing": [],
    "peers": [
     {
-     "site": "pm-gpu",
-     "day": "2026-12-04",
+     "site": "pm-cpu",
+     "day": "2026-12-05",
      "range": "fb1596f32c70..87a98836ef6c"
     },
     {
-     "site": "pm-cpu",
-     "day": "2026-12-05",
+     "site": "pm-gpu",
+     "day": "2026-12-04",
      "range": "fb1596f32c70..87a98836ef6c"
     }
    ],
@@ -8153,13 +8153,13 @@
    "missing": [],
    "peers": [
     {
-     "site": "pm-cpu",
-     "day": "2026-12-05",
+     "site": "pm-gpu",
+     "day": "2026-12-04",
      "range": "fb1596f32c70..87a98836ef6c"
     },
     {
-     "site": "pm-gpu",
-     "day": "2026-12-04",
+     "site": "pm-cpu",
+     "day": "2026-12-05",
      "range": "fb1596f32c70..87a98836ef6c"
     }
    ],
@@ -9540,13 +9540,13 @@
    "missing": [],
    "peers": [
     {
-     "site": "pm-cpu",
-     "day": "2026-12-05",
+     "site": "pm-gpu",
+     "day": "2026-12-04",
      "range": "fb1596f32c70..87a98836ef6c"
     },
     {
-     "site": "pm-gpu",
-     "day": "2026-12-04",
+     "site": "pm-cpu",
+     "day": "2026-12-05",
      "range": "fb1596f32c70..87a98836ef6c"
     }
    ],
@@ -28801,13 +28801,13 @@
    "missing": [],
    "peers": [
     {
-     "site": "pm-cpu",
-     "day": "2026-12-05",
+     "site": "chrysalis",
+     "day": "2026-12-04",
      "range": "fb1596f32c70..87a98836ef6c"
     },
     {
-     "site": "chrysalis",
-     "day": "2026-12-04",
+     "site": "pm-cpu",
+     "day": "2026-12-05",
      "range": "fb1596f32c70..87a98836ef6c"
     }
    ],
@@ -30660,13 +30660,13 @@
    "missing": [],
    "peers": [
     {
-     "site": "pm-cpu",
-     "day": "2026-12-05",
+     "site": "chrysalis",
+     "day": "2026-12-04",
      "range": "fb1596f32c70..87a98836ef6c"
     },
     {
-     "site": "chrysalis",
-     "day": "2026-12-04",
+     "site": "pm-cpu",
+     "day": "2026-12-05",
      "range": "fb1596f32c70..87a98836ef6c"
     }
    ],
@@ -38808,13 +38808,13 @@
    "peers": [
     {
      "site": "chrysalis",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
+     "day": "2026-12-03",
+     "range": "f2708b1eead2..b6f26158f809"
     },
     {
      "site": "chrysalis",
-     "day": "2026-12-03",
-     "range": "f2708b1eead2..b6f26158f809"
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
     }
    ],
    "cause": {
@@ -39782,14 +39782,14 @@
    "missing": [],
    "peers": [
     {
-     "site": "pm-cpu",
-     "day": "2026-12-05",
-     "range": "b6f26158f809..c2c9ad672369"
-    },
-    {
      "site": "chrysalis",
      "day": "2026-12-02",
      "range": "29181720712f..f2708b1eead2"
+    },
+    {
+     "site": "pm-cpu",
+     "day": "2026-12-05",
+     "range": "b6f26158f809..c2c9ad672369"
     },
     {
      "site": "chrysalis",
@@ -41180,11 +41180,6 @@
    "peers": [
     {
      "site": "chrysalis",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
-    },
-    {
-     "site": "chrysalis",
      "day": "2026-12-02",
      "range": "29181720712f..f2708b1eead2"
     },
@@ -41192,6 +41187,11 @@
      "site": "pm-cpu",
      "day": "2026-12-05",
      "range": "b6f26158f809..c2c9ad672369"
+    },
+    {
+     "site": "chrysalis",
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
     }
    ],
    "cause": {
@@ -44569,13 +44569,13 @@
    "peers": [
     {
      "site": "chrysalis",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
+     "day": "2026-12-01",
+     "range": "36e461d67c1d..29181720712f"
     },
     {
      "site": "chrysalis",
-     "day": "2026-12-01",
-     "range": "36e461d67c1d..29181720712f"
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
     }
    ],
    "cause": {
@@ -46404,6 +46404,11 @@
    "missing": [],
    "peers": [
     {
+     "site": "chrysalis",
+     "day": "2026-12-02",
+     "range": "29181720712f..f2708b1eead2"
+    },
+    {
      "site": "pm-cpu",
      "day": "2026-12-03",
      "range": "013cccb20653..f203348d4571"
@@ -46412,11 +46417,6 @@
      "site": "chrysalis",
      "day": "2026-12-04",
      "range": "fb1596f32c70..87a98836ef6c"
-    },
-    {
-     "site": "chrysalis",
-     "day": "2026-12-02",
-     "range": "29181720712f..f2708b1eead2"
     }
    ],
    "cause": {
@@ -46694,12 +46694,12 @@
    "missing": [],
    "peers": [
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
@@ -47364,12 +47364,12 @@
    "missing": [],
    "peers": [
     {
-     "site": "pm-gpu",
+     "site": "chrysalis",
      "day": "2026-12-04",
      "range": "fb1596f32c70..87a98836ef6c"
     },
     {
-     "site": "chrysalis",
+     "site": "pm-gpu",
      "day": "2026-12-04",
      "range": "fb1596f32c70..87a98836ef6c"
     }
@@ -48817,12 +48817,12 @@
    "missing": [],
    "peers": [
     {
-     "site": "pm-gpu",
+     "site": "chrysalis",
      "day": "2026-12-04",
      "range": "fb1596f32c70..87a98836ef6c"
     },
     {
-     "site": "chrysalis",
+     "site": "pm-gpu",
      "day": "2026-12-04",
      "range": "fb1596f32c70..87a98836ef6c"
     }
