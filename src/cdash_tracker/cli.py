@@ -11,7 +11,7 @@ from pathlib import Path
 
 from . import __version__
 from .cdash import CDash, shape
-from .core import apply_state, resolve_date, run
+from .core import resolve_date, run
 from .github import github_token
 from .http import Http
 from .profile import BUILTIN, Profile
@@ -48,7 +48,13 @@ def build_parser():
     ap.add_argument("--no-github", action="store_true", help="only diff failures; skip attribution")
     ap.add_argument("--out", default="cdash-tracker-out", help="directory for reports (default: cdash-tracker-out)")
     ap.add_argument("--format", default="html,md,json", help="comma list of html, md, json (default: all)")
-    ap.add_argument("--state", help="JSON file that carries 'failing since' between daily runs")
+    ap.add_argument("--lookback", type=int, default=7,
+                    help="days of CDash history used to find when each failure started (default: 7)")
+    ap.add_argument("--no-clone", action="store_true",
+                    help="do not fetch a local commit graph (ranges then come from the GitHub API, and the "
+                         "'passes on another machine' check is skipped)")
+    ap.add_argument("--max-status-checks", type=int, default=80,
+                    help="at most this many CDash lookups for the 'passes on another machine' check (default: 80)")
     ap.add_argument("--site-dir", help="also write index.html (latest) and archive.html here; --out must be inside it")
     ap.add_argument("--summary", help="append the Markdown report to this file (e.g. $GITHUB_STEP_SUMMARY)")
     ap.add_argument("--cache-dir", default="~/.cache/cdash-tracker")
@@ -165,8 +171,6 @@ def main(argv=None) -> int:
     res = run(profile, args)
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
-    if args.state:
-        apply_state(res, Path(args.state), profile)
     stem = f"report-{res['meta']['date']}-vs-{res['meta']['ref']}"
     writers = {"json": lambda: json.dumps(res, indent=1), "md": lambda: to_markdown(res), "html": lambda: to_html(res)}
     formats = [f.strip() for f in args.format.split(",") if f.strip()]
@@ -187,7 +191,7 @@ def main(argv=None) -> int:
           file=sys.stderr)
     for r in res["rollup"][:5]:
         p = res["changes"][r["id"]]
-        print(f"  suspect {p['id']} {p['author']} ({p['branch']}): top for {r['top']} tests - {p['title'][:60]}",
+        print(f"  {p['id']} {p['author']}: named for {r['top']}, candidate for {r['any'] - r['top']} - {p['title'][:60]}",
               file=sys.stderr)
     if args.print_md:
         print(to_markdown(res))

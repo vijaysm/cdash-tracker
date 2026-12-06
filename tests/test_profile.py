@@ -61,3 +61,35 @@ def test_error_signature_prefers_system_errors():
     out = "ERROR: model failed\nsrun: error: node failure on nid0001\n"
     assert E.error_signature(out)["class"] == "machine"
     assert E.error_signature("all good") is None
+
+
+def test_decide_names_only_a_clear_winner():
+    from cdash_tracker.attribution import decide
+
+    one = {"id": "#1", "score": 6.0, "tags": {"component", "patch"}, "contradicted": False}
+    close = {"id": "#2", "score": 5.0, "tags": {"component"}, "contradicted": False}
+    far = {"id": "#3", "score": 3.1, "tags": {"component"}, "contradicted": False}
+    assert decide([one, far], "diff", E)["status"] == "named"
+    assert decide([one, close], "diff", E)["status"] == "candidates"
+    weak_crash = {"id": "#4", "score": 5.5, "tags": {"component"}, "contradicted": False}
+    d = decide([weak_crash], "run", E)
+    assert d["status"] == "candidates" and "crash" in d["reason"]
+    assert decide([{**one, "contradicted": True}], "diff", E)["status"] == "candidates"
+    assert decide([far], "diff", E)["status"] == "candidates" and decide([], "diff", E)["status"] == "none"
+
+
+def test_diff_evidence():
+    from cdash_tracker.attribution import diff_evidence, missing_files
+
+    info = E.parse_test("ERS.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.aurora_intel.allactive-pioroot1")
+    ch = {"title": "x", "files": ["components/mpas-ocean/cime_config/buildnml"],
+          "patches": {"components/mpas-ocean/cime_config/buildnml": "-ic_date = '20240829'\n+ic_date = '20261118'  # IcoswISC30E3r5"}}
+    out = "Model mpaso missing file mesh = '/data/ocn/mpaso.IcoswISC30E3r5.rstFromG-chrysalis.20261118.nc'"
+    miss = missing_files(out)
+    assert miss == ["mpaso.IcoswISC30E3r5.rstFromG-chrysalis.20261118.nc"]
+    d, why, against, tags = diff_evidence(ch, info, miss, E)
+    assert "input-file" in tags and d >= 3
+    gnu_only = {"title": "Update Albany", "files": ["cime_config/machines/config_machines.xml"],
+                "patches": {"cime_config/machines/config_machines.xml": '<modules compiler="gnu">\n+  <command name="load">albany</command>'}}
+    d, why, against, tags = diff_evidence(gnu_only, E.parse_test("SMS.ne4pg2_oQU480.F2010.chrysalis_intel"), [], E)
+    assert d < 0 and "gnu" in against[0]

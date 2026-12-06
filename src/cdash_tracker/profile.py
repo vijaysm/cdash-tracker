@@ -66,6 +66,10 @@ DEFAULTS = {
     "log": {"fail_pattern": "", "phase_pattern": "", "noise_pattern": ""},
     # labels that mark a change as adding or moving input data
     "input_labels": ["inputdata", "input data"],
+    # files that only list tests; mentioning a grid or compset there is not evidence
+    "test_list_pattern": r"(^|/)tests\.py$|(^|/)testlist[^/]*\.xml$",
+    "compilers": ["intel", "gnu", "nvidia", "nvhpc", "oneapi", "oneapi-ifx", "cray", "crayclang", "craygnu",
+                  "amdclang", "intelgpu", "gnugpu", "pgi", "clang", "ibm", "nag"],
     # First matching class wins; within a class, the first matching line of the test output is kept.
     "error_patterns": [
         {"class": "timeout", "pattern": r"DUE TO TIME LIMIT|walltime.{0,20}exceeded|Timeout after|TIMEOUT"},
@@ -257,12 +261,15 @@ class Profile:
 
     # ------------------------------------------------------------------ scoring
     def score(self, change: dict, tinfo: dict, kind: str):
-        """Heuristic likelihood that `change` broke a test. -> (score, [reasons], declared).
+        """Evidence that `change` broke a test, from the change itself.
 
-        `declared` is True when the change itself announces this kind of failure
-        (for example a non-BFB tag against a baseline DIFF).
+        -> (score, [reasons], declared, tags).  `declared` is True when the change
+        announces this kind of failure (a non-BFB tag against a baseline DIFF).
+        `tags` names the kinds of direct evidence found (component, machine,
+        log), which the attribution step uses to decide whether a single change
+        can be named.
         """
-        w, fs, s, why, declared = self.w, change["fsum"], 0.0, [], False
+        w, fs, s, why, declared, tags = self.w, change["fsum"], 0.0, [], False, set()
         counted = max(1, fs["n"] - fs["kinds"].get("ignore", 0))
         tcomps = {c.lower() for c in tinfo["comps"]}
         if self.auto_components:  # no component rules: a test exercises the directories its name mentions
@@ -272,6 +279,7 @@ class Profile:
             n = sum(fs["comp_n"][c] for c in hit)
             s += w["component"] + w["component_share"] * min(1.0, n / counted)
             why.append(f"touches {', '.join(hit)} ({n} files)")
+            tags.add("component")
         for label, sh in fs["shared"].items():
             if sh["comps"] and sh["comps"] & set(hit):
                 continue
@@ -283,6 +291,7 @@ class Profile:
             if machine and re.search(rf"(^|[^a-z0-9]){re.escape(machine)}([^a-z0-9]|$)", blob):
                 s += w["machine_match"]
                 why.append(f"edits machine files for {machine}")
+                tags.add("machine")
             else:
                 s += w["machine_generic"]
                 why.append("edits machine configuration")
@@ -297,6 +306,7 @@ class Profile:
         if named:
             s += w["log_file"]
             why.append(f"the failing output names {', '.join(named[:3])}, which this change edits")
+            tags.add("log")
         if not hit and w["name_overlap"]:
             common = sorted(tinfo["tokens"] & fs["tokens"])
             if common:
@@ -332,7 +342,9 @@ class Profile:
             if {self._branch_comp[t] for t in btok if t in self._branch_comp} & tcomps:
                 s += w["branch_component"]
                 why.append("branch name matches component")
-        return round(max(s, 0.0), 2), why, declared
+        if declared:
+            tags.add("declared")
+        return round(s, 2), why, declared, tags
 
     def confidence(self, s: float) -> str:
         return "high" if s >= self.w["high"] else "medium" if s >= self.w["medium"] else "low"

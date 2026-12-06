@@ -93,7 +93,11 @@ class GitHub:
         return changes
 
     def describe(self, change):
-        """Fetch title, author, labels and changed files for a change."""
+        """Fetch title, author, labels, changed files and their diff text for a change.
+
+        Labels are read fresh (they are edited after merging); the file list of a
+        merged pull request never changes, so it is cached.
+        """
         c = change["commit"]
         merger = (c.get("author") or {}).get("login") or c["commit"]["author"].get("name", "")
         bm = MERGE_BRANCH.search(change["msg"])
@@ -101,28 +105,34 @@ class GitHub:
         base = {
             "merged_by": merger, "merge_sha": change["sha"], "merged_at": c["commit"]["committer"].get("date", ""),
             "summary": "\n".join(change["body"].split("\n")[1:]).strip()[:600],
+            "head_sha": (c.get("parents") or [{}, {}])[-1].get("sha", "") if len(c.get("parents") or []) > 1 else "",
         }
         if change["pr"]:
             n = change["pr"]
             try:
-                pr = self.get(f"pulls/{n}", cache=True)
-                files = [f["filename"] for f in self.paged(f"pulls/{n}/files", cache=True)]
+                pr = self.get(f"pulls/{n}", cache=False)
+                fl = self.paged(f"pulls/{n}/files", cache=True)
                 labels = [l["name"] for l in pr.get("labels", [])]
                 labels += [t for t in tags if t.lower() not in {l.lower() for l in labels}]
                 return base | {
                     "id": f"#{n}", "number": n, "title": pr.get("title", ""),
                     "author": (pr.get("user") or {}).get("login", ""),
                     "branch": (pr.get("head") or {}).get("label") or (bm.group(1) if bm else ""),
-                    "labels": labels, "url": pr.get("html_url", f"{self.web}/pull/{n}"), "files": files,
+                    "head_sha": (pr.get("head") or {}).get("sha") or base["head_sha"],
+                    "labels": labels, "url": pr.get("html_url", f"{self.web}/pull/{n}"),
+                    "files": [f["filename"] for f in fl],
+                    "patches": {f["filename"]: (f.get("patch") or "")[:20000] for f in fl},
                 }
             except urllib.error.HTTPError:
                 pass  # the number in the message is not a pull request here; describe the commit itself
         sha = change["sha"]
         try:
-            files = [f["filename"] for f in self.get(f"commits/{sha}", cache=True).get("files", [])]
-        except Exception:
-            files = []
+            fl = self.get(f"commits/{sha}", cache=True).get("files", [])
+        except Exception:  # noqa: BLE001
+            fl = []
         return base | {
             "id": sha[:9], "number": None, "title": change["msg"], "author": merger,
-            "branch": bm.group(1) if bm else "", "labels": tags, "url": f"{self.web}/commit/{sha}", "files": files,
+            "branch": bm.group(1) if bm else "", "labels": tags, "url": f"{self.web}/commit/{sha}",
+            "files": [f["filename"] for f in fl],
+            "patches": {f["filename"]: (f.get("patch") or "")[:20000] for f in fl},
         }

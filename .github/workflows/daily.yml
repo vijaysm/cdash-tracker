@@ -63,6 +63,13 @@ jobs:
 
       - run: pip install -e .
 
+      - name: Restore the API and commit-graph cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/cdash-tracker
+          key: cdash-tracker-${{ github.run_id }}
+          restore-keys: cdash-tracker-
+
       - name: Assemble arguments
         run: |
           args=()
@@ -92,8 +99,8 @@ jobs:
         run: |
           mapfile -t args < "$RUNNER_TEMP/args"
           cdash-tracker "${args[@]}" --date "$DATE" --ref "$REF" \
-            --out data/reports --site-dir data --state data/state.json \
-            --summary "$GITHUB_STEP_SUMMARY" --no-cache -v
+            --out data/reports --site-dir data \
+            --summary "$GITHUB_STEP_SUMMARY" -v
 
       - name: Save reports and history
         if: ${{ !inputs.probe }}

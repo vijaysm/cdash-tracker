@@ -2,7 +2,6 @@
 from __future__ import annotations
 
 import datetime as dt
-import json
 import re
 import sys
 import urllib.error
@@ -14,6 +13,8 @@ from . import __version__
 from .cdash import CDash
 from .github import GitHub, github_token
 from .http import Http
+from . import attribution
+from .gitlocal import LocalGit
 from .profile import Profile
 
 BUILD_FIELDS = ("id", "url", "fail", "notrun", "pass", "revision", "builddate", "start")
@@ -30,8 +31,12 @@ def resolve_date(s: str, today: dt.date, anchor: dt.date | None = None) -> dt.da
     return dt.date.fromisoformat(s)
 
 
-def collect_day(cdash: CDash, date: dt.date, today: dt.date, opts) -> dict:
-    """-> {key: build with 'tests' and 'revision'} for one testing day (latest build per key)."""
+def collect_day(cdash: CDash, date: dt.date, today: dt.date, opts, only_keys=None) -> dict:
+    """-> {key: build with 'tests' and 'notrun_tests'} for one testing day (latest build per key).
+
+    `only_keys` limits the slow per-build fallback (used when the day query
+    misses tests) to the builds that matter for history days.
+    """
     cache = date < today - dt.timedelta(days=1) and not opts.no_cache  # old days no longer change
     keep = {}
     for b in cdash.builds(date.isoformat(), cache):
@@ -42,22 +47,42 @@ def collect_day(cdash: CDash, date: dt.date, today: dt.date, opts) -> dict:
         if opts.build and not re.search(opts.build, b["buildname"], re.I):
             continue
         key = f"{b['group']} | {b['site']} | {b['buildname']}"
+        b["key"] = key
         if key not in keep or b["id"] > keep[key]["id"]:
             keep[key] = b
 
     day = cdash.day_failures(date.isoformat(), opts.include_notrun, cache)
 
     def fill(b):
+        got = (day or {}).get(b["id"], {})
+        notrun = {n for n, t in got.items() if re.sub(r"[\s_]", "", str(t["status"]).lower()) == "notrun"}
+        tests = {n: t for n, t in got.items() if n not in notrun or opts.include_notrun}
         want = b["fail"] + (b["notrun"] if opts.include_notrun else 0)
-        tests = (day or {}).get(b["id"], {})
-        if want and len(tests) != want:  # the day query missed some (or is unavailable): ask the build itself
+        if want and len(tests) < want and (only_keys is None or b["key"] in only_keys):
             tests = cdash.build_failures(b, opts.include_notrun, cache) or tests
-        b["tests"] = tests
+        b["tests"], b["notrun_tests"] = tests, notrun
         return b
 
     with ThreadPoolExecutor(max_workers=opts.jobs) as ex:
         list(ex.map(fill, keep.values()))
     return keep
+
+
+def _onset(tl: str):
+    """From a timeline (oldest -> today; F fail, P pass, N not run, . no report), find the
+    start of today's failing streak. -> (onset index, last good index or None, earlier streaks)."""
+    i = len(tl) - 1
+    onset, j = i, i
+    while j >= 0:
+        if tl[j] == "F":
+            onset = j
+        elif tl[j] == "P":
+            break
+        j -= 1
+    good = j if j >= 0 and tl[j] == "P" else None
+    compact = tl[: good + 1 if good is not None else 0].replace(".", "").replace("N", "")
+    earlier = len(re.findall(r"F+", compact))
+    return onset, good, earlier
 
 
 def run(profile: Profile, opts, http: Http | None = None) -> dict:
@@ -66,19 +91,33 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
     ref = resolve_date(opts.ref, today, anchor=date)
     if ref >= date:
         raise SystemExit("--ref must be earlier than --date")
+    lookback = max(int(opts.lookback), (date - ref).days)
+    days = [date - dt.timedelta(days=k) for k in range(lookback, -1, -1)]
     http = http or Http(None if opts.no_cache else Path(opts.cache_dir).expanduser(), opts.verbose)
     cdash = CDash(http, profile.cdash_url, profile.cdash_project, profile.d["project"].get("revision_note_pattern", ""))
     notes = []
 
-    print(f"CDash {profile.cdash_project}: {date} vs {ref}", file=sys.stderr)
-    cur = collect_day(cdash, date, today, opts)
-    old = collect_day(cdash, ref, today, opts)
+    print(f"CDash {profile.cdash_project}: {date} vs {ref}, history from {days[0]}", file=sys.stderr)
+    data = {date: collect_day(cdash, date, today, opts)}
+    data[ref] = collect_day(cdash, ref, today, opts)
+    focus = {k for k, b in data[date].items() if b["tests"]}
+    for d in days:
+        if d not in data:
+            data[d] = collect_day(cdash, d, today, opts, only_keys=focus)
+    cur, old = data[date], data[ref]
     if not cur:
         notes.append(f"No builds found on {date}: nothing submitted yet, or the filters are too narrow.")
     if not old:
         notes.append(f"No builds found on the reference day {ref}, so nothing can be classified as new or fixed.")
 
-    # ---- diff failures build by build
+    def timeline(key, name):
+        out = []
+        for d in days:
+            b = data[d].get(key)
+            out.append("." if not b else "F" if name in b["tests"] else "N" if name in b["notrun_tests"] else "P")
+        return "".join(out)
+
+    # ---- diff failures build by build (today vs reference), with each test's history
     builds, failures, infos = [], [], []
     for key in sorted(set(cur) | set(old)):
         c, o = cur.get(key), old.get(key)
@@ -87,7 +126,7 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
         builds.append({
             "key": key, "group": b["group"], "site": b["site"], "buildname": b["buildname"],
             "branch": profile.branch_for(b["buildname"]),
-            "cur": c and {k: c[k] for k in BUILD_FIELDS}, "ref": o and {k: o[k] for k in BUILD_FIELDS},
+            "cur": c and {k: c.get(k) for k in BUILD_FIELDS}, "ref": o and {k: o.get(k) for k in BUILD_FIELDS},
             "status": "matched" if c and o else "no-reference" if c else "missing-today", "range": None,
         })
         ct, ot = (c or {}).get("tests", {}), (o or {}).get("tests", {})
@@ -103,19 +142,27 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
             fl = info["fields"]
             norm = ".".join(x for x in (fl.get("type"), fl.get("grid"), fl.get("compset"), fl.get("mods")) if x) \
                 if info["structured"] and fl.get("compset") else name
-            failures.append({
+            tl = timeline(key, name)
+            f = {
                 "test": name, "category": cat, "status": t["status"], "details": t["details"], "url": t["url"],
                 "kind": profile.failure_kind(t["details"], t["status"]), "build": bi, "group": b["group"],
                 "site": b["site"], "buildname": b["buildname"], "comps": sorted(info["comps"]),
                 "machine": info["machine"], "compiler": info["compiler"], "suspects": [], "hint": "",
-                "norm": norm, "btid": t.get("btid", 0), "error": None,
-            })
+                "norm": norm, "btid": t.get("btid", 0), "error": None, "timeline": tl,
+                "onset": None, "range": None, "attribution": None, "log_path": "", "missing": [],
+            }
+            if cat != "fixed":
+                oi, gi, earlier = _onset(tl)
+                f["onset"] = {"known": gi is not None, "day": days[oi].isoformat(),
+                              "good_day": days[gi].isoformat() if gi is not None else "",
+                              "recurrences": earlier, "reported_before": tl[:-1].strip(".") != ""}
+            failures.append(f)
 
-    # ---- error signatures from the test output (new failures first, bounded)
+    # ---- error signatures from the test output (onset failures first, bounded)
     order = {"new": 0, "noref": 1, "persist": 2}
-    want = sorted((f for f in failures if f["category"] in order and f["btid"]), key=lambda f: order[f["category"]])
+    want = sorted((f for f in failures if f["category"] in order and f["btid"]),
+                  key=lambda f: (order[f["category"]], not (f["onset"] or {}).get("known")))
     want = want[: max(0, opts.max_logs)]
-
     got_output, saved, per_slot = [0], [0], Counter()
     info_of = {id(f): info for f, info in zip(failures, infos)}
 
@@ -130,6 +177,7 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
             d.mkdir(parents=True, exist_ok=True)
             (d / (re.sub(r"[^\w.\-]+", "_", f"{f['site']}__{f['test']}")[:150] + ".txt")).write_text(out)
         f["error"] = profile.error_signature(out)
+        f["log_path"], f["missing"] = attribution.log_path(out), attribution.missing_files(out)
         e = f["error"]
         if e:
             info_of[id(f)]["log_files"] = e.pop("tokens", set())
@@ -145,8 +193,7 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
         if not got_output[0]:
             notes.append("No test output could be read from CDash, so causes rest on the failure phase and code changes only.")
 
-    # ---- commit ranges: one per distinct base..head, shared by many builds
-    ranges, changes = {}, {}
+    # ---- onset build pairs and their source revisions
     gh = None
     if not opts.no_github and profile.repo:
         token = github_token()
@@ -155,63 +202,83 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
         gh = GitHub(http, profile, token)
     elif not profile.repo:
         notes.append("No repository configured, so failures are diffed but not attributed.")
-    new_by_build = Counter(f["build"] for f in failures if f["category"] == "new")
-    # source revisions, only for the builds that need a commit range
-    need = [x for bi, b in enumerate(builds) if b["status"] == "matched" and new_by_build.get(bi)
-            for x in (cur[b["key"]], old[b["key"]])]
-    if need:
-        with ThreadPoolExecutor(max_workers=opts.jobs) as ex:
-            list(ex.map(cdash.build_info, need))
-        for bi, b in enumerate(builds):
-            if b["status"] == "matched" and new_by_build.get(bi):
-                b["cur"]["revision"], b["ref"]["revision"] = cur[b["key"]]["revision"], old[b["key"]]["revision"]
 
-    def window(b):
-        t0, t1 = old[b["key"]].get("start"), cur[b["key"]].get("start")
-        if t0 and t1 and t1 > t0:
-            iso = lambda t: dt.datetime.fromtimestamp(t, dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")  # noqa: E731
-            return iso(t0), iso(t1), "between the start times of the two builds"
-        return (f"{ref.isoformat()}T00:00:00Z", f"{(date + dt.timedelta(days=1)).isoformat()}T00:00:00Z",
-                f"dated {ref} through {date}")
+    def pair(f):
+        o = f["onset"]
+        if not o or not o["known"]:
+            return None
+        key = builds[f["build"]]["key"]
+        return data[dt.date.fromisoformat(o["good_day"])][key], data[dt.date.fromisoformat(o["day"])][key]
 
-    for bi, b in enumerate(builds):
-        if b["status"] != "matched" or not new_by_build.get(bi) or gh is None:
+    pairs = {}
+    for f in failures:
+        pr = pair(f)
+        if pr:
+            pairs[(pr[0]["id"], pr[1]["id"])] = pr
+    need = {b["id"]: b for pr in pairs.values() for b in pr if "start_iso" not in b}
+    with ThreadPoolExecutor(max_workers=opts.jobs) as ex:
+        list(ex.map(cdash.build_info, need.values()))
+    for b in builds:  # today's and the reference day's revisions, where known
+        for side, d in (("cur", cur), ("ref", old)):
+            if b[side] and b["key"] in d:
+                b[side]["revision"] = d[b["key"]].get("revision")
+
+    # ---- commit ranges (local commit graph when possible, else the GitHub API)
+    lg = None
+    if gh and not opts.no_clone:
+        lg = LocalGit(Path(opts.cache_dir).expanduser() / "git" / profile.repo.replace("/", "__"),
+                      f"https://github.com/{profile.repo}.git", opts.verbose)
+        branches = set(profile.integration_branches) | {b["branch"] for b in builds}
+        if not lg.fetch(branches, (days[0] - dt.timedelta(days=60)).isoformat()):
+            lg = None
+            notes.append("Could not fetch the commit graph locally; ranges come from the GitHub API and the "
+                         "'passes elsewhere' check is skipped.")
+
+    ranges, raw = {}, {}
+    for (gid, oid), (gb, ob) in pairs.items():
+        branch = profile.branch_for(ob["buildname"])
+        base, head = gb.get("revision"), ob.get("revision")
+        rk = f"{base[:12]}..{head[:12]}" if base and head else f"{branch}@{gb['builddate']}..{ob['builddate']}"
+        for f in failures:
+            pr = pair(f)
+            if pr and (pr[0]["id"], pr[1]["id"]) == (gid, oid):
+                f["range"] = rk
+        if rk in ranges or gh is None:
             continue
-        base, head = b["ref"]["revision"], b["cur"]["revision"]
-        rk = f"{base[:12]}..{head[:12]}" if base and head else f"{b['branch']}@{ref}..{date}"
-        b["range"] = rk
-        if rk in ranges:
-            continue
-        r = ranges[rk] = {"id": rk, "branch": b["branch"], "base": base, "head": head, "method": "revision",
-                          "n_commits": 0, "changes": [], "url": "", "note": ""}
+        r = ranges[rk] = {"id": rk, "branch": branch, "base": base, "head": head, "method": "revision",
+                          "n_commits": 0, "changes": [], "url": "", "note": "", "good_build": gid, "onset_build": oid}
         try:
             if base and head and base == head:
-                r["method"] = "same-revision"
-                r["note"] = "Same source revision on both days."
+                r["method"], r["note"] = "same-revision", "Same source revision in the last good and the first failing build."
                 continue
             commits = None
             if base and head:
-                try:
-                    commits, status, total = gh.commits_between(base, head)
-                    r.update(n_commits=total, url=f"{gh.web}/compare/{base}...{head}")
-                    if status in ("behind", "diverged"):
-                        r["note"] = (f"History is '{status}' between the two builds (branch reset or rebuilt?); "
-                                     "showing commits only reachable from today's revision.")
-                except urllib.error.HTTPError as e:
-                    r["note"] = (f"GitHub returned {e.code} for the recorded revisions (a local test merge that was "
-                                 "never pushed?). ")
+                commits = lg.commits_between(base, head) if lg else None
+                if commits is not None:
+                    r.update(n_commits=len(commits), url=f"{gh.web}/compare/{base}...{head}")
+                else:
+                    try:
+                        commits, status, total = gh.commits_between(base, head)
+                        r.update(n_commits=total, url=f"{gh.web}/compare/{base}...{head}")
+                        if status in ("behind", "diverged"):
+                            r["note"] = (f"History is '{status}' between the two builds (branch reset or rebuilt?); "
+                                         "showing commits only reachable from the failing build.")
+                    except urllib.error.HTTPError as e:
+                        r["note"] = (f"GitHub returned {e.code} for the recorded revisions (a local test merge that "
+                                     "was never pushed?). ")
             if commits is None:
-                since, until, how = window(b)
-                commits = gh.commits_in_window(b["branch"], since, until)
-                r.update(method="time-window", n_commits=len(commits), url=f"{gh.web}/commits/{b['branch']}",
-                         note=r["note"] + f"The range is every commit on '{b['branch']}' {how} "
-                                          "(branch taken from the build name).")
-            for ch in gh.changes_from_commits(commits, b["branch"]):
-                d = gh.describe(ch)
-                if d["id"] not in changes:
-                    d["fsum"] = profile.summarize_files(d["files"])
-                    changes[d["id"]] = d
-                r["changes"].append(d["id"])
+                t0, t1 = gb.get("start"), ob.get("start")
+                iso = lambda t: dt.datetime.fromtimestamp(t, dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")  # noqa: E731
+                since, until = (iso(t0), iso(t1)) if t0 and t1 and t1 > t0 else (
+                    f"{(date - dt.timedelta(days=lookback)).isoformat()}T00:00:00Z", f"{date.isoformat()}T23:59:59Z")
+                commits = gh.commits_in_window(branch, since, until)
+                r.update(method="time-window", n_commits=len(commits), url=f"{gh.web}/commits/{branch}",
+                         note=r["note"] + f"The range is every commit on '{branch}' between the start times of the "
+                                          "two builds (branch taken from the build name).")
+            for chg in gh.changes_from_commits(commits, branch):
+                k = f"#{chg['pr']}" if chg["pr"] else chg["sha"][:9]
+                raw.setdefault(k, chg)
+                r["changes"].append(k)
         except RuntimeError as e:
             r["note"] = f"Could not get the commit range: {e}"
             notes.append(str(e))
@@ -219,30 +286,104 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
             r["note"] = (f"GitHub returned {e.code} for this range: the revision is not in {profile.repo} "
                          "(a fork, or a local test merge that was never pushed?).")
 
-    # ---- rank suspects for each new failure
-    for f, info in zip(failures, infos):
-        if f["category"] != "new":
-            continue
-        r = ranges.get(builds[f["build"]]["range"] or "")
-        if r is None:
+    changes, alias = {}, {}
+    if gh and raw:
+        with ThreadPoolExecutor(max_workers=opts.jobs) as ex:
+            described = dict(zip(raw, ex.map(gh.describe, raw.values())))
+        for k, d in described.items():
+            d["fsum"] = profile.summarize_files(d["files"])
+            changes[d["id"]] = d
+            alias[k] = d["id"]
+        for r in ranges.values():
+            r["changes"] = list(dict.fromkeys(alias[k] for k in r["changes"]))
+
+    # ---- score every change in each failure's onset range
+    scored = {}
+    for i, (f, info) in enumerate(zip(failures, infos)):
+        r = ranges.get(f["range"] or "")
+        if not r or r["method"] == "same-revision":
             continue
         ranked = []
         for cid in r["changes"]:
-            sc, why, declared = profile.score(changes[cid], info, f["kind"])
-            if sc > 0:
-                ranked.append({"id": cid, "score": sc, "confidence": profile.confidence(sc), "why": why,
-                               "declared": declared})
-        ranked.sort(key=lambda x: -x["score"])
-        f["suspects"] = ranked[: opts.top]
-        if r["method"] == "same-revision":
-            f["hint"] = profile.hints.get("no_change", "")
-        elif not ranked or ranked[0]["score"] < profile.w["medium"]:
-            f["hint"] = profile.hints.get("no_suspect", "")
-        else:
-            f["hint"] = profile.hints.get(f["kind"], profile.hints.get("unknown", ""))
+            ch = changes[cid]
+            sc, why, declared, tags = profile.score(ch, info, f["kind"])
+            d2, why2, against, tags2 = attribution.diff_evidence(ch, info, f["missing"], profile)
+            ranked.append({"id": cid, "score": round(sc + d2, 2), "why": why + why2, "against": against,
+                           "tags": tags | tags2, "declared": declared, "contradicted": False})
+        scored[i] = ranked
+
+    # ---- cross-build evidence: the same test starting to fail on other builds
+    peers = defaultdict(list)
+    for i, f in enumerate(failures):
+        r = ranges.get(f["range"] or "")
+        if i in scored and r and r["changes"]:
+            peers[(f["norm"], f["kind"])].append(i)
+    for (norm, kind), idx in peers.items():
+        if len(idx) < 2:
+            continue
+        for i in idx:
+            others = [j for j in idx if failures[j]["site"] != failures[i]["site"]
+                      or failures[j]["buildname"] != failures[i]["buildname"]]
+            for s in scored[i]:
+                if s["score"] <= 0:
+                    continue
+                inside = [failures[j]["site"] for j in others if s["id"] in ranges[failures[j]["range"]]["changes"]]
+                outside = [failures[j]["site"] for j in others if s["id"] not in ranges[failures[j]["range"]]["changes"]]
+                if inside and not outside:
+                    s["score"] = round(s["score"] + min(2.0, 1.0 * len(inside)), 2)
+                    s["why"].append(f"also in the onset range on {', '.join(sorted(set(inside))[:4])}, where the same "
+                                    "test started failing")
+                    s["tags"].add("cross-build")
+                elif outside and "machine" not in s["tags"]:
+                    s["score"] = round(s["score"] - 3.0, 2)
+                    s["against"].append(f"not in the onset range on {', '.join(sorted(set(outside))[:4])}, where the "
+                                        "same test also started failing")
+                    s["contradicted"] = True
+
+    # ---- 'passes elsewhere' check for crashes: does the test pass on another machine whose code has the change?
+    if lg:
+        budget = [opts.max_status_checks]
+        suite = lambda bn: bn.rsplit("_", 1)[0]  # noqa: E731  build name without the compiler
+        for i, f in enumerate(failures):
+            info = infos[i]
+            if i not in scored or f["kind"] not in attribution.CRASH_KINDS or not info["structured"]:
+                continue
+            fl = info["fields"]
+            for key2, b2 in cur.items():
+                if budget[0] <= 0:
+                    break
+                if b2["site"] == f["site"] or suite(b2["buildname"]) != suite(f["buildname"]):
+                    continue
+                name2 = ".".join(x for x in (fl.get("type"), fl.get("grid"), fl.get("compset")) if x) + \
+                    f".{b2['site']}_{b2['buildname'].rsplit('_', 1)[-1]}" + (f".{fl['mods']}" if fl.get("mods") else "")
+                if name2 in b2["tests"]:
+                    continue
+                budget[0] -= 1
+                if cdash.test_status(b2["id"], name2) != "PASSED":
+                    continue
+                if "start_iso" not in b2:
+                    cdash.build_info(b2)
+                rev2 = b2.get("revision")
+                for s in scored[i]:
+                    sha = changes[s["id"]].get("head_sha") or changes[s["id"]].get("merge_sha")
+                    if s["score"] <= 0 or "machine" in s["tags"] or not rev2 or not lg.is_ancestor(sha, rev2):
+                        continue
+                    s["score"] = round(s["score"] - 2.0, 2)
+                    s["against"].append(f"the same test passes on {b2['site']} with this change included")
+
+    # ---- decide
+    for i, f in enumerate(failures):
+        if i not in scored:
+            continue
+        ranked = sorted(scored[i], key=lambda x: -x["score"])
+        f["attribution"] = attribution.decide(ranked, f["kind"], profile)
+        f["suspects"] = [{**s, "tags": sorted(s["tags"]), "confidence": profile.confidence(s["score"])}
+                         for s in ranked if s["score"] > 0][: opts.top]
+        f["hint"] = profile.hints.get(f["kind"], profile.hints.get("unknown", ""))
 
     for ch in changes.values():  # slim down for output
         files, fs = ch.pop("files"), ch.pop("fsum")
+        ch.pop("patches", None)
         ch["n_files"] = len(files)
         ch["areas"] = sorted(fs["comp_n"], key=lambda c: -fs["comp_n"][c])[:6] + sorted(fs["shared"]) + (
             ["machine files"] if fs["machine_files"] else [])
@@ -254,7 +395,8 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
             "project": profile.name, "date": date.isoformat(), "ref": ref.isoformat(), "repo": profile.repo,
             "cdash_url": profile.cdash_url, "cdash_project": profile.cdash_project, "profile": profile.source,
             "generated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "version": __version__,
-            "notes": sorted(set(notes)), "api_calls": http.calls,
+            "notes": sorted(set(notes)), "api_calls": http.calls, "days": [d.isoformat() for d in days],
+            "local_git": bool(lg),
             "counts": {k: counts.get(k, 0) for k in ("new", "persist", "fixed", "noref")},
             "builds": {"today": len(cur), "ref": len(old),
                        "missing_today": sum(b["status"] == "missing-today" for b in builds)},
@@ -268,11 +410,12 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
 CAUSE_LABELS = {
     "code": "Code change",
     "expected": "Expected change (declared by its author)",
+    "suspected": "Probably a code change (not pinned to one change)",
     "machine": "Machine or environment",
     "input": "Missing input data",
     "intermittent": "Intermittent",
-    "preexisting": "Failing before the comparison window",
-    "noref": "No reference build",
+    "preexisting": "Started before the history window",
+    "noref": "No earlier build to compare with",
     "unknown": "Unexplained",
 }
 
@@ -280,130 +423,144 @@ CAUSE_LABELS = {
 def analyze_causes(res: dict, profile: Profile) -> None:
     """Give every current failure one most-likely cause, and group failures that share it.
 
-    Evidence, strongest first: a system error in the test output; no code change
-    between the two builds; a merged change that declares the failure; a merged
-    change that touches what the test exercises; a whole build failing at once on
-    one site only; a recent pass/fail history.  Safe to call again after
-    apply_state() has added history.
+    Order of evidence, strongest first:
+      1. the test output itself (missing input, system errors);
+      2. the history: no earlier report, failing since before the window,
+         failing on and off, no code change between the last good and the
+         first failing build;
+      3. many tests of one build breaking at once on one site only, or with
+         system errors (a machine incident);
+      4. the attribution decision over the changes in the onset range
+         (see attribution.decide): one change named, or a set of candidates;
+      5. nothing found.
     """
-    builds, ch, fails, hints = res["builds"], res["changes"], res["failures"], profile.hints
-    medium, ref = profile.w["medium"], res["meta"]["ref"]
+    builds, ch, fails, hints, ranges = res["builds"], res["changes"], res["failures"], profile.hints, res["ranges"]
+    days = res["meta"]["days"]
     input_labels = [x.lower() for x in profile.d["input_labels"]]
-    new_by_build = Counter(f["build"] for f in fails if f["category"] == "new")
-    sites_new = defaultdict(set)
+    cur_fail = lambda f: f["category"] != "fixed"  # noqa: E731
+
+    # failures that started together on one build (same onset day)
+    start = Counter((f["build"], f["onset"]["day"]) for f in fails if cur_fail(f) and f["onset"]["known"])
+    sys_err = Counter((f["build"], f["onset"]["day"]) for f in fails if cur_fail(f) and f["onset"]["known"]
+                      and (f.get("error") or {}).get("class") in ("machine", "memory"))
+    onset_sites = defaultdict(set)
     for f in fails:
-        if f["category"] == "new":
-            sites_new[f["norm"]].add(f["site"])
-
-    sys_err = Counter(f["build"] for f in fails
-                      if f["category"] == "new" and (f.get("error") or {}).get("class") in ("machine", "memory"))
-    incident = {bi for bi, n in sys_err.items() if n >= max(2, 0.3 * new_by_build[bi])}
-
-    sites_persist = defaultdict(set)
+        if cur_fail(f) and f["onset"]["known"]:
+            onset_sites[(f["norm"], f["onset"]["day"])].add(f["site"])
+    old_sites = defaultdict(set)  # sites where the test was failing before the window
     for f in fails:
-        if f["category"] == "persist":
-            sites_persist[f["norm"]].add(f["site"])
-
-    def sitewide(bi):
-        c = builds[bi]["cur"]
-        total = c["fail"] + c["pass"] + c["notrun"]
-        return new_by_build[bi] >= 5 and total > 0 and new_by_build[bi] / total >= 0.5
-
-    def label_of(tied):
-        c = ch[tied[0]["id"]]
-        if len(tied) == 1:
-            return f"{c['id']} {c['author']}: {c['title'][:70]}"
-        ids = sorted(f"{ch[x['id']]['id']} {ch[x['id']]['author']}" for x in tied)
-        return "one of " + ", ".join(ids[:5]) + (f" and {len(ids) - 5} more" if len(ids) > 5 else "")
+        if cur_fail(f) and not f["onset"]["known"] and f["onset"]["reported_before"]:
+            old_sites[f["norm"]].add(f["site"])
 
     def who(cid):
         c = ch[cid]
         return f"{c['id']} by {c['author']}" + (f" ({c['branch']})" if c["branch"] else "")
 
+    def label_ids(ids):
+        if len(ids) == 1:
+            c = ch[ids[0]]
+            return f"{c['id']} {c['author']}: {c['title'][:70]}"
+        return "one of " + ", ".join(f"{ch[i]['id']} {ch[i]['author']}" for i in ids[:5])
+
     for f in fails:
-        if f["category"] == "fixed":
-            f["cause"] = None
+        f["cause"] = None
+        if not cur_fail(f):
             continue
-        err = f.get("error") or {}
+        o, err = f["onset"], f.get("error") or {}
+        r = ranges.get(f["range"] or "")
+        att = f.get("attribution") or {"status": "none", "ids": []}
+        sus = {s["id"]: s for s in f["suspects"]}
+        lines_by = {err.get("class"): err.get("line"), **(err.get("others") or {})}
         quote = f" Test output: \"{err['line']}\"" if err.get("line") else ""
-        top = f["suspects"][0] if f["suspects"] and f["suspects"][0]["score"] >= medium else None
+        logp = f" The full error is in {f['log_path']} on {f['site']}." if f.get("log_path") else ""
+        since = f"Failing since {o['day']} (last passed {o['good_day']})" if o["known"] else ""
         ctype, group, why, action = "unknown", f"{f['site']}: {err.get('line') or f['kind']}", "", hints.get("cause_unknown", "")
-        if f["category"] == "noref":
-            ctype, group = "noref", f"{f['site']} / {f['buildname']}"
-            why = f"This build did not report on {ref}, so there is nothing to compare with."
-        elif f["category"] == "persist":
-            ctype, onset, since = "preexisting", f.get("onset_suspects") or [], f.get("since")
-            if onset:
-                o = onset[0]
-                group = f"{o['id']} {o['author']}: {o['title'][:70]}"
-                why = f"Failing since {since}. The top suspect on that day was {o['id']} by {o['author']}."
+        key = (f["build"], o["day"])
+        n_start = start.get(key, 0)
+        cb = builds[f["build"]]["cur"] or {}
+        total = (cb.get("fail") or 0) + (cb.get("pass") or 0) + (cb.get("notrun") or 0)
+        alone = o["known"] and n_start >= 5 and total and n_start / total >= 0.5 and len(onset_sites[(f["norm"], o["day"])]) == 1
+        named = att["status"] == "named"
+        declared = bool(att["ids"]) and all(sus.get(i, {}).get("declared") for i in att["ids"])
+
+        if "input" in lines_by:
+            ctype, group = "input", f["site"]
+            why = "The test output shows that a required input file is missing on this machine."
+            if "machine" in lines_by:
+                why += f" Fetching it failed with a system error: \"{lines_by['machine']}\"."
+            refs = [s["id"] for s in f["suspects"] if "input-file" in s["tags"]]
+            labelled = [cid for cid in (r["changes"] if r else [])
+                        if any(any(x in l.lower() for x in input_labels) for l in ch[cid]["labels"])]
+            if refs:
+                why += f" {who(refs[0])} introduced the reference to this file ({'; '.join(sus[refs[0]]['why'][-1:])})."
+            elif labelled:
+                why += " In the onset range, " + ", ".join(who(c) for c in labelled[:3]) + " is labelled as changing input data."
+            quote = f" Test output: \"{lines_by['input']}\""
+        elif err.get("class") in ("machine", "memory"):
+            ctype, group, why = "machine", f["site"], "The test output shows a system error."
+        elif not o["known"]:
+            if not o["reported_before"]:
+                ctype, group = "noref", f"{f['site']} / {f['buildname']}"
+                why = f"This build did not report between {days[0]} and {days[-2]}, so there is nothing to compare with."
             else:
-                group = f"{f['site']} / {f['buildname']}"
-                why = f"Already failing on {since or ref}" + ("." if f.get("since_exact") else " or earlier; the day it started is not known.")
+                ctype, group = "preexisting", f"{f['site']} / {f['buildname']}"
+                why = (f"Failing on every report of this build since {days[0]} (history: {f['timeline']}), "
+                       "so it started before the window and its cause is outside the changes examined.")
+        elif r and r["method"] == "same-revision":
+            ctype, group = "machine", f["site"]
+            why = f"{since}, but the last good and the first failing build ran the same source revision, so no merge can be responsible."
+        elif o["recurrences"] and not named:
+            ctype, group = "intermittent", f["norm"]
+            why = (f"{since}, and it also failed earlier in the window and then passed again (history: {f['timeline']}), "
+                   "with no change that singles itself out.")
+        elif sys_err.get(key, 0) >= max(2, 0.3 * n_start) and not (named and declared):
+            ctype, group = "machine", f["site"]
+            why = (f"{sys_err[key]} of the {n_start} tests that started failing on this build on {o['day']} show system "
+                   "errors in their output, so the build as a whole was probably hit by a machine problem.")
+        elif len(old_sites[f["norm"]] - {f["site"]}) >= 2 and not named:
+            elsewhere = sorted(old_sites[f["norm"]] - {f["site"]})
+            ctype, group = "preexisting", f"known failure: {f['norm']}"
+            why = (f"{since}, but the same test was already failing on {len(elsewhere)} other sites "
+                   f"({', '.join(elsewhere[:4])}) before the window, so its cause is older than these changes.")
+        elif named:
+            cid = att["ids"][0]
+            ctype = "expected" if declared else "code"
+            group = label_ids([cid])
+            against = sus[cid]["against"]
+            why = (f"{since}. {who(cid)} is the only change in the onset range that the evidence singles out "
+                   f"({att['confidence']} confidence): {'; '.join(sus[cid]['why'])}."
+                   + (f" Counter-evidence: {'; '.join(against)}." if against else ""))
+        elif alone:
+            ctype, group = "machine", f["site"]
+            why = (f"{since}. {n_start} of {total} tests in this build started failing on the same day, and none of "
+                   "them started failing on another site that day.")
+        elif att["status"] == "candidates":
+            ctype = "expected" if declared else "suspected"
+            group = label_ids(att["ids"])
+            why = (f"{since}. Candidates in the onset range: "
+                   + "; ".join(f"{who(i)} [{', '.join(sus[i]['why'])}"
+                               + (f"; against: {', '.join(sus[i]['against'])}" if sus[i]["against"] else "") + "]"
+                               for i in att["ids"]) + f". {att['reason']}")
+        elif err.get("class") == "timeout":
+            ctype, group = "machine", f["site"]
+            why = f"{since}. It hit a time limit and no merged change explains a slowdown."
         else:
-            b = builds[f["build"]]
-            r = res["ranges"].get(b["range"] or "")
-            nsites = len(sites_new[f["norm"]])
-            also = f" The same test newly fails on {nsites} sites, which points at code." if nsites > 1 else ""
-            # suspects that the evidence cannot tell apart from the top one
-            tied = [x for x in f["suspects"] if top and x["score"] >= max(medium, top["score"] - 1.0)
-                    and bool(x.get("declared")) == bool(top.get("declared"))]
-            rivals = (f" The evidence does not separate it from {len(tied) - 1} other change(s) in the range: "
-                      + ", ".join(who(x["id"]) for x in tied[1:4]) + ".") if len(tied) > 1 else ""
-            touches_machine = bool(top) and any("machine" in w for w in top["why"])
-            alone = sitewide(f["build"]) and nsites == 1
-            elsewhere = sites_persist[f["norm"]] - {f["site"]}
-            n, c = new_by_build[f["build"]], b["cur"]
-            together = (f"{n} of {c['fail'] + c['pass'] + c['notrun']} tests in this build started failing together, "
-                        "and none of them newly fails on another site.")
-            lines_by = {err.get("class"): err.get("line"), **(err.get("others") or {})}
-            if "input" in lines_by:
-                ctype, group = "input", f["site"]
-                why = "The test output shows that a required input file is missing on this machine."
-                if "machine" in lines_by:
-                    why += f" Fetching it failed with a system error: \"{lines_by['machine']}\"."
-                adders = [cid for cid in (r["changes"] if r else [])
-                          if any(any(x in l.lower() for x in input_labels) for l in ch[cid]["labels"])]
-                if adders:
-                    why += " In the range, " + ", ".join(who(c) for c in adders[:3]) + " is labelled as changing input data."
-                quote = f" Test output: \"{lines_by['input']}\""
-            elif err.get("class") in ("machine", "memory"):
-                ctype, group, why = "machine", f["site"], "The test output shows a system error."
-            elif r and r["method"] == "same-revision":
-                ctype, group = "machine", f["site"]
-                why = "Both days ran the same source revision, so no merge can be responsible."
-            elif f["build"] in incident and not (top and top.get("declared")):
-                ctype, group = "machine", f["site"]
-                why = (f"{sys_err[f['build']]} of the {n} new failures in this build show system errors in their output, "
-                       "so the build as a whole was probably hit by a machine problem.")
-            elif len(elsewhere) >= 2 and not (top and top.get("declared")):
-                ctype, group = "preexisting", f"known failure: {f['norm']}"
-                why = (f"New on this build, but the same test has been failing on {len(elsewhere)} other sites "
-                       f"({', '.join(sorted(elsewhere)[:4])}) since before this range, so the cause is older than these changes.")
-            elif top and top.get("declared") and not alone:
-                ctype, group = "expected", label_of(tied)
-                why = f"{who(top['id'])} merged in the range: {'; '.join(top['why'])}.{also}{rivals}"
-            elif top and (not alone or touches_machine or top["confidence"] == "high"):
-                ctype, group = "code", label_of(tied)
-                why = f"{who(top['id'])} merged in the range: {'; '.join(top['why'])}.{also}{rivals}"
-            elif alone:
-                ctype, group, why = "machine", f["site"], together
-                if top:
-                    why += f" Weaker code suspect: {who(top['id'])}."
-            elif f.get("flaky"):
-                ctype, group = "intermittent", f["norm"]
-                why = f"It was last fixed on {f['flaky']} and fails again with no change that explains it."
-            elif err.get("class") == "timeout":
-                ctype, group = "machine", f["site"]
-                why = "It hit a time limit and no merged change explains a slowdown."
-            else:
-                why = ("No merged change in the range touches what this test exercises." if r
-                       else "The commit range for this build could not be determined.")
-        why += quote
-        if ctype in ("code",):
-            action = f["hint"] or hints.get(f["kind"], hints.get("unknown", ""))
+            why = (f"{since}. No change in the onset range touches what this test exercises." if r and r["changes"]
+                   else f"{since}. The commit range for this failure could not be determined." if o["known"]
+                   else "No commit range.")
+        why = (why + quote + logp).strip()
+        if ctype == "code":
+            action = (f["hint"] or hints.get("unknown", "")) + (
+                f" To confirm, revert {ch[att['ids'][0]]['id']} on a test branch and rerun this test.")
+        elif ctype == "suspected":
+            action = (f"Bisect the onset range {r['id']} ({len(r['changes'])} changes) starting with the candidates, "
+                      "or rerun with each candidate reverted." if r else hints.get("unknown", ""))
+            if f.get("log_path"):
+                action += f" Read {f['log_path']} on {f['site']} first: the error message usually settles it."
         elif ctype != "unknown":
             action = hints.get(f"cause_{ctype}", "")
+        elif f.get("log_path"):
+            action = f"Read {f['log_path']} on {f['site']}. " + action
         f["cause"] = {"type": ctype, "label": CAUSE_LABELS[ctype], "group": group, "why": why, "action": action}
 
     groups = {}
@@ -417,65 +574,29 @@ def analyze_causes(res: dict, profile: Profile) -> None:
         g["members"].append(i)
         g["sites"].add(f["site"])
         g["new"] += f["category"] == "new"
-    # Suspect roll-up: only failures whose cause is a code change count against a change.
+    # Suspect roll-up: a change counts only where it was named, or is a candidate for a code-caused failure.
     roll = defaultdict(lambda: {"top": 0, "any": 0, "score": 0.0, "sites": set(), "tests": set()})
     for f in fails:
-        if f["category"] != "new" or f["cause"]["type"] not in ("code", "expected"):
+        c, att = f.get("cause"), f.get("attribution") or {}
+        if not c or c["type"] not in ("code", "expected", "suspected"):
             continue
-        for i, sus in enumerate(f["suspects"]):
-            if sus["score"] < medium:
-                continue
-            e = roll[sus["id"]]
+        for cid in att.get("ids", []):
+            e = roll[cid]
             e["any"] += 1
-            e["score"] += sus["score"]
+            e["score"] += next((s["score"] for s in f["suspects"] if s["id"] == cid), 0)
             e["sites"].add(f["site"])
             e["tests"].add(f["test"])
-            e["top"] += i == 0
+            e["top"] += att["status"] == "named"
     res["rollup"] = sorted(
         ({"id": k, "top": v["top"], "any": v["any"], "score": round(v["score"], 1), "sites": sorted(v["sites"]),
           "n_tests": len(v["tests"])} for k, v in roll.items()),
-        key=lambda x: (-x["top"], -x["score"]),
+        key=lambda x: (-x["top"], -x["any"], -x["score"]),
     )
     order = list(CAUSE_LABELS)
     res["causes"] = sorted(
         ({**g, "sites": sorted(g["sites"]), "n": len(g["members"])} for g in groups.values()),
-        key=lambda g: (-g["new"], order.index(g["type"]), -g["n"]),
+        key=lambda g: (order.index(g["type"]) >= order.index("preexisting"), -g["new"], order.index(g["type"]), -g["n"]),
     )
     res["meta"]["cause_counts"] = dict(Counter(f["cause"]["type"] for f in fails if f.get("cause")))
-
-
-def apply_state(res: dict, path: Path, profile: Profile | None = None) -> None:
-    """Carry history across daily runs: when each failure started, the suspects found on
-    that day, and which tests were fixed recently (to recognise intermittent ones)."""
-    state = json.loads(path.read_text()) if path.exists() else {"date": "", "tests": {}, "fixed": {}}
-    date, ref, tests, new_tests = res["meta"]["date"], res["meta"]["ref"], state.get("tests", {}), {}
-    fixed = dict(state.get("fixed", {}))
-    day = dt.date.fromisoformat(date)
-    for f in res["failures"]:
-        key = f"{res['builds'][f['build']]['key']} | {f['test']}"
-        if f["category"] == "fixed":
-            fixed[key] = date
-            continue
-        old = tests.get(key)
-        if f["category"] == "new":
-            since, exact = date, True
-            onset = [{"id": s["id"], "score": s["score"], "author": res["changes"][s["id"]]["author"],
-                      "url": res["changes"][s["id"]]["url"], "title": res["changes"][s["id"]]["title"]}
-                     for s in f["suspects"][:3]]
-            last_fix = fixed.get(key)
-            if last_fix and last_fix < date and (day - dt.date.fromisoformat(last_fix)).days <= 14:
-                f["flaky"] = last_fix
-        elif old and old["last_seen"] >= ref:  # an unbroken failing streak we have been watching
-            since, exact, onset = old["first_seen"], old.get("exact", False), old.get("onset", [])
-        else:  # already failing when tracking started
-            since, exact, onset = ref, False, []
-        f["since"], f["since_exact"] = since, exact
-        if f["category"] != "new" and onset:
-            f["onset_suspects"] = onset
-        new_tests[key] = {"first_seen": since, "exact": exact, "last_seen": date, "onset": onset}
-    fixed = {k: v for k, v in fixed.items() if (day - dt.date.fromisoformat(v)).days <= 30}
-    if date >= state.get("date", ""):  # never let a back-dated run overwrite newer state
-        path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(json.dumps({"date": date, "tests": new_tests, "fixed": fixed}, indent=1, sort_keys=True))
-    if profile is not None:
-        analyze_causes(res, profile)
+    res["meta"]["attribution_counts"] = dict(Counter((f.get("attribution") or {}).get("status", "none")
+                                                     for f in fails if f.get("cause")))

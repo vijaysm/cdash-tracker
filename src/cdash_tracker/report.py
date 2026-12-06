@@ -9,12 +9,6 @@ from importlib import resources
 from pathlib import Path
 
 
-def _since(f):
-    if not f.get("since"):
-        return ""
-    return f"failing since {f['since']}" if f.get("since_exact") else f"failing since {f['since']} or earlier"
-
-
 def to_markdown(res: dict, max_list: int = 60) -> str:
     m, ch, c = res["meta"], res["changes"], res["meta"]["counts"]
     L = [f"# {m['project']} CDash failures: {m['date']} vs {m['ref']}", ""]
@@ -35,49 +29,39 @@ def to_markdown(res: dict, max_list: int = 60) -> str:
         if len(res["causes"]) > 25:
             L.append(f"\n{len(res['causes']) - 25} more cause groups are in the HTML and JSON reports.")
     if res["rollup"]:
-        L += ["", "## Top suspects", "", "| Change | Author | Branch | Top suspect for | Sites |", "|---|---|---|---|---|"]
+        L += ["", "## Changes named or listed as candidates", "", "| Change | Author | Branch | Named for / candidate in | Sites |", "|---|---|---|---|---|"]
         for r in res["rollup"][:15]:
             p = ch[r["id"]]
             title = p["title"][:70].replace("|", "/")
             L.append(f"| [{p['id']}]({p['url']}) {title} | {p['author']} | `{p['branch']}` | "
-                     f"{r['top']} tests ({r['any']} as any suspect) | {', '.join(r['sites'][:5])} |")
-    new = [f for f in res["failures"] if f["category"] == "new"]
-    if new:
-        L += ["", "## New failures"]
-        by = defaultdict(list)
-        for f in new:
-            by[f["build"]].append(f)
-        for bi, fs in sorted(by.items(), key=lambda kv: -len(kv[1])):
-            b = res["builds"][bi]
-            r = res["ranges"].get(b["range"] or "")
-            L += ["", f"### {b['site']} / {b['buildname']} ({b['group']}): {len(fs)} new", ""]
-            if r:
-                rng = f"[{r['id']}]({r['url']})" if r["url"] else r["id"]
-                L += [f"Code range: {rng}, {r['n_commits']} commits, {len(r['changes'])} merged changes. {r['note']}".strip(), ""]
-            for f in fs[:max_list]:
-                L.append(f"- [{f['test']}]({f['url']}) ({f['kind']}{': ' + f['details'] if f['details'] else ''})")
-                for s in f["suspects"][:3]:
-                    p = ch[s["id"]]
-                    L.append(f"  - {s['confidence']} {s['score']}: [{p['id']}]({p['url']}) by **{p['author']}** "
-                             f"(`{p['branch']}`): {'; '.join(s['why'])}")
-                if not f["suspects"]:
-                    L.append("  - no code suspect")
-                if f["hint"]:
-                    L.append(f"  - next step: {f['hint']}")
-            if len(fs) > max_list:
-                L.append(f"- ... and {len(fs) - max_list} more (see the HTML or JSON report)")
-    for cat, title in (("fixed", "Fixed since reference"), ("persist", "Still failing")):
-        fs = [f for f in res["failures"] if f["category"] == cat]
-        if fs:
-            L += ["", f"## {title} ({len(fs)})", ""]
-            for f in fs[:max_list]:
-                extra = _since(f)
-                if f.get("onset_suspects"):
-                    o = f["onset_suspects"][0]
-                    extra += f"; first-day suspect [{o['id']}]({o['url']}) by {o['author']}"
-                L.append(f"- {f['test']} ({f['site']} / {f['buildname']})" + (f": {extra.lstrip('; ')}" if extra else ""))
-            if len(fs) > max_list:
-                L.append(f"- ... and {len(fs) - max_list} more")
+                     f"{r['top']} / {r['any'] - r['top']} | {', '.join(r['sites'][:5])} |")
+    ch_ = res["changes"]
+    cur = [f for f in res["failures"] if f.get("cause") and f["cause"]["type"] in ("code", "expected", "suspected")]
+    if cur:
+        L += ["", "## Failures attributed to code changes"]
+        for f in sorted(cur, key=lambda f: (f["cause"]["type"], f["site"], f["test"]))[:max_list]:
+            a = f.get("attribution") or {}
+            status = "named" if a.get("status") == "named" else "candidates only"
+            L += ["", f"- [{f['test']}]({f['url']}) on {f['site']} ({f['kind']}), history `{f.get('timeline', '')}`: "
+                      f"**{f['cause']['label']}**, {status}"]
+            for s in f["suspects"][:3]:
+                p = ch_[s["id"]]
+                L.append(f"  - {s['score']}: [{p['id']}]({p['url']}) by {p['author']}: for: {'; '.join(s['why']) or 'none'}"
+                         + (f"; against: {'; '.join(s['against'])}" if s["against"] else ""))
+            if a.get("reason"):
+                L.append(f"  - {a['reason']}")
+        if len(cur) > max_list:
+            L.append(f"\n{len(cur) - max_list} more are in the HTML and JSON reports.")
+    fixed = [f for f in res["failures"] if f["category"] == "fixed"]
+    if fixed:
+        L += ["", f"## Fixed since {m['ref']} ({len(fixed)})", ""]
+        L += [f"- {f['test']} ({f['site']} / {f['buildname']})" for f in fixed[:max_list]]
+        if len(fixed) > max_list:
+            L.append(f"- ... and {len(fixed) - max_list} more")
+    L += ["", "_How causes are decided: each failure's onset (the last passing and first failing build) is found from "
+          f"{len(m.get('days', []))} days of CDash history; changes merged between them are scored on direct evidence, "
+          "agreement across builds and labels, and penalised by counter-evidence. One change is named only when the "
+          "evidence singles it out; otherwise candidates are listed. These are inferences, not proofs._"]
     L += ["", f"_Generated {m['generated']} by cdash-tracker {m['version']}. Suspect ranking is heuristic._", ""]
     return "\n".join(L)
 

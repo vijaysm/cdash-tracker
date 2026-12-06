@@ -25,7 +25,7 @@ def run_cli(mock_url, tmp_path):
 
     def _run(*extra, profile="e3sm"):
         argv = ["--profile", profile, "--date", "2026-12-03", "--ref", "2026-12-02", "--cdash-url", mock_url,
-                "--no-cache", "--out", str(tmp_path / "out"), *extra]
+                "--no-cache", "--no-clone", "--out", str(tmp_path / "out"), *extra]
         args = build_parser().parse_args(argv)
         prof = load_profile(args)
         prof.github_api = mock_url

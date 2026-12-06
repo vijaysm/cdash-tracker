@@ -143,7 +143,7 @@ class CDash:
     def day_failures(self, date: str, include_notrun=False, cache=False):
         """Every failed test of a testing day in one query. -> {build id: {test name: test}} or None."""
         out = {}
-        for status in ["Failed"] + (["Not Run"] if include_notrun else []):
+        for status in ("Failed", "Not Run"):  # Not Run is always read, so the history can tell it from a pass
             url = self.url("queryTests.php", project=self.project, date=date, filtercount=1, showfilters=1,
                            field1="status", compare1=61, value1=status, limit=200000)
             try:
@@ -163,6 +163,14 @@ class CDash:
                     "btid": int(mt.group(1)) if mt else 0,
                 }
         return out
+
+    def test_status(self, build_id: int, name: str):
+        """'PASSED', 'FAILED' or 'NOT_RUN' for one test of one build; None if absent or unknown."""
+        q = name.replace("\\", "\\\\").replace('"', '\\"')
+        d = self.gql('{ build(id: "%d") { tests(first: 1, filters: {eq: {name: "%s"}}) '
+                     '{ edges { node { status } } } } }' % (build_id, q))
+        edges = (((d or {}).get("build") or {}).get("tests") or {}).get("edges") or []
+        return edges[0]["node"]["status"] if edges else None
 
     def build_failures(self, build, include_notrun=False, cache=False):
         """Failed tests of one build: GraphQL, else the old viewTest page."""

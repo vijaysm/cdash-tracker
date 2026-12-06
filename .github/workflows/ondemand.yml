@@ -16,10 +16,6 @@ on:
       source:
         description: "Source repository address (blank: repository variable SOURCE_REPO)"
         default: ""
-      reset_state:
-        description: "Forget the stored failure history before running (use when re-running past days)"
-        type: boolean
-        default: false
       probe_only:
         description: "Only print what the CDash server returns"
         type: boolean
@@ -45,7 +41,6 @@ jobs:
       SOURCE_REPO: ${{ inputs.source || vars.SOURCE_REPO }}
       EXTRA: ${{ inputs.extra }}
       PROBE_ONLY: ${{ inputs.probe_only }}
-      RESET_STATE: ${{ inputs.reset_state }}
     steps:
       - uses: actions/checkout@v4
 
@@ -54,6 +49,13 @@ jobs:
           python-version: "3.13"
 
       - run: pip install -e .
+
+      - name: Restore the API and commit-graph cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/cdash-tracker
+          key: cdash-tracker-${{ github.run_id }}
+          restore-keys: cdash-tracker-
 
       - name: Check out the data branch
         run: |
@@ -64,7 +66,7 @@ jobs:
             git worktree add --orphan -b data data
           fi
           mkdir -p data/logs
-          if [ "$RESET_STATE" = "true" ]; then rm -f data/state.json; fi
+          rm -rf data/state.json data/debug data/reports/logs-*
 
       - name: Run the tracker
         run: |
@@ -81,7 +83,7 @@ jobs:
             for d in $DATES; do
               echo "== report $d"
               cdash-tracker "${args[@]}" "${extra[@]}" --date "$d" --ref -1 \
-                --out data/reports --site-dir data --state data/state.json --no-cache \
+                --out data/reports --site-dir data \
                 || echo "REPORT FAILED for $d ($?)"
             done
           } 2>&1 | tee "$log"
