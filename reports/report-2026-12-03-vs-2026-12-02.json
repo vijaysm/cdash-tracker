@@ -7,10 +7,10 @@
   "cdash_url": "https://my.cdash.org",
   "cdash_project": "E3SM",
   "profile": "builtin:e3sm",
-  "generated": "2026-12-06T06:52:04+00:00",
+  "generated": "2026-12-06T07:04:00+00:00",
   "version": "0.9.0",
   "notes": [],
-  "api_calls": 500,
+  "api_calls": 498,
   "days": [
    "2026-11-26",
    "2026-11-27",
@@ -2889,9 +2889,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9271",
    "n_files": 1,
    "areas": [
-    "eam",
+    "eamxx",
     "homme",
-    "eamxx"
+    "eam"
    ],
    "sample_files": [
     "components/homme/CMakeLists.txt"
@@ -3324,9 +3324,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9258",
    "n_files": 1,
    "areas": [
-    "eam",
+    "eamxx",
     "homme",
-    "eamxx"
+    "eam"
    ],
    "sample_files": [
     "components/homme/cmake/machineFiles/chrysalis.cmake"
@@ -3377,9 +3377,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9154",
    "n_files": 8,
    "areas": [
-    "eam",
+    "eamxx",
     "homme",
-    "eamxx"
+    "eam"
    ],
    "sample_files": [
     "components/homme/src/preqx/share/prim_state_mod.F90",
@@ -3412,9 +3412,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9227",
    "n_files": 7,
    "areas": [
-    "eam",
+    "eamxx",
     "homme",
-    "eamxx"
+    "eam"
    ],
    "sample_files": [
     "components/homme/src/share/compose/cedr_local.cpp",
@@ -3447,8 +3447,8 @@
    "n_files": 16,
    "areas": [
     "eamxx",
-    "eam",
     "homme",
+    "eam",
     "shared infrastructure"
    ],
    "sample_files": [
@@ -7539,66 +7539,60 @@
     },
     {
      "id": "#9271",
-     "score": 2.0,
+     "score": 4.0,
      "why": [
       "touches homme (1 files)"
-     ],
-     "against": [
-      "the same test passes on chrysalis with this change included"
-     ],
-     "tags": [
-      "component"
-     ],
-     "declared": false,
-     "contradicted": false,
-     "confidence": "low"
-    },
-    {
-     "id": "#9258",
-     "score": 2.0,
-     "why": [
-      "touches homme (1 files)"
-     ],
-     "against": [
-      "the same test passes on chrysalis with this change included"
-     ],
-     "tags": [
-      "component"
-     ],
-     "declared": false,
-     "contradicted": false,
-     "confidence": "low"
-    },
-    {
-     "id": "#9227",
-     "score": 2.0,
-     "why": [
-      "touches homme (7 files)"
-     ],
-     "against": [
-      "the same test passes on chrysalis with this change included"
-     ],
-     "tags": [
-      "component"
-     ],
-     "declared": false,
-     "contradicted": false,
-     "confidence": "low"
-    },
-    {
-     "id": "#9210",
-     "score": 1.5,
-     "why": [
-      "edits machine files for pm-cpu",
-      "its labels concern mpas-albany-landice only"
      ],
      "against": [],
      "tags": [
-      "machine"
+      "component"
      ],
      "declared": false,
      "contradicted": false,
-     "confidence": "low"
+     "confidence": "medium"
+    },
+    {
+     "id": "#9258",
+     "score": 4.0,
+     "why": [
+      "touches homme (1 files)"
+     ],
+     "against": [],
+     "tags": [
+      "component"
+     ],
+     "declared": false,
+     "contradicted": false,
+     "confidence": "medium"
+    },
+    {
+     "id": "#9227",
+     "score": 4.0,
+     "why": [
+      "touches homme (7 files)"
+     ],
+     "against": [],
+     "tags": [
+      "component"
+     ],
+     "declared": false,
+     "contradicted": false,
+     "confidence": "medium"
+    },
+    {
+     "id": "#9177",
+     "score": 3.5,
+     "why": [
+      "changes shared infrastructure",
+      "edits machine configuration",
+      "mentions compiler gnu",
+      "label matches homme"
+     ],
+     "against": [],
+     "tags": [],
+     "declared": false,
+     "contradicted": false,
+     "confidence": "medium"
     }
    ],
    "hint": "Open the test on CDash and read the last phase in TestStatus.",

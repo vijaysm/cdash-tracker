@@ -7,10 +7,10 @@
   "cdash_url": "https://my.cdash.org",
   "cdash_project": "E3SM",
   "profile": "builtin:e3sm",
-  "generated": "2026-12-06T06:56:12+00:00",
+  "generated": "2026-12-06T07:08:37+00:00",
   "version": "0.9.0",
   "notes": [],
-  "api_calls": 601,
+  "api_calls": 798,
   "days": [
    "2026-11-28",
    "2026-11-29",
@@ -411,7 +411,7 @@
     "notrun": 0,
     "pass": 398,
     "revision": null,
-    "builddate": "22 hours ago",
+    "builddate": "23 hours ago",
     "start": 1796457299
    },
    "ref": {
@@ -614,7 +614,7 @@
     "notrun": 0,
     "pass": 840,
     "revision": null,
-    "builddate": "22 hours ago",
+    "builddate": "23 hours ago",
     "start": 1796457821
    },
    "ref": {
@@ -643,7 +643,7 @@
     "notrun": 0,
     "pass": 391,
     "revision": null,
-    "builddate": "22 hours ago",
+    "builddate": "23 hours ago",
     "start": 1796457821
    },
    "ref": {
@@ -817,7 +817,7 @@
     "notrun": 8,
     "pass": 0,
     "revision": null,
-    "builddate": "21 hours ago",
+    "builddate": "22 hours ago",
     "start": 1796461047
    },
    "ref": {
@@ -1078,7 +1078,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": null,
-    "builddate": "12 hours ago",
+    "builddate": "13 hours ago",
     "start": 1796493458
    },
    "ref": {
@@ -1194,7 +1194,7 @@
     "notrun": 0,
     "pass": 3,
     "revision": null,
-    "builddate": "22 hours ago",
+    "builddate": "23 hours ago",
     "start": 1796457711
    },
    "ref": {
@@ -1223,7 +1223,7 @@
     "notrun": 0,
     "pass": 3,
     "revision": null,
-    "builddate": "21 hours ago",
+    "builddate": "22 hours ago",
     "start": 1796460938
    },
    "ref": {
@@ -1339,7 +1339,7 @@
     "notrun": 0,
     "pass": 3,
     "revision": null,
-    "builddate": "11 hours ago",
+    "builddate": "12 hours ago",
     "start": 1796496917
    },
    "ref": {
@@ -1484,7 +1484,7 @@
     "notrun": 0,
     "pass": 11,
     "revision": null,
-    "builddate": "20 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796464478
    },
    "ref": {
@@ -1629,7 +1629,7 @@
     "notrun": 0,
     "pass": 105,
     "revision": null,
-    "builddate": "22 hours ago",
+    "builddate": "23 hours ago",
     "start": 1796457697
    },
    "ref": {
@@ -2075,7 +2075,7 @@
     "notrun": 0,
     "pass": 48,
     "revision": null,
-    "builddate": "23 hours ago",
+    "builddate": "Dec 05, 2026 - 02:03 EST",
     "start": 1796454212
    },
    "ref": {
@@ -2104,7 +2104,7 @@
     "notrun": 0,
     "pass": 42,
     "revision": null,
-    "builddate": "23 hours ago",
+    "builddate": "Dec 05, 2026 - 02:03 EST",
     "start": 1796454212
    },
    "ref": {
@@ -2162,7 +2162,7 @@
     "notrun": 0,
     "pass": 74,
     "revision": null,
-    "builddate": "22 hours ago",
+    "builddate": "23 hours ago",
     "start": 1796457725
    },
    "ref": {
@@ -2191,7 +2191,7 @@
     "notrun": 0,
     "pass": 48,
     "revision": null,
-    "builddate": "23 hours ago",
+    "builddate": "Dec 05, 2026 - 02:05 EST",
     "start": 1796454315
    },
    "ref": {
@@ -2249,7 +2249,7 @@
     "notrun": 0,
     "pass": 86,
     "revision": null,
-    "builddate": "23 hours ago",
+    "builddate": "Dec 05, 2026 - 02:05 EST",
     "start": 1796454338
    },
    "ref": {
@@ -2278,7 +2278,7 @@
     "notrun": 0,
     "pass": 74,
     "revision": null,
-    "builddate": "23 hours ago",
+    "builddate": "Dec 05, 2026 - 02:03 EST",
     "start": 1796454211
    },
    "ref": {
@@ -2545,8 +2545,8 @@
    "good_build": 4697109,
    "onset_build": 4707947
   },
-  "master@Dec 04, 2026 - 02:51 EST..22 hours ago": {
-   "id": "master@Dec 04, 2026 - 02:51 EST..22 hours ago",
+  "master@Dec 04, 2026 - 02:51 EST..23 hours ago": {
+   "id": "master@Dec 04, 2026 - 02:51 EST..23 hours ago",
    "branch": "master",
    "base": null,
    "head": null,
@@ -2845,8 +2845,8 @@
    "good_build": 4703567,
    "onset_build": 4710582
   },
-  "master@Dec 04, 2026 - 09:55 EST..22 hours ago": {
-   "id": "master@Dec 04, 2026 - 09:55 EST..22 hours ago",
+  "master@Dec 04, 2026 - 09:55 EST..23 hours ago": {
+   "id": "master@Dec 04, 2026 - 09:55 EST..23 hours ago",
    "branch": "master",
    "base": null,
    "head": null,
@@ -3857,8 +3857,8 @@
    "n_files": 6,
    "areas": [
     "eam",
-    "eamxx",
-    "homme"
+    "homme",
+    "eamxx"
    ],
    "sample_files": [
     "components/homme/cmake/machineFiles/cech-bfb.cmake",
@@ -3888,8 +3888,8 @@
    "n_files": 1,
    "areas": [
     "eam",
-    "eamxx",
-    "homme"
+    "homme",
+    "eamxx"
    ],
    "sample_files": [
     "components/homme/src/share/cxx/utilities/Hash.cpp"
@@ -3917,8 +3917,8 @@
    "n_files": 5,
    "areas": [
     "eam",
-    "eamxx",
-    "homme"
+    "homme",
+    "eamxx"
    ],
    "sample_files": [
     "components/homme/cmake/HommeMacros.cmake",
@@ -4182,8 +4182,8 @@
    "n_files": 1,
    "areas": [
     "eam",
-    "eamxx",
-    "homme"
+    "homme",
+    "eamxx"
    ],
    "sample_files": [
     "components/homme/CMakeLists.txt"
@@ -4592,8 +4592,8 @@
    "n_files": 1,
    "areas": [
     "eam",
-    "eamxx",
-    "homme"
+    "homme",
+    "eamxx"
    ],
    "sample_files": [
     "components/homme/cmake/machineFiles/chrysalis.cmake"
@@ -4645,8 +4645,8 @@
    "n_files": 8,
    "areas": [
     "eam",
-    "eamxx",
-    "homme"
+    "homme",
+    "eamxx"
    ],
    "sample_files": [
     "components/homme/src/preqx/share/prim_state_mod.F90",
@@ -4680,8 +4680,8 @@
    "n_files": 7,
    "areas": [
     "eam",
-    "eamxx",
-    "homme"
+    "homme",
+    "eamxx"
    ],
    "sample_files": [
     "components/homme/src/share/compose/cedr_local.cpp",
@@ -12530,7 +12530,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 02:51 EST..22 hours ago",
+   "range": "master@Dec 04, 2026 - 02:51 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -12550,7 +12550,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "one of #9251 odiazib, #9230 bartgol, #9270 tcclevenger, #8814 whannah1, #8964 whannah1",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9251 by odiazib (E3SM-Project:odiazib/eamxx/convective_transport_options) [touches eamxx (3 files), changes shared infrastructure]; #9230 by bartgol (E3SM-Project:bartgol/eamxx/dexpr-free-functions) [touches eamxx (4 files), changes shared infrastructure]; #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration]; #8814 by whannah1 (E3SM-Project:whannah/eamxx/add-rayleigh-friction) [touches eamxx (27 files)]; #8964 by whannah1 (whannah1:whannah/eamxx/cosp-cxx-port) [touches eamxx (24 files)]. Not named because its score (4.75) is below the naming threshold (5.0); 9 other change(s) score within 1.5 of it; for a crash or build failure, touching the component alone is not enough, and there is no log, diff or cross-site evidence.",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 02:51 EST..22 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 02:51 EST..23 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -13042,7 +13042,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 02:51 EST..22 hours ago",
+   "range": "master@Dec 04, 2026 - 02:51 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -13062,7 +13062,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "one of #9251 odiazib, #9230 bartgol, #9270 tcclevenger, #8814 whannah1, #8964 whannah1",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9251 by odiazib (E3SM-Project:odiazib/eamxx/convective_transport_options) [touches eamxx (3 files), changes shared infrastructure]; #9230 by bartgol (E3SM-Project:bartgol/eamxx/dexpr-free-functions) [touches eamxx (4 files), changes shared infrastructure]; #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration]; #8814 by whannah1 (E3SM-Project:whannah/eamxx/add-rayleigh-friction) [touches eamxx (27 files)]; #8964 by whannah1 (whannah1:whannah/eamxx/cosp-cxx-port) [touches eamxx (24 files)]. Not named because its score (4.75) is below the naming threshold (5.0); 9 other change(s) score within 1.5 of it; for a crash or build failure, touching the component alone is not enough, and there is no log, diff or cross-site evidence.",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 02:51 EST..22 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 02:51 EST..23 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -13298,7 +13298,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 02:51 EST..22 hours ago",
+   "range": "master@Dec 04, 2026 - 02:51 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -13318,7 +13318,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "one of #9251 odiazib, #9230 bartgol, #9270 tcclevenger, #8814 whannah1, #8964 whannah1",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9251 by odiazib (E3SM-Project:odiazib/eamxx/convective_transport_options) [touches eamxx (3 files), changes shared infrastructure]; #9230 by bartgol (E3SM-Project:bartgol/eamxx/dexpr-free-functions) [touches eamxx (4 files), changes shared infrastructure]; #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration]; #8814 by whannah1 (E3SM-Project:whannah/eamxx/add-rayleigh-friction) [touches eamxx (27 files)]; #8964 by whannah1 (whannah1:whannah/eamxx/cosp-cxx-port) [touches eamxx (24 files)]. Not named because its score (4.75) is below the naming threshold (5.0); 9 other change(s) score within 1.5 of it; for a crash or build failure, touching the component alone is not enough, and there is no log, diff or cross-site evidence.",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 02:51 EST..22 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 02:51 EST..23 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -13426,7 +13426,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 02:51 EST..22 hours ago",
+   "range": "master@Dec 04, 2026 - 02:51 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -13446,7 +13446,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "one of #9251 odiazib, #9230 bartgol, #9270 tcclevenger, #8814 whannah1, #8964 whannah1",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9251 by odiazib (E3SM-Project:odiazib/eamxx/convective_transport_options) [touches eamxx (3 files), changes shared infrastructure]; #9230 by bartgol (E3SM-Project:bartgol/eamxx/dexpr-free-functions) [touches eamxx (4 files), changes shared infrastructure]; #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration]; #8814 by whannah1 (E3SM-Project:whannah/eamxx/add-rayleigh-friction) [touches eamxx (27 files)]; #8964 by whannah1 (whannah1:whannah/eamxx/cosp-cxx-port) [touches eamxx (24 files)]. Not named because its score (4.75) is below the naming threshold (5.0); 9 other change(s) score within 1.5 of it; for a crash or build failure, touching the component alone is not enough, and there is no log, diff or cross-site evidence.",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 02:51 EST..22 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 02:51 EST..23 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -21250,7 +21250,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 09:55 EST..22 hours ago",
+   "range": "master@Dec 04, 2026 - 09:55 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -21270,7 +21270,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "one of #9251 odiazib, #9230 bartgol, #9270 tcclevenger, #8814 whannah1, #8964 whannah1",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9251 by odiazib (E3SM-Project:odiazib/eamxx/convective_transport_options) [touches eamxx (3 files), changes shared infrastructure]; #9230 by bartgol (E3SM-Project:bartgol/eamxx/dexpr-free-functions) [touches eamxx (4 files), changes shared infrastructure]; #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration]; #8814 by whannah1 (E3SM-Project:whannah/eamxx/add-rayleigh-friction) [touches eamxx (27 files)]; #8964 by whannah1 (whannah1:whannah/eamxx/cosp-cxx-port) [touches eamxx (24 files)]. Not named because its score (4.75) is below the naming threshold (5.0); 9 other change(s) score within 1.5 of it; for a crash or build failure, touching the component alone is not enough, and there is no log, diff or cross-site evidence.",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 09:55 EST..22 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 09:55 EST..23 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -21759,7 +21759,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 09:55 EST..22 hours ago",
+   "range": "master@Dec 04, 2026 - 09:55 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -21779,7 +21779,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "one of #9251 odiazib, #9230 bartgol, #9270 tcclevenger, #8814 whannah1, #8964 whannah1",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9251 by odiazib (E3SM-Project:odiazib/eamxx/convective_transport_options) [touches eamxx (3 files), changes shared infrastructure]; #9230 by bartgol (E3SM-Project:bartgol/eamxx/dexpr-free-functions) [touches eamxx (4 files), changes shared infrastructure]; #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration]; #8814 by whannah1 (E3SM-Project:whannah/eamxx/add-rayleigh-friction) [touches eamxx (27 files)]; #8964 by whannah1 (whannah1:whannah/eamxx/cosp-cxx-port) [touches eamxx (24 files)]. Not named because its score (4.75) is below the naming threshold (5.0); 9 other change(s) score within 1.5 of it; for a crash or build failure, touching the component alone is not enough, and there is no log, diff or cross-site evidence.",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 09:55 EST..22 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 09:55 EST..23 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -22014,7 +22014,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 09:55 EST..22 hours ago",
+   "range": "master@Dec 04, 2026 - 09:55 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -22034,7 +22034,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "one of #9251 odiazib, #9230 bartgol, #9270 tcclevenger, #8814 whannah1, #8964 whannah1",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9251 by odiazib (E3SM-Project:odiazib/eamxx/convective_transport_options) [touches eamxx (3 files), changes shared infrastructure]; #9230 by bartgol (E3SM-Project:bartgol/eamxx/dexpr-free-functions) [touches eamxx (4 files), changes shared infrastructure]; #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration]; #8814 by whannah1 (E3SM-Project:whannah/eamxx/add-rayleigh-friction) [touches eamxx (27 files)]; #8964 by whannah1 (whannah1:whannah/eamxx/cosp-cxx-port) [touches eamxx (24 files)]. Not named because its score (4.75) is below the naming threshold (5.0); 9 other change(s) score within 1.5 of it; for a crash or build failure, touching the component alone is not enough, and there is no log, diff or cross-site evidence.",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 09:55 EST..22 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 09:55 EST..23 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -22142,7 +22142,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 09:55 EST..22 hours ago",
+   "range": "master@Dec 04, 2026 - 09:55 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -22162,7 +22162,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "one of #9251 odiazib, #9230 bartgol, #9270 tcclevenger, #8814 whannah1, #8964 whannah1",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9251 by odiazib (E3SM-Project:odiazib/eamxx/convective_transport_options) [touches eamxx (3 files), changes shared infrastructure]; #9230 by bartgol (E3SM-Project:bartgol/eamxx/dexpr-free-functions) [touches eamxx (4 files), changes shared infrastructure]; #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration]; #8814 by whannah1 (E3SM-Project:whannah/eamxx/add-rayleigh-friction) [touches eamxx (27 files)]; #8964 by whannah1 (whannah1:whannah/eamxx/cosp-cxx-port) [touches eamxx (24 files)]. Not named because its score (4.75) is below the naming threshold (5.0); 9 other change(s) score within 1.5 of it; for a crash or build failure, touching the component alone is not enough, and there is no log, diff or cross-site evidence.",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 09:55 EST..22 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 09:55 EST..23 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -22272,7 +22272,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 09:55 EST..22 hours ago",
+   "range": "master@Dec 04, 2026 - 09:55 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -22288,7 +22288,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "#9270 tcclevenger: EAMxx: Update some CI test options",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration, edits the ghci-gnu settings of a component this test builds (ghci-gnu.cmake)]. Not named because the onset range is approximate (CDash has no source revision for one of the two builds).",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 09:55 EST..22 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 09:55 EST..23 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -22398,7 +22398,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 09:55 EST..22 hours ago",
+   "range": "master@Dec 04, 2026 - 09:55 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -22414,7 +22414,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "#9270 tcclevenger: EAMxx: Update some CI test options",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration, edits the ghci-gnu settings of a component this test builds (ghci-gnu.cmake)]. Not named because the onset range is approximate (CDash has no source revision for one of the two builds).",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 09:55 EST..22 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 09:55 EST..23 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -22524,7 +22524,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 09:55 EST..22 hours ago",
+   "range": "master@Dec 04, 2026 - 09:55 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -22540,7 +22540,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "#9270 tcclevenger: EAMxx: Update some CI test options",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration, edits the ghci-gnu settings of a component this test builds (ghci-gnu.cmake)]. Not named because the onset range is approximate (CDash has no source revision for one of the two builds).",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 09:55 EST..22 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 09:55 EST..23 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -22650,7 +22650,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 09:55 EST..22 hours ago",
+   "range": "master@Dec 04, 2026 - 09:55 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -22666,7 +22666,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "#9270 tcclevenger: EAMxx: Update some CI test options",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration, edits the ghci-gnu settings of a component this test builds (ghci-gnu.cmake)]. Not named because the onset range is approximate (CDash has no source revision for one of the two builds).",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 09:55 EST..22 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 09:55 EST..23 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -22776,7 +22776,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 09:55 EST..22 hours ago",
+   "range": "master@Dec 04, 2026 - 09:55 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -22792,7 +22792,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "#9270 tcclevenger: EAMxx: Update some CI test options",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration, edits the ghci-gnu settings of a component this test builds (ghci-gnu.cmake)]. Not named because the onset range is approximate (CDash has no source revision for one of the two builds).",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 09:55 EST..22 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 09:55 EST..23 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -22902,7 +22902,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 09:55 EST..22 hours ago",
+   "range": "master@Dec 04, 2026 - 09:55 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -22918,7 +22918,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "#9270 tcclevenger: EAMxx: Update some CI test options",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration, edits the ghci-gnu settings of a component this test builds (ghci-gnu.cmake)]. Not named because the onset range is approximate (CDash has no source revision for one of the two builds).",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 09:55 EST..22 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 09:55 EST..23 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -23028,7 +23028,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 09:55 EST..22 hours ago",
+   "range": "master@Dec 04, 2026 - 09:55 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -23044,7 +23044,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "#9270 tcclevenger: EAMxx: Update some CI test options",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration, edits the ghci-gnu settings of a component this test builds (ghci-gnu.cmake)]. Not named because the onset range is approximate (CDash has no source revision for one of the two builds).",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 09:55 EST..22 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 09:55 EST..23 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -23154,7 +23154,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 09:55 EST..22 hours ago",
+   "range": "master@Dec 04, 2026 - 09:55 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -23170,7 +23170,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "#9270 tcclevenger: EAMxx: Update some CI test options",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration, edits the ghci-gnu settings of a component this test builds (ghci-gnu.cmake)]. Not named because the onset range is approximate (CDash has no source revision for one of the two builds).",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 09:55 EST..22 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 09:55 EST..23 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -23280,7 +23280,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 09:55 EST..22 hours ago",
+   "range": "master@Dec 04, 2026 - 09:55 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -23296,7 +23296,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "#9270 tcclevenger: EAMxx: Update some CI test options",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration, edits the ghci-gnu settings of a component this test builds (ghci-gnu.cmake)]. Not named because the onset range is approximate (CDash has no source revision for one of the two builds).",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 09:55 EST..22 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 09:55 EST..23 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -23406,7 +23406,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 09:55 EST..22 hours ago",
+   "range": "master@Dec 04, 2026 - 09:55 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -23422,7 +23422,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "#9270 tcclevenger: EAMxx: Update some CI test options",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration, edits the ghci-gnu settings of a component this test builds (ghci-gnu.cmake)]. Not named because the onset range is approximate (CDash has no source revision for one of the two builds).",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 09:55 EST..22 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 09:55 EST..23 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -23532,7 +23532,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 09:55 EST..22 hours ago",
+   "range": "master@Dec 04, 2026 - 09:55 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -23548,7 +23548,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "#9270 tcclevenger: EAMxx: Update some CI test options",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration, edits the ghci-gnu settings of a component this test builds (ghci-gnu.cmake)]. Not named because the onset range is approximate (CDash has no source revision for one of the two builds).",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 09:55 EST..22 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 09:55 EST..23 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -23658,7 +23658,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 09:55 EST..22 hours ago",
+   "range": "master@Dec 04, 2026 - 09:55 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -23674,7 +23674,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "#9270 tcclevenger: EAMxx: Update some CI test options",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration, edits the ghci-gnu settings of a component this test builds (ghci-gnu.cmake)]. Not named because the onset range is approximate (CDash has no source revision for one of the two builds).",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 09:55 EST..22 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 09:55 EST..23 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -23784,7 +23784,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 09:55 EST..22 hours ago",
+   "range": "master@Dec 04, 2026 - 09:55 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -23800,7 +23800,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "#9270 tcclevenger: EAMxx: Update some CI test options",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration, edits the ghci-gnu settings of a component this test builds (ghci-gnu.cmake)]. Not named because the onset range is approximate (CDash has no source revision for one of the two builds).",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 09:55 EST..22 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 09:55 EST..23 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -23910,7 +23910,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 09:55 EST..22 hours ago",
+   "range": "master@Dec 04, 2026 - 09:55 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -23926,7 +23926,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "#9270 tcclevenger: EAMxx: Update some CI test options",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration, edits the ghci-gnu settings of a component this test builds (ghci-gnu.cmake)]. Not named because the onset range is approximate (CDash has no source revision for one of the two builds).",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 09:55 EST..22 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 09:55 EST..23 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -24036,7 +24036,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "master@Dec 04, 2026 - 09:55 EST..22 hours ago",
+   "range": "master@Dec 04, 2026 - 09:55 EST..23 hours ago",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -24052,7 +24052,7 @@
     "label": "Probably a code change (not pinned to one change)",
     "group": "#9270 tcclevenger: EAMxx: Update some CI test options",
     "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration, edits the ghci-gnu settings of a component this test builds (ghci-gnu.cmake)]. Not named because the onset range is approximate (CDash has no source revision for one of the two builds).",
-    "action": "Bisect the onset range master@Dec 04, 2026 - 09:55 EST..22 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
+    "action": "Bisect the onset range master@Dec 04, 2026 - 09:55 EST..23 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted."
    }
   },
   {
@@ -25953,7 +25953,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/630358297",
-   "kind": "unknown",
+   "kind": "run",
    "kind0": "unknown",
    "build": 23,
    "group": "E3SM_EAMXX",
@@ -25970,7 +25970,12 @@
    "hint": "",
    "norm": "ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.eamxx-output-prod",
    "btid": 630358297,
-   "error": null,
+   "error": {
+    "class": "run",
+    "line": "2026-12-04 19:58:36: ERROR: RUN FAIL: Command 'srun --label -n 256 -N 2 --kill-on-bad-exit -c 2 --cpu-bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-prod.C.JMasterEamxx_v1_medres20",
+    "phase": "RUN",
+    "others": {}
+   },
    "timeline": "FFFFFFFF",
    "onset": {
     "known": false,
@@ -25981,13 +25986,13 @@
    },
    "range": null,
    "attribution": null,
-   "log_path": "",
+   "log_path": "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-prod.C.JMasterEamxx_v1_medres20261203_215421/run/e3sm.log.62589609.261204-194836",
    "missing": [],
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_eamxx_v1_medres_master_gnu",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"2026-12-04 19:58:36: ERROR: RUN FAIL: Command 'srun --label -n 256 -N 2 --kill-on-bad-exit -c 2 --cpu-bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-prod.C.JMasterEamxx_v1_medres20\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-prod.C.JMasterEamxx_v1_medres20261203_215421/run/e3sm.log.62589609.261204-194836 on pm-cpu.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -26085,7 +26090,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/630358300",
-   "kind": "unknown",
+   "kind": "build",
    "kind0": "unknown",
    "build": 23,
    "group": "E3SM_EAMXX",
@@ -26102,7 +26107,12 @@
    "hint": "",
    "norm": "ERS_Ln90.ne30pg2_ne30pg2.F2010-SCREAMv1.eamxx-sl_nsubstep2",
    "btid": 630358300,
-   "error": null,
+   "error": {
+    "class": "run",
+    "line": "2026-12-03 22:19:40: ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ln90.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-sl_nsubstep2.C.JMasterEamxx_v1_medres20261203_215421/bld/e3sm.bldlog.261203-215850",
+    "phase": "BUILD",
+    "others": {}
+   },
    "timeline": "FFFFFFFF",
    "onset": {
     "known": false,
@@ -26113,13 +26123,13 @@
    },
    "range": null,
    "attribution": null,
-   "log_path": "",
+   "log_path": "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ln90.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-sl_nsubstep2.C.JMasterEamxx_v1_medres20261203_215421/bld/e3sm.bldlog.261203-215850",
    "missing": [],
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_eamxx_v1_medres_master_gnu",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"2026-12-03 22:19:40: ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ln90.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-sl_nsubstep2.C.JMasterEamxx_v1_medres20261203_215421/bld/e3sm.bldlog.261203-215850\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ln90.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-sl_nsubstep2.C.JMasterEamxx_v1_medres20261203_215421/bld/e3sm.bldlog.261203-215850 on pm-cpu.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -26173,7 +26183,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/630358302",
-   "kind": "unknown",
+   "kind": "build",
    "kind0": "unknown",
    "build": 23,
    "group": "E3SM_EAMXX",
@@ -26190,7 +26200,12 @@
    "hint": "",
    "norm": "ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.eamxx-dpxx-comble",
    "btid": 630358302,
-   "error": null,
+   "error": {
+    "class": "run",
+    "line": "2026-12-03 22:19:33: ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.pm-cpu_gnu.eamxx-dpxx-comble.C.JMasterEamxx_v1_medres20261203_215421/bld/e3sm.bldlog.261203-215848",
+    "phase": "BUILD",
+    "others": {}
+   },
    "timeline": "FFFFFFFF",
    "onset": {
     "known": false,
@@ -26201,13 +26216,13 @@
    },
    "range": null,
    "attribution": null,
-   "log_path": "",
+   "log_path": "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.pm-cpu_gnu.eamxx-dpxx-comble.C.JMasterEamxx_v1_medres20261203_215421/bld/e3sm.bldlog.261203-215848",
    "missing": [],
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_eamxx_v1_medres_master_gnu",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"2026-12-03 22:19:33: ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.pm-cpu_gnu.eamxx-dpxx-comble.C.JMasterEamxx_v1_medres20261203_215421/bld/e3sm.bldlog.261203-215848\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.pm-cpu_gnu.eamxx-dpxx-comble.C.JMasterEamxx_v1_medres20261203_215421/bld/e3sm.bldlog.261203-215848 on pm-cpu.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -26217,7 +26232,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/630358303",
-   "kind": "unknown",
+   "kind": "build",
    "kind0": "unknown",
    "build": 23,
    "group": "E3SM_EAMXX",
@@ -26234,7 +26249,12 @@
    "hint": "",
    "norm": "ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.eamxx-dpxx-dycomsrf01",
    "btid": 630358303,
-   "error": null,
+   "error": {
+    "class": "run",
+    "line": "2026-12-03 22:19:33: ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.pm-cpu_gnu.eamxx-dpxx-dycomsrf01.C.JMasterEamxx_v1_medres20261203_215421/bld/e3sm.bldlog.261203-215848",
+    "phase": "BUILD",
+    "others": {}
+   },
    "timeline": "FFFFFFFF",
    "onset": {
     "known": false,
@@ -26245,13 +26265,13 @@
    },
    "range": null,
    "attribution": null,
-   "log_path": "",
+   "log_path": "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.pm-cpu_gnu.eamxx-dpxx-dycomsrf01.C.JMasterEamxx_v1_medres20261203_215421/bld/e3sm.bldlog.261203-215848",
    "missing": [],
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_eamxx_v1_medres_master_gnu",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"2026-12-03 22:19:33: ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.pm-cpu_gnu.eamxx-dpxx-dycomsrf01.C.JMasterEamxx_v1_medres20261203_215421/bld/e3sm.bldlog.261203-215848\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.pm-cpu_gnu.eamxx-dpxx-dycomsrf01.C.JMasterEamxx_v1_medres20261203_215421/bld/e3sm.bldlog.261203-215848 on pm-cpu.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -26305,7 +26325,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/630358305",
-   "kind": "unknown",
+   "kind": "build",
    "kind0": "unknown",
    "build": 23,
    "group": "E3SM_EAMXX",
@@ -26322,7 +26342,12 @@
    "hint": "",
    "norm": "ERS_P16x1_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.eamxx-dpxx-arm97",
    "btid": 630358305,
-   "error": null,
+   "error": {
+    "class": "run",
+    "line": "2026-12-03 22:19:35: ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_P16x1_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.pm-cpu_gnu.eamxx-dpxx-arm97.C.JMasterEamxx_v1_medres20261203_215421/bld/e3sm.bldlog.261203-215858",
+    "phase": "BUILD",
+    "others": {}
+   },
    "timeline": "FFFFFFFF",
    "onset": {
     "known": false,
@@ -26333,13 +26358,13 @@
    },
    "range": null,
    "attribution": null,
-   "log_path": "",
+   "log_path": "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_P16x1_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.pm-cpu_gnu.eamxx-dpxx-arm97.C.JMasterEamxx_v1_medres20261203_215421/bld/e3sm.bldlog.261203-215858",
    "missing": [],
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_eamxx_v1_medres_master_gnu",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"2026-12-03 22:19:35: ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_P16x1_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.pm-cpu_gnu.eamxx-dpxx-arm97.C.JMasterEamxx_v1_medres20261203_215421/bld/e3sm.bldlog.261203-215858\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_P16x1_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.pm-cpu_gnu.eamxx-dpxx-arm97.C.JMasterEamxx_v1_medres20261203_215421/bld/e3sm.bldlog.261203-215858 on pm-cpu.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -26393,7 +26418,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/630358307",
-   "kind": "unknown",
+   "kind": "run",
    "kind0": "unknown",
    "build": 23,
    "group": "E3SM_EAMXX",
@@ -26410,7 +26435,12 @@
    "hint": "",
    "norm": "REP_Ld5.ne30pg2_ne30pg2.F2010-SCREAMv1.eamxx-output-preset-6",
    "btid": 630358307,
-   "error": null,
+   "error": {
+    "class": "run",
+    "line": "2026-12-04 10:17:29: ERROR: RUN FAIL: Command 'srun --label -n 256 -N 2 --kill-on-bad-exit -c 2 --cpu-bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/REP_Ld5.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-preset-6.C.JMasterEamxx_v1_",
+    "phase": "RUN",
+    "others": {}
+   },
    "timeline": "FFFFFFFF",
    "onset": {
     "known": false,
@@ -26421,13 +26451,13 @@
    },
    "range": null,
    "attribution": null,
-   "log_path": "",
+   "log_path": "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/REP_Ld5.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-preset-6.C.JMasterEamxx_v1_medres20261203_215421/run/case2run/e3sm.log.62589615.261204-100820",
    "missing": [],
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_eamxx_v1_medres_master_gnu",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"2026-12-04 10:17:29: ERROR: RUN FAIL: Command 'srun --label -n 256 -N 2 --kill-on-bad-exit -c 2 --cpu-bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/REP_Ld5.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-preset-6.C.JMasterEamxx_v1_\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/REP_Ld5.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-preset-6.C.JMasterEamxx_v1_medres20261203_215421/run/case2run/e3sm.log.62589615.261204-100820 on pm-cpu.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -26437,7 +26467,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/630358308",
-   "kind": "unknown",
+   "kind": "build",
    "kind0": "unknown",
    "build": 23,
    "group": "E3SM_EAMXX",
@@ -26459,7 +26489,12 @@
    "hint": "",
    "norm": "SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010",
    "btid": 630358308,
-   "error": null,
+   "error": {
+    "class": "run",
+    "line": "2026-12-03 22:19:39: ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.pm-cpu_gnu.C.JMasterEamxx_v1_medres20261203_215421/bld/e3sm.bldlog.261203-215851",
+    "phase": "BUILD",
+    "others": {}
+   },
    "timeline": "FFFFFFFF",
    "onset": {
     "known": false,
@@ -26470,13 +26505,13 @@
    },
    "range": null,
    "attribution": null,
-   "log_path": "",
+   "log_path": "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.pm-cpu_gnu.C.JMasterEamxx_v1_medres20261203_215421/bld/e3sm.bldlog.261203-215851",
    "missing": [],
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_eamxx_v1_medres_master_gnu",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"2026-12-03 22:19:39: ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.pm-cpu_gnu.C.JMasterEamxx_v1_medres20261203_215421/bld/e3sm.bldlog.261203-215851\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.pm-cpu_gnu.C.JMasterEamxx_v1_medres20261203_215421/bld/e3sm.bldlog.261203-215851 on pm-cpu.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -26486,7 +26521,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/630358309",
-   "kind": "unknown",
+   "kind": "build",
    "kind0": "unknown",
    "build": 23,
    "group": "E3SM_EAMXX",
@@ -26503,7 +26538,12 @@
    "hint": "",
    "norm": "SMS.ne30pg2_ne30pg2.F2010-SCREAMv1.eamxx-hremap_nudged",
    "btid": 630358309,
-   "error": null,
+   "error": {
+    "class": "run",
+    "line": "2026-12-03 22:19:34: ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-hremap_nudged.C.JMasterEamxx_v1_medres20261203_215421/bld/e3sm.bldlog.261203-215850",
+    "phase": "BUILD",
+    "others": {}
+   },
    "timeline": "FFFFFFFF",
    "onset": {
     "known": false,
@@ -26514,13 +26554,13 @@
    },
    "range": null,
    "attribution": null,
-   "log_path": "",
+   "log_path": "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-hremap_nudged.C.JMasterEamxx_v1_medres20261203_215421/bld/e3sm.bldlog.261203-215850",
    "missing": [],
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_eamxx_v1_medres_master_gnu",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"2026-12-03 22:19:34: ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-hremap_nudged.C.JMasterEamxx_v1_medres20261203_215421/bld/e3sm.bldlog.261203-215850\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-hremap_nudged.C.JMasterEamxx_v1_medres20261203_215421/bld/e3sm.bldlog.261203-215850 on pm-cpu.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -33873,7 +33913,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/630285854",
-   "kind": "unknown",
+   "kind": "run",
    "kind0": "unknown",
    "build": 30,
    "group": "E3SM_Machine_Coverage",
@@ -33890,7 +33930,12 @@
    "hint": "",
    "norm": "ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.elm-elm_gsw_I1850GSWCNPPHSWFMCROP",
    "btid": 630285854,
-   "error": null,
+   "error": {
+    "class": "run",
+    "line": "2026-12-04 09:09:06: ERROR: RUN FAIL: Command 'mpiexec --label -np 102 -ppn 102 -d 1 --cpu-bind core --gpu-bind none --mem-bind local --rlimits CORE /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.aurora_intel.e",
+    "phase": "RUN",
+    "others": {}
+   },
    "timeline": "FFFFFFFF",
    "onset": {
     "known": false,
@@ -33901,13 +33946,13 @@
    },
    "range": null,
    "attribution": null,
-   "log_path": "",
+   "log_path": "/lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.aurora_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.JNextIntegration20261204_085648/run/e3sm.log.9159777.261204-090451",
    "missing": [],
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "aurora / e3sm_integration_next_intel",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"2026-12-04 09:09:06: ERROR: RUN FAIL: Command 'mpiexec --label -np 102 -ppn 102 -d 1 --cpu-bind core --gpu-bind none --mem-bind local --rlimits CORE /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.aurora_intel.e\" The full error is in /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.aurora_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.JNextIntegration20261204_085648/run/e3sm.log.9159777.261204-090451 on aurora.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -33917,7 +33962,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/630285855",
-   "kind": "unknown",
+   "kind": "run",
    "kind0": "unknown",
    "build": 30,
    "group": "E3SM_Machine_Coverage",
@@ -33934,7 +33979,12 @@
    "hint": "",
    "norm": "ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.elm-elm_wc_I1850WCCNPPHSWFMCROP",
    "btid": 630285855,
-   "error": null,
+   "error": {
+    "class": "run",
+    "line": "2026-12-04 09:18:01: ERROR: RUN FAIL: Command 'mpiexec --label -np 102 -ppn 102 -d 1 --cpu-bind core --gpu-bind none --mem-bind local --rlimits CORE /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.aurora_intel.el",
+    "phase": "RUN",
+    "others": {}
+   },
    "timeline": "FFFFFFFF",
    "onset": {
     "known": false,
@@ -33945,13 +33995,13 @@
    },
    "range": null,
    "attribution": null,
-   "log_path": "",
+   "log_path": "/lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.aurora_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.JNextIntegration20261204_085648/run/e3sm.log.9159786.261204-091328",
    "missing": [],
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "aurora / e3sm_integration_next_intel",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"2026-12-04 09:18:01: ERROR: RUN FAIL: Command 'mpiexec --label -np 102 -ppn 102 -d 1 --cpu-bind core --gpu-bind none --mem-bind local --rlimits CORE /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.aurora_intel.el\" The full error is in /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.aurora_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.JNextIntegration20261204_085648/run/e3sm.log.9159786.261204-091328 on aurora.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -34281,7 +34331,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/630285879",
-   "kind": "unknown",
+   "kind": "build",
    "kind0": "unknown",
    "build": 30,
    "group": "E3SM_Machine_Coverage",
@@ -34297,7 +34347,12 @@
    "hint": "",
    "norm": "ERS_Vmct.ne30pg2_f09_oEC60to30v3.SSP245_ZATM_BGC",
    "btid": 630285879,
-   "error": null,
+   "error": {
+    "class": "run",
+    "line": "2026-12-04 09:01:31: ERROR: BUILD FAIL: build e3sm failed, cat /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_Vmct.ne30pg2_f09_oEC60to30v3.SSP245_ZATM_BGC.aurora_intel.JNextIntegration20261204_085648/bld/e3sm.bldlog.261204-085927",
+    "phase": "BUILD",
+    "others": {}
+   },
    "timeline": "FFFFFFFF",
    "onset": {
     "known": false,
@@ -34308,13 +34363,13 @@
    },
    "range": null,
    "attribution": null,
-   "log_path": "",
+   "log_path": "/lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_Vmct.ne30pg2_f09_oEC60to30v3.SSP245_ZATM_BGC.aurora_intel.JNextIntegration20261204_085648/bld/e3sm.bldlog.261204-085927",
    "missing": [],
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "aurora / e3sm_integration_next_intel",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"2026-12-04 09:01:31: ERROR: BUILD FAIL: build e3sm failed, cat /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_Vmct.ne30pg2_f09_oEC60to30v3.SSP245_ZATM_BGC.aurora_intel.JNextIntegration20261204_085648/bld/e3sm.bldlog.261204-085927\" The full error is in /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_Vmct.ne30pg2_f09_oEC60to30v3.SSP245_ZATM_BGC.aurora_intel.JNextIntegration20261204_085648/bld/e3sm.bldlog.261204-085927 on aurora.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -36725,7 +36780,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/622236667",
-   "kind": "unknown",
+   "kind": "run",
    "kind0": "unknown",
    "build": 32,
    "group": "E3SM_Machine_Coverage",
@@ -36742,7 +36797,12 @@
    "hint": "",
    "norm": "SMS_Vmct_D_Ln3.TL319_IcoswISC30E3r5_wQU225Icos30E3r5.GMPAS-JRA1p5-WW3.ww3-jra_1958",
    "btid": 622236667,
-   "error": null,
+   "error": {
+    "class": "run",
+    "line": "2026-12-01 18:42:47: ERROR: RUN FAIL: Command 'mpirun --tag-output -n 128 --map-by ppr:1:core:PE=1 --bind-to core --oversubscribe /lcrc/group/e3sm/e3smtest/scratch/improv/SMS_Vmct_D_Ln3.TL319_IcoswISC30E3r5_wQU225Icos30E3r5.GMPAS-JRA1p5-WW3.improv_gnu.ww3-jra_",
+    "phase": "RUN",
+    "others": {}
+   },
    "timeline": "FFFFFFFF",
    "onset": {
     "known": false,
@@ -36753,13 +36813,13 @@
    },
    "range": null,
    "attribution": null,
-   "log_path": "",
+   "log_path": "/lcrc/group/e3sm/e3smtest/scratch/improv/SMS_Vmct_D_Ln3.TL319_IcoswISC30E3r5_wQU225Icos30E3r5.GMPAS-JRA1p5-WW3.improv_gnu.ww3-jra_1958.JNextExtra_coverage20261201_183257/run/e3sm.log.7888292.261201-184138",
    "missing": [],
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "improv / e3sm_extra_coverage_next_gnu",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"2026-12-01 18:42:47: ERROR: RUN FAIL: Command 'mpirun --tag-output -n 128 --map-by ppr:1:core:PE=1 --bind-to core --oversubscribe /lcrc/group/e3sm/e3smtest/scratch/improv/SMS_Vmct_D_Ln3.TL319_IcoswISC30E3r5_wQU225Icos30E3r5.GMPAS-JRA1p5-WW3.improv_gnu.ww3-jra_\" The full error is in /lcrc/group/e3sm/e3smtest/scratch/improv/SMS_Vmct_D_Ln3.TL319_IcoswISC30E3r5_wQU225Icos30E3r5.GMPAS-JRA1p5-WW3.improv_gnu.ww3-jra_1958.JNextExtra_coverage20261201_183257/run/e3sm.log.7888292.261201-184138 on improv.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -36800,7 +36860,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/630367711",
-   "kind": "unknown",
+   "kind": "build",
    "kind0": "unknown",
    "build": 33,
    "group": "E3SM_Machine_Coverage",
@@ -36816,7 +36876,12 @@
    "hint": "",
    "norm": "ERS.T62_oQU240.COMEGA-IAF",
    "btid": 630367711,
-   "error": null,
+   "error": {
+    "class": "run",
+    "line": "Traceback (most recent call last):",
+    "phase": "MODEL_BUILD",
+    "others": {}
+   },
    "timeline": "FFFFFFFF",
    "onset": {
     "known": false,
@@ -36833,7 +36898,7 @@
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_developer_next_nvidia",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"Traceback (most recent call last):\"",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -36977,7 +37042,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/630367744",
-   "kind": "unknown",
+   "kind": "build",
    "kind0": "unknown",
    "build": 33,
    "group": "E3SM_Machine_Coverage",
@@ -37000,7 +37065,12 @@
    "hint": "",
    "norm": "ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA",
    "btid": 630367744,
-   "error": null,
+   "error": {
+    "class": "run",
+    "line": "Traceback (most recent call last):",
+    "phase": "MODEL_BUILD",
+    "others": {}
+   },
    "timeline": "FFFFFFFF",
    "onset": {
     "known": false,
@@ -37017,7 +37087,7 @@
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_developer_next_nvidia",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"Traceback (most recent call last):\"",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -37059,7 +37129,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/630367753",
-   "kind": "unknown",
+   "kind": "build",
    "kind0": "unknown",
    "build": 33,
    "group": "E3SM_Machine_Coverage",
@@ -37075,7 +37145,12 @@
    "hint": "",
    "norm": "ERS_Ln9.TL319_EC30to60E2r2.GOMEGA-JRA1p5.omega-jra_1958",
    "btid": 630367753,
-   "error": null,
+   "error": {
+    "class": "run",
+    "line": "Traceback (most recent call last):",
+    "phase": "MODEL_BUILD",
+    "others": {}
+   },
    "timeline": "FFFFFFFF",
    "onset": {
     "known": false,
@@ -37092,7 +37167,7 @@
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_developer_next_nvidia",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"Traceback (most recent call last):\"",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -37138,7 +37213,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/630367762",
-   "kind": "unknown",
+   "kind": "build",
    "kind0": "unknown",
    "build": 33,
    "group": "E3SM_Machine_Coverage",
@@ -37154,7 +37229,12 @@
    "hint": "",
    "norm": "PEM.T62_oQU240.COMEGA-IAF",
    "btid": 630367762,
-   "error": null,
+   "error": {
+    "class": "run",
+    "line": "Traceback (most recent call last):",
+    "phase": "MODEL_BUILD",
+    "others": {}
+   },
    "timeline": "FFFFFFFF",
    "onset": {
     "known": false,
@@ -37171,7 +37251,7 @@
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_developer_next_nvidia",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"Traceback (most recent call last):\"",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -37181,7 +37261,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/630367763",
-   "kind": "unknown",
+   "kind": "build",
    "kind0": "unknown",
    "build": 33,
    "group": "E3SM_Machine_Coverage",
@@ -37197,7 +37277,12 @@
    "hint": "",
    "norm": "PEM.T62_oQU240.GOMEGA-IAF",
    "btid": 630367763,
-   "error": null,
+   "error": {
+    "class": "run",
+    "line": "Traceback (most recent call last):",
+    "phase": "MODEL_BUILD",
+    "others": {}
+   },
    "timeline": "FFFFFFFF",
    "onset": {
     "known": false,
@@ -37214,7 +37299,7 @@
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_developer_next_nvidia",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"Traceback (most recent call last):\"",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -37224,7 +37309,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/630367764",
-   "kind": "unknown",
+   "kind": "build",
    "kind0": "unknown",
    "build": 33,
    "group": "E3SM_Machine_Coverage",
@@ -37247,7 +37332,12 @@
    "hint": "",
    "norm": "PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA",
    "btid": 630367764,
-   "error": null,
+   "error": {
+    "class": "run",
+    "line": "Traceback (most recent call last):",
+    "phase": "MODEL_BUILD",
+    "others": {}
+   },
    "timeline": "FFFFFFFF",
    "onset": {
     "known": false,
@@ -37264,7 +37354,7 @@
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_developer_next_nvidia",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"Traceback (most recent call last):\"",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -37274,7 +37364,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/630367768",
-   "kind": "unknown",
+   "kind": "build",
    "kind0": "unknown",
    "build": 33,
    "group": "E3SM_Machine_Coverage",
@@ -37290,7 +37380,12 @@
    "hint": "",
    "norm": "PEM_Ln9.TL319_EC30to60E2r2.COMEGA-JRA1p5.omega-jra_1958",
    "btid": 630367768,
-   "error": null,
+   "error": {
+    "class": "run",
+    "line": "Traceback (most recent call last):",
+    "phase": "MODEL_BUILD",
+    "others": {}
+   },
    "timeline": "FFFFFFFF",
    "onset": {
     "known": false,
@@ -37307,7 +37402,7 @@
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_developer_next_nvidia",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"Traceback (most recent call last):\"",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -37317,7 +37412,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/630367779",
-   "kind": "unknown",
+   "kind": "build",
    "kind0": "unknown",
    "build": 33,
    "group": "E3SM_Machine_Coverage",
@@ -37333,7 +37428,12 @@
    "hint": "",
    "norm": "SMS_D_Ld1.T62_oQU240.COMEGA-IAF",
    "btid": 630367779,
-   "error": null,
+   "error": {
+    "class": "run",
+    "line": "Traceback (most recent call last):",
+    "phase": "MODEL_BUILD",
+    "others": {}
+   },
    "timeline": "FFFFFFFF",
    "onset": {
     "known": false,
@@ -37350,7 +37450,7 @@
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_developer_next_nvidia",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"Traceback (most recent call last):\"",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -37360,7 +37460,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/630367780",
-   "kind": "unknown",
+   "kind": "build",
    "kind0": "unknown",
    "build": 33,
    "group": "E3SM_Machine_Coverage",
@@ -37376,7 +37476,12 @@
    "hint": "",
    "norm": "SMS_D_Ld1.T62_oQU240.GOMEGA-IAF",
    "btid": 630367780,
-   "error": null,
+   "error": {
+    "class": "run",
+    "line": "Traceback (most recent call last):",
+    "phase": "MODEL_BUILD",
+    "others": {}
+   },
    "timeline": "FFFFFFFF",
    "onset": {
     "known": false,
@@ -37393,7 +37498,7 @@
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_developer_next_nvidia",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"Traceback (most recent call last):\"",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -37403,7 +37508,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/630367783",
-   "kind": "unknown",
+   "kind": "build",
    "kind0": "unknown",
    "build": 33,
    "group": "E3SM_Machine_Coverage",
@@ -37426,7 +37531,12 @@
    "hint": "",
    "norm": "SMS_D_Ld1.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA",
    "btid": 630367783,
-   "error": null,
+   "error": {
+    "class": "run",
+    "line": "Traceback (most recent call last):",
+    "phase": "MODEL_BUILD",
+    "others": {}
+   },
    "timeline": "FFFFFFFF",
    "onset": {
     "known": false,
@@ -37443,7 +37553,7 @@
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_developer_next_nvidia",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"Traceback (most recent call last):\"",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -37453,7 +37563,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/630367789",
-   "kind": "unknown",
+   "kind": "build",
    "kind0": "unknown",
    "build": 33,
    "group": "E3SM_Machine_Coverage",
@@ -37470,7 +37580,12 @@
    "hint": "",
    "norm": "SMS_Lh4.ne4_ne4.F2010-SCREAMv1.eamxx-output-preset-1--eamxx-fixer_debug_output",
    "btid": 630367789,
-   "error": null,
+   "error": {
+    "class": "run",
+    "line": "2026-12-03 23:04:48: ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Lh4.ne4_ne4.F2010-SCREAMv1.pm-cpu_nvidia.eamxx-output-preset-1--eamxx-fixer_debug_output.JNextDeveloper20261203_211614/bld/e3sm.bldlog.261203-222253",
+    "phase": "BUILD",
+    "others": {}
+   },
    "timeline": "FFFFFFFF",
    "onset": {
     "known": false,
@@ -37481,13 +37596,13 @@
    },
    "range": null,
    "attribution": null,
-   "log_path": "",
+   "log_path": "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Lh4.ne4_ne4.F2010-SCREAMv1.pm-cpu_nvidia.eamxx-output-preset-1--eamxx-fixer_debug_output.JNextDeveloper20261203_211614/bld/e3sm.bldlog.261203-222253",
    "missing": [],
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_developer_next_nvidia",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"2026-12-03 23:04:48: ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Lh4.ne4_ne4.F2010-SCREAMv1.pm-cpu_nvidia.eamxx-output-preset-1--eamxx-fixer_debug_output.JNextDeveloper20261203_211614/bld/e3sm.bldlog.261203-222253\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Lh4.ne4_ne4.F2010-SCREAMv1.pm-cpu_nvidia.eamxx-output-preset-1--eamxx-fixer_debug_output.JNextDeveloper20261203_211614/bld/e3sm.bldlog.261203-222253 on pm-cpu.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -37497,7 +37612,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/630367790",
-   "kind": "unknown",
+   "kind": "build",
    "kind0": "unknown",
    "build": 33,
    "group": "E3SM_Machine_Coverage",
@@ -37514,7 +37629,12 @@
    "hint": "",
    "norm": "SMS_Lh4.ne4pg2_ne4pg2.F2010-SCREAMv1.eamxx-output-preset-1--eamxx-output-prod",
    "btid": 630367790,
-   "error": null,
+   "error": {
+    "class": "run",
+    "line": "2026-12-03 23:04:44: ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Lh4.ne4pg2_ne4pg2.F2010-SCREAMv1.pm-cpu_nvidia.eamxx-output-preset-1--eamxx-output-prod.JNextDeveloper20261203_211614/bld/e3sm.bldlog.261203-222251",
+    "phase": "BUILD",
+    "others": {}
+   },
    "timeline": "FFFFFFFF",
    "onset": {
     "known": false,
@@ -37525,13 +37645,13 @@
    },
    "range": null,
    "attribution": null,
-   "log_path": "",
+   "log_path": "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Lh4.ne4pg2_ne4pg2.F2010-SCREAMv1.pm-cpu_nvidia.eamxx-output-preset-1--eamxx-output-prod.JNextDeveloper20261203_211614/bld/e3sm.bldlog.261203-222251",
    "missing": [],
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_developer_next_nvidia",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"2026-12-03 23:04:44: ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Lh4.ne4pg2_ne4pg2.F2010-SCREAMv1.pm-cpu_nvidia.eamxx-output-preset-1--eamxx-output-prod.JNextDeveloper20261203_211614/bld/e3sm.bldlog.261203-222251\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Lh4.ne4pg2_ne4pg2.F2010-SCREAMv1.pm-cpu_nvidia.eamxx-output-preset-1--eamxx-output-prod.JNextDeveloper20261203_211614/bld/e3sm.bldlog.261203-222251 on pm-cpu.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -37638,66 +37758,60 @@
     },
     {
      "id": "#9271",
-     "score": 2.0,
+     "score": 4.0,
      "why": [
       "touches homme (1 files)"
-     ],
-     "against": [
-      "the same test passes on chrysalis with this change included"
-     ],
-     "tags": [
-      "component"
-     ],
-     "declared": false,
-     "contradicted": false,
-     "confidence": "low"
-    },
-    {
-     "id": "#9258",
-     "score": 2.0,
-     "why": [
-      "touches homme (1 files)"
-     ],
-     "against": [
-      "the same test passes on chrysalis with this change included"
-     ],
-     "tags": [
-      "component"
-     ],
-     "declared": false,
-     "contradicted": false,
-     "confidence": "low"
-    },
-    {
-     "id": "#9227",
-     "score": 2.0,
-     "why": [
-      "touches homme (7 files)"
-     ],
-     "against": [
-      "the same test passes on chrysalis with this change included"
-     ],
-     "tags": [
-      "component"
-     ],
-     "declared": false,
-     "contradicted": false,
-     "confidence": "low"
-    },
-    {
-     "id": "#9210",
-     "score": 1.5,
-     "why": [
-      "edits machine files for pm-cpu",
-      "its labels concern mpas-albany-landice only"
      ],
      "against": [],
      "tags": [
-      "machine"
+      "component"
      ],
      "declared": false,
      "contradicted": false,
-     "confidence": "low"
+     "confidence": "medium"
+    },
+    {
+     "id": "#9258",
+     "score": 4.0,
+     "why": [
+      "touches homme (1 files)"
+     ],
+     "against": [],
+     "tags": [
+      "component"
+     ],
+     "declared": false,
+     "contradicted": false,
+     "confidence": "medium"
+    },
+    {
+     "id": "#9227",
+     "score": 4.0,
+     "why": [
+      "touches homme (7 files)"
+     ],
+     "against": [],
+     "tags": [
+      "component"
+     ],
+     "declared": false,
+     "contradicted": false,
+     "confidence": "medium"
+    },
+    {
+     "id": "#9177",
+     "score": 3.5,
+     "why": [
+      "changes shared infrastructure",
+      "edits machine configuration",
+      "mentions compiler gnu",
+      "label matches homme"
+     ],
+     "against": [],
+     "tags": [],
+     "declared": false,
+     "contradicted": false,
+     "confidence": "medium"
     }
    ],
    "hint": "Open the test on CDash and read the last phase in TestStatus.",
@@ -37738,7 +37852,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/631125110",
-   "kind": "unknown",
+   "kind": "run",
    "kind0": "unknown",
    "build": 38,
    "group": "E3SM_Machine_Coverage",
@@ -37755,7 +37869,12 @@
    "hint": "",
    "norm": "ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.elm-elm_gsw_I1850GSWCNPPHSWFMCROP",
    "btid": 631125110,
-   "error": null,
+   "error": {
+    "class": "run",
+    "line": "2026-12-04 07:27:37: ERROR: RUN FAIL: Command 'mpiexec -np 64 --label -ppn 32 --cpu-bind core -d 1 /eagle/E3SMinput/azamat/scratch/polaris/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.polaris_gnu.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.JNextIntegration202612",
+    "phase": "RUN",
+    "others": {}
+   },
    "timeline": "FFFFFFFF",
    "onset": {
     "known": false,
@@ -37766,13 +37885,13 @@
    },
    "range": null,
    "attribution": null,
-   "log_path": "",
+   "log_path": "/eagle/E3SMinput/azamat/scratch/polaris/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.polaris_gnu.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.JNextIntegration20261204_070806/run/e3sm.log.7947792.261204-072415",
    "missing": [],
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "polaris / e3sm_integration_next_gnu",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"2026-12-04 07:27:37: ERROR: RUN FAIL: Command 'mpiexec -np 64 --label -ppn 32 --cpu-bind core -d 1 /eagle/E3SMinput/azamat/scratch/polaris/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.polaris_gnu.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.JNextIntegration202612\" The full error is in /eagle/E3SMinput/azamat/scratch/polaris/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.polaris_gnu.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.JNextIntegration20261204_070806/run/e3sm.log.7947792.261204-072415 on polaris.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -37782,7 +37901,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/631125111",
-   "kind": "unknown",
+   "kind": "run",
    "kind0": "unknown",
    "build": 38,
    "group": "E3SM_Machine_Coverage",
@@ -37799,7 +37918,12 @@
    "hint": "",
    "norm": "ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.elm-elm_wc_I1850WCCNPPHSWFMCROP",
    "btid": 631125111,
-   "error": null,
+   "error": {
+    "class": "run",
+    "line": "2026-12-04 07:55:46: ERROR: RUN FAIL: Command 'mpiexec -np 64 --label -ppn 32 --cpu-bind core -d 1 /eagle/E3SMinput/azamat/scratch/polaris/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.polaris_gnu.elm-elm_wc_I1850WCCNPPHSWFMCROP.JNextIntegration20261204_",
+    "phase": "RUN",
+    "others": {}
+   },
    "timeline": "FFFFFFFF",
    "onset": {
     "known": false,
@@ -37810,13 +37934,13 @@
    },
    "range": null,
    "attribution": null,
-   "log_path": "",
+   "log_path": "/eagle/E3SMinput/azamat/scratch/polaris/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.polaris_gnu.elm-elm_wc_I1850WCCNPPHSWFMCROP.JNextIntegration20261204_070806/run/e3sm.log.7947838.261204-075205",
    "missing": [],
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "polaris / e3sm_integration_next_gnu",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"2026-12-04 07:55:46: ERROR: RUN FAIL: Command 'mpiexec -np 64 --label -ppn 32 --cpu-bind core -d 1 /eagle/E3SMinput/azamat/scratch/polaris/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.polaris_gnu.elm-elm_wc_I1850WCCNPPHSWFMCROP.JNextIntegration20261204_\" The full error is in /eagle/E3SMinput/azamat/scratch/polaris/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.polaris_gnu.elm-elm_wc_I1850WCCNPPHSWFMCROP.JNextIntegration20261204_070806/run/e3sm.log.7947838.261204-075205 on polaris.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -37826,7 +37950,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/631125135",
-   "kind": "unknown",
+   "kind": "build",
    "kind0": "unknown",
    "build": 38,
    "group": "E3SM_Machine_Coverage",
@@ -37842,7 +37966,12 @@
    "hint": "",
    "norm": "ERS_Vmct.ne30pg2_f09_oEC60to30v3.SSP245_ZATM_BGC",
    "btid": 631125135,
-   "error": null,
+   "error": {
+    "class": "run",
+    "line": "2026-12-04 08:00:08: ERROR: BUILD FAIL: build e3sm failed, cat /eagle/E3SMinput/azamat/scratch/polaris/ERS_Vmct.ne30pg2_f09_oEC60to30v3.SSP245_ZATM_BGC.polaris_gnu.JNextIntegration20261204_070806/bld/e3sm.bldlog.261204-075542",
+    "phase": "BUILD",
+    "others": {}
+   },
    "timeline": "FFFFFFFF",
    "onset": {
     "known": false,
@@ -37853,13 +37982,13 @@
    },
    "range": null,
    "attribution": null,
-   "log_path": "",
+   "log_path": "/eagle/E3SMinput/azamat/scratch/polaris/ERS_Vmct.ne30pg2_f09_oEC60to30v3.SSP245_ZATM_BGC.polaris_gnu.JNextIntegration20261204_070806/bld/e3sm.bldlog.261204-075542",
    "missing": [],
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "polaris / e3sm_integration_next_gnu",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"2026-12-04 08:00:08: ERROR: BUILD FAIL: build e3sm failed, cat /eagle/E3SMinput/azamat/scratch/polaris/ERS_Vmct.ne30pg2_f09_oEC60to30v3.SSP245_ZATM_BGC.polaris_gnu.JNextIntegration20261204_070806/bld/e3sm.bldlog.261204-075542\" The full error is in /eagle/E3SMinput/azamat/scratch/polaris/ERS_Vmct.ne30pg2_f09_oEC60to30v3.SSP245_ZATM_BGC.polaris_gnu.JNextIntegration20261204_070806/bld/e3sm.bldlog.261204-075542 on polaris.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -38211,7 +38340,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/620905589",
-   "kind": "unknown",
+   "kind": "run",
    "kind0": "unknown",
    "build": 42,
    "group": "E3SM_MustPass",
@@ -38232,7 +38361,12 @@
    "hint": "",
    "norm": "PEM_Ld3_D.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.pemod-omp1",
    "btid": 620905589,
-   "error": null,
+   "error": {
+    "class": "run",
+    "line": "2026-12-01 00:09:44: ERROR: RUN FAIL: Command 'srun --label -n 512 -N 4 --kill-on-bad-exit -c 2 --cpu-bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PEM_Ld3_D.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.pemod-omp1.JNextSuperbfb202611",
+    "phase": "RUN",
+    "others": {}
+   },
    "timeline": "FFFFFFFF",
    "onset": {
     "known": false,
@@ -38243,13 +38377,13 @@
    },
    "range": null,
    "attribution": null,
-   "log_path": "",
+   "log_path": "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PEM_Ld3_D.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.pemod-omp1.JNextSuperbfb20261130_090010/run/case2run/e3sm.log.62309453.261130-233903",
    "missing": [],
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_superbfb_next_intel",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"2026-12-01 00:09:44: ERROR: RUN FAIL: Command 'srun --label -n 512 -N 4 --kill-on-bad-exit -c 2 --cpu-bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PEM_Ld3_D.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.pemod-omp1.JNextSuperbfb202611\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PEM_Ld3_D.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.pemod-omp1.JNextSuperbfb20261130_090010/run/case2run/e3sm.log.62309453.261130-233903 on pm-cpu.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -38259,7 +38393,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/631050458",
-   "kind": "unknown",
+   "kind": "run",
    "kind0": "unknown",
    "build": 45,
    "group": "E3SM_MustPass_wBaselines",
@@ -38276,7 +38410,12 @@
    "hint": "",
    "norm": "ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.elm-elm_gsw_I1850GSWCNPPHSWFMCROP",
    "btid": 631050458,
-   "error": null,
+   "error": {
+    "class": "run",
+    "line": "2026-12-05 04:51:08: ERROR: RUN FAIL: Command 'srun --mpi=pmi2 -l -n 128 -N 4 --kill-on-bad-exit --cpu_bind=cores -c 4 -m plane=32 /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.chrysalis_intel.elm-elm_gsw_I1850GS",
+    "phase": "RUN",
+    "others": {}
+   },
    "timeline": "FFFFFFFF",
    "onset": {
     "known": false,
@@ -38287,13 +38426,13 @@
    },
    "range": null,
    "attribution": null,
-   "log_path": "",
+   "log_path": "/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.chrysalis_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.C.JMasterIntegration20261205_035614/run/e3sm.log.1341194.261205-044851",
    "missing": [],
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "chrysalis / e3sm_integration_master_intel",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"2026-12-05 04:51:08: ERROR: RUN FAIL: Command 'srun --mpi=pmi2 -l -n 128 -N 4 --kill-on-bad-exit --cpu_bind=cores -c 4 -m plane=32 /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.chrysalis_intel.elm-elm_gsw_I1850GS\" The full error is in /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.chrysalis_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.C.JMasterIntegration20261205_035614/run/e3sm.log.1341194.261205-044851 on chrysalis.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -38303,7 +38442,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/631050459",
-   "kind": "unknown",
+   "kind": "run",
    "kind0": "unknown",
    "build": 45,
    "group": "E3SM_MustPass_wBaselines",
@@ -38320,7 +38459,12 @@
    "hint": "",
    "norm": "ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.elm-elm_wc_I1850WCCNPPHSWFMCROP",
    "btid": 631050459,
-   "error": null,
+   "error": {
+    "class": "run",
+    "line": "2026-12-05 04:51:21: ERROR: RUN FAIL: Command 'srun --mpi=pmi2 -l -n 128 -N 4 --kill-on-bad-exit --cpu_bind=cores -c 4 -m plane=32 /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.chrysalis_intel.elm-elm_wc_I1850WCCN",
+    "phase": "RUN",
+    "others": {}
+   },
    "timeline": "FFFFFFFF",
    "onset": {
     "known": false,
@@ -38331,13 +38475,13 @@
    },
    "range": null,
    "attribution": null,
-   "log_path": "",
+   "log_path": "/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.chrysalis_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JMasterIntegration20261205_035614/run/e3sm.log.1341193.261205-044854",
    "missing": [],
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "chrysalis / e3sm_integration_master_intel",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"2026-12-05 04:51:21: ERROR: RUN FAIL: Command 'srun --mpi=pmi2 -l -n 128 -N 4 --kill-on-bad-exit --cpu_bind=cores -c 4 -m plane=32 /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.chrysalis_intel.elm-elm_wc_I1850WCCN\" The full error is in /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.chrysalis_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JMasterIntegration20261205_035614/run/e3sm.log.1341193.261205-044854 on chrysalis.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -38557,7 +38701,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/630957196",
-   "kind": "unknown",
+   "kind": "run",
    "kind0": "unknown",
    "build": 46,
    "group": "E3SM_MustPass_wBaselines",
@@ -38574,7 +38718,12 @@
    "hint": "",
    "norm": "ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.elm-elm_gsw_I1850GSWCNPPHSWFMCROP",
    "btid": 630957196,
-   "error": null,
+   "error": {
+    "class": "run",
+    "line": "2026-12-05 00:33:17: ERROR: RUN FAIL: Command 'srun --mpi=pmi2 -l -n 128 -N 4 --kill-on-bad-exit --cpu_bind=cores -c 4 -m plane=32 /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.chrysalis_intel.elm-elm_gsw_I1850GS",
+    "phase": "RUN",
+    "others": {}
+   },
    "timeline": "FFFFFFFF",
    "onset": {
     "known": false,
@@ -38585,13 +38734,13 @@
    },
    "range": null,
    "attribution": null,
-   "log_path": "",
+   "log_path": "/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.chrysalis_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.C.JNextIntegration20261204_233615/run/e3sm.log.1340970.261205-003056",
    "missing": [],
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "chrysalis / e3sm_integration_next_intel",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"2026-12-05 00:33:17: ERROR: RUN FAIL: Command 'srun --mpi=pmi2 -l -n 128 -N 4 --kill-on-bad-exit --cpu_bind=cores -c 4 -m plane=32 /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.chrysalis_intel.elm-elm_gsw_I1850GS\" The full error is in /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.chrysalis_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.C.JNextIntegration20261204_233615/run/e3sm.log.1340970.261205-003056 on chrysalis.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -38601,7 +38750,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/630957197",
-   "kind": "unknown",
+   "kind": "run",
    "kind0": "unknown",
    "build": 46,
    "group": "E3SM_MustPass_wBaselines",
@@ -38618,7 +38767,12 @@
    "hint": "",
    "norm": "ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.elm-elm_wc_I1850WCCNPPHSWFMCROP",
    "btid": 630957197,
-   "error": null,
+   "error": {
+    "class": "run",
+    "line": "2026-12-05 00:33:23: ERROR: RUN FAIL: Command 'srun --mpi=pmi2 -l -n 128 -N 4 --kill-on-bad-exit --cpu_bind=cores -c 4 -m plane=32 /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.chrysalis_intel.elm-elm_wc_I1850WCCN",
+    "phase": "RUN",
+    "others": {}
+   },
    "timeline": "FFFFFFFF",
    "onset": {
     "known": false,
@@ -38629,13 +38783,13 @@
    },
    "range": null,
    "attribution": null,
-   "log_path": "",
+   "log_path": "/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.chrysalis_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JNextIntegration20261204_233615/run/e3sm.log.1340966.261205-003058",
    "missing": [],
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "chrysalis / e3sm_integration_next_intel",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"2026-12-05 00:33:23: ERROR: RUN FAIL: Command 'srun --mpi=pmi2 -l -n 128 -N 4 --kill-on-bad-exit --cpu_bind=cores -c 4 -m plane=32 /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.chrysalis_intel.elm-elm_wc_I1850WCCN\" The full error is in /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.chrysalis_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JNextIntegration20261204_233615/run/e3sm.log.1340966.261205-003058 on chrysalis.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -39269,7 +39423,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/630669672",
-   "kind": "unknown",
+   "kind": "run",
    "kind0": "unknown",
    "build": 54,
    "group": "E3SM_MustPass_wBaselines",
@@ -39292,7 +39446,12 @@
    "hint": "",
    "norm": "PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA",
    "btid": 630669672,
-   "error": null,
+   "error": {
+    "class": "run",
+    "line": "2026-12-05 00:12:27: ERROR: RUN FAIL: Command 'srun --cpu_bind=threads /home/e3sm-jenkins/acme/scratch/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JMasterDeveloper20261204_210926/bld/e3sm.exe >> e3sm.log.$LID 2>&1 ' failed",
+    "phase": "RUN",
+    "others": {}
+   },
    "timeline": "FFFFFFFF",
    "onset": {
     "known": false,
@@ -39303,13 +39462,13 @@
    },
    "range": null,
    "attribution": null,
-   "log_path": "",
+   "log_path": "/home/e3sm-jenkins/acme/scratch/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JMasterDeveloper20261204_210926/run/case2run/e3sm.log.2874663.261204-235518",
    "missing": [],
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "mappy / e3sm_developer_master_gnu",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"2026-12-05 00:12:27: ERROR: RUN FAIL: Command 'srun --cpu_bind=threads /home/e3sm-jenkins/acme/scratch/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JMasterDeveloper20261204_210926/bld/e3sm.exe >> e3sm.log.$LID 2>&1 ' failed\" The full error is in /home/e3sm-jenkins/acme/scratch/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JMasterDeveloper20261204_210926/run/case2run/e3sm.log.2874663.261204-235518 on mappy.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -39453,7 +39612,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/630958248",
-   "kind": "unknown",
+   "kind": "run",
    "kind0": "unknown",
    "build": 55,
    "group": "E3SM_MustPass_wBaselines",
@@ -39504,10 +39663,15 @@
      "confidence": "medium"
     }
    ],
-   "hint": "Open the test on CDash and read the last phase in TestStatus.",
+   "hint": "Read the end of the run log (e3sm.log / cpl.log). Rerun once to rule out a node failure before blaming a change.",
    "norm": "ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.MPAS_LISIO_JRA1p5.mpaso-ocn_glcshelf",
    "btid": 630958248,
-   "error": null,
+   "error": {
+    "class": "run",
+    "line": "2026-12-05 04:52:17: ERROR: RUN FAIL: Command 'srun --cpu_bind=threads /home/e3sm-jenkins/acme/scratch/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.MPAS_LISIO_JRA1p5.mappy_gnu.mpaso-ocn_glcshelf.C.JNextDeveloper20261205_010413/bld/e3sm.exe >> e3sm.log.$LID 2>&1 ' fai",
+    "phase": "RUN",
+    "others": {}
+   },
    "timeline": "PPPPPFFF",
    "onset": {
     "known": true,
@@ -39526,7 +39690,7 @@
     "confidence": "low",
     "reason": "Not named because its score (4.0) is below the naming threshold (5.0); 1 other change(s) score within 1.5 of it."
    },
-   "log_path": "",
+   "log_path": "/home/e3sm-jenkins/acme/scratch/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.MPAS_LISIO_JRA1p5.mappy_gnu.mpaso-ocn_glcshelf.C.JNextDeveloper20261205_010413/run/e3sm.log.2874807.261205-045202",
    "missing": [],
    "peers": [
     {
@@ -39539,8 +39703,8 @@
     "type": "suspected",
     "label": "Probably a code change (not pinned to one change)",
     "group": "one of #9208 xylar, #9274 jgfouca",
-    "why": "Failing since 2026-12-03 (last passed 2026-12-02). Candidates in the onset range: #9208 by xylar (xylar:mpaso/use-pcd-constants) [touches mpas-albany-landice, mpas-ocean (46 files), its diff mentions oQU240wLI, also merged just before the same test started failing on pm-cpu (2026-12-03); against: the same test passes on pm-cpu with this change included]; #9274 by jgfouca (E3SM-Project:jgfouca/mappy_metis) [edits machine files for mappy, also merged just before the same test started failing on pm-cpu (2026-12-03)]. Not named because its score (4.0) is below the naming threshold (5.0); 1 other change(s) score within 1.5 of it.",
-    "action": "Bisect the onset range f2708b1eead2..b6f26158f809 (12 changes) starting with the candidates, or rerun with each candidate reverted."
+    "why": "Failing since 2026-12-03 (last passed 2026-12-02). Candidates in the onset range: #9208 by xylar (xylar:mpaso/use-pcd-constants) [touches mpas-albany-landice, mpas-ocean (46 files), its diff mentions oQU240wLI, also merged just before the same test started failing on pm-cpu (2026-12-03); against: the same test passes on pm-cpu with this change included]; #9274 by jgfouca (E3SM-Project:jgfouca/mappy_metis) [edits machine files for mappy, also merged just before the same test started failing on pm-cpu (2026-12-03)]. Not named because its score (4.0) is below the naming threshold (5.0); 1 other change(s) score within 1.5 of it. Test output: \"2026-12-05 04:52:17: ERROR: RUN FAIL: Command 'srun --cpu_bind=threads /home/e3sm-jenkins/acme/scratch/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.MPAS_LISIO_JRA1p5.mappy_gnu.mpaso-ocn_glcshelf.C.JNextDeveloper20261205_010413/bld/e3sm.exe >> e3sm.log.$LID 2>&1 ' fai\" The full error is in /home/e3sm-jenkins/acme/scratch/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.MPAS_LISIO_JRA1p5.mappy_gnu.mpaso-ocn_glcshelf.C.JNextDeveloper20261205_010413/run/e3sm.log.2874807.261205-045202 on mappy.",
+    "action": "Bisect the onset range f2708b1eead2..b6f26158f809 (12 changes) starting with the candidates, or rerun with each candidate reverted. Read /home/e3sm-jenkins/acme/scratch/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.MPAS_LISIO_JRA1p5.mappy_gnu.mpaso-ocn_glcshelf.C.JNextDeveloper20261205_010413/run/e3sm.log.2874807.261205-045202 on mappy first: the error message usually settles it."
    }
   },
   {
@@ -39549,7 +39713,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/630958253",
-   "kind": "unknown",
+   "kind": "run",
    "kind0": "unknown",
    "build": 55,
    "group": "E3SM_MustPass_wBaselines",
@@ -39572,7 +39736,12 @@
    "hint": "",
    "norm": "PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA",
    "btid": 630958253,
-   "error": null,
+   "error": {
+    "class": "run",
+    "line": "2026-12-05 03:43:59: ERROR: RUN FAIL: Command 'srun --cpu_bind=threads /home/e3sm-jenkins/acme/scratch/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261205_010413/bld/e3sm.exe >> e3sm.log.$LID 2>&1 ' failed",
+    "phase": "RUN",
+    "others": {}
+   },
    "timeline": "FFFFFFFF",
    "onset": {
     "known": false,
@@ -39583,13 +39752,13 @@
    },
    "range": null,
    "attribution": null,
-   "log_path": "",
+   "log_path": "/home/e3sm-jenkins/acme/scratch/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261205_010413/run/case2run/e3sm.log.2874759.261205-032651",
    "missing": [],
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "mappy / e3sm_developer_next_gnu",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"2026-12-05 03:43:59: ERROR: RUN FAIL: Command 'srun --cpu_bind=threads /home/e3sm-jenkins/acme/scratch/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261205_010413/bld/e3sm.exe >> e3sm.log.$LID 2>&1 ' failed\" The full error is in /home/e3sm-jenkins/acme/scratch/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261205_010413/run/case2run/e3sm.log.2874759.261205-032651 on mappy.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -39926,12 +40095,12 @@
    "missing": [],
    "peers": [
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -40413,12 +40582,12 @@
    "missing": [],
    "peers": [
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -40610,12 +40779,12 @@
    "missing": [],
    "peers": [
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -40769,7 +40938,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/630206151",
-   "kind": "unknown",
+   "kind": "run",
    "kind0": "unknown",
    "build": 57,
    "group": "E3SM_MustPass_wBaselines",
@@ -40800,10 +40969,15 @@
      "confidence": "high"
     }
    ],
-   "hint": "Open the test on CDash and read the last phase in TestStatus.",
+   "hint": "Read the end of the run log (e3sm.log / cpl.log). Rerun once to rule out a node failure before blaming a change.",
    "norm": "ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.MPAS_LISIO_JRA1p5.mpaso-ocn_glcshelf",
    "btid": 630206151,
-   "error": null,
+   "error": {
+    "class": "run",
+    "line": "2026-12-04 14:01:53: ERROR: RUN FAIL: Command 'srun --label -n 128 -N 1 --kill-on-bad-exit -c 2 --cpu-bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.MPAS_LISIO_JRA1p5.pm-cpu_gnu.mpaso-ocn_glcshelf.C.JN",
+    "phase": "RUN",
+    "others": {}
+   },
    "timeline": "FFFFPFFF",
    "onset": {
     "known": true,
@@ -40821,15 +40995,15 @@
     "confidence": "high",
     "reason": ""
    },
-   "log_path": "",
+   "log_path": "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.MPAS_LISIO_JRA1p5.pm-cpu_gnu.mpaso-ocn_glcshelf.C.JNextDeveloper20261203_223745/run/e3sm.log.62594936.261204-135839",
    "missing": [],
    "peers": [],
    "cause": {
     "type": "code",
     "label": "Code change",
     "group": "#9208 xylar: v4 Use shared physical constants in MPAS-Ocean",
-    "why": "Failing since 2026-12-03 (last passed 2026-12-02). #9208 by xylar (xylar:mpaso/use-pcd-constants) is the only change in the onset range that the evidence singles out (high confidence): touches mpas-albany-landice, mpas-ocean (46 files); its diff mentions oQU240wLI.",
-    "action": "Open the test on CDash and read the last phase in TestStatus. To confirm, revert #9208 on a test branch and rerun this test."
+    "why": "Failing since 2026-12-03 (last passed 2026-12-02). #9208 by xylar (xylar:mpaso/use-pcd-constants) is the only change in the onset range that the evidence singles out (high confidence): touches mpas-albany-landice, mpas-ocean (46 files); its diff mentions oQU240wLI. Test output: \"2026-12-04 14:01:53: ERROR: RUN FAIL: Command 'srun --label -n 128 -N 1 --kill-on-bad-exit -c 2 --cpu-bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.MPAS_LISIO_JRA1p5.pm-cpu_gnu.mpaso-ocn_glcshelf.C.JN\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.MPAS_LISIO_JRA1p5.pm-cpu_gnu.mpaso-ocn_glcshelf.C.JNextDeveloper20261203_223745/run/e3sm.log.62594936.261204-135839 on pm-cpu.",
+    "action": "Read the end of the run log (e3sm.log / cpl.log). Rerun once to rule out a node failure before blaming a change. To confirm, revert #9208 on a test branch and rerun this test."
    }
   },
   {
@@ -41715,12 +41889,12 @@
    "missing": [],
    "peers": [
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -42022,14 +42196,14 @@
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "mappy",
-     "day": "2026-12-03",
-     "range": "f2708b1eead2..b6f26158f809"
-    },
-    {
      "site": "chrysalis",
      "day": "2026-12-04",
      "range": "fb1596f32c70..87a98836ef6c"
+    },
+    {
+     "site": "mappy",
+     "day": "2026-12-03",
+     "range": "f2708b1eead2..b6f26158f809"
     }
    ],
    "cause": {
@@ -42178,16 +42352,16 @@
    "peers": [
     {
      "site": "chrysalis",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
-    },
-    {
-     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
      "site": "chrysalis",
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
+    },
+    {
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -42694,12 +42868,12 @@
    "missing": [],
    "peers": [
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -42718,7 +42892,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/631638077",
-   "kind": "unknown",
+   "kind": "run",
    "kind0": "unknown",
    "build": 58,
    "group": "E3SM_MustPass_wBaselines",
@@ -42747,10 +42921,15 @@
      "confidence": "low"
     }
    ],
-   "hint": "Open the test on CDash and read the last phase in TestStatus.",
+   "hint": "Read the end of the run log (e3sm.log / cpl.log). Rerun once to rule out a node failure before blaming a change.",
    "norm": "ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.elm-elm_gsw_I1850GSWCNPPHSWFMCROP",
    "btid": 631638077,
-   "error": null,
+   "error": {
+    "class": "run",
+    "line": "2026-12-05 00:32:00: ERROR: RUN FAIL: Command 'srun --label -n 1024 -N 8 --kill-on-bad-exit -c 2 --cpu-bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.pm-cpu_intel.elm-elm_gsw_I1850GSWCNP",
+    "phase": "RUN",
+    "others": {}
+   },
    "timeline": "FFFFPFFF",
    "onset": {
     "known": true,
@@ -42766,13 +42945,13 @@
     "confidence": "",
     "reason": "no change in the range scores above the suspect threshold"
    },
-   "log_path": "",
+   "log_path": "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.pm-cpu_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.C.JNextIntegration20261204_185229/run/e3sm.log.62654528.261205-001612",
    "missing": [],
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "known failure: ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.elm-elm_gsw_I1850GSWCNPPHSWFMCROP",
-    "why": "Failing since 2026-12-03 (last passed 2026-12-02), but the same test was already failing on 3 other sites (aurora, chrysalis, polaris) before the window, so its cause is older than these changes.",
+    "why": "Failing since 2026-12-03 (last passed 2026-12-02), but the same test was already failing on 3 other sites (aurora, chrysalis, polaris) before the window, so its cause is older than these changes. Test output: \"2026-12-05 00:32:00: ERROR: RUN FAIL: Command 'srun --label -n 1024 -N 8 --kill-on-bad-exit -c 2 --cpu-bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.pm-cpu_intel.elm-elm_gsw_I1850GSWCNP\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.pm-cpu_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.C.JNextIntegration20261204_185229/run/e3sm.log.62654528.261205-001612 on pm-cpu.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -42782,7 +42961,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/631638078",
-   "kind": "unknown",
+   "kind": "run",
    "kind0": "unknown",
    "build": 58,
    "group": "E3SM_MustPass_wBaselines",
@@ -42811,10 +42990,15 @@
      "confidence": "low"
     }
    ],
-   "hint": "Open the test on CDash and read the last phase in TestStatus.",
+   "hint": "Read the end of the run log (e3sm.log / cpl.log). Rerun once to rule out a node failure before blaming a change.",
    "norm": "ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.elm-elm_wc_I1850WCCNPPHSWFMCROP",
    "btid": 631638078,
-   "error": null,
+   "error": {
+    "class": "run",
+    "line": "2026-12-05 02:54:51: ERROR: RUN FAIL: Command 'srun --label -n 1024 -N 8 --kill-on-bad-exit -c 2 --cpu-bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHS",
+    "phase": "RUN",
+    "others": {}
+   },
    "timeline": "FFFFPFFF",
    "onset": {
     "known": true,
@@ -42830,13 +43014,13 @@
     "confidence": "",
     "reason": "no change in the range scores above the suspect threshold"
    },
-   "log_path": "",
+   "log_path": "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JNextIntegration20261204_185229/run/e3sm.log.62654768.261205-024939",
    "missing": [],
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "known failure: ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.elm-elm_wc_I1850WCCNPPHSWFMCROP",
-    "why": "Failing since 2026-12-03 (last passed 2026-12-02), but the same test was already failing on 3 other sites (aurora, chrysalis, polaris) before the window, so its cause is older than these changes.",
+    "why": "Failing since 2026-12-03 (last passed 2026-12-02), but the same test was already failing on 3 other sites (aurora, chrysalis, polaris) before the window, so its cause is older than these changes. Test output: \"2026-12-05 02:54:51: ERROR: RUN FAIL: Command 'srun --label -n 1024 -N 8 --kill-on-bad-exit -c 2 --cpu-bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHS\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JNextIntegration20261204_185229/run/e3sm.log.62654768.261205-024939 on pm-cpu.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -43185,12 +43369,12 @@
    "missing": [],
    "peers": [
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -43556,12 +43740,12 @@
    "missing": [],
    "peers": [
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -43766,12 +43950,12 @@
    "missing": [],
    "peers": [
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -44539,12 +44723,12 @@
    "missing": [],
    "peers": [
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
@@ -44754,12 +44938,12 @@
    "missing": [],
    "peers": [
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -45788,12 +45972,12 @@
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "pm-cpu",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "mappy",
+     "site": "pm-cpu",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -45958,7 +46142,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/628089576",
-   "kind": "unknown",
+   "kind": "run",
    "kind0": "unknown",
    "build": 61,
    "group": "E3SM_MustPass_wBaselines",
@@ -45976,10 +46160,15 @@
    "machine": "pm-cpu",
    "compiler": "intel",
    "suspects": [],
-   "hint": "Open the test on CDash and read the last phase in TestStatus.",
+   "hint": "Read the end of the run log (e3sm.log / cpl.log). Rerun once to rule out a node failure before blaming a change.",
    "norm": "SMS_Ld1_PS.northamericax4v1pg2_r025_IcoswISC30E3r5.WCYCL1850.allactive-wcprodrrm_1850",
    "btid": 628089576,
-   "error": null,
+   "error": {
+    "class": "run",
+    "line": "2026-12-03 19:43:34: ERROR: RUN FAIL: Command 'srun --label -n 1024 -N 8 -c 2 --cpu_bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1_PS.northamericax4v1pg2_r025_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.allactive-wcprodrrm_1850.C.JMaint-",
+    "phase": "RUN",
+    "others": {}
+   },
    "timeline": "PPPPPPFF",
    "onset": {
     "known": true,
@@ -45995,14 +46184,14 @@
     "confidence": "",
     "reason": "no change in the range scores above the suspect threshold"
    },
-   "log_path": "",
+   "log_path": "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1_PS.northamericax4v1pg2_r025_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.allactive-wcprodrrm_1850.C.JMaint-3_0Prod20261203_152329/run/e3sm.log.62552953.261203-190942",
    "missing": [],
    "cause": {
     "type": "unknown",
     "label": "Unexplained",
-    "group": "pm-cpu: unknown",
-    "why": "Failing since 2026-12-04 (last passed 2026-12-03). The commit range for this failure could not be determined.",
-    "action": "No change, system error or history explains this failure. Open the test on CDash and read its output."
+    "group": "pm-cpu: 2026-12-03 19:43:34: ERROR: RUN FAIL: Command 'srun --label -n 1024 -N 8 -c 2 --cpu_bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1_PS.northamericax4v1pg2_r025_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.allactive-wcprodrrm_1850.C.JMaint-",
+    "why": "Failing since 2026-12-04 (last passed 2026-12-03). The commit range for this failure could not be determined. Test output: \"2026-12-03 19:43:34: ERROR: RUN FAIL: Command 'srun --label -n 1024 -N 8 -c 2 --cpu_bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1_PS.northamericax4v1pg2_r025_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.allactive-wcprodrrm_1850.C.JMaint-\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1_PS.northamericax4v1pg2_r025_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.allactive-wcprodrrm_1850.C.JMaint-3_0Prod20261203_152329/run/e3sm.log.62552953.261203-190942 on pm-cpu.",
+    "action": "Read /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1_PS.northamericax4v1pg2_r025_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.allactive-wcprodrrm_1850.C.JMaint-3_0Prod20261203_152329/run/e3sm.log.62552953.261203-190942 on pm-cpu. No change, system error or history explains this failure. Open the test on CDash and read its output."
    }
   },
   {
@@ -47472,7 +47661,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/588882010",
-   "kind": "unknown",
+   "kind": "run",
    "kind0": "unknown",
    "build": 64,
    "group": "E3SM_Performance_Tests",
@@ -47489,7 +47678,12 @@
    "hint": "",
    "norm": "PFS_P16384.T62_RRSwISC6to18E3r5.GMPAS-IAF.bench-gmpas_noio",
    "btid": 588882010,
-   "error": null,
+   "error": {
+    "class": "run",
+    "line": "2026-11-15 21:11:30: ERROR: RUN FAIL: Command 'srun --label -n 16384 -N 128 --kill-on-bad-exit -c 2 --cpu-bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PFS_P16384.T62_RRSwISC6to18E3r5.GMPAS-IAF.pm-cpu_intel.bench-gmpas_noio.C.JNextBench_h",
+    "phase": "RUN",
+    "others": {}
+   },
    "timeline": "FFFFFFFF",
    "onset": {
     "known": false,
@@ -47500,13 +47694,13 @@
    },
    "range": null,
    "attribution": null,
-   "log_path": "",
+   "log_path": "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PFS_P16384.T62_RRSwISC6to18E3r5.GMPAS-IAF.pm-cpu_intel.bench-gmpas_noio.C.JNextBench_hires_tiny20261115_015122/run/e3sm.log.61334495.261115-210851",
    "missing": [],
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_bench_hires_tiny_next_intel",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"2026-11-15 21:11:30: ERROR: RUN FAIL: Command 'srun --label -n 16384 -N 128 --kill-on-bad-exit -c 2 --cpu-bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PFS_P16384.T62_RRSwISC6to18E3r5.GMPAS-IAF.pm-cpu_intel.bench-gmpas_noio.C.JNextBench_h\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PFS_P16384.T62_RRSwISC6to18E3r5.GMPAS-IAF.pm-cpu_intel.bench-gmpas_noio.C.JNextBench_hires_tiny20261115_015122/run/e3sm.log.61334495.261115-210851 on pm-cpu.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -47516,7 +47710,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/588882012",
-   "kind": "unknown",
+   "kind": "run",
    "kind0": "unknown",
    "build": 64,
    "group": "E3SM_Performance_Tests",
@@ -47533,7 +47727,12 @@
    "hint": "",
    "norm": "PFS_P16384.ne120pg2_r025_RRSwISC6to18E3r5.F2010.eam-bench-noio",
    "btid": 588882012,
-   "error": null,
+   "error": {
+    "class": "run",
+    "line": "2026-11-15 21:19:00: ERROR: RUN FAIL: Command 'srun --label -n 16384 -N 128 --kill-on-bad-exit -c 2 --cpu-bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PFS_P16384.ne120pg2_r025_RRSwISC6to18E3r5.F2010.pm-cpu_intel.eam-bench-noio.C.JNextBen",
+    "phase": "RUN",
+    "others": {}
+   },
    "timeline": "FFFFFFFF",
    "onset": {
     "known": false,
@@ -47544,13 +47743,13 @@
    },
    "range": null,
    "attribution": null,
-   "log_path": "",
+   "log_path": "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PFS_P16384.ne120pg2_r025_RRSwISC6to18E3r5.F2010.pm-cpu_intel.eam-bench-noio.C.JNextBench_hires_tiny20261115_015122/run/e3sm.log.61334642.261115-210849",
    "missing": [],
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_bench_hires_tiny_next_intel",
-    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+    "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"2026-11-15 21:19:00: ERROR: RUN FAIL: Command 'srun --label -n 16384 -N 128 --kill-on-bad-exit -c 2 --cpu-bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PFS_P16384.ne120pg2_r025_RRSwISC6to18E3r5.F2010.pm-cpu_intel.eam-bench-noio.C.JNextBen\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PFS_P16384.ne120pg2_r025_RRSwISC6to18E3r5.F2010.pm-cpu_intel.eam-bench-noio.C.JNextBench_hires_tiny20261115_015122/run/e3sm.log.61334642.261115-210849 on pm-cpu.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -51031,12 +51230,12 @@
    "missing": [],
    "peers": [
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -51442,12 +51641,12 @@
    "missing": [],
    "peers": [
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -51696,12 +51895,12 @@
    "missing": [],
    "peers": [
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -51906,12 +52105,12 @@
    "missing": [],
    "peers": [
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -52534,12 +52733,12 @@
    "missing": [],
    "peers": [
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
@@ -52853,12 +53052,12 @@
    "missing": [],
    "peers": [
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -53644,12 +53843,12 @@
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "pm-cpu",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "mappy",
+     "site": "pm-cpu",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -54585,7 +54784,7 @@
    "label": "Probably a code change (not pinned to one change)",
    "group": "one of #9251 odiazib, #9230 bartgol, #9270 tcclevenger, #8814 whannah1, #8964 whannah1",
    "why": "Failing since 2026-12-05 (last passed 2026-12-04). Candidates in the onset range: #9251 by odiazib (E3SM-Project:odiazib/eamxx/convective_transport_options) [touches eamxx (3 files), changes shared infrastructure]; #9230 by bartgol (E3SM-Project:bartgol/eamxx/dexpr-free-functions) [touches eamxx (4 files), changes shared infrastructure]; #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration]; #8814 by whannah1 (E3SM-Project:whannah/eamxx/add-rayleigh-friction) [touches eamxx (27 files)]; #8964 by whannah1 (whannah1:whannah/eamxx/cosp-cxx-port) [touches eamxx (24 files)]. Not named because its score (4.75) is below the naming threshold (5.0); 9 other change(s) score within 1.5 of it; for a crash or build failure, touching the component alone is not enough, and there is no log, diff or cross-site evidence.",
-   "action": "Bisect the onset range master@Dec 04, 2026 - 02:51 EST..22 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted.",
+   "action": "Bisect the onset range master@Dec 04, 2026 - 02:51 EST..23 hours ago (16 changes) starting with the candidates, or rerun with each candidate reverted.",
    "members": [
     52,
     56,
@@ -55059,8 +55258,8 @@
    "type": "code",
    "label": "Code change",
    "group": "#9208 xylar: v4 Use shared physical constants in MPAS-Ocean",
-   "why": "Failing since 2026-12-03 (last passed 2026-12-02). #9208 by xylar (xylar:mpaso/use-pcd-constants) is the only change in the onset range that the evidence singles out (high confidence): touches mpas-albany-landice, mpas-ocean (46 files); its diff mentions oQU240wLI.",
-   "action": "Open the test on CDash and read the last phase in TestStatus. To confirm, revert #9208 on a test branch and rerun this test.",
+   "why": "Failing since 2026-12-03 (last passed 2026-12-02). #9208 by xylar (xylar:mpaso/use-pcd-constants) is the only change in the onset range that the evidence singles out (high confidence): touches mpas-albany-landice, mpas-ocean (46 files); its diff mentions oQU240wLI. Test output: \"2026-12-04 14:01:53: ERROR: RUN FAIL: Command 'srun --label -n 128 -N 1 --kill-on-bad-exit -c 2 --cpu-bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.MPAS_LISIO_JRA1p5.pm-cpu_gnu.mpaso-ocn_glcshelf.C.JN\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.MPAS_LISIO_JRA1p5.pm-cpu_gnu.mpaso-ocn_glcshelf.C.JNextDeveloper20261203_223745/run/e3sm.log.62594936.261204-135839 on pm-cpu.",
+   "action": "Read the end of the run log (e3sm.log / cpl.log). Rerun once to rule out a node failure before blaming a change. To confirm, revert #9208 on a test branch and rerun this test.",
    "members": [
     331
    ],
@@ -55074,7 +55273,7 @@
     "pm-cpu / e3sm_developer_next_gnu"
    ],
    "kinds": {
-    "unknown": 1
+    "run": 1
    },
    "first_onset": "2026-12-03",
    "last_onset": "2026-12-03",
@@ -55087,7 +55286,9 @@
     "its diff mentions oQU240wLI"
    ],
    "against": [],
-   "log_paths": [],
+   "log_paths": [
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.MPAS_LISIO_JRA1p5.pm-cpu_gnu.mpaso-ocn_glcshelf.C.JNextDeveloper20261203_223745/run/e3sm.log.62594936.261204-135839"
+   ],
    "n": 1
   },
   {
@@ -55663,8 +55864,8 @@
    "type": "suspected",
    "label": "Probably a code change (not pinned to one change)",
    "group": "one of #9208 xylar, #9274 jgfouca",
-   "why": "Failing since 2026-12-03 (last passed 2026-12-02). Candidates in the onset range: #9208 by xylar (xylar:mpaso/use-pcd-constants) [touches mpas-albany-landice, mpas-ocean (46 files), its diff mentions oQU240wLI, also merged just before the same test started failing on pm-cpu (2026-12-03); against: the same test passes on pm-cpu with this change included]; #9274 by jgfouca (E3SM-Project:jgfouca/mappy_metis) [edits machine files for mappy, also merged just before the same test started failing on pm-cpu (2026-12-03)]. Not named because its score (4.0) is below the naming threshold (5.0); 1 other change(s) score within 1.5 of it.",
-   "action": "Bisect the onset range f2708b1eead2..b6f26158f809 (12 changes) starting with the candidates, or rerun with each candidate reverted.",
+   "why": "Failing since 2026-12-03 (last passed 2026-12-02). Candidates in the onset range: #9208 by xylar (xylar:mpaso/use-pcd-constants) [touches mpas-albany-landice, mpas-ocean (46 files), its diff mentions oQU240wLI, also merged just before the same test started failing on pm-cpu (2026-12-03); against: the same test passes on pm-cpu with this change included]; #9274 by jgfouca (E3SM-Project:jgfouca/mappy_metis) [edits machine files for mappy, also merged just before the same test started failing on pm-cpu (2026-12-03)]. Not named because its score (4.0) is below the naming threshold (5.0); 1 other change(s) score within 1.5 of it. Test output: \"2026-12-05 04:52:17: ERROR: RUN FAIL: Command 'srun --cpu_bind=threads /home/e3sm-jenkins/acme/scratch/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.MPAS_LISIO_JRA1p5.mappy_gnu.mpaso-ocn_glcshelf.C.JNextDeveloper20261205_010413/bld/e3sm.exe >> e3sm.log.$LID 2>&1 ' fai\" The full error is in /home/e3sm-jenkins/acme/scratch/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.MPAS_LISIO_JRA1p5.mappy_gnu.mpaso-ocn_glcshelf.C.JNextDeveloper20261205_010413/run/e3sm.log.2874807.261205-045202 on mappy.",
+   "action": "Bisect the onset range f2708b1eead2..b6f26158f809 (12 changes) starting with the candidates, or rerun with each candidate reverted. Read /home/e3sm-jenkins/acme/scratch/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.MPAS_LISIO_JRA1p5.mappy_gnu.mpaso-ocn_glcshelf.C.JNextDeveloper20261205_010413/run/e3sm.log.2874807.261205-045202 on mappy first: the error message usually settles it.",
    "members": [
     313
    ],
@@ -55678,7 +55879,7 @@
     "mappy / e3sm_developer_next_gnu"
    ],
    "kinds": {
-    "unknown": 1
+    "run": 1
    },
    "first_onset": "2026-12-03",
    "last_onset": "2026-12-03",
@@ -55695,7 +55896,9 @@
    "against": [
     "the same test passes on pm-cpu with this change included"
    ],
-   "log_paths": [],
+   "log_paths": [
+    "/home/e3sm-jenkins/acme/scratch/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.MPAS_LISIO_JRA1p5.mappy_gnu.mpaso-ocn_glcshelf.C.JNextDeveloper20261205_010413/run/e3sm.log.2874807.261205-045202"
+   ],
    "n": 1
   },
   {
@@ -56003,7 +56206,8 @@
    ],
    "kinds": {
     "diff": 6,
-    "unknown": 8
+    "run": 2,
+    "build": 6
    },
    "first_onset": "",
    "last_onset": "",
@@ -56011,14 +56215,18 @@
    "confidence": "",
    "evidence": [],
    "against": [],
-   "log_paths": [],
+   "log_paths": [
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-prod.C.JMasterEamxx_v1_medres20261203_215421/run/e3sm.log.62589609.261204-194836",
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ln90.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-sl_nsubstep2.C.JMasterEamxx_v1_medres20261203_215421/bld/e3sm.bldlog.261203-215850",
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.pm-cpu_gnu.eamxx-dpxx-comble.C.JMasterEamxx_v1_medres20261203_215421/bld/e3sm.bldlog.261203-215848"
+   ],
    "n": 14
   },
   {
    "type": "preexisting",
    "label": "Started before the history window",
    "group": "pm-cpu / e3sm_developer_next_nvidia",
-   "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+   "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"Traceback (most recent call last):\"",
    "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then.",
    "members": [
     253,
@@ -56044,7 +56252,7 @@
     "pm-cpu / e3sm_developer_next_nvidia"
    ],
    "kinds": {
-    "unknown": 12
+    "build": 12
    },
    "first_onset": "",
    "last_onset": "",
@@ -56052,7 +56260,10 @@
    "confidence": "",
    "evidence": [],
    "against": [],
-   "log_paths": [],
+   "log_paths": [
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Lh4.ne4_ne4.F2010-SCREAMv1.pm-cpu_nvidia.eamxx-output-preset-1--eamxx-fixer_debug_output.JNextDeveloper20261203_211614/bld/e3sm.bldlog.261203-222253",
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Lh4.ne4pg2_ne4pg2.F2010-SCREAMv1.pm-cpu_nvidia.eamxx-output-preset-1--eamxx-output-prod.JNextDeveloper20261203_211614/bld/e3sm.bldlog.261203-222251"
+   ],
    "n": 12
   },
   {
@@ -56097,7 +56308,7 @@
    "type": "preexisting",
    "label": "Started before the history window",
    "group": "aurora / e3sm_integration_next_intel",
-   "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+   "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"2026-12-04 09:09:06: ERROR: RUN FAIL: Command 'mpiexec --label -np 102 -ppn 102 -d 1 --cpu-bind core --gpu-bind none --mem-bind local --rlimits CORE /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.aurora_intel.e\" The full error is in /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.aurora_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.JNextIntegration20261204_085648/run/e3sm.log.9159777.261204-090451 on aurora.",
    "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then.",
    "members": [
     225,
@@ -56114,7 +56325,8 @@
     "aurora / e3sm_integration_next_intel"
    ],
    "kinds": {
-    "unknown": 3
+    "run": 2,
+    "build": 1
    },
    "first_onset": "",
    "last_onset": "",
@@ -56122,7 +56334,11 @@
    "confidence": "",
    "evidence": [],
    "against": [],
-   "log_paths": [],
+   "log_paths": [
+    "/lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.aurora_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.JNextIntegration20261204_085648/run/e3sm.log.9159777.261204-090451",
+    "/lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.aurora_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.JNextIntegration20261204_085648/run/e3sm.log.9159786.261204-091328",
+    "/lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_Vmct.ne30pg2_f09_oEC60to30v3.SSP245_ZATM_BGC.aurora_intel.JNextIntegration20261204_085648/bld/e3sm.bldlog.261204-085927"
+   ],
    "n": 3
   },
   {
@@ -56146,7 +56362,8 @@
     "improv / e3sm_extra_coverage_next_gnu"
    ],
    "kinds": {
-    "unknown": 3
+    "unknown": 2,
+    "run": 1
    },
    "first_onset": "",
    "last_onset": "",
@@ -56154,14 +56371,16 @@
    "confidence": "",
    "evidence": [],
    "against": [],
-   "log_paths": [],
+   "log_paths": [
+    "/lcrc/group/e3sm/e3smtest/scratch/improv/SMS_Vmct_D_Ln3.TL319_IcoswISC30E3r5_wQU225Icos30E3r5.GMPAS-JRA1p5-WW3.improv_gnu.ww3-jra_1958.JNextExtra_coverage20261201_183257/run/e3sm.log.7888292.261201-184138"
+   ],
    "n": 3
   },
   {
    "type": "preexisting",
    "label": "Started before the history window",
    "group": "polaris / e3sm_integration_next_gnu",
-   "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+   "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"2026-12-04 07:27:37: ERROR: RUN FAIL: Command 'mpiexec -np 64 --label -ppn 32 --cpu-bind core -d 1 /eagle/E3SMinput/azamat/scratch/polaris/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.polaris_gnu.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.JNextIntegration202612\" The full error is in /eagle/E3SMinput/azamat/scratch/polaris/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.polaris_gnu.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.JNextIntegration20261204_070806/run/e3sm.log.7947792.261204-072415 on polaris.",
    "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then.",
    "members": [
     273,
@@ -56178,7 +56397,8 @@
     "polaris / e3sm_integration_next_gnu"
    ],
    "kinds": {
-    "unknown": 3
+    "run": 2,
+    "build": 1
    },
    "first_onset": "",
    "last_onset": "",
@@ -56186,14 +56406,18 @@
    "confidence": "",
    "evidence": [],
    "against": [],
-   "log_paths": [],
+   "log_paths": [
+    "/eagle/E3SMinput/azamat/scratch/polaris/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.polaris_gnu.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.JNextIntegration20261204_070806/run/e3sm.log.7947792.261204-072415",
+    "/eagle/E3SMinput/azamat/scratch/polaris/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.polaris_gnu.elm-elm_wc_I1850WCCNPPHSWFMCROP.JNextIntegration20261204_070806/run/e3sm.log.7947838.261204-075205",
+    "/eagle/E3SMinput/azamat/scratch/polaris/ERS_Vmct.ne30pg2_f09_oEC60to30v3.SSP245_ZATM_BGC.polaris_gnu.JNextIntegration20261204_070806/bld/e3sm.bldlog.261204-075542"
+   ],
    "n": 3
   },
   {
    "type": "preexisting",
    "label": "Started before the history window",
    "group": "chrysalis / e3sm_integration_master_intel",
-   "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+   "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"2026-12-05 04:51:08: ERROR: RUN FAIL: Command 'srun --mpi=pmi2 -l -n 128 -N 4 --kill-on-bad-exit --cpu_bind=cores -c 4 -m plane=32 /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.chrysalis_intel.elm-elm_gsw_I1850GS\" The full error is in /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.chrysalis_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.C.JMasterIntegration20261205_035614/run/e3sm.log.1341194.261205-044851 on chrysalis.",
    "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then.",
    "members": [
     280,
@@ -56209,7 +56433,7 @@
     "chrysalis / e3sm_integration_master_intel"
    ],
    "kinds": {
-    "unknown": 2
+    "run": 2
    },
    "first_onset": "",
    "last_onset": "",
@@ -56217,14 +56441,17 @@
    "confidence": "",
    "evidence": [],
    "against": [],
-   "log_paths": [],
+   "log_paths": [
+    "/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.chrysalis_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.C.JMasterIntegration20261205_035614/run/e3sm.log.1341194.261205-044851",
+    "/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.chrysalis_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JMasterIntegration20261205_035614/run/e3sm.log.1341193.261205-044854"
+   ],
    "n": 2
   },
   {
    "type": "preexisting",
    "label": "Started before the history window",
    "group": "chrysalis / e3sm_integration_next_intel",
-   "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+   "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"2026-12-05 00:33:17: ERROR: RUN FAIL: Command 'srun --mpi=pmi2 -l -n 128 -N 4 --kill-on-bad-exit --cpu_bind=cores -c 4 -m plane=32 /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.chrysalis_intel.elm-elm_gsw_I1850GS\" The full error is in /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.chrysalis_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.C.JNextIntegration20261204_233615/run/e3sm.log.1340970.261205-003056 on chrysalis.",
    "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then.",
    "members": [
     288,
@@ -56240,7 +56467,7 @@
     "chrysalis / e3sm_integration_next_intel"
    ],
    "kinds": {
-    "unknown": 2
+    "run": 2
    },
    "first_onset": "",
    "last_onset": "",
@@ -56248,7 +56475,10 @@
    "confidence": "",
    "evidence": [],
    "against": [],
-   "log_paths": [],
+   "log_paths": [
+    "/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.chrysalis_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.C.JNextIntegration20261204_233615/run/e3sm.log.1340970.261205-003056",
+    "/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.chrysalis_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JNextIntegration20261204_233615/run/e3sm.log.1340966.261205-003058"
+   ],
    "n": 2
   },
   {
@@ -56317,7 +56547,7 @@
    "type": "preexisting",
    "label": "Started before the history window",
    "group": "pm-cpu / e3sm_bench_hires_tiny_next_intel",
-   "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+   "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"2026-11-15 21:11:30: ERROR: RUN FAIL: Command 'srun --label -n 16384 -N 128 --kill-on-bad-exit -c 2 --cpu-bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PFS_P16384.T62_RRSwISC6to18E3r5.GMPAS-IAF.pm-cpu_intel.bench-gmpas_noio.C.JNextBench_h\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PFS_P16384.T62_RRSwISC6to18E3r5.GMPAS-IAF.pm-cpu_intel.bench-gmpas_noio.C.JNextBench_hires_tiny20261115_015122/run/e3sm.log.61334495.261115-210851 on pm-cpu.",
    "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then.",
    "members": [
     400,
@@ -56333,7 +56563,7 @@
     "pm-cpu / e3sm_bench_hires_tiny_next_intel"
    ],
    "kinds": {
-    "unknown": 2
+    "run": 2
    },
    "first_onset": "",
    "last_onset": "",
@@ -56341,14 +56571,17 @@
    "confidence": "",
    "evidence": [],
    "against": [],
-   "log_paths": [],
+   "log_paths": [
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PFS_P16384.T62_RRSwISC6to18E3r5.GMPAS-IAF.pm-cpu_intel.bench-gmpas_noio.C.JNextBench_hires_tiny20261115_015122/run/e3sm.log.61334495.261115-210851",
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PFS_P16384.ne120pg2_r025_RRSwISC6to18E3r5.F2010.pm-cpu_intel.eam-bench-noio.C.JNextBench_hires_tiny20261115_015122/run/e3sm.log.61334642.261115-210849"
+   ],
    "n": 2
   },
   {
    "type": "preexisting",
    "label": "Started before the history window",
    "group": "pm-cpu / e3sm_superbfb_next_intel",
-   "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+   "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"2026-12-01 00:09:44: ERROR: RUN FAIL: Command 'srun --label -n 512 -N 4 --kill-on-bad-exit -c 2 --cpu-bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PEM_Ld3_D.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.pemod-omp1.JNextSuperbfb202611\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PEM_Ld3_D.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.pemod-omp1.JNextSuperbfb20261130_090010/run/case2run/e3sm.log.62309453.261130-233903 on pm-cpu.",
    "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then.",
    "members": [
     279
@@ -56363,7 +56596,7 @@
     "pm-cpu / e3sm_superbfb_next_intel"
    ],
    "kinds": {
-    "unknown": 1
+    "run": 1
    },
    "first_onset": "",
    "last_onset": "",
@@ -56371,7 +56604,9 @@
    "confidence": "",
    "evidence": [],
    "against": [],
-   "log_paths": [],
+   "log_paths": [
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PEM_Ld3_D.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.pemod-omp1.JNextSuperbfb20261130_090010/run/case2run/e3sm.log.62309453.261130-233903"
+   ],
    "n": 1
   },
   {
@@ -56408,7 +56643,7 @@
    "type": "preexisting",
    "label": "Started before the history window",
    "group": "mappy / e3sm_developer_master_gnu",
-   "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+   "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"2026-12-05 00:12:27: ERROR: RUN FAIL: Command 'srun --cpu_bind=threads /home/e3sm-jenkins/acme/scratch/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JMasterDeveloper20261204_210926/bld/e3sm.exe >> e3sm.log.$LID 2>&1 ' failed\" The full error is in /home/e3sm-jenkins/acme/scratch/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JMasterDeveloper20261204_210926/run/case2run/e3sm.log.2874663.261204-235518 on mappy.",
    "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then.",
    "members": [
     308
@@ -56423,7 +56658,7 @@
     "mappy / e3sm_developer_master_gnu"
    ],
    "kinds": {
-    "unknown": 1
+    "run": 1
    },
    "first_onset": "",
    "last_onset": "",
@@ -56431,14 +56666,16 @@
    "confidence": "",
    "evidence": [],
    "against": [],
-   "log_paths": [],
+   "log_paths": [
+    "/home/e3sm-jenkins/acme/scratch/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JMasterDeveloper20261204_210926/run/case2run/e3sm.log.2874663.261204-235518"
+   ],
    "n": 1
   },
   {
    "type": "preexisting",
    "label": "Started before the history window",
    "group": "mappy / e3sm_developer_next_gnu",
-   "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+   "why": "Failing on every report of this build since 2026-11-28 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"2026-12-05 03:43:59: ERROR: RUN FAIL: Command 'srun --cpu_bind=threads /home/e3sm-jenkins/acme/scratch/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261205_010413/bld/e3sm.exe >> e3sm.log.$LID 2>&1 ' failed\" The full error is in /home/e3sm-jenkins/acme/scratch/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261205_010413/run/case2run/e3sm.log.2874759.261205-032651 on mappy.",
    "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then.",
    "members": [
     314
@@ -56453,7 +56690,7 @@
     "mappy / e3sm_developer_next_gnu"
    ],
    "kinds": {
-    "unknown": 1
+    "run": 1
    },
    "first_onset": "",
    "last_onset": "",
@@ -56461,14 +56698,16 @@
    "confidence": "",
    "evidence": [],
    "against": [],
-   "log_paths": [],
+   "log_paths": [
+    "/home/e3sm-jenkins/acme/scratch/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261205_010413/run/case2run/e3sm.log.2874759.261205-032651"
+   ],
    "n": 1
   },
   {
    "type": "preexisting",
    "label": "Started before the history window",
    "group": "known failure: ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.elm-elm_gsw_I1850GSWCNPPHSWFMCROP",
-   "why": "Failing since 2026-12-03 (last passed 2026-12-02), but the same test was already failing on 3 other sites (aurora, chrysalis, polaris) before the window, so its cause is older than these changes.",
+   "why": "Failing since 2026-12-03 (last passed 2026-12-02), but the same test was already failing on 3 other sites (aurora, chrysalis, polaris) before the window, so its cause is older than these changes. Test output: \"2026-12-05 00:32:00: ERROR: RUN FAIL: Command 'srun --label -n 1024 -N 8 --kill-on-bad-exit -c 2 --cpu-bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.pm-cpu_intel.elm-elm_gsw_I1850GSWCNP\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.pm-cpu_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.C.JNextIntegration20261204_185229/run/e3sm.log.62654528.261205-001612 on pm-cpu.",
    "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then.",
    "members": [
     353
@@ -56483,7 +56722,7 @@
     "pm-cpu / e3sm_integration_next_intel"
    ],
    "kinds": {
-    "unknown": 1
+    "run": 1
    },
    "first_onset": "2026-12-03",
    "last_onset": "2026-12-03",
@@ -56491,14 +56730,16 @@
    "confidence": "",
    "evidence": [],
    "against": [],
-   "log_paths": [],
+   "log_paths": [
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.pm-cpu_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.C.JNextIntegration20261204_185229/run/e3sm.log.62654528.261205-001612"
+   ],
    "n": 1
   },
   {
    "type": "preexisting",
    "label": "Started before the history window",
    "group": "known failure: ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.elm-elm_wc_I1850WCCNPPHSWFMCROP",
-   "why": "Failing since 2026-12-03 (last passed 2026-12-02), but the same test was already failing on 3 other sites (aurora, chrysalis, polaris) before the window, so its cause is older than these changes.",
+   "why": "Failing since 2026-12-03 (last passed 2026-12-02), but the same test was already failing on 3 other sites (aurora, chrysalis, polaris) before the window, so its cause is older than these changes. Test output: \"2026-12-05 02:54:51: ERROR: RUN FAIL: Command 'srun --label -n 1024 -N 8 --kill-on-bad-exit -c 2 --cpu-bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHS\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JNextIntegration20261204_185229/run/e3sm.log.62654768.261205-024939 on pm-cpu.",
    "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then.",
    "members": [
     354
@@ -56513,7 +56754,7 @@
     "pm-cpu / e3sm_integration_next_intel"
    ],
    "kinds": {
-    "unknown": 1
+    "run": 1
    },
    "first_onset": "2026-12-03",
    "last_onset": "2026-12-03",
@@ -56521,15 +56762,17 @@
    "confidence": "",
    "evidence": [],
    "against": [],
-   "log_paths": [],
+   "log_paths": [
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JNextIntegration20261204_185229/run/e3sm.log.62654768.261205-024939"
+   ],
    "n": 1
   },
   {
    "type": "unknown",
    "label": "Unexplained",
-   "group": "pm-cpu: unknown",
-   "why": "Failing since 2026-12-04 (last passed 2026-12-03). The commit range for this failure could not be determined.",
-   "action": "No change, system error or history explains this failure. Open the test on CDash and read its output.",
+   "group": "pm-cpu: 2026-12-03 19:43:34: ERROR: RUN FAIL: Command 'srun --label -n 1024 -N 8 -c 2 --cpu_bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1_PS.northamericax4v1pg2_r025_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.allactive-wcprodrrm_1850.C.JMaint-",
+   "why": "Failing since 2026-12-04 (last passed 2026-12-03). The commit range for this failure could not be determined. Test output: \"2026-12-03 19:43:34: ERROR: RUN FAIL: Command 'srun --label -n 1024 -N 8 -c 2 --cpu_bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1_PS.northamericax4v1pg2_r025_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.allactive-wcprodrrm_1850.C.JMaint-\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1_PS.northamericax4v1pg2_r025_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.allactive-wcprodrrm_1850.C.JMaint-3_0Prod20261203_152329/run/e3sm.log.62552953.261203-190942 on pm-cpu.",
+   "action": "Read /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1_PS.northamericax4v1pg2_r025_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.allactive-wcprodrrm_1850.C.JMaint-3_0Prod20261203_152329/run/e3sm.log.62552953.261203-190942 on pm-cpu. No change, system error or history explains this failure. Open the test on CDash and read its output.",
    "members": [
     387
    ],
@@ -56537,13 +56780,13 @@
     "pm-cpu"
    ],
    "new": 0,
-   "key": "unknown|pm-cpu: unknown",
+   "key": "unknown|pm-cpu: 2026-12-03 19:43:34: ERROR: RUN FAIL: Command 'srun --label -n 1024 -N 8 -c 2 --cpu_bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1_PS.northamericax4v1pg2_r025_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.allactive-wcprodrrm_1850.C.JMaint-",
    "n_tests": 1,
    "builds": [
     "pm-cpu / e3sm_prod_maint-3_0_intel"
    ],
    "kinds": {
-    "unknown": 1
+    "run": 1
    },
    "first_onset": "2026-12-04",
    "last_onset": "2026-12-04",
@@ -56551,7 +56794,9 @@
    "confidence": "",
    "evidence": [],
    "against": [],
-   "log_paths": [],
+   "log_paths": [
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1_PS.northamericax4v1pg2_r025_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.allactive-wcprodrrm_1850.C.JMaint-3_0Prod20261203_152329/run/e3sm.log.62552953.261203-190942"
+   ],
    "n": 1
   },
   {
