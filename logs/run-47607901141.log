@@ -1,0 +1,68 @@
+== probe 2026-12-03
+index.php 2026-12-03: top-level keys = ['all_buildgroups', 'banners', 'bugtracker', 'buildgroups', 'childview', 'comparecoverage', 'coverages', 'currentdate', 'date', 'date_set', 'datetime', 'displaylabels', 'documentation', 'dynamicanalyses', 'enableTestTiming', 'filterdata', 'filterurl', 'generationtime', 'home', 'logoid', 'menu', 'nextdate', 'nightlytime', 'parentid', 'previousdate', 'projectid', 'projectname', 'projectname_encoded', 'public', 'querytestfilters', 'showProcTime', 'showcalendar', 'showorder', 'showstarttime', 'showtesttime', 'startdate', 'subprojecttestsquery', 'thresholdgreen', 'thresholdyellow', 'title']
+build groups: [('Experimental', 64), ('E3SM_MustPass_wBaselines', 18), ('E3SM_Machine_Coverage', 9), ('E3SM_EAMXX', 30), ('E3SM_MustPass', 6), ('E3SM_Performance_Tests', 3)]
+parsed 130 builds; with failures: 43; failed tests per index: 360
+queryTests.php: 169 failed tests in 19 builds
+target build 4696525 (chrysalis / e3sm_prod_next_intel), CDash reports 11 failed
+GraphQL: available; failed tests read for the build: 11
+source revision: b6f26158f8099261b7513a56c89099655f8a6ea9
+output of SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-CMIP7.chrysalis_intel: 20983 characters; details: 'Completed (DIFF)'; signature: None
+output of SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850.chrysalis_intel: 20764 characters; details: 'Completed (DIFF)'; signature: None
+output of SMS_Ld1.ne30pg2_r05_EC30to60E2r2.WCYCLXX1850NS-OMEGA.chrysalis_intel: 21289 characters; details: 'Completed (DIFF)'; signature: None
+== report 2026-12-03
+CDash E3SM: 2026-12-03 vs 2026-12-02
+wrote data/reports/report-2026-12-03-vs-2026-12-02.html
+wrote data/reports/report-2026-12-03-vs-2026-12-02.md
+wrote data/reports/report-2026-12-03-vs-2026-12-02.json
+  cause [Expected change (declared by its author)] #9208 xylar: v4 Use shared physical constants in MPAS-Ocean: 90 tests
+  cause [Code change] #9210 mperego: Update Albany and Trilinos on pm-cpu and chrysalis: 46 tests
+  cause [Expected change (declared by its author)] #8870 whannah1: Update default set_cld_frac_r_to_one for all grids: 20 tests
+  cause [Code change] #9208 xylar: v4 Use shared physical constants in MPAS-Ocean: 18 tests
+  cause [Expected change (declared by its author)] #9177 tcclevenger: Update EKAT, changes from Legacy to MDSpan view imp: 8 tests
+  cause [Expected change (declared by its author)] #9210 mperego: Update Albany and Trilinos on pm-cpu and chrysalis: 6 tests
+  cause [Code change] #9271 bartgol: Homme: stop using EKAT's SetCudaFlags macro: 4 tests
+  cause [Code change] #9077 ndkeen: Add build option HOMMEXX_ENABLE_CAAR_OPT for HOMMEXX the: 1 tests
+194 new, 147 still failing, 22 fixed (405 API calls)
+  suspect #9208 xylar (xylar:mpaso/use-pcd-constants): top for 108 tests - v4 Use shared physical constants in MPAS-Ocean
+  suspect #9210 mperego (E3SM-Project:mperego/update_albany_trilinos_libraries): top for 52 tests - Update Albany and Trilinos on pm-cpu and chrysalis
+  suspect #8870 whannah1 (E3SM-Project:whannah/eamxx/enable-rain-frac-default): top for 20 tests - Update default set_cld_frac_r_to_one for all grids
+  suspect #9177 tcclevenger (tcclevenger:tcclevenger/update_ekat_mdspan_view_compatible): top for 8 tests - Update EKAT, changes from Legacy to MDSpan view impl in EAMx
+  suspect #9271 bartgol (E3SM-Project:bartgol/homme-no-ekat-compiler-flags): top for 4 tests - Homme: stop using EKAT's SetCudaFlags macro
+== report 2026-12-04
+CDash E3SM: 2026-12-04 vs 2026-12-03
+wrote data/reports/report-2026-12-04-vs-2026-12-03.html
+wrote data/reports/report-2026-12-04-vs-2026-12-03.md
+wrote data/reports/report-2026-12-04-vs-2026-12-03.json
+  cause [Expected change (declared by its author)] #8870 whannah1: Update default set_cld_frac_r_to_one for all grids: 128 tests
+  cause [Code change] #9230 bartgol: EAMxx: support function-call syntax f(..) in diagnostic: 96 tests
+  cause [Code change] #8870 whannah1: Update default set_cld_frac_r_to_one for all grids: 22 tests
+  cause [Code change] #8047 cbegeman: Modify land ice melt equations: 14 tests
+  cause [Expected change (declared by its author)] #9208 xylar: v4 Use shared physical constants in MPAS-Ocean: 10 tests
+  cause [Code change] #9269 ndkeen: Fix Homme build and standalone test failures with NVIDIA: 4 tests
+  cause [Expected change (declared by its author)] #8047 cbegeman: Modify land ice melt equations: 2 tests
+  cause [Machine or environment] pm-gpu: 2 tests
+279 new, 175 still failing, 118 fixed (402 API calls)
+  suspect #8870 whannah1 (E3SM-Project:whannah/eamxx/enable-rain-frac-default): top for 150 tests - Update default set_cld_frac_r_to_one for all grids
+  suspect #9230 bartgol (E3SM-Project:bartgol/eamxx/dexpr-free-functions): top for 96 tests - EAMxx: support function-call syntax f(..) in diagnostic expr
+  suspect #8047 cbegeman (cbegeman:ocn/modify-land-ice-melt-equations): top for 16 tests - Modify land ice melt equations
+  suspect #9208 xylar (xylar:mpaso/use-pcd-constants): top for 10 tests - v4 Use shared physical constants in MPAS-Ocean
+  suspect #9269 ndkeen (E3SM-Project:ndk/homme/fix-bind-build-error-nvidia-compiler): top for 4 tests - Fix Homme build and standalone test failures with NVIDIA com
+== report 2026-12-05
+CDash E3SM: 2026-12-05 vs 2026-12-04
+wrote data/reports/report-2026-12-05-vs-2026-12-04.html
+wrote data/reports/report-2026-12-05-vs-2026-12-04.md
+wrote data/reports/report-2026-12-05-vs-2026-12-04.json
+  cause [Code change] #9251 odiazib: EAMxx: convective transport options: 146 tests
+  cause [Expected change (declared by its author)] #8047 cbegeman: Modify land ice melt equations: 23 tests
+  cause [Machine or environment] aurora: 23 tests
+  cause [Code change] #8814 whannah1: EAMxx: add rayleigh_friction physics process: 14 tests
+  cause [Expected change (declared by its author)] #8870 whannah1: Update default set_cld_frac_r_to_one for all grids: 3 tests
+  cause [Code change] #9077 ndkeen: Add build option HOMMEXX_ENABLE_CAAR_OPT for HOMMEXX the: 2 tests
+  cause [Code change] #9269 ndkeen: Fix Homme build and standalone test failures with NVIDIA: 2 tests
+  cause [Code change] #9262 bartgol: Homme: fix cuda crash with internal diagnostics by usin: 2 tests
+218 new, 353 still failing, 101 fixed (570 API calls)
+  suspect #9251 odiazib (E3SM-Project:odiazib/eamxx/convective_transport_options): top for 146 tests - EAMxx: convective transport options
+  suspect #8047 cbegeman (cbegeman:ocn/modify-land-ice-melt-equations): top for 23 tests - Modify land ice melt equations
+  suspect #8814 whannah1 (E3SM-Project:whannah/eamxx/add-rayleigh-friction): top for 16 tests - EAMxx: add rayleigh_friction physics process
+  suspect #8870 whannah1 (E3SM-Project:whannah/eamxx/enable-rain-frac-default): top for 3 tests - Update default set_cld_frac_r_to_one for all grids
+  suspect #9269 ndkeen (E3SM-Project:ndk/homme/fix-bind-build-error-nvidia-compiler): top for 2 tests - Fix Homme build and standalone test failures with NVIDIA com
