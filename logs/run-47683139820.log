@@ -1,0 +1,70 @@
+== probe 2026-12-03
+index.php 2026-12-03: top-level keys = ['all_buildgroups', 'banners', 'bugtracker', 'buildgroups', 'childview', 'comparecoverage', 'coverages', 'currentdate', 'date', 'date_set', 'datetime', 'displaylabels', 'documentation', 'dynamicanalyses', 'enableTestTiming', 'filterdata', 'filterurl', 'generationtime', 'home', 'logoid', 'menu', 'nextdate', 'nightlytime', 'parentid', 'previousdate', 'projectid', 'projectname', 'projectname_encoded', 'public', 'querytestfilters', 'showProcTime', 'showcalendar', 'showorder', 'showstarttime', 'showtesttime', 'startdate', 'subprojecttestsquery', 'thresholdgreen', 'thresholdyellow', 'title']
+build groups: [('Experimental', 64), ('E3SM_MustPass_wBaselines', 18), ('E3SM_Machine_Coverage', 9), ('E3SM_EAMXX', 30), ('E3SM_MustPass', 6), ('E3SM_Performance_Tests', 3)]
+parsed 79 builds; with failures: 25; failed tests per index: 200
+queryTests.php: not available (will ask build by build)
+target build 4544329 (pm-cpu / e3sm_bench_hires_tiny_next_intel), CDash reports 2 failed
+GraphQL: available; failed tests read for the build: 2
+source revision: dd67d5c1847e06722118145d5d18f4ac36f60915
+output of PFS_P16384.T62_RRSwISC6to18E3r5.GMPAS-IAF.pm-cpu_intel.bench-gmpas_noio: 32882 characters; details: 'Completed (FAIL)'; signature: {'class': 'run', 'line': "2026-11-15 21:11:30: ERROR: RUN FAIL: Command 'srun --label -n 16384 -N 128 --kill-on-bad-exit -c 2 --cpu-bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PFS_P16384.T62_RRSwISC6to18E3r5.GMPAS-IAF.pm-cpu_intel.bench-gmpas_noio.C.JNextBench_h", 'phase': 'RUN', 'others': {}, 'tokens': set()}
+output of PFS_P16384.ne120pg2_r025_RRSwISC6to18E3r5.F2010.pm-cpu_intel.eam-bench-noio: 34939 characters; details: 'Completed (FAIL)'; signature: {'class': 'run', 'line': "2026-11-15 21:19:00: ERROR: RUN FAIL: Command 'srun --label -n 16384 -N 128 --kill-on-bad-exit -c 2 --cpu-bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PFS_P16384.ne120pg2_r025_RRSwISC6to18E3r5.F2010.pm-cpu_intel.eam-bench-noio.C.JNextBen", 'phase': 'RUN', 'others': {}, 'tokens': set()}
+== report 2026-12-03
+CDash E3SM: 2026-12-03 vs 2026-12-02, history from 2026-11-26
+log digests: {'downloaded': 23, 'MB': 136, 'skipped (size)': 1, 'no archive': 1}
+wrote data/reports/report-2026-12-03-vs-2026-12-02.html
+wrote data/reports/report-2026-12-03-vs-2026-12-02.md
+wrote data/reports/report-2026-12-03-vs-2026-12-02.json
+  cause [Expected change (declared by its author)] #9208 xylar: v4 Use shared physical constants in MPAS-Ocean: 53 tests
+  cause [Code change] #9208 xylar: v4 Use shared physical constants in MPAS-Ocean: 11 tests
+  cause [Expected change (declared by its author)] one of #9106 brhillman, #8870 whannah1, #8799 odiazib: 10 tests
+  cause [Expected change (declared by its author)] one of #9177 tcclevenger, #9256 odiazib: 6 tests
+  cause [Build ran out of memory] compiler killed: Ops.cpp: 5 tests
+  cause [Code change] #9143 whannah1: Update F2010xx-BETA compset and add BETA test suite: 4 tests
+  cause [Expected change (declared by its author)] #9177 tcclevenger: Update EKAT, changes from Legacy to MDSpan view imp: 4 tests
+  cause [Probably a code change (not pinned to one change)] #9271 bartgol: Homme: stop using EKAT's SetCudaFlags macro: 2 tests
+103 new, 97 still failing, 27 fixed (523 API calls)
+  #9208 xylar: named for 64, candidate for 1 - v4 Use shared physical constants in MPAS-Ocean
+  #9143 whannah1: named for 4, candidate for 0 - Update F2010xx-BETA compset and add BETA test suite
+  #9177 tcclevenger: named for 3, candidate for 8 - Update EKAT, changes from Legacy to MDSpan view impl in EAMx
+  #9077 ndkeen: named for 1, candidate for 3 - Add build option HOMMEXX_ENABLE_CAAR_OPT for HOMMEXX theta-l
+  #9106 brhillman: named for 0, candidate for 11 - EAMxx: Add asymmetric VIS/NIR split of RRTMGP transition ban
+== report 2026-12-04
+CDash E3SM: 2026-12-04 vs 2026-12-03, history from 2026-11-27
+log digests: {'cached': 12, 'downloaded': 15, 'MB': 95, 'no archive': 9}
+wrote data/reports/report-2026-12-04-vs-2026-12-03.html
+wrote data/reports/report-2026-12-04-vs-2026-12-03.md
+wrote data/reports/report-2026-12-04-vs-2026-12-03.json
+  cause [Expected change (declared by its author)] one of #9106 brhillman, #8870 whannah1, #8799 odiazib: 75 tests
+  cause [Probably a code change (not pinned to one change)] one of #9230 bartgol, #9270 tcclevenger, #9143 whannah1, #9271 bartgol: 30 tests
+  cause [Probably a code change (not pinned to one change)] one of #9230 bartgol, #9270 tcclevenger, #9271 bartgol, #9262 bartgol,: 17 tests
+  cause [Expected change (declared by its author)] #9208 xylar: v4 Use shared physical constants in MPAS-Ocean: 27 tests
+  cause [Machine or environment] chrysalis: 7 tests
+  cause [Machine or environment] pm-gpu: 5 tests
+  cause [Probably a code change (not pinned to one change)] #9270 tcclevenger: EAMxx: Update some CI test options: 3 tests
+  cause [Machine or environment] pm-cpu: 4 tests
+144 new, 132 still failing, 59 fixed (673 API calls)
+  #9208 xylar: named for 35, candidate for 1 - v4 Use shared physical constants in MPAS-Ocean
+  #9177 tcclevenger: named for 2, candidate for 8 - Update EKAT, changes from Legacy to MDSpan view impl in EAMx
+  #8047 cbegeman: named for 1, candidate for 0 - Modify land ice melt equations
+  #9077 ndkeen: named for 1, candidate for 0 - Add build option HOMMEXX_ENABLE_CAAR_OPT for HOMMEXX theta-l
+  #9106 brhillman: named for 0, candidate for 93 - EAMxx: Add asymmetric VIS/NIR split of RRTMGP transition ban
+== report 2026-12-05
+CDash E3SM: 2026-12-05 vs 2026-12-04, history from 2026-11-28
+log digests: {'downloaded': 23, 'MB': 127, 'no archive': 12, 'cached': 4}
+wrote data/reports/report-2026-12-05-vs-2026-12-04.html
+wrote data/reports/report-2026-12-05-vs-2026-12-04.md
+wrote data/reports/report-2026-12-05-vs-2026-12-04.json
+  cause [Probably a code change (not pinned to one change)] #9270 tcclevenger: EAMxx: Update some CI test options: 51 tests
+  cause [Probably a code change (not pinned to one change)] one of #9251 odiazib, #9230 bartgol, #9270 tcclevenger, #8814 whannah1: 27 tests
+  cause [Expected change (declared by its author)] #9208 xylar: v4 Use shared physical constants in MPAS-Ocean: 59 tests
+  cause [Missing input data] aurora: 23 tests
+  cause [Expected change (declared by its author)] #8814 whannah1: EAMxx: add rayleigh_friction physics process: 9 tests
+  cause [Expected change (declared by its author)] one of #8814 whannah1, #9106 brhillman, #8870 whannah1, #8799 odiazib: 3 tests
+  cause [Probably a code change (not pinned to one change)] one of #8047 cbegeman, #9208 xylar: 3 tests
+  cause [Probably a code change (not pinned to one change)] one of #9251 odiazib, #9230 bartgol, #9270 tcclevenger, #9143 whannah1: 1 tests
+139 new, 215 still failing, 61 fixed (837 API calls)
+  #9208 xylar: named for 59, candidate for 10 - v4 Use shared physical constants in MPAS-Ocean
+  #8814 whannah1: named for 9, candidate for 41 - EAMxx: add rayleigh_friction physics process
+  #8047 cbegeman: named for 2, candidate for 3 - Modify land ice melt equations
+  #9077 ndkeen: named for 1, candidate for 0 - Add build option HOMMEXX_ENABLE_CAAR_OPT for HOMMEXX theta-l
+  #9270 tcclevenger: named for 0, candidate for 131 - EAMxx: Update some CI test options
