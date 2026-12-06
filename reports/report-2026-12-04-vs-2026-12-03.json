@@ -7,8 +7,8 @@
   "cdash_url": "https://my.cdash.org",
   "cdash_project": "E3SM",
   "profile": "builtin:e3sm",
-  "generated": "2026-12-06T06:07:19+00:00",
-  "version": "0.7.0",
+  "generated": "2026-12-06T06:14:45+00:00",
+  "version": "0.8.0",
   "notes": [],
   "api_calls": 563,
   "days": [
@@ -3064,9 +3064,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9271",
    "n_files": 1,
    "areas": [
-    "eamxx",
+    "eam",
     "homme",
-    "eam"
+    "eamxx"
    ],
    "sample_files": [
     "components/homme/CMakeLists.txt"
@@ -3478,9 +3478,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9262",
    "n_files": 1,
    "areas": [
-    "eamxx",
+    "eam",
     "homme",
-    "eam"
+    "eamxx"
    ],
    "sample_files": [
     "components/homme/src/share/cxx/utilities/Hash.cpp"
@@ -3606,9 +3606,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9258",
    "n_files": 1,
    "areas": [
-    "eamxx",
+    "eam",
     "homme",
-    "eam"
+    "eamxx"
    ],
    "sample_files": [
     "components/homme/cmake/machineFiles/chrysalis.cmake"
@@ -3659,9 +3659,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9154",
    "n_files": 8,
    "areas": [
-    "eamxx",
+    "eam",
     "homme",
-    "eam"
+    "eamxx"
    ],
    "sample_files": [
     "components/homme/src/preqx/share/prim_state_mod.F90",
@@ -3694,9 +3694,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9227",
    "n_files": 7,
    "areas": [
-    "eamxx",
+    "eam",
     "homme",
-    "eam"
+    "eamxx"
    ],
    "sample_files": [
     "components/homme/src/share/compose/cedr_local.cpp",
@@ -3729,8 +3729,8 @@
    "n_files": 16,
    "areas": [
     "eamxx",
-    "homme",
     "eam",
+    "homme",
     "shared infrastructure"
    ],
    "sample_files": [
@@ -3808,9 +3808,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9269",
    "n_files": 6,
    "areas": [
-    "eamxx",
+    "eam",
     "homme",
-    "eam"
+    "eamxx"
    ],
    "sample_files": [
     "components/homme/cmake/machineFiles/cech-bfb.cmake",
@@ -3842,9 +3842,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9267",
    "n_files": 5,
    "areas": [
-    "eamxx",
+    "eam",
     "homme",
-    "eam"
+    "eamxx"
    ],
    "sample_files": [
     "components/homme/cmake/HommeMacros.cmake",
@@ -4273,7 +4273,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -4289,7 +4290,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -4408,7 +4410,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -4424,7 +4427,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -4543,7 +4547,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -4559,7 +4564,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -4678,7 +4684,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -4694,7 +4701,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -4813,7 +4821,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -4829,7 +4838,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -4956,7 +4966,8 @@
       "the same test started failing on pm-gpu (2026-12-03) without this change (it was not in that build's onset range)"
      ],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": true,
@@ -4974,7 +4985,8 @@
       "the same test started failing on pm-gpu (2026-12-03) without this change (it was not in that build's onset range)"
      ],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": true,
@@ -5107,7 +5119,8 @@
       "the same test started failing on pm-gpu (2026-12-03) without this change (it was not in that build's onset range)"
      ],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": true,
@@ -5125,7 +5138,8 @@
       "the same test started failing on pm-gpu (2026-12-03) without this change (it was not in that build's onset range)"
      ],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": true,
@@ -5250,7 +5264,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -5266,7 +5281,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -5385,7 +5401,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -5401,7 +5418,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -5528,7 +5546,8 @@
       "the same test started failing on pm-gpu (2026-12-03) without this change (it was not in that build's onset range)"
      ],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": true,
@@ -5546,7 +5565,8 @@
       "the same test started failing on pm-gpu (2026-12-03) without this change (it was not in that build's onset range)"
      ],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": true,
@@ -5671,7 +5691,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -5687,7 +5708,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -5806,7 +5828,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -5822,7 +5845,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -5941,7 +5965,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -5957,7 +5982,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -6076,7 +6102,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -6092,7 +6119,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -6211,7 +6239,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -6227,7 +6256,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -6346,7 +6376,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -6362,7 +6393,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -6481,7 +6513,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -6497,7 +6530,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -6616,7 +6650,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -6632,7 +6667,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -6751,7 +6787,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -6767,7 +6804,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -6894,7 +6932,8 @@
       "the same test started failing on pm-gpu (2026-12-03) without this change (it was not in that build's onset range)"
      ],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": true,
@@ -6912,7 +6951,8 @@
       "the same test started failing on pm-gpu (2026-12-03) without this change (it was not in that build's onset range)"
      ],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": true,
@@ -7037,7 +7077,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -7053,7 +7094,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -7172,7 +7214,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -7188,7 +7231,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -7307,7 +7351,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -7323,7 +7368,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -7442,7 +7488,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -7458,7 +7505,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -7577,7 +7625,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -7593,7 +7642,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -7712,7 +7762,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -7728,7 +7779,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -7847,7 +7899,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -7863,7 +7916,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -7982,7 +8036,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -7998,7 +8053,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -8125,7 +8181,8 @@
       "the same test started failing on pm-gpu (2026-12-03) without this change (it was not in that build's onset range)"
      ],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": true,
@@ -8143,7 +8200,8 @@
       "the same test started failing on pm-gpu (2026-12-03) without this change (it was not in that build's onset range)"
      ],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": true,
@@ -8268,7 +8326,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -8284,7 +8343,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -8403,7 +8463,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -8419,7 +8480,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -8546,7 +8608,8 @@
       "the same test started failing on pm-gpu (2026-12-03) without this change (it was not in that build's onset range)"
      ],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": true,
@@ -8564,7 +8627,8 @@
       "the same test started failing on pm-gpu (2026-12-03) without this change (it was not in that build's onset range)"
      ],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": true,
@@ -8689,7 +8753,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -8705,7 +8770,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -8824,7 +8890,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -8840,7 +8907,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -8967,7 +9035,8 @@
       "the same test started failing on pm-gpu (2026-12-03) without this change (it was not in that build's onset range)"
      ],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": true,
@@ -8985,7 +9054,8 @@
       "the same test started failing on pm-gpu (2026-12-03) without this change (it was not in that build's onset range)"
      ],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": true,
@@ -9110,7 +9180,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -9126,7 +9197,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -9270,7 +9342,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -9389,7 +9462,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -9405,7 +9479,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -9524,7 +9599,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -9540,7 +9616,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -15761,7 +15838,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -15777,7 +15855,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -15896,7 +15975,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -15912,7 +15992,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -16031,7 +16112,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -16047,7 +16129,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -16300,7 +16383,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -16316,7 +16400,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -16423,6 +16508,7 @@
      "against": [],
      "tags": [
       "component",
+      "label-conflict",
       "patch"
      ],
      "declared": false,
@@ -16456,7 +16542,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -16573,7 +16660,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -16589,7 +16677,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -16708,7 +16797,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -16724,7 +16814,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -16843,7 +16934,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -16859,7 +16951,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -16978,7 +17071,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -16994,7 +17088,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -17119,6 +17214,7 @@
      "against": [],
      "tags": [
       "component",
+      "label-conflict",
       "patch"
      ],
      "declared": false,
@@ -17135,7 +17231,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -17259,6 +17356,7 @@
      "against": [],
      "tags": [
       "component",
+      "label-conflict",
       "patch"
      ],
      "declared": false,
@@ -17275,7 +17373,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -17393,7 +17492,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -17409,7 +17509,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -17528,7 +17629,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -17544,7 +17646,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -17669,6 +17772,7 @@
      "against": [],
      "tags": [
       "component",
+      "label-conflict",
       "patch"
      ],
      "declared": false,
@@ -17685,7 +17789,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -17803,7 +17908,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -17819,7 +17925,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -17938,7 +18045,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -17954,7 +18062,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -18073,7 +18182,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -18089,7 +18199,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -18208,7 +18319,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -18224,7 +18336,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -18343,7 +18456,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -18359,7 +18473,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -18478,7 +18593,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -18494,7 +18610,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -18613,7 +18730,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -18629,7 +18747,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -18748,7 +18867,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -18764,7 +18884,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -18883,7 +19004,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -18899,7 +19021,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -19006,6 +19129,7 @@
      "against": [],
      "tags": [
       "component",
+      "label-conflict",
       "patch"
      ],
      "declared": false,
@@ -19039,7 +19163,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -19156,7 +19281,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -19172,7 +19298,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -19291,7 +19418,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -19307,7 +19435,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -19426,7 +19555,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -19442,7 +19572,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -19561,7 +19692,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -19577,7 +19709,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -19696,7 +19829,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -19712,7 +19846,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -19831,7 +19966,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -19847,7 +19983,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -19966,7 +20103,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -19982,7 +20120,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -20101,7 +20240,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -20117,7 +20257,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -20242,6 +20383,7 @@
      "against": [],
      "tags": [
       "component",
+      "label-conflict",
       "patch"
      ],
      "declared": false,
@@ -20258,7 +20400,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -20376,7 +20519,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -20392,7 +20536,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -20511,7 +20656,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -20527,7 +20673,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -20652,6 +20799,7 @@
      "against": [],
      "tags": [
       "component",
+      "label-conflict",
       "patch"
      ],
      "declared": false,
@@ -20668,7 +20816,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -20786,7 +20935,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -20802,7 +20952,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -20921,7 +21072,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -20937,7 +21089,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -21062,6 +21215,7 @@
      "against": [],
      "tags": [
       "component",
+      "label-conflict",
       "patch"
      ],
      "declared": false,
@@ -21078,7 +21232,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -21196,7 +21351,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -21212,7 +21368,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -21356,7 +21513,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -21475,7 +21633,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -21491,7 +21650,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -21610,7 +21770,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -21626,7 +21787,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -23436,7 +23598,8 @@
       "the same test started failing on chrysalis (2026-12-01) without this change (it was not in that build's onset range)"
      ],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": true,
@@ -23569,7 +23732,8 @@
      "against": [],
      "tags": [
       "component",
-      "cross-build"
+      "cross-build",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -23587,7 +23751,8 @@
       "the same test started failing on chrysalis (2026-12-03), pm-cpu (2026-12-03) without this change (it was not in that build's onset range)"
      ],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": true,
@@ -23621,14 +23786,14 @@
    "missing": [],
    "peers": [
     {
-     "site": "pm-cpu",
-     "day": "2026-12-03",
-     "range": "013cccb20653..f203348d4571"
-    },
-    {
      "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
+    },
+    {
+     "site": "pm-cpu",
+     "day": "2026-12-03",
+     "range": "013cccb20653..f203348d4571"
     }
    ],
    "cause": {
@@ -23751,7 +23916,8 @@
       "the same test started failing on chrysalis (2026-12-02), pm-cpu (2026-12-03) without this change (it was not in that build's onset range)"
      ],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": true,
@@ -23916,7 +24082,8 @@
       "the same test started failing on chrysalis (2026-12-02), pm-cpu (2026-12-03) without this change (it was not in that build's onset range)"
      ],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": true,
@@ -23951,14 +24118,14 @@
    "missing": [],
    "peers": [
     {
-     "site": "pm-cpu",
-     "day": "2026-12-03",
-     "range": "f2708b1eead2..b6f26158f809"
-    },
-    {
      "site": "chrysalis",
      "day": "2026-12-02",
      "range": "29181720712f..f2708b1eead2"
+    },
+    {
+     "site": "pm-cpu",
+     "day": "2026-12-03",
+     "range": "f2708b1eead2..b6f26158f809"
     },
     {
      "site": "pm-cpu",
@@ -24059,7 +24226,8 @@
      "against": [],
      "tags": [
       "component",
-      "cross-build"
+      "cross-build",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -24115,12 +24283,12 @@
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "mappy",
+     "site": "pm-cpu",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "pm-cpu",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -24218,7 +24386,8 @@
      "against": [],
      "tags": [
       "component",
-      "cross-build"
+      "cross-build",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -24269,12 +24438,12 @@
    "missing": [],
    "peers": [
     {
-     "site": "pm-cpu",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "mappy",
+     "site": "pm-cpu",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
@@ -24581,6 +24750,7 @@
      ],
      "tags": [
       "component",
+      "label-conflict",
       "patch"
      ],
      "declared": false,
@@ -24618,7 +24788,8 @@
       "the same test started failing on chrysalis (2026-12-04) without this change (it was not in that build's onset range)"
      ],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": true,
@@ -24942,7 +25113,8 @@
      "against": [],
      "tags": [
       "component",
-      "cross-build"
+      "cross-build",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -24976,14 +25148,14 @@
    "missing": [],
    "peers": [
     {
-     "site": "pm-cpu",
-     "day": "2026-12-03",
-     "range": "013cccb20653..f203348d4571"
-    },
-    {
      "site": "chrysalis",
      "day": "2026-12-04",
      "range": "fb1596f32c70..87a98836ef6c"
+    },
+    {
+     "site": "pm-cpu",
+     "day": "2026-12-03",
+     "range": "013cccb20653..f203348d4571"
     }
    ],
    "cause": {
@@ -25567,6 +25739,7 @@
      ],
      "tags": [
       "component",
+      "label-conflict",
       "patch"
      ],
      "declared": false,
@@ -26327,6 +26500,7 @@
      ],
      "tags": [
       "component",
+      "label-conflict",
       "patch"
      ],
      "declared": false,
@@ -26360,6 +26534,11 @@
    "missing": [],
    "peers": [
     {
+     "site": "chrysalis",
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
+    },
+    {
      "site": "pm-cpu",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
@@ -26368,11 +26547,6 @@
      "site": "pm-cpu",
      "day": "2026-12-03",
      "range": "013cccb20653..f203348d4571"
-    },
-    {
-     "site": "chrysalis",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
     }
    ],
    "cause": {
@@ -26572,7 +26746,8 @@
      "against": [],
      "tags": [
       "component",
-      "cross-build"
+      "cross-build",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -26628,12 +26803,12 @@
      "range": "fb1596f32c70..87a98836ef6c"
     },
     {
-     "site": "mappy",
+     "site": "pm-cpu",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "pm-cpu",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -26731,7 +26906,8 @@
      "against": [],
      "tags": [
       "component",
-      "cross-build"
+      "cross-build",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -26782,17 +26958,17 @@
    "missing": [],
    "peers": [
     {
+     "site": "mappy",
+     "day": "2026-12-03",
+     "range": "f2708b1eead2..b6f26158f809"
+    },
+    {
      "site": "chrysalis",
      "day": "2026-12-04",
      "range": "fb1596f32c70..87a98836ef6c"
     },
     {
      "site": "pm-cpu",
-     "day": "2026-12-03",
-     "range": "f2708b1eead2..b6f26158f809"
-    },
-    {
-     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -27085,7 +27261,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -27217,7 +27394,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -27360,7 +27538,8 @@
       "the same test started failing on pm-cpu (2026-12-03) without this change (it was not in that build's onset range)"
      ],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": true,
@@ -27378,7 +27557,8 @@
       "the same test started failing on pm-cpu (2026-12-03) without this change (it was not in that build's onset range)"
      ],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": true,
@@ -27729,7 +27909,8 @@
      "against": [],
      "tags": [
       "component",
-      "cross-build"
+      "cross-build",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -27746,7 +27927,8 @@
      "against": [],
      "tags": [
       "component",
-      "cross-build"
+      "cross-build",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -28464,6 +28646,7 @@
      "against": [],
      "tags": [
       "cross-build",
+      "label-conflict",
       "machine"
      ],
      "declared": false,
@@ -28642,6 +28825,7 @@
      "against": [],
      "tags": [
       "cross-build",
+      "label-conflict",
       "machine"
      ],
      "declared": false,
@@ -28789,6 +28973,7 @@
      "against": [],
      "tags": [
       "cross-build",
+      "label-conflict",
       "machine"
      ],
      "declared": false,
@@ -28936,6 +29121,7 @@
      "against": [],
      "tags": [
       "cross-build",
+      "label-conflict",
       "machine"
      ],
      "declared": false,
@@ -29263,6 +29449,7 @@
      "against": [],
      "tags": [
       "cross-build",
+      "label-conflict",
       "machine"
      ],
      "declared": false,
@@ -29473,6 +29660,7 @@
      "against": [],
      "tags": [
       "cross-build",
+      "label-conflict",
       "machine"
      ],
      "declared": false,
@@ -29682,6 +29870,7 @@
      "against": [],
      "tags": [
       "cross-build",
+      "label-conflict",
       "machine"
      ],
      "declared": false,
@@ -29913,7 +30102,8 @@
      "against": [],
      "tags": [
       "component",
-      "cross-build"
+      "cross-build",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -30072,7 +30262,8 @@
      "against": [],
      "tags": [
       "component",
-      "cross-build"
+      "cross-build",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -32171,14 +32362,14 @@
      "range": "29181720712f..f2708b1eead2"
     },
     {
-     "site": "pm-cpu",
-     "day": "2026-12-03",
-     "range": "013cccb20653..f203348d4571"
-    },
-    {
      "site": "chrysalis",
      "day": "2026-12-04",
      "range": "fb1596f32c70..87a98836ef6c"
+    },
+    {
+     "site": "pm-cpu",
+     "day": "2026-12-03",
+     "range": "013cccb20653..f203348d4571"
     }
    ],
    "cause": {
@@ -32274,7 +32465,8 @@
      "against": [],
      "tags": [
       "component",
-      "cross-build"
+      "cross-build",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -32433,7 +32625,8 @@
      "against": [],
      "tags": [
       "component",
-      "cross-build"
+      "cross-build",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -32484,14 +32677,14 @@
    "missing": [],
    "peers": [
     {
-     "site": "chrysalis",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
-    },
-    {
      "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
+    },
+    {
+     "site": "chrysalis",
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
     },
     {
      "site": "chrysalis",
@@ -32646,7 +32839,8 @@
      "against": [],
      "tags": [
       "component",
-      "cross-build"
+      "cross-build",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -32710,12 +32904,12 @@
    "missing": [],
    "peers": [
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -33030,7 +33224,8 @@
      "against": [],
      "tags": [
       "component",
-      "cross-build"
+      "cross-build",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -33048,7 +33243,8 @@
       "the same test started failing on chrysalis (2026-12-03), chrysalis (2026-12-04) without this change (it was not in that build's onset range)"
      ],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": true,
@@ -33083,13 +33279,13 @@
    "peers": [
     {
      "site": "chrysalis",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
+     "day": "2026-12-03",
+     "range": "f2708b1eead2..b6f26158f809"
     },
     {
      "site": "chrysalis",
-     "day": "2026-12-03",
-     "range": "f2708b1eead2..b6f26158f809"
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
     }
    ],
    "cause": {
@@ -33265,6 +33461,7 @@
      ],
      "tags": [
       "component",
+      "label-conflict",
       "patch"
      ],
      "declared": false,
@@ -33300,13 +33497,13 @@
    "peers": [
     {
      "site": "chrysalis",
-     "day": "2026-12-02",
-     "range": "29181720712f..f2708b1eead2"
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
     },
     {
      "site": "chrysalis",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
+     "day": "2026-12-02",
+     "range": "29181720712f..f2708b1eead2"
     }
    ],
    "cause": {
@@ -33411,6 +33608,7 @@
      ],
      "tags": [
       "component",
+      "label-conflict",
       "patch"
      ],
      "declared": false,
@@ -33445,11 +33643,6 @@
    "missing": [],
    "peers": [
     {
-     "site": "pm-cpu",
-     "day": "2026-12-03",
-     "range": "f2708b1eead2..b6f26158f809"
-    },
-    {
      "site": "chrysalis",
      "day": "2026-12-02",
      "range": "29181720712f..f2708b1eead2"
@@ -33458,6 +33651,11 @@
      "site": "chrysalis",
      "day": "2026-12-04",
      "range": "fb1596f32c70..87a98836ef6c"
+    },
+    {
+     "site": "pm-cpu",
+     "day": "2026-12-03",
+     "range": "f2708b1eead2..b6f26158f809"
     }
    ],
    "cause": {
@@ -35135,7 +35333,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -35150,7 +35349,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
@@ -35165,7 +35365,8 @@
      ],
      "against": [],
      "tags": [
-      "component"
+      "component",
+      "label-conflict"
      ],
      "declared": false,
      "contradicted": false,
