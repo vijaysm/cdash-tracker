@@ -328,6 +328,8 @@ class Profile:
                 continue
             s += float(r["delta"])
             why.append(r.get("reason", "label match"))
+            if float(r["delta"]) < 0:
+                tags.add("label-conflict")
             declared = declared or float(r["delta"]) > 0
         scope = {self._label_comp[l] for l in labels if l in self._label_comp}
         if scope and not hit and not (scope & tcomps) and s > 0:

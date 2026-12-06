@@ -93,3 +93,11 @@ def test_diff_evidence():
                 "patches": {"cime_config/machines/config_machines.xml": '<modules compiler="gnu">\n+  <command name="load">albany</command>'}}
     d, why, against, tags = diff_evidence(gnu_only, E.parse_test("SMS.ne4pg2_oQU480.F2010.chrysalis_intel"), [], E)
     assert d < 0 and "gnu" in against[0]
+
+
+def test_label_conflict_lowers_confidence():
+    from cdash_tracker.attribution import decide
+
+    top = {"id": "#1", "score": 6.0, "tags": {"component", "patch", "label-conflict"}, "contradicted": False}
+    d = decide([top], "diff", E)
+    assert d["status"] == "named" and d["confidence"] == "medium" and "labels" in d["reason"]

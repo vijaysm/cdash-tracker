@@ -31,7 +31,7 @@ tool tracks E3SM.
 
     cdash-tracker                                   # E3SM, today vs yesterday
     cdash-tracker --date 2026-12-03 --ref 2026-11-26
-    cdash-tracker --site chrysalis --group Baselines --print
+    cdash-tracker --site chrysalis --build integration --print
 
 Reports land in `cdash-tracker-out/`.
 
@@ -49,46 +49,65 @@ If "parsed failed tests" disagrees with what CDash reports, the field names in
 
 ## How it works
 
-1. **Diff.** Builds are matched across the two days by build group, site and
-   build name.  Each failed test is classed as new, still failing, fixed, or
-   "no reference build".
-2. **Read the logs.** For up to `--max-logs` failing tests, the test output
-   stored on CDash is scanned for the most telling error line: a batch time
-   limit, a node or file system error, out of memory, a missing file, a
-   compile or link error, a runtime abort, a baseline difference.
-3. **Range.** For each build with new failures, the commit range is the source
-   revision CDash recorded on the reference day up to today's.  If CDash has no
-   revision, the range falls back to every commit on the branch between the two
-   dates, with the branch guessed from the build name.
-4. **Changes.** Merge commits in the range are reduced to pull requests, using
-   the merge-message conventions in the profile.  Title, author, labels and
-   changed files come from the GitHub API.
-5. **Rank.** Each change is scored against each new failure:
-   - changed paths in a component the test exercises
-   - edits to machine files for the failing machine or compiler
-   - shared infrastructure (build system, coupler, externals)
-   - labels and merge-message tags, e.g. a non-BFB change against a baseline DIFF
-   - overlap between the test name and the changed paths
-6. **Cause.** Every failure that is current today gets one most-likely cause,
-   and failures with the same cause are grouped:
+1. **Diff.** Builds are matched across `--date` and `--ref` by build group,
+   site and build name, and each failed test is classed as new, still failing,
+   fixed, or "no reference build".
+2. **History.** For every failing test, `--lookback` days (default 7) of CDash
+   give a timeline (F failed, P passed, N not run, . no report). The start of
+   today's failing streak is the *onset*; the last report before it that passed
+   is the *last good build*. History follows the build by site and build name,
+   even when CDash files it under a different group.
+3. **Onset range.** The changes merged between the source revisions of the last
+   good build and the onset build. Revisions come from the build's update step,
+   or from a note such as CIME's "Commit <sha>"; a build without one borrows its
+   sibling's (same site and name, same day). Commits are read from a local
+   commit-only clone, and merges whose branch tip was already in the last good
+   build are dropped (merging one integration branch into another re-lists old
+   pull requests). Without a revision the range is a time window, marked
+   approximate.
+4. **Read the logs.** For up to `--max-logs` failures the test output on CDash is
+   searched, within the failed phase only, for a time limit, a node or file
+   system error, out of memory, a missing input file, a compile or link error,
+   a runtime abort or a baseline difference. The path of the machine-side log is
+   kept, since CDash often holds only a pointer to it.
+5. **Evidence for and against each change in the onset range.**
+
+   | Evidence | Meaning |
+   |---|---|
+   | component | edits code of a component the test exercises |
+   | machine | edits machine files naming the failing machine (CIME machine files; a component's own machine files only for tests of that component) |
+   | log | the failing output names a file the change edits |
+   | patch | the diff mentions this test's grid, compset or testmods |
+   | input-file | the diff refers to the input file the test reports missing |
+   | cross-build | the same test started failing on another build just after this change reached it too |
+   | declared | labels or merge tags announce this kind of failure (non-BFB against a DIFF, NML against a namelist diff) |
+   | against: contradicted | the same test started failing on another build whose onset range does not contain the change |
+   | against: exonerated | the same test passes on another machine whose code contains the change (crashes only) |
+   | against: label scope, compiler | labels concern other components only; machine edits are for another compiler |
+
+6. **Naming rule.** One change is named only if its score reaches the
+   threshold, no other change is within 1.5 points, it has direct evidence,
+   nothing contradicts it, its range is exact, and (for crashes and build
+   failures, where touching a component is weak) at least one corroborating
+   kind of evidence. Otherwise the close candidates are listed and nobody is
+   named. A change whose own labels conflict with the failure is named with
+   medium confidence at most.
+7. **Cause.** Every current failure gets one cause, and failures with the same
+   cause are grouped with the reason and a next step:
 
    | Cause | Evidence |
    |---|---|
-   | Code change | a merged change touches what the test exercises; stronger if the test newly fails on several sites |
-   | Expected change | the top suspect declares the failure (non-BFB tag against a DIFF, NML tag against a namelist diff) |
-   | Machine or environment | a system error in the output; the same source revision on both days; most of one build failing together on one site only |
-   | Missing input data | the output names a missing file |
-   | Intermittent | the test was fixed within the last 14 days and fails again with no matching change (needs `--state`) |
-   | Failing before the window | still failing; with `--state`, the day it started and the suspects from that day |
-   | No reference build | the build did not report on the reference day |
+   | Code change | one change named |
+   | Expected change | the named change (or every candidate) declares this failure |
+   | Probably a code change | candidates, none singled out |
+   | Machine or environment | a system error in the output; same source revision in the last good and first failing build; most of one build starting to fail at once on one site only |
+   | Missing input data | the output names a missing file (and the change that introduced the reference, if any) |
+   | Intermittent | the same kind of failure came and went earlier in the window, lasting at most two reports, and no change is named |
+   | Started before the window | failing on every report in the window |
+   | No earlier build | the build has no other report in the window |
    | Unexplained | none of the above |
 
-   Each group carries the reason and a suggested next step.
-7. **History.** With `--state`, each failure carries the day it started and the
-   suspects found on that day, so a test that has failed for a week still
-   points at the change that probably broke it.
-
-The causes are inferences from this evidence, not proofs.  The report is a
+The causes are inferences from this evidence, not proofs. The report is a
 triage aid: confirm before blaming a person or a machine.
 
 ## Profiles

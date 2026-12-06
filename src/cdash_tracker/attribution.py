@@ -160,7 +160,10 @@ def decide(ranked: list, kind: str, profile) -> dict:
         blockers.append("for a crash or build failure, touching the component alone is not enough, and there is "
                         "no log, diff or cross-site evidence")
     if not blockers:
-        return {"status": "named", "ids": [top["id"]], "confidence": "high" if len(strong) >= 2 else "medium",
-                "reason": ""}
+        conflict = "label-conflict" in top["tags"]
+        return {"status": "named", "ids": [top["id"]],
+                "confidence": "high" if len(strong) >= 2 and not conflict else "medium",
+                "reason": "Confidence lowered: the change's own labels say it should not cause this kind of failure."
+                if conflict else ""}
     return {"status": "candidates", "ids": [top["id"]] + [r["id"] for r in rivals][:4], "confidence": "low",
             "reason": "Not named because " + "; ".join(blockers) + "."}
