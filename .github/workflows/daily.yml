@@ -9,7 +9,7 @@ name: Daily CDash report
 
 on:
   schedule:
-    - cron: "23 16 * * *"   # 16:23 UTC; move this to after your nightly tests have reported
+    - cron: "0 15 * * *"   # 15:00 UTC = 10:00 EST (11:00 EDT in summer; GitHub cron is always UTC)
   workflow_dispatch:
     inputs:
       date:
