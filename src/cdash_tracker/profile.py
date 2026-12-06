@@ -66,6 +66,10 @@ DEFAULTS = {
     "log": {"fail_pattern": "", "phase_pattern": "", "noise_pattern": ""},
     # labels that mark a change as adding or moving input data
     "input_labels": ["inputdata", "input data"],
+    # name of a model in baseline comparisons -> component (the coupler is left out: everything feeds it)
+    "model_components": {},
+    # uploaded file that holds a build's logs (regex on the file name)
+    "log_archive_pattern": r"_logs\.tar\.gz$",
     # files that only list tests; mentioning a grid or compset there is not evidence
     "test_list_pattern": r"(^|/)tests\.py$|(^|/)testlist[^/]*\.xml$",
     "compilers": ["intel", "gnu", "nvidia", "nvhpc", "oneapi", "oneapi-ifx", "cray", "crayclang", "craygnu",

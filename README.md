@@ -70,13 +70,35 @@ If "parsed failed tests" disagrees with what CDash reports, the field names in
    system error, out of memory, a missing input file, a compile or link error,
    a runtime abort or a baseline difference. The path of the machine-side log is
    kept, since CDash often holds only a pointer to it.
+   **Log digests.** CDash's test output often holds only a pointer to the
+   real log, so for failing builds the tracker also reads the log archive that
+   E3SM uploads with each build (`<build>_logs.tar.gz`, found through CDash's
+   GraphQL `files` field; a profile sets the name pattern). The archive is
+   streamed once and never stored; only the failed tests' members are read,
+   and CIME's gzipped logs (steps that succeeded) are skipped. For each failed
+   test a digest of a few KB is kept:
+   - builds: the first failed targets from ninja's `FAILED:` blocks or make's
+     `*** [target]` lines with the compiler's own messages, so the error is
+     found however `make -j` interleaves the output;
+   - runs: the first real error of each failing log, before the storm of
+     `MPI_Abort` and `SIGTERM` lines from other ranks (folded into counts),
+     with the first traceback;
+   - baseline comparisons: which models' history files did not match;
+   - a class (compile error, link error, compiler killed, time limit, missing
+     input, segfault, floating point, model abort, baseline diff, ...), the
+     source files named, and missing input files.
+   Digests are cached by the archive's checksum. `--digest-builds` and
+   `--digest-mb` bound the downloads per run; `--no-digest` turns this off.
+   Each run also writes `digests-DATE.jsonl` (digest, inferred cause and
+   attribution per failure), a growing corpus for evaluation and training.
+
 5. **Evidence for and against each change in the onset range.**
 
    | Evidence | Meaning |
    |---|---|
    | component | edits code of a component the test exercises |
    | machine | edits machine files naming the failing machine (CIME machine files; a component's own machine files only for tests of that component) |
-   | log | the failing output names a file the change edits |
+   | log | the failing output or log digest names a file the change edits, or the baseline mismatch is in a component the change edits |
    | patch | the diff mentions this test's grid, compset or testmods |
    | input-file | the diff refers to the input file the test reports missing |
    | cross-build | the same test started failing on another build just after this change reached it too |
@@ -102,6 +124,7 @@ If "parsed failed tests" disagrees with what CDash reports, the field names in
    | Probably a code change | candidates, none singled out |
    | Machine or environment | a system error in the output; same source revision in the last good and first failing build; most of one build starting to fail at once on one site only |
    | Missing input data | the output names a missing file (and the change that introduced the reference, if any) |
+   | Build ran out of memory | the compiler was killed while compiling (named files listed; a change that edits them is a candidate) |
    | Intermittent | the same kind of failure came and went earlier in the window, lasting at most two reports, and no change is named |
    | Started before the window | failing on every report in the window |
    | No earlier build | the build has no other report in the window |

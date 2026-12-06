@@ -35,6 +35,7 @@ a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
 .sus{padding:7px 0;border-bottom:1px dashed var(--line)}.sus:last-child{border:0}
 .why{color:var(--mut);font-size:12.5px}
 .tl{font-family:var(--mono);letter-spacing:1px}.tl b{font-weight:600}.tF{color:var(--new)}.tP{color:var(--ok)}.tN{color:var(--warn)}.tx{color:var(--mut)}
+.dg{font-family:var(--mono);font-size:11.5px;white-space:pre-wrap;word-break:break-all;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:8px;margin:4px 0}
 .hint{margin-top:8px;padding:8px 10px;border-radius:8px;background:var(--accbg);font-size:13px}
 .group{margin:18px 0 8px;font-size:14px;font-weight:600;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
 .group small{font-weight:400;color:var(--mut)}
@@ -91,6 +92,7 @@ function prLine(p){return `${link(p.url,p.id)} ${esc(p.title)} <span class="why"
 function tlHtml(f){const ds=M.days||[];return `<span class="tl" title="${esc(ds[0]||'')} .. ${esc(ds[ds.length-1]||'')}: F failed, P passed, N not run, . no report">${[...(f.timeline||'')].map((c,i)=>`<b class="t${c==='.'?'x':c}" title="${esc(ds[i]||'')}">${c}</b>`).join('')}</span>`}
 function failCard(f){const r=D.ranges[f.range||''],a=f.attribution;let body='';
 if(f.cause)body+=`<div style="margin-bottom:8px"><span class="chip ${CT[f.cause.type]}">${esc(f.cause.label)}</span> ${esc(f.cause.why)}</div>`;
+if(f.digest)body+=`<details style="margin:6px 0"><summary class="why" style="cursor:pointer">Log digest (${esc(f.digest_class||'')})</summary><pre class="dg">${esc(f.digest)}</pre></details>`;
 if(f.cause&&f.cause.action)body+=`<div class="hint"><b>Next step:</b> ${esc(f.cause.action)}</div>`;
 if(f.timeline)body+=`<div class="why" style="margin-top:8px">History ${tlHtml(f)}${f.onset&&f.onset.known?` &middot; started ${esc(f.onset.day)}, last passed ${esc(f.onset.good_day)}`:''}</div>`;
 if(r){body+=`<div class="why">Onset range ${r.url?link(r.url,r.id):esc(r.id)} on <code>${esc(r.branch)}</code>: ${r.n_commits} commits, ${r.changes.length} merged changes.${r.note?' '+esc(r.note):''}</div>`}
@@ -107,11 +109,11 @@ const rows=D.rollup.filter(r=>{const p=D.changes[r.id];return !q||(p.id+p.author
 if(!rows.length)return `<div class="empty">No change is named or listed as a candidate for a code-caused failure.</div>`;
 return `<div class="scroll"><table><tr><th>Change</th><th>Author / branch</th><th>Named for / candidate in</th><th>Machines</th><th>Touches</th></tr>`+rows.map(r=>{const p=D.changes[r.id];
 return `<tr><td>${link(p.url,p.id)} ${esc(p.title)}${p.labels.length?'<br>'+p.labels.map(l=>`<span class="chip">${esc(l)}</span>`).join(' '):''}</td><td><b>${esc(p.author)}</b><br><code>${esc(p.branch)}</code></td><td><b>${r.top}</b> named<br><span class="why">${r.any-r.top} as a candidate</span></td><td>${esc(r.sites.join(', '))}</td><td>${esc(p.areas.join(', '))}<br><span class="why">${p.n_files} files</span></td></tr>`}).join('')+`</table></div>`}
-const CT={code:'new',expected:'ok',suspected:'new',machine:'warn',input:'warn',intermittent:'warn',preexisting:'',noref:'',unknown:''};
+const CT={code:'new',expected:'ok',suspected:'new',resource:'warn',machine:'warn',input:'warn',intermittent:'warn',preexisting:'',noref:'',unknown:''};
 function renderCauses(){const gs=(D.causes||[]).map(g=>({g,ms:g.members.map(i=>D.failures[i]).filter(match)})).filter(x=>x.ms.length);
 if(!gs.length)return `<div class="empty">Nothing here with these filters.</div>`;
 return gs.map(({g,ms})=>`<details class="card"><summary><span class="tn" style="font-family:inherit;font-size:14px"><b>${esc(g.group)}</b></span><span class="chip ${CT[g.type]}">${esc(g.label)}</span><span class="chip">${ms.length} tests</span><span class="meta">${esc(g.sites.join(', '))}${g.new?' &middot; '+g.new+' new':''}</span></summary><div class="body"><div>${esc(g.why)}</div>${g.action?`<div class="hint"><b>Next step:</b> ${esc(g.action)}</div>`:''}<div style="margin-top:10px">${ms.slice(0,200).map(f=>`<div class="sus"><span class="tn">${link(f.url,f.test)}</span> <span class="why">${esc(f.site)} / ${esc(f.buildname)} &middot; ${esc(f.kind)}${f.error?' &middot; '+esc(f.error.line):''}</span></div>`).join('')}</div></div></details>`).join('')}
-const ORDER=['code','expected','input','machine','suspected','intermittent','unknown','noref','preexisting'];
+const ORDER=['code','expected','input','resource','machine','suspected','intermittent','unknown','noref','preexisting'];
 function who(id){const p=D.changes[id];return p?`${link(p.url,p.id)} <span class="why">${esc(p.author)}</span>`:esc(id)}
 function fmtDays(a,b){return !a?'before window':a===b?esc(a):`${esc(a)} to ${esc(b)}`}
 function renderSummary(){const gs=(D.causes||[]).map(g=>({g,ms:g.members.map(i=>D.failures[i]).filter(match)})).filter(x=>x.ms.length)

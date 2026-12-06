@@ -45,6 +45,14 @@ def build_parser():
                     help="read the CDash output of at most this many failing tests to find error lines; 0 disables (default: 600)")
     ap.add_argument("--save-logs", type=int, default=0, metavar="N",
                     help="save the raw CDash output of the first N new failures under OUT/logs-DATE/ (for tuning patterns)")
+    ap.add_argument("--no-digest", action="store_true",
+                    help="do not read the log archives uploaded with failing builds")
+    ap.add_argument("--digest-builds", type=int, default=80,
+                    help="read the log archives of at most this many failing builds (default: 80)")
+    ap.add_argument("--digest-mb", type=float, default=800,
+                    help="download at most this many MB of log archives per run; cached ones are free (default: 800)")
+    ap.add_argument("--digest-file-mb", type=float, default=100,
+                    help="skip log archives larger than this (default: 100 MB)")
     ap.add_argument("--no-github", action="store_true", help="only diff failures; skip attribution")
     ap.add_argument("--out", default="cdash-tracker-out", help="directory for reports (default: cdash-tracker-out)")
     ap.add_argument("--format", default="html,md,json", help="comma list of html, md, json (default: all)")
@@ -179,6 +187,12 @@ def main(argv=None) -> int:
     for fmt in formats:
         (out / f"{stem}.{fmt}").write_text(writers[fmt]())
         print(f"wrote {out / f'{stem}.{fmt}'}", file=sys.stderr)
+    rows = [{"date": res["meta"]["date"], "site": f["site"], "build": f["buildname"], "test": f["test"],
+             "kind": f["kind"], "class": f.get("digest_class", ""), "digest": f.get("digest", ""),
+             "cause": (f.get("cause") or {}).get("type"), "attribution": f.get("attribution")}
+            for f in res["failures"] if f.get("digest")]
+    if rows:  # the corpus of digests and inferred causes, for evaluation and later training
+        (out / f"digests-{res['meta']['date']}.jsonl").write_text("\n".join(json.dumps(r) for r in rows) + "\n")
     if args.site_dir:
         if not {"html", "json"} <= set(formats):
             raise SystemExit("--site-dir needs both html and json in --format")

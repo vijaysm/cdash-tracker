@@ -21,7 +21,7 @@ def to_markdown(res: dict, max_list: int = 60) -> str:
     for n in m["notes"]:
         L += ["", f"> Note: {n}"]
     if res.get("causes"):
-        order = ["code", "expected", "input", "machine", "suspected", "intermittent", "unknown", "noref", "preexisting"]
+        order = ["code", "expected", "input", "resource", "machine", "suspected", "intermittent", "unknown", "noref", "preexisting"]
         cell = lambda t: str(t).replace("|", "/").replace("\n", " ")  # noqa: E731
         L += ["", "## Summary", "", "| Failures | Started | Where | Cause | Responsible | Confidence | Evidence | Next step |",
               "|---|---|---|---|---|---|---|---|"]
@@ -109,8 +109,8 @@ th{font-size:12px;color:var(--mut);font-weight:500;white-space:nowrap}td.n{text-
 <script>
 const S=JSON.parse(document.getElementById('data').textContent),$=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const CT={code:'new',expected:'ok',suspected:'new',machine:'warn',input:'warn',intermittent:'warn',preexisting:'',noref:'',unknown:''};
-const ORDER=['code','expected','input','machine','suspected','intermittent','unknown','noref','preexisting'];
+const CT={code:'new',expected:'ok',suspected:'new',resource:'warn',machine:'warn',input:'warn',intermittent:'warn',preexisting:'',noref:'',unknown:''};
+const ORDER=['code','expected','input','resource','machine','suspected','intermittent','unknown','noref','preexisting'];
 $('h').textContent=`${S.project}: consolidated failure causes, ${S.days[0]} to ${S.days[S.days.length-1]}`;
 $('sub').innerHTML=`One row per cause, across the last ${S.days.length} daily reports. Day columns count failing tests with that cause; a dot means those builds did not report that day. Status follows each test to its build's latest report. <a href="index.html">Latest report</a> &middot; <a href="archive.html">archive</a>`;
 $('foot').textContent=`Generated ${S.generated}. Causes are inferences from CDash history, test output and the merged changes; open a day's report for the evidence behind each row.`;

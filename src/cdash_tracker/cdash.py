@@ -164,6 +164,19 @@ class CDash:
                 }
         return out
 
+    def build_files(self, build_id: int) -> list:
+        """Files uploaded with a build: [{id, name, size, sha1sum}] (CDash 5 GraphQL), or []."""
+        d = self.gql('{ build(id: "%d") { files(first: 50) { edges { node { id name size sha1sum } } } } }' % build_id)
+        edges = (((d or {}).get("build") or {}).get("files") or {}).get("edges") or []
+        return [e["node"] for e in edges if e.get("node")]
+
+    def open_file(self, build_id: int, file_id):
+        """A streaming response for one uploaded file (caller closes it)."""
+        import urllib.request
+        req = urllib.request.Request(f"{self.base}/builds/{build_id}/files/{file_id}",
+                                     headers={"User-Agent": "cdash-tracker"})
+        return urllib.request.urlopen(req, timeout=300)
+
     def test_status(self, build_id: int, name: str):
         """'PASSED', 'FAILED' or 'NOT_RUN' for one test of one build; None if absent or unknown."""
         q = name.replace("\\", "\\\\").replace('"', '\\"')

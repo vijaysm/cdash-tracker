@@ -53,6 +53,44 @@ def group_of(b): return "E3SM_SCREAM" if "scream" in b["buildname"] else "E3SM_B
 def test_id(t): return int(t["detailsLink"].split("/")[1])
 PATCH={(7003,"cime_config/machines/cmake_macros/intel_chrysalis.cmake"):"+set(MKL_LIBS -lmkl_intel)",
        (7001,"components/mpas-ocean/bld/namelist_files/namelist_defaults_mpaso.xml"):"-<config_gm>0</config_gm>\n+<config_gm>1</config_gm> <!-- oQU240 -->"}
+import gzip as _gz, io as _io, tarfile as _tar
+
+
+def _archive():
+    """A log archive like E3SM's for build 301 (chrysalis, 2026-12-03)."""
+    root = "e3sm_integration_next_intel_logs"
+    files = {
+        f"{root}/ERS.ne4pg2_oQU480.F2010.chrysalis_intel.eam-thetahy_sl_CASEDIR_logs/TestStatus.log":
+            "2026-12-03 01:00:00: SHAREDLIB_BUILD PASSED for test 'ERS'.\n"
+            "2026-12-03 01:10:00: MODEL_BUILD FAILED for test 'ERS'.\nOutput: ERROR: BUILD FAIL: build e3sm failed, cat /x/e3sm.bldlog\n",
+        f"{root}/ERS.ne4pg2_oQU480.F2010.chrysalis_intel.eam-thetahy_sl_EXEROOT_logs/e3sm.bldlog.261203-011000":
+            "[1/900] python3 /x/Tools/e3sm_compile_wrap ifx -c a.F90\n[2/900] python3 /x/Tools/e3sm_compile_wrap ifx -c b.F90\n"
+            "FAILED: eam/CMakeFiles/atm.dir/dynamics/se/dyn_comp.F90.o\npython3 /x/Tools/e3sm_compile_wrap ifx -c dyn_comp.F90\n"
+            "/src/components/eam/src/dynamics/se/dyn_comp.F90(120): error #6404: This name does not have a type, and must have an explicit type.   [NEWVAR]\n"
+            "compilation aborted for dyn_comp.F90 (code 1)\n[3/900] python3 /x/Tools/e3sm_compile_wrap ifx -c c.F90\nninja: build stopped: subcommand failed.\n",
+        f"{root}/SMS_P4.ne4pg2_oQU480.F2010.chrysalis_intel_RUNDIR_logs/e3sm.log.1.261203-020000":
+            "".join(f"{r:4d}: forrtl: error (78): process killed (SIGTERM)\n" for r in range(1, 60))[:0]
+            + "   0: ENDRUN: ERROR in physpkg.F90 at line 12\n"
+            + "".join(f"{r:4d}: forrtl: error (78): process killed (SIGTERM)\n" for r in range(1, 60))
+            + "".join(f"{r:4d}: MPICH ERROR [Rank {r}] Abort(1)\n" for r in range(1, 60)),
+    }
+    buf = _io.BytesIO()
+    with _tar.open(fileobj=buf, mode="w:gz") as t:
+        for name, text in files.items():
+            data = text.encode()
+            ti = _tar.TarInfo(name)
+            ti.size = len(data)
+            t.addfile(ti, _io.BytesIO(data))
+        ok = _gz.compress(b"all good")  # a successful step's log, gzipped by CIME
+        ti = _tar.TarInfo(f"{root}/SMS.r05_r05.RMOSGPCC.chrysalis_intel_EXEROOT_logs/e3sm.bldlog.1.gz")
+        ti.size = len(ok)
+        t.addfile(ti, _io.BytesIO(ok))
+    return buf.getvalue()
+
+
+ARCHIVE = _archive()
+
+
 class H(BaseHTTPRequestHandler):
     def log_message(self,*a): pass
     def do_POST(self):
@@ -61,7 +99,9 @@ class H(BaseHTTPRequestHandler):
             if m:=re.search(r'test\(id: "(\d+)"\)',q): data={"test":{"output":OUTPUT.get(int(m[1]),"")}}
             elif m:=re.search(r'build\(id: "(\d+)"\)',q):
                 bid=int(m[1]); day,b=find_build(bid)
-                if "name:" in q:
+                if "files(" in q:
+                    data={"build":{"files":{"edges":[{"node":{"id":"9","name":"e3sm_integration_next_intel_logs.tar.gz","size":len(ARCHIVE),"sha1sum":"mock%d"%bid}}] if bid==301 else []}}}
+                elif "name:" in q:
                     nm=re.search(r'name: "([^"]+)"',q)[1]
                     st="FAILED" if any(t["name"]==nm for t in TESTS.get(bid,[])) else "PASSED"
                     data={"build":{"tests":{"edges":[{"node":{"status":st}}]}}}
@@ -79,6 +119,8 @@ class H(BaseHTTPRequestHandler):
             bs=DAYS.get(q["date"][0],[]); gs={}
             for b in bs: gs.setdefault(b.get("g","E3SM_SCREAM" if "scream" in b["buildname"] else "E3SM_Baselines"),[]).append(b)
             out={"buildgroups":[{"name":g,"builds":l} for g,l in gs.items()]}
+        elif re.search(r"/builds/301/files/9$",p):
+            self.send_response(200); self.send_header("Content-Type","application/gzip"); self.end_headers(); self.wfile.write(ARCHIVE); return
         elif p.endswith("/api/v1/queryTests.php"):
             if not LEGACY_ONLY[0] and q.get("value1",["Failed"])[0]!="Failed": out={"builds":[]}
             elif not LEGACY_ONLY[0]:

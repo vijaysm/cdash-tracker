@@ -13,7 +13,9 @@ from . import __version__
 from .cdash import CDash
 from .github import GitHub, github_token
 from .http import Http
-from . import attribution
+from . import attribution, digest
+import json
+import threading
 from .gitlocal import LocalGit
 from .profile import Profile
 
@@ -90,6 +92,105 @@ def _streaks(tl: str, kinds: list):
     if cur is not None:
         out.append(cur)
     return out
+
+
+DIGEST_CLASS = {  # digest class -> error class used by the cause rules
+    "time-limit": "timeout", "compiler-killed": "resource", "out-of-memory": "memory", "node-failure": "machine",
+    "missing-input": "input", "link-error": "build", "build-config": "build", "compile-error": "build",
+    "segfault": "run", "floating-point": "run", "assertion": "run", "model-abort": "run", "baseline-diff": "diff",
+}
+
+
+def digest_logs(cdash, profile, failures, builds, opts, notes, info_of) -> None:
+    """Read the log archive uploaded with each failing build and attach a digest to each failed test.
+
+    The archive is streamed once and never stored; only the failed tests' logs are
+    read, and the digests are cached by the archive's checksum, so a build is
+    downloaded at most once.  Builds with the most failures that started inside
+    the history window go first, within --digest-builds and --digest-mb.
+    """
+    rx = re.compile(profile.d["log_archive_pattern"])
+    cache_dir = Path(opts.cache_dir).expanduser() / "digests"
+    cache_dir.mkdir(parents=True, exist_ok=True)
+    want, prio = defaultdict(set), Counter()
+    for f in failures:
+        b = builds[f["build"]]["cur"]
+        if f["category"] == "fixed" or not b:
+            continue
+        want[b["id"]].add(f["test"])
+        prio[b["id"]] += 3 if (f["onset"] or {}).get("known") else 1
+    order = [bid for bid, _ in prio.most_common()][: max(0, opts.digest_builds)]
+    budget, lock, stats = [opts.digest_mb * 1e6], threading.Lock(), Counter()
+
+    def one(bid):
+        try:
+            arch = next((x for x in cdash.build_files(bid) if rx.search(x.get("name", ""))), None)
+            if not arch:
+                stats["no archive"] += 1
+                return bid, None
+            cp = cache_dir / f"{arch.get('sha1sum') or bid}.json"
+            if cp.exists() and not opts.no_cache:
+                cached = json.loads(cp.read_text())
+                if want[bid] <= set(cached):
+                    stats["cached"] += 1
+                    return bid, cached
+            size = int(arch.get("size") or 0)
+            with lock:
+                if size > opts.digest_file_mb * 1e6 or size > budget[0]:
+                    stats["skipped (size)"] += 1
+                    return bid, None
+                budget[0] -= size
+            resp = cdash.open_file(bid, arch["id"])
+            try:
+                d = digest.digest_tarball(resp, want[bid])
+            finally:
+                resp.close()
+            if not opts.no_cache:
+                cp.write_text(json.dumps(d))
+            stats["downloaded"] += 1
+            stats["MB"] += round(size / 1e6)
+            return bid, d
+        except Exception as e:  # noqa: BLE001 - digests are extra evidence
+            stats["errors"] += 1
+            if opts.verbose:
+                print(f"  digest of build {bid} failed: {e}", file=sys.stderr)
+            return bid, None
+
+    with ThreadPoolExecutor(max_workers=min(4, opts.jobs)) as ex:
+        got = dict(ex.map(one, order))
+    print(f"log digests: {dict(stats)}", file=sys.stderr)
+    if order and not any(got.values()):
+        notes.append("No build log archives could be read, so build and run failures rest on CDash's test output only.")
+    model_comp = profile.d["model_components"]
+    for f in failures:
+        b = builds[f["build"]]["cur"]
+        dg = (got.get(b["id"]) or {}).get(f["test"]) if b and f["category"] != "fixed" else None
+        if not dg or not dg.get("found"):
+            continue
+        f["digest"] = digest.render(dg)
+        f["digest_class"] = dg["class"]
+        cls = DIGEST_CLASS.get(dg["class"])
+        info = info_of[id(f)]
+        info["log_files"] = set(info.get("log_files", set())) | set(dg.get("sources", []))
+        info["diff_comps"] = {model_comp[m] for m in dg.get("diff_models", []) if m in model_comp}
+        f["missing"] = sorted(set(f["missing"]) | set(dg.get("missing", [])))
+        f["diff_models"] = dg.get("diff_models", [])
+        first = next((m for bl in dg["build"] for fl in bl["failures"] for m in fl["messages"] if m), None) or \
+            next((t for r in dg["run"].values() for e in r["errors"] for t in e["text"][:1]), None) or \
+            next((t for e in (dg.get("status") or {}).get("errors", []) for t in e["text"][:1]), "")
+        if cls:
+            old = f.get("error") or {}
+            others = dict(old.get("others") or {})
+            if old.get("class") and old.get("class") != cls:
+                others[old["class"]] = old.get("line", "")
+            f["error"] = {"class": cls, "line": first, "phase": dg.get("phase", ""), "others": others,
+                          "from": "log archive"}
+            if cls == "input" and "input" not in others:
+                f["error"]["others"]["input"] = first
+            if dg.get("phase", "").startswith("MODEL_BUILD") or cls in ("build", "resource"):
+                f["kind"] = "build"
+            elif cls in ("timeout", "diff") or (cls == "run" and f["kind"] in ("unknown", "run")):
+                f["kind"] = cls if cls != "diff" or f["kind"] in ("unknown", "diff") else f["kind"]
 
 
 def run(profile: Profile, opts, http: Http | None = None) -> dict:
@@ -235,6 +336,9 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
             list(ex.map(read_log, want))
         if not got_output[0]:
             notes.append("No test output could be read from CDash, so causes rest on the failure phase and code changes only.")
+
+    if not opts.no_digest:
+        digest_logs(cdash, profile, failures, builds, opts, notes, info_of)
 
     gh = None
     if not opts.no_github and profile.repo:
@@ -418,6 +522,11 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
             ch = changes[cid]
             sc, why, declared, tags = profile.score(ch, info, f["kind"])
             d2, why2, against, tags2 = attribution.diff_evidence(ch, info, f["missing"], profile)
+            hitd = sorted(c for c in info.get("diff_comps", ()) if ch["fsum"]["comp_n"].get(c))
+            if hitd:
+                d2 += 1.5
+                why2 = why2 + [f"the baseline mismatch is in {', '.join(hitd)}, which this change edits"]
+                tags2 = tags2 | {"log"}
             ranked.append({"id": cid, "score": round(sc + d2, 2), "why": why + why2, "against": against,
                            "tags": tags | tags2, "declared": declared, "contradicted": False})
         scored[i] = ranked
@@ -540,6 +649,7 @@ CAUSE_LABELS = {
     "machine": "Machine or environment",
     "input": "Missing input data",
     "intermittent": "Intermittent",
+    "resource": "Build ran out of memory",
     "preexisting": "Started before the history window",
     "noref": "No earlier build to compare with",
     "unknown": "Unexplained",
@@ -577,6 +687,10 @@ def analyze_causes(res: dict, profile: Profile) -> None:
     for f in fails:
         if cur_fail(f) and not f["onset"]["known"] and f["onset"]["reported_before"]:
             old_sites[f["norm"]].add(f["site"])
+
+    def info_files(f):
+        return {x for x in re.findall(r"\b([\w\-]+\.(?:cpp|cxx|cc|c|F90|f90|F|hpp|h|cu))\b", f.get("digest", "") or "")
+                if "e3sm_compile_wrap" not in x}
 
     def who(cid):
         c = ch[cid]
@@ -660,6 +774,12 @@ def analyze_causes(res: dict, profile: Profile) -> None:
             if declared and also:
                 why += (" Also declared answer-changing for this component in the range: "
                         + "; ".join(f"{who(x['id'])} ({'; '.join(x['against']) or 'not separable'})" for x in also[:3]) + ".")
+        elif err.get("class") == "resource":
+            ctype, group = "resource", f"compiler killed: {', '.join(sorted(info_files(f))[:2]) or f['site']}"
+            why = (f"{since}. The compiler was killed while building" + (f" {', '.join(sorted(info_files(f))[:3])}"
+                   if info_files(f) else "") + ", usually because the build node ran out of memory.")
+            if att["status"] == "candidates":
+                why += " Changes in the onset range that could have made it heavier: " + ", ".join(who(i) for i in att["ids"]) + "."
         elif alone:
             ctype, group = "machine", f["site"]
             why = (f"{since}. {n_start} of {total} tests in this build started failing on the same day, and none of "

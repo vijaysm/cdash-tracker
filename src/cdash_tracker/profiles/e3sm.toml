@@ -394,6 +394,7 @@ omega = "omega"
 
 # ---- suggested next step per failure kind ----------------------------------
 [hints]
+cause_resource = "The compiler was killed while compiling a file, usually for lack of memory on the build node. If the same file fails on several machines or compilers, a recent change probably made it much heavier to compile; otherwise reduce build parallelism or raise the build job's memory."
 diff = "If the top suspect declares itself non-BFB, the DIFF is expected: bless baselines for this machine and compiler. Otherwise rerun the test at the reference revision to confirm, then bisect the merges in the range."
 nml = "A namelist default changed. If the suspect is tagged NML, bless the namelist baselines; otherwise check its namelist_defaults edits."
 build = "Check the build log for the first error. A machine-file or compiler-flag change in the range is the usual cause; reverting it on a test branch confirms quickly."
@@ -404,3 +405,15 @@ notrun = "The test never started: look at the build or submit phase of the same 
 unknown = "Open the test on CDash and read the last phase in TestStatus."
 no_change = "Both days ran the same source revision, so no merge can be responsible. Suspect the machine (modules, file system, queue), input data, or a flaky test."
 no_suspect = "No merged change scores against this test. Check the machine for an outage and whether the test fails on other machines."
+
+# ---- baseline comparison model names -> components --------------------------
+[model_components]
+eam = "eam"
+scream = "eamxx"
+eamxx = "eamxx"
+elm = "elm"
+mpaso = "mpas-ocean"
+mpassi = "mpas-seaice"
+mali = "mpas-albany-landice"
+mosart = "mosart"
+omega = "omega"

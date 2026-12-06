@@ -57,10 +57,10 @@ def test_addresses_select_profile_and_project(mock_url):
 def test_legacy_server_gives_the_same_answer(run_cli):
     import mock_server
 
-    new, _, _ = run_cli()
+    new, _, _ = run_cli("--no-digest")  # old servers have no uploaded files to read
     mock_server.LEGACY_ONLY[0] = True
     try:
-        old, _, _ = run_cli()
+        old, _, _ = run_cli("--no-digest")
     finally:
         mock_server.LEGACY_ONLY[0] = False
     assert old["meta"]["counts"] == new["meta"]["counts"]
@@ -73,7 +73,8 @@ def test_revision_from_build_note_and_phase_log(run_cli):
     b = next(b for b in res["builds"] if b["site"] == "chrysalis")
     assert b["cur"]["revision"] == "b" * 40 and b["ref"]["revision"] == "a" * 40
     f = by_test(res)["ERS.ne4pg2_oQU480.F2010.chrysalis_intel.eam-thetahy_sl"]
-    assert f["error"]["phase"] == "MODEL_BUILD" and "undefined reference" in f["error"]["line"]
+    assert f["error"]["phase"] == "MODEL_BUILD" and "error #6404" in f["error"]["line"]
+    assert f["error"]["from"] == "log archive"
 
 
 def test_history_finds_onset_and_last_good_build(run_cli):
@@ -98,10 +99,11 @@ def test_causes_and_naming(run_cli):
     assert c(f["test"]) == "expected" and f["attribution"]["status"] == "named" and f["attribution"]["ids"] == ["#7001"]
     assert "patch" in f["suspects"][0]["tags"]          # the diff mentions the oQU240 grid
     assert c("SMS.r05_r05.RMOSGPCC.chrysalis_intel") == "expected"
-    # a link error with two plausible changes (machine files vs. the component): candidates, nobody named
+    # the build log archive names the file that failed to compile, which only #7002 edits: named
     f = by["ERS.ne4pg2_oQU480.F2010.chrysalis_intel.eam-thetahy_sl"]
-    assert f["attribution"]["status"] == "candidates" and set(f["attribution"]["ids"]) >= {"#7002", "#7003"}
-    assert c(f["test"]) == "suspected" and "Not named because" in f["cause"]["why"]
+    assert "error #6404" in f["digest"] and f["digest_class"] == "compile-error"
+    assert f["attribution"]["status"] == "named" and f["attribution"]["ids"] == ["#7002"] and c(f["test"]) == "code"
+    assert "log" in f["suspects"][0]["tags"]
     # a crash where touching the component is the only evidence: not named
     assert by["shoc_tests_ut_np1"]["attribution"]["status"] == "candidates"
     # failed, passed, failed again: intermittent
@@ -115,6 +117,13 @@ def test_causes_and_naming(run_cli):
     assert all(s["id"] != "#7004" for f in current for s in f["suspects"])  # docs-only change never a suspect
 
 
+def test_without_digests_the_build_failure_stays_unresolved(run_cli):
+    res, _, _ = run_cli("--no-digest")
+    f = by_test(res)["ERS.ne4pg2_oQU480.F2010.chrysalis_intel.eam-thetahy_sl"]
+    assert "digest" not in f and f["attribution"]["status"] == "candidates"
+    assert set(f["attribution"]["ids"]) >= {"#7002", "#7003"} and "Not named because" in f["cause"]["why"]
+
+
 def test_cli_writes_site(mock_url, tmp_path):
     site = tmp_path / "site"
     rc = main(["--date", "2026-12-03", "--ref", "2026-12-02", "--cdash-url", mock_url, "--github-api", mock_url,
@@ -126,3 +135,5 @@ def test_cli_writes_site(mock_url, tmp_path):
     summary = (site / "summary.html").read_text()
     assert "#7001" in summary and "__DATA__" not in summary
     assert (tmp_path / "summary.md").read_text().startswith("# E3SM CDash failures")
+    rows = (site / "reports" / "digests-2026-12-03.jsonl").read_text().splitlines()
+    assert any("error #6404" in json.loads(r)["digest"] for r in rows)
