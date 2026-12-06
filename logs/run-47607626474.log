@@ -1,0 +1,962 @@
+== probe 2026-12-04
+  GET https://my.cdash.org/api/v1/index.php?project=E3SM&date=2026-12-04
+  GET https://my.cdash.org/api/v1/index.php?project=E3SM&date=2026-12-04
+  GET https://my.cdash.org/api/v1/viewTest.php?buildid=4707044&onlyfailed
+  GET https://my.cdash.org/api/v1/viewTest.php?buildid=4707044&onlyfailed=1
+  GET https://my.cdash.org/api/v1/viewTest.php?buildid=4707044
+  GET https://my.cdash.org/api/v1/queryTests.php?project=E3SM&date=2026-12-04&filtercount=1&showfilters=1&field1=status&compare1=61&value1=Failed&limit=3
+  GET https://my.cdash.org/api/v1/queryTests.php?project=E3SM&date=2026-12-04&limit=3
+index.php 2026-12-04: top-level keys = ['all_buildgroups', 'banners', 'bugtracker', 'buildgroups', 'childview', 'comparecoverage', 'coverages', 'currentdate', 'date', 'date_set', 'datetime', 'displaylabels', 'documentation', 'dynamicanalyses', 'enableTestTiming', 'filterdata', 'filterurl', 'generationtime', 'home', 'logoid', 'menu', 'nextdate', 'nightlytime', 'parentid', 'previousdate', 'projectid', 'projectname', 'projectname_encoded', 'public', 'querytestfilters', 'showProcTime', 'showcalendar', 'showorder', 'showstarttime', 'showtesttime', 'startdate', 'subprojecttestsquery', 'thresholdgreen', 'thresholdyellow', 'title']
+build groups: [('Experimental', 55), ('E3SM_MustPass_wBaselines', 18), ('E3SM_Machine_Coverage', 9), ('E3SM_EAMXX', 30), ('E3SM_MustPass', 6), ('E3SM_Performance_Tests', 3)]
+parsed 121 builds; with failures: 58
+first build structure:
+{
+ "numchildren": "int: 0",
+ "site": "str: 'chrysalis'",
+ "siteoutoforder": "int: 0",
+ "siteid": "int: 78659",
+ "buildname": "str: 'e3sm_prod_bench_next_intel'",
+ "buildplatform": "str: 'linux'",
+ "uploadfilecount": "int: 1",
+ "id": "int: 4707044",
+ "done": "int: 1",
+ "buildnotes": "int: 0",
+ "notes": "int: 1",
+ "label": "str: '(none)'",
+ "position": "int: -1",
+ "time": "str: '4s'",
+ "timefull": "int: 4",
+ "hasupdate": "bool: False",
+ "hascompilation": "bool: True",
+ "compilation": {
+  "error": "int: 0",
+  "warning": "int: 0",
+  "time": "str: 'Some time in the future'",
+  "timefull": "int: -1796362550",
+  "nerrordiffp": "int: 0",
+  "nerrordiffn": "int: 0",
+  "nwarningdiffp": "int: 0",
+  "nwarningdiffn": "int: 0"
+ },
+ "hasconfigure": "bool: True",
+ "configure": {
+  "error": "int: 0",
+  "warning": "int: 2",
+  "warningdiff": "int: 0",
+  "time": "str: 'Some time in the future'",
+  "timefull": "int: -1796362549"
+ },
+ "hastest": "bool: True",
+ "test": {
+  "nnotrundiffp": "NoneType: None",
+  "nnotrundiffn": "NoneType: None",
+  "nfaildiffp": "int: 1",
+  "nfaildiffn": "int: 0",
+  "npassdiffp": "int: 0",
+  "npassdiffn": "int: 1",
+  "notrun": "int: 0",
+  "fail": "int: 1",
+  "pass": "int: 1",
+  "time": "str: '0s'",
+  "timefull": "int: 0",
+  "procTime": "str: '1h 22m 11s'",
+  "procTimeFull": "int: 4931"
+ },
+ "builddatefull": "int: 1796362549",
+ "builddateelapsed": "str: 'Dec 04, 2026 - 00:35 EST'",
+ "builddate": "str: '1 day ago'",
+ "submitdate": "str: 'Dec 04, 2026 - 00:35 EST'",
+ "timesummary": "str: '1 day ago, Configure time: Some time in the future, Build t"
+}
+
+target build 4707044 (chrysalis / e3sm_prod_bench_next_intel), CDash reports 1 failed
+FAIL https://my.cdash.org/api/v1/viewTest.php?buildid=4707044&onlyfailed: HTTP Error 404: Not Found
+FAIL https://my.cdash.org/api/v1/viewTest.php?buildid=4707044&onlyfailed=1: HTTP Error 404: Not Found
+FAIL https://my.cdash.org/api/v1/viewTest.php?buildid=4707044: HTTP Error 404: Not Found
+OK   https://my.cdash.org/api/v1/queryTests.php?project=E3SM&date=2026-12-04&filtercount=1&showfilters=1&field1=status&compare1=61&value1=Failed&limit=3
+{
+ "version": "str: 'v5.6.0-74-gccedb18b5\\n'",
+ "user": {
+  "id": "NoneType: None"
+ },
+ "querytestfilters": "str: '&filtercount=1&showfilters=1&field1=status&compare1=62&valu",
+ "title": "str: 'E3SM - Query Tests'",
+ "showcalendar": "int: 1",
+ "date_set": "bool: True",
+ "datetime": "str: 'Saturday, December 05 2026 23:19:34'",
+ "date": "str: '2026-12-04'",
+ "unixtimestamp": "int: 1796346000",
+ "startdate": "str: 'Thursday, December 03 2026 20:00:00'",
+ "currentdate": "str: '2026-12-06'",
+ "vcs": "str: 'https://github.com/E3SM-Project/E3SM'",
+ "bugtracker": "str: 'https://github.com/E3SM-Project/E3SM/issues/'",
+ "documentation": "str: 'https://docs.e3sm.org'",
+ "projectid": "int: 828",
+ "projectname": "str: 'E3SM'",
+ "projectname_encoded": "str: 'E3SM'",
+ "public": "int: 1",
+ "previousdate": "str: '2026-12-03'",
+ "nextdate": "str: '2026-12-05'",
+ "logoid": "NoneType: None",
+ "nightlytime": "str: '20:00 EST'",
+ "home": "str: 'https://e3sm.org'",
+ "filterdata": {
+  "hasdateclause": "int: 0",
+  "pageId": "str: 'queryTests.php'",
+  "pageSpecificFilters": {
+   "TextConcat": "str: \"array_to_string(array_agg(text), ', ')\""
+  },
+  "debug": "int: 0",
+  "filtercombine": "str: 'and'",
+  "othercombine": "str: 'or'",
+  "filtercount": "int: 1",
+  "filters": [
+   {
+    "field": "str: 'status'",
+    "compare": "int: 61",
+    "value": "str: 'Failed'"
+   }
+  ],
+  "limit": "int: 3",
+  "showfilters": "int: 1",
+  "colorblind": "int: 0",
+  "showlimit": "int: 1",
+  "sql": "str: \"AND (build2test.status = 'failed')\""
+ },
+ "filterurl": "str: ''",
+ "menu": {
+  "back": "str: 'index.php?project=E3SM&date=2026-12-04'",
+  "previous": "str: 'queryTests.php?project=E3SM&date=2026-12-03&limit=3'",
+  "current": "str: 'queryTests.php?project=E3SM&limit=3'",
+  "next": "str: 'queryTests.php?project=E3SM&date=2026-12-05&limit=3'"
+ },
+ "project": {
+  "showtesttime": "bool: False"
+ },
+ "extrameasurements": [],
+ "hasprocessors": "bool: False",
+ "builds": [
+  {
+   "testname": "str: 'debug_tools'",
+   "site": "str: 'ghci-gnu'",
+   "group": "str: 'E3SM_SCREAM'",
+   "buildName": "str: 'scream_unit_tests_full_debug'",
+   "buildstarttime": "str: '2026-12-04T10:48:56 EST'",
+   "time": "float: 3.1",
+   "prettyTime": "str: '3s 100ms'",
+   "details": "str: 'Completed (Failed)\\n'",
+   "labels": "NoneType: None",
+   "siteLink": "str: 'sites/129832'",
+   "buildSummaryLink": "str: 'builds/4710947'",
+   "testDetailsLink": "str: 'tests/628907424'",
+   "status": "str: 'Failed'",
+   "statusclass": "str: 'error'"
+  },
+  "... 3 items"
+ ],
+ "filterontestoutput": "bool: False",
+ "generationtime": "float: 0.05"
+}
+OK   https://my.cdash.org/api/v1/queryTests.php?project=E3SM&date=2026-12-04&limit=3
+{
+ "version": "str: 'v5.6.0-74-gccedb18b5\\n'",
+ "user": {
+  "id": "NoneType: None"
+ },
+ "querytestfilters": "str: '&filtercount=1&showfilters=1&field1=status&compare1=62&valu",
+ "title": "str: 'E3SM - Query Tests'",
+ "showcalendar": "int: 1",
+ "date_set": "bool: True",
+ "datetime": "str: 'Saturday, December 05 2026 23:19:36'",
+ "date": "str: '2026-12-04'",
+ "unixtimestamp": "int: 1796346000",
+ "startdate": "str: 'Thursday, December 03 2026 20:00:00'",
+ "currentdate": "str: '2026-12-06'",
+ "vcs": "str: 'https://github.com/E3SM-Project/E3SM'",
+ "bugtracker": "str: 'https://github.com/E3SM-Project/E3SM/issues/'",
+ "documentation": "str: 'https://docs.e3sm.org'",
+ "projectid": "int: 828",
+ "projectname": "str: 'E3SM'",
+ "projectname_encoded": "str: 'E3SM'",
+ "public": "int: 1",
+ "previousdate": "str: '2026-12-03'",
+ "nextdate": "str: '2026-12-05'",
+ "logoid": "NoneType: None",
+ "nightlytime": "str: '20:00 EST'",
+ "home": "str: 'https://e3sm.org'",
+ "filterdata": {
+  "hasdateclause": "int: 0",
+  "pageId": "str: 'queryTests.php'",
+  "pageSpecificFilters": {
+   "TextConcat": "str: \"array_to_string(array_agg(text), ', ')\""
+  },
+  "debug": "int: 0",
+  "filtercombine": "str: 'and'",
+  "othercombine": "str: 'or'",
+  "filtercount": "int: 0",
+  "filters": [
+   {
+    "field": "str: 'testname'",
+    "fieldtype": "str: 'string'",
+    "compare": "int: 63",
+    "value": "str: ''"
+   }
+  ],
+  "limit": "int: 3",
+  "showfilters": "int: 0",
+  "colorblind": "int: 0",
+  "showlimit": "int: 1",
+  "sql": "str: ''"
+ },
+ "filterurl": "str: ''",
+ "menu": {
+  "back": "str: 'index.php?project=E3SM&date=2026-12-04'",
+  "previous": "str: 'queryTests.php?project=E3SM&date=2026-12-03&limit=3'",
+  "current": "str: 'queryTests.php?project=E3SM&limit=3'",
+  "next": "str: 'queryTests.php?project=E3SM&date=2026-12-05&limit=3'"
+ },
+ "project": {
+  "showtesttime": "bool: False"
+ },
+ "extrameasurements": [],
+ "hasprocessors": "bool: False",
+ "builds": [
+  {
+   "testname": "str: 'debug_tools'",
+   "site": "str: 'ghci-gnu'",
+   "group": "str: 'E3SM_SCREAM'",
+   "buildName": "str: 'scream_unit_tests_debug_nopack_fpe'",
+   "buildstarttime": "str: '2026-12-04T09:06:04 EST'",
+   "time": "float: 3.1",
+   "prettyTime": "str: '3s 100ms'",
+   "details": "str: 'Completed (Failed)\\n'",
+   "labels": "NoneType: None",
+   "siteLink": "str: 'sites/129832'",
+   "buildSummaryLink": "str: 'builds/4709758'",
+   "testDetailsLink": "str: 'tests/628676986'",
+   "status": "str: 'Failed'",
+   "statusclass": "str: 'error'"
+  },
+  "... 3 items"
+ ],
+ "filterontestoutput": "bool: False",
+ "generationtime": "float: 0.43"
+}  GET https://my.cdash.org/api/v1/buildSummary.php?buildid=4707044
+  GET https://my.cdash.org/api/v1/viewUpdate.php?buildid=4707044
+  GET https://my.cdash.org/api/v1/viewNotes.php?buildid=4707044
+  GET https://my.cdash.org/api/v1/viewBuildError.php?buildid=4707044
+  GET https://my.cdash.org/api/v1/testOverview.php?project=E3SM&date=2026-12-04
+
+FAIL https://my.cdash.org/api/v1/buildSummary.php?buildid=4707044: HTTP Error 404: Not Found
+FAIL https://my.cdash.org/api/v1/viewUpdate.php?buildid=4707044: HTTP Error 404: Not Found
+FAIL https://my.cdash.org/api/v1/viewNotes.php?buildid=4707044: HTTP Error 404: Not Found
+FAIL https://my.cdash.org/api/v1/viewBuildError.php?buildid=4707044: HTTP Error 404: Not Found
+OK   https://my.cdash.org/api/v1/testOverview.php?project=E3SM&date=2026-12-04
+{
+ "version": "str: 'v5.6.0-74-gccedb18b5\\n'",
+ "user": {
+  "id": "NoneType: None"
+ },
+ "querytestfilters": "str: '&filtercount=1&showfilters=1&field1=status&compare1=62&valu",
+ "title": "str: 'E3SM - Test Overview'",
+ "showcalendar": "int: 1",
+ "hassubprojects": "bool: False",
+ "date_set": "bool: True",
+ "groupid": "int: 0",
+ "showpassed": "int: 0",
+ "datetime": "str: 'Saturday, December 05 2026 23:19:38'",
+ "date": "str: '2026-12-04'",
+ "unixtimestamp": "int: 1796346000",
+ "startdate": "str: 'Thursday, December 03 2026 20:00:00'",
+ "currentdate": "str: '2026-12-06'",
+ "vcs": "str: 'https://github.com/E3SM-Project/E3SM'",
+ "bugtracker": "str: 'https://github.com/E3SM-Project/E3SM/issues/'",
+ "documentation": "str: 'https://docs.e3sm.org'",
+ "projectid": "int: 828",
+ "projectname": "str: 'E3SM'",
+ "projectname_encoded": "str: 'E3SM'",
+ "public": "int: 1",
+ "previousdate": "str: '2026-12-03'",
+ "nextdate": "str: '2026-12-05'",
+ "logoid": "NoneType: None",
+ "nightlytime": "str: '20:00 EST'",
+ "home": "str: 'https://e3sm.org'",
+ "menu": {
+  "previous": "str: 'testOverview.php?project=E3SM&date=2026-12-03'",
+  "next": "str: 'testOverview.php?project=E3SM&date=2026-12-05'",
+  "current": "str: 'testOverview.php?project=E3SM&date=2026-12-05'",
+  "back": "str: 'index.php?project=E3SM&date=2026-12-04'"
+ },
+ "groups": [
+  {
+   "id": "int: 0",
+   "name": "str: 'Non-Experimental Builds'",
+   "position": "int: 0"
+  },
+  "... 4 items"
+ ],
+ "filterdata": {
+  "hasdateclause": "int: 0",
+  "pageId": "str: 'testOverview.php'",
+  "pageSpecificFilters": {
+   "TextConcat": "str: \"array_to_string(array_agg(text), ', ')\""
+  },
+  "debug": "int: 0",
+  "filtercombine": "str: 'and'",
+  "othercombine": "str: 'or'",
+  "filtercount": "int: 0",
+  "filters": [
+   {
+    "field": "str: 'buildname'",
+    "fieldtype": "str: 'string'",
+    "compare": "int: 63",
+    "value": "str: ''"
+   }
+  ],
+  "limit": "int: 0",
+  "showfilters": "int: 0",
+  "colorblind": "int: 0",
+  "showlimit": "int: 1",
+  "sql": "str: ''"
+ },
+ "filterurl": "str: ''",
+ "tests": [
+  {
+   "name": "str: 'PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu'",
+   "failpercent": "int: 100",
+   "timeoutpercent": "int: 0",
+   "link": "str: 'queryTests.php?project=E3SM&date=2026-12-04&filtercount=1&s",
+   "totalruns": "int: 2",
+   "prettytime": "str: '45m 16s'",
+   "time": "int: 2716"
+  },
+  "... 136 items"
+ ],
+ "generationtime": "float: 0.1"
+}
+OK   graphql query fields
+{
+ "data": {
+  "__schema": {
+   "queryType": {
+    "fields": [
+     {
+      "name": "me",
+      "args": []
+     },
+     {
+      "name": "user",
+      "args": [
+       {
+        "name": "id"
+       }
+      ]
+     },
+     {
+      "name": "project",
+      "args": [
+       {
+        "name": "id"
+       },
+       {
+        "name": "name"
+       }
+      ]
+     },
+     {
+      "name": "build",
+      "args": [
+       {
+        "name": "id"
+       }
+      ]
+     },
+     {
+      "name": "test",
+      "args": [
+       {
+        "name": "id"
+       }
+      ]
+     },
+     {
+      "name": "site",
+      "args": [
+       {
+        "name": "id"
+       }
+      ]
+     },
+     {
+      "name": "buildCommand",
+      "args": [
+       {
+        "name": "id"
+       }
+      ]
+     },
+     {
+      "name": "dynamicAnalysis",
+      "args": [
+       {
+        "name": "id"
+       }
+      ]
+     },
+     {
+      "name": "users",
+      "args": [
+       {
+        "name": "filters"
+       },
+       {
+        "name": "first"
+       },
+       {
+        "name": "after"
+       },
+       {
+        "name": "orderBy"
+       }
+      ]
+     },
+     {
+      "name": "projects",
+      "args": [
+       {
+        "name": "filters"
+       },
+       {
+        "name": "first"
+       },
+       {
+        "name": "after"
+       },
+       {
+        "name": "orderBy"
+       }
+      ]
+     },
+     {
+      "name": "invitations",
+      "args": [
+       {
+        "name": "first"
+       },
+       {
+        "name": "after"
+       }
+      ]
+     },
+     {
+      "name": "authenticationTokens",
+      "args": [
+       {
+        "name": "first"
+       },
+       {
+        "name": "after"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ }
+}
+OK   graphql Build field types
+{
+ "data": {
+  "__type": {
+   "fields": [
+    {
+     "name": "id",
+     "args": [],
+     "type": {
+      "name": null,
+      "kind": "NON_NULL",
+      "ofType": {
+       "name": "ID",
+       "kind": "
+Build field -> type: {'id': 'ID', 'name': 'String', 'startTime': 'DateTimeTz', 'endTime': 'DateTimeTz', 'submissionTime': 'DateTimeTz', 'stamp': 'String', 'uuid': 'String', 'buildType': 'String', 'generator': 'String', 'command': 'String', 'sourceDirectory': 'String', 'binaryDirectory': 'String', 'configureErrorsCount': 'Int', 'configureWarningsCount': 'Int', 'configureDuration': 'Int', 'buildErrorsCount': 'Int', 'buildWarningsCount': 'Int', 'buildDuration': 'Int', 'failedTestsCount': 'Int', 'timeStatusFailedTestsCount': 'Int', 'passedTestsCount': 'Int', 'notRunTestsCount': 'Int', 'testDuration': 'Int', 'site': 'Site', 'project': 'Project', 'operatingSystemName': 'String', 'operatingSystemPlatform': 'String', 'operatingSystemRelease': 'String', 'operatingSystemVersion': 'String', 'compilerName': 'String', 'compilerVersion': 'String', 'percentCoverageForPath': 'Float', 'subProject': 'SubProject', 'configure': 'Configure', 'updateStep': 'Update', 'tests': 'TestConnection', 'buildErrors': 'BuildErrorConnection', 'notes': 'NoteConnection', 'children': 'BuildConnection', 'coverage': 'CoverageConnection', 'coverageDiffs': 'CoverageDiffConnection', 'labels': 'LabelConnection', 'targets': 'TargetConnection', 'commands': 'BuildCommandConnection', 'urls': 'UploadedUrlConnection', 'files': 'UploadedFileConnection', 'dynamicAnalyses': 'DynamicAnalysisConnection', 'comments': 'CommentConnection'}
+OK   graphql type Update
+{
+ "data": {
+  "__type": {
+   "fields": [
+    {
+     "name": "id",
+     "args": [],
+     "type": {
+      "name": null,
+      "kind": "NON_NULL",
+      "ofType": {
+       "name": "ID",
+       "kind": "SCALAR",
+       "ofType": null
+      }
+     }
+    },
+    {
+     "name": "command",
+     "args": [],
+     "type": {
+      "name": null,
+      "kind": "NON_NULL",
+      "ofType": {
+       "name": "String",
+       "kind": "SCALAR",
+       "ofType": null
+      }
+     }
+    },
+    {
+     "name": "type",
+     "args": [],
+     "type": {
+      "name": "String",
+      "kind": "SCALAR",
+      "ofType": null
+     }
+    },
+    {
+     "name": "status",
+     "args": [],
+     "type": {
+      "name": null,
+      "kind": "NON_NULL",
+      "ofType": {
+       "name": "String",
+       "kind": "SCALAR",
+       "ofType": null
+      }
+     }
+    },
+    {
+     "name": "revision",
+     "args": [],
+     "type": {
+      "name": "String",
+      "kind": "SCALAR",
+      "ofType": null
+     }
+    },
+    {
+     "name": "priorRevision",
+     "args": [],
+     "type": {
+      "name": "String",
+      "kind": "SCALAR",
+      "ofType": null
+     }
+    },
+    {
+     "name": "path",
+     "args": [],
+     "type": {
+      "name": "String",
+      "kind": "SCALAR",
+      "ofType": null
+     }
+    },
+    {
+     "name": "updateFiles",
+     "args": [
+      {
+       "name": "filters",
+       "type": {
+        "name": "UpdateUpdateFilesFiltersMultiFilterInput",
+        "kind": "INPUT_OBJECT",
+        "ofType": null
+       }
+      },
+      {
+       "name": "first",
+       "type": {
+        "name": null,
+        "kind": "NON_NULL",
+        "ofType": {
+         "name": "Int",
+         "kind": "SCALAR",
+         "ofType": null
+        }
+       }
+      },
+      {
+       "name": "after",
+       "type": {
+        "name": "String
+OK   graphql type NoteConnection
+{
+ "data": {
+  "__type": {
+   "fields": [
+    {
+     "name": "pageInfo",
+     "args": [],
+     "type": {
+      "name": null,
+      "kind": "NON_NULL",
+      "ofType": {
+       "name": "PageInfo",
+       "kind": "OBJECT",
+       "ofType": null
+      }
+     }
+    },
+    {
+     "name": "edges",
+     "args": [],
+     "type": {
+      "name": null,
+      "kind": "NON_NULL",
+      "ofType": {
+       "name": null,
+       "kind": "LIST",
+       "ofType": {
+        "name": null,
+        "kind": "NON_NULL",
+        "ofType": {
+         "name": "NoteEdge"
+        }
+       }
+      }
+     }
+    }
+   ],
+   "inputFields": null
+  }
+ }
+}
+OK   graphql type TestConnection
+{
+ "data": {
+  "__type": {
+   "fields": [
+    {
+     "name": "pageInfo",
+     "args": [],
+     "type": {
+      "name": null,
+      "kind": "NON_NULL",
+      "ofType": {
+       "name": "PageInfo",
+       "kind": "OBJECT",
+       "ofType": null
+      }
+     }
+    },
+    {
+     "name": "edges",
+     "args": [],
+     "type": {
+      "name": null,
+      "kind": "NON_NULL",
+      "ofType": {
+       "name": null,
+       "kind": "LIST",
+       "ofType": {
+        "name": null,
+        "kind": "NON_NULL",
+        "ofType": {
+         "name": "TestEdge"
+        }
+       }
+      }
+     }
+    }
+   ],
+   "inputFields": null
+  }
+ }
+}
+OK   graphql type Site
+{
+ "data": {
+  "__type": {
+   "fields": [
+    {
+     "name": "id",
+     "args": [],
+     "type": {
+      "name": null,
+      "kind": "NON_NULL",
+      "ofType": {
+       "name": "ID",
+       "kind": "SCALAR",
+       "ofType": null
+      }
+     }
+    },
+    {
+     "name": "name",
+     "args": [],
+     "type": {
+      "name": null,
+      "kind": "NON_NULL",
+      "ofType": {
+       "name": "String",
+       "kind": "SCALAR",
+       "ofType": null
+      }
+     }
+    },
+    {
+     "name": "ip",
+     "args": [],
+     "type": {
+      "name": null,
+      "kind": "NON_NULL",
+      "ofType": {
+       "name": "String",
+       "kind": "SCALAR",
+       "ofType": null
+      }
+     }
+    },
+    {
+     "name": "latitude",
+     "args": [],
+     "type": {
+      "name": null,
+      "kind": "NON_NULL",
+      "ofType": {
+       "name": "String",
+       "kind": "SCALAR",
+       "ofType": null
+      }
+     }
+    },
+    {
+     "name": "longitude",
+     "args": [],
+     "type": {
+      "name": null,
+      "kind": "NON_NULL",
+      "ofType": {
+       "name": "String",
+       "kind": "SCALAR",
+       "ofType": null
+      }
+     }
+    },
+    {
+     "name": "mostRecentInformation",
+     "args": [],
+     "type": {
+      "name": "SiteInformation",
+      "kind": "OBJECT",
+      "ofType": null
+     }
+    },
+    {
+     "name": "information",
+     "args": [
+      {
+       "name": "first",
+       "type": {
+        "name": null,
+        "kind": "NON_NULL",
+        "ofType": {
+         "name": "Int",
+         "kind": "SCALAR",
+         "ofType": null
+        }
+       }
+      },
+      {
+       "name": "after",
+       "type": {
+        "name": "String",
+        "kind": "SCALAR",
+        "ofType": null
+       }
+      }
+     ],
+     "type": {
+      "name": null,
+      "kind": "NON_NULL",
+      "ofType": {
+     
+OK   graphql type LabelConnection
+{
+ "data": {
+  "__type": {
+   "fields": [
+    {
+     "name": "pageInfo",
+     "args": [],
+     "type": {
+      "name": null,
+      "kind": "NON_NULL",
+      "ofType": {
+       "name": "PageInfo",
+       "kind": "OBJECT",
+       "ofType": null
+      }
+     }
+    },
+    {
+     "name": "edges",
+     "args": [],
+     "type": {
+      "name": null,
+      "kind": "NON_NULL",
+      "ofType": {
+       "name": null,
+       "kind": "LIST",
+       "ofType": {
+        "name": null,
+        "kind": "NON_NULL",
+        "ofType": {
+         "name": "LabelEdge"
+        }
+       }
+      }
+     }
+    }
+   ],
+   "inputFields": null
+  }
+ }
+}
+OK   graphql type TestStatus
+{
+ "data": {
+  "__type": {
+   "kind": "ENUM",
+   "enumValues": [
+    {
+     "name": "PASSED"
+    },
+    {
+     "name": "FAILED"
+    },
+    {
+     "name": "NOT_RUN"
+    }
+   ],
+   "fields": null,
+   "inputFields": null
+  }
+ }
+}
+OK   graphql type BuildTestsFilterInput
+{
+ "data": {
+  "__type": null
+ }
+}
+OK   graphql type BuildTestsFilterInputMultiFilterInput
+{
+ "data": {
+  "__type": null
+ }
+}
+OK   graphql type Update
+{
+ "data": {
+  "__type": {
+   "kind": "OBJECT",
+   "enumValues": null,
+   "fields": [
+    {
+     "name": "id"
+    },
+    {
+     "name": "command"
+    },
+    {
+     "name": "type"
+    },
+    {
+     "name": "status"
+    },
+    {
+     "name": "revision"
+    },
+    {
+     "name": "priorRevision"
+    },
+    {
+     "name": "path"
+    },
+    {
+     "name": "updateFiles"
+    }
+   ],
+   "inputFields": null
+  }
+ }
+}
+OK   graphql type UpdateStep
+{
+ "data": {
+  "__type": null
+ }
+}
+OK   graphql type Note
+{
+ "data": {
+  "__type": {
+   "kind": "OBJECT",
+   "enumValues": null,
+   "fields": [
+    {
+     "name": "id"
+    },
+    {
+     "name": "name"
+    },
+    {
+     "name": "text"
+    }
+   ],
+   "inputFields": null
+  }
+ }
+}
+builds with hasupdate: 0 of 121 | example: None
+OK   graphql failing build 4707044: update and notes
+{
+ "data": {
+  "build": {
+   "name": "e3sm_prod_bench_next_intel",
+   "startTime": "2026-12-04T05:35:49+00:00",
+   "endTime": "2026-12-04T05:35:53+00:00",
+   "submissionTime": "2026-12-04T05:35:52+00:00",
+   "sourceDirectory": null,
+   "command": "",
+   "updateStep": null,
+   "notes": {
+    "edges": [
+     {
+      "node": {
+       "name": "notes.txt",
+       "text": "Commit c2c9ad67236949cd7a989c2670d99085d83000c7\nTotal testing time 3917 seconds\n"
+      }
+     }
+    ]
+   }
+  }
+ }
+}
+OK   graphql failed tests with output
+{
+ "data": {
+  "build": {
+   "failedTestsCount": 1,
+   "notRunTestsCount": 0,
+   "tests": {
+    "pageInfo": {
+     "hasNextPage": false,
+     "endCursor": "MQ=="
+    },
+    "edges": [
+     {
+      "node": {
+       "id": "627658207",
+       "name": "PFS.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.bench-noio",
+       "status": "FAILED",
+       "details": "Completed (DIFF)",
+       "output": "2026-12-03 22:30:41: CREATE_NEWCASE PASSED for test 'PFS.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.bench-noio'.\nCommand: /lcrc/soft/climate/e3sm-unified/cime_env_1_10_0/improv/pixi/.pixi/envs/default/bin/python3 /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_prod_bench/E3SM/cime/CIME/scripts/create_newcase.py --case /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/PFS.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.bench-noio.C.JNPBench261203_223033 --res ne30pg2_r05_IcoswISC30E3r5 --compset WCYCL1850 --test --machine chrysalis --compiler intel --project e3sm  --output-root /lcrc/group/e3sm2/e3smtest/scratch/chrys  --workflow default --pesfile /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_prod_bench/E3SM_test_scripts/../E3SM/cime_config/testmods_dirs/config_pes_tests.xml  --srcroot /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_prod_bench/E3SM --driver moab --user-mods-dir /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_prod_bench/E3SM/cime_config/testmods_dirs/bench/noio --walltime 01:09:26\nOutput: Compset longname is 1850SOI_EAM%CMIP6_ELM%CNPRDCTCBCTOP_MPASSI_MPASO_MOSART_SGLC_SWAV\nCompset specification file is /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_prod_bench/E3SM/cime_config/allactive/config_compsets.xml\nAutomatically adding SIAC to compset\nAutomatically adding SESP to compset\nCompset forcing is \nATM component is EAM with complete set of E3SM atmospheric mods for V3 (80 layers, P3, ZM  with convective microphysics, chemUCI, Linozv3, MAM5 and VBS SOA): CMIP6 forcings:\nLND component is ELM with :CN :C-N-P, nutrient competition via relative demand, ctc soil cascade with black carbon deposition :C-N-P, nutrient competition via relative demand, ctc soil cascade with black carbon deposition and subgrid solar radiation parameterization :\nICE component is MPAS seaice:\nOCN component is mpas ocean default:\nROF component is MOSART:\nGLC component is Stub glacier (land ice) component\nWAV component is Stub wave component\nIAC component is Stub iac component\nESP component is Stub external system processing (ESP) component\nMachine is chrysalis\nPes setting: grid match    is a%ne30np4.pg.+_oi%IcoswISC30E3r5 \nPes setting: machine match is chrysalis \nPes setting: compset_match is .*EAM.+ELM.+MPASSI.+MPASO.+MOSART.+SGLC.+_SESP$ \nPes setting: grid          is a%ne30np4.pg2_l%r05_oi%IcoswISC30E3r5_r%r05_g%null_w%null_z%null_m%IcoswISC30E3r5 \nPes setting: compset       is 1850SOI_EAM%CMIP6_ELM%CNPRDCTCBCTOP_MPASSI_MPASO_MOSART_SGLC_SWAV_SIAC_SESP \nPes setting: tasks       is {'NTASKS_ATM': 320, 'NTASKS_LND': 320, 'NTASKS_ROF': 320, 'NTASKS_ICE': 320, 'NTASKS_OCN': 64, 'NTASKS_CPL': 320} \nPes setting: threads     is {} \nPes setting: rootpe      is {'ROOTPE_OCN': 320} \nPes setting: pstrid      is {} \nPes setting: excl_stride is {} \nPes other settings: {}\nPes other settings append: {}\nPes comments: tests+chrysalis: -compset WCYCL* -res ne30pg*IcoswISC30E3r5 on 6 nodes pure-MPI \nsetting additional fields from config_pes: {}, append {}\n Compset is: 1850SOI_EAM%CMIP6_ELM%CNPRDCTCBCTOP_MPASSI_MPASO_MOSART_SGLC_SWAV_SIAC_SESP \n Grid is: a%ne30np4.pg2_l%r05_oi%IcoswISC30E3r5_r%r05_g%null_w%null_z%null_m%IcoswISC30E3r5 \n Components in compset are: ['eam', 'elm', 'mpassi', 'mpaso', 'mosart', 'sglc', 'swav', 'siac', 'sesp'] \nNo charge_account info available, using value from PROJECT\ne3sm model version found: c2c9ad6723\nBatch_system_type is slurm\njob is case.build USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S\njob is case.test USER_REQUESTED_WALLTIME 01:09:26 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S\njob is case.post_run_io USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S\njob is case.st_archive USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S\n Creating Case directory /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/PFS.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.bench-noio.C.JNPBench261203_223033\nAdding user mods directory /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_prod_bench/E3SM/cime_config/testmods_dirs/bench/noio\nRUN: /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/PFS.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.bench-noio.C.JNPBench261203_223033/shell_commands\nFROM: /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/PFS.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.bench-noio.C.JNPBench261203_223033\nDeprecated \"arg\" node detected in /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/PFS.ne30pg2_r05_IcoswISC30E3r5.W
