@@ -1,0 +1,362 @@
+2026-12-03 00:26:37: CREATE_NEWCASE PASSED for test 'ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu'.
+Command: /projects/sems/install/rhel9-x86_64/sems/utility/gcc/11.5.0/python/3.13.5/bmsw6hg/bin/python3 /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/cime/CIME/scripts/create_newcase.py --case /home/e3sm-jenkins/acme/scratch/J/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261203_002505 --res ne4pg2_oQU240 --compset WCYCLXX1850NS-OMEGA --test --machine mappy --compiler gnu --workflow default --srcroot /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM --driver moab --walltime 0:45:00
+Output: Compset longname is 1850%CMIP7_SCREAM_ELM%CNPRDCTCBCTOP_MPASSI_OMEGA_MOSART_SGLC_SWAV
+Compset specification file is /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/cime_config/allactive/config_compsets.xml
+Automatically adding SIAC to compset
+Automatically adding SESP to compset
+Compset forcing is 
+ATM component is scream default
+LND component is ELM with :CN :C-N-P, nutrient competition via relative demand, ctc soil cascade with black carbon deposition :C-N-P, nutrient competition via relative demand, ctc soil cascade with black carbon deposition and subgrid solar radiation parameterization :
+ICE component is MPAS seaice:
+OCN component is omega ocean default:
+ROF component is MOSART:
+GLC component is Stub glacier (land ice) component
+WAV component is Stub wave component
+IAC component is Stub iac component
+ESP component is Stub external system processing (ESP) component
+Pes     specification file is /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/cime_config/allactive/config_pesall.xml
+Machine is mappy
+Pes setting: grid          is a%ne4np4.pg2_l%ne4np4.pg2_oi%oQU240_r%r05_g%null_w%null_z%null_m%oQU240 
+Pes setting: compset       is 1850%CMIP7_SCREAM_ELM%CNPRDCTCBCTOP_MPASSI_OMEGA_MOSART_SGLC_SWAV_SIAC_SESP 
+Pes setting: tasks       is {'NTASKS_ATM': -1, 'NTASKS_LND': -1, 'NTASKS_ROF': -1, 'NTASKS_ICE': -1, 'NTASKS_OCN': -1, 'NTASKS_GLC': -1, 'NTASKS_WAV': -1, 'NTASKS_CPL': -1} 
+Pes setting: threads     is {} 
+Pes setting: rootpe      is {} 
+Pes setting: pstrid      is {} 
+Pes setting: excl_stride is {} 
+Pes other settings: {}
+Pes other settings append: {}
+Pes comments: allactive: any grid, any compset, any machine, any pesize, 1 node
+setting additional fields from config_pes: {}, append {}
+ Compset is: 1850%CMIP7_SCREAM_ELM%CNPRDCTCBCTOP_MPASSI_OMEGA_MOSART_SGLC_SWAV_SIAC_SESP 
+ Grid is: a%ne4np4.pg2_l%ne4np4.pg2_oi%oQU240_r%r05_g%null_w%null_z%null_m%oQU240 
+ Components in compset are: ['scream', 'elm', 'mpassi', 'omega', 'mosart', 'sglc', 'swav', 'siac', 'sesp'] 
+No project info available
+No charge_account info available, using value from PROJECT
+e3sm model version found: b6f26158f8
+Batch_system_type is slurm_single_node
+job is case.build USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.test USER_REQUESTED_WALLTIME 0:45:00 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.post_run_io USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.st_archive USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+ Creating Case directory /home/e3sm-jenkins/acme/scratch/J/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261203_002505
+Deprecated "arg" node detected in /home/e3sm-jenkins/acme/scratch/J/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261203_002505/env_batch.xml, check files /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /home/e3sm-jenkins/acme/scratch/J/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261203_002505/env_batch.xml, check files /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /home/e3sm-jenkins/acme/scratch/J/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261203_002505/env_batch.xml, check files /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /home/e3sm-jenkins/acme/scratch/J/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261203_002505/env_batch.xml, check files /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/cime_config/machines/config_batch.xml
+
+ ---------------------------------------------------
+2026-12-03 00:26:44: SETUP PASSED for test 'ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu'.
+Command: ./case.setup
+Output: WARNING: Found difference in test STOP_N: case: 3 original value 5
+Setting resource.RLIMIT_STACK to -1 from (8388608, -1)
+job is case.test USER_REQUESTED_WALLTIME 0:45:00 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+Creating batch scripts
+Writing case.build script from input template /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/cime_config/machines/template.case.build
+Creating file .case.build
+Writing case.test script from input template /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/cime_config/machines/template.case.test
+Creating file .case.test
+Writing case.post_run_io script from input template /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/cime_config/machines/template.post_run_io
+Creating file .case.post_run_io
+Writing case.st_archive script from input template /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/cime_config/machines/template.st_archive
+Creating file case.st_archive
+Creating user_nl_xxx files for components and cpl
+If an old case build already exists, might want to run 'case.build --clean' before building
+Generating component namelists as part of setup
+  2026-12-03 00:26:40 atm 
+Create namelist for component scream
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/components/eamxx//cime_config/buildnml
+Regenerating /home/e3sm-jenkins/acme/scratch/J/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261203_002505/namelist_scream.xml. Manual edits will be lost.
+  2026-12-03 00:26:41 lnd 
+Create namelist for component elm
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/components/elm/cime_config/buildnml
+  2026-12-03 00:26:41 ice 
+Create namelist for component mpassi
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/components/mpas-seaice/cime_config/buildnml
+  2026-12-03 00:26:42 ocn 
+Create namelist for component omega
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/components/omega/cime_config/buildnml
+  2026-12-03 00:26:43 rof 
+Create namelist for component mosart
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/components/mosart//cime_config/buildnml
+MOSART::buildnml compset  1850%CMIP7_SCREAM_ELM%CNPRDCTCBCTOP_MPASSI_OMEGA_MOSART_SGLC_SWAV_SIAC_SESP
+False
+MOSART::buildnml final infile_text is: 
+  2026-12-03 00:26:43 glc 
+Create namelist for component sglc
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/components/stub_comps/sglc/cime_config/buildnml
+  2026-12-03 00:26:43 wav 
+Create namelist for component swav
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/components/stub_comps/swav/cime_config/buildnml
+  2026-12-03 00:26:43 iac 
+Create namelist for component siac
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/components/stub_comps/siac/cime_config/buildnml
+  2026-12-03 00:26:43 esp 
+Create namelist for component sesp
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/components/stub_comps/sesp/cime_config/buildnml
+  2026-12-03 00:26:43 cpl 
+Create namelist for component drv
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/driver-moab/cime_config/buildnml
+You can now run './preview_run' to get more info on how your case will be run
+Setting up test for ERS in directory /home/e3sm-jenkins/acme/scratch/J/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261203_002505
+File not found: atm2ocn_fmapname = /sems-data-store/ACME/inputdata/cpl/gridmaps/ne4pg2/map_ne4pg2_to_oQU240_traave.20260921.nc, will attempt to download in check_input_data phase
+File not found: atm2ocn_smapname = /sems-data-store/ACME/inputdata/cpl/gridmaps/ne4pg2/map_ne4pg2_to_oQU240_trbilin.20260921.nc, will attempt to download in check_input_data phase
+File not found: atm2ocn_vmapname = /sems-data-store/ACME/inputdata/cpl/gridmaps/ne4pg2/map_ne4pg2_to_oQU240_trbilin.20260921.nc, will attempt to download in check_input_data phase
+File not found: ocn2atm_fmapname = /sems-data-store/ACME/inputdata/cpl/gridmaps/oQU240/map_oQU240_to_ne4pg2_traave.20260921.nc, will attempt to download in check_input_data phase
+File not found: ocn2atm_smapname = /sems-data-store/ACME/inputdata/cpl/gridmaps/oQU240/map_oQU240_to_ne4pg2_traave.20260921.nc, will attempt to download in check_input_data phase
+File not found: atm2ice_fmapname = /sems-data-store/ACME/inputdata/cpl/gridmaps/ne4pg2/map_ne4pg2_to_oQU240_traave.20260921.nc, will attempt to download in check_input_data phase
+File not found: atm2ice_smapname = /sems-data-store/ACME/inputdata/cpl/gridmaps/ne4pg2/map_ne4pg2_to_oQU240_trbilin.20260921.nc, will attempt to download in check_input_data phase
+File not found: atm2ice_vmapname = /sems-data-store/ACME/inputdata/cpl/gridmaps/ne4pg2/map_ne4pg2_to_oQU240_trbilin.20260921.nc, will attempt to download in check_input_data phase
+File not found: ice2atm_fmapname = /sems-data-store/ACME/inputdata/cpl/gridmaps/oQU240/map_oQU240_to_ne4pg2_traave.20260921.nc, will attempt to download in check_input_data phase
+File not found: ice2atm_smapname = /sems-data-store/ACME/inputdata/cpl/gridmaps/oQU240/map_oQU240_to_ne4pg2_traave.20260921.nc, will attempt to download in check_input_data phase
+File not found: rof2ocn_liq_rmapname = /sems-data-store/ACME/inputdata/cpl/cpl6/map_r05_to_oQU240_nn.160714.nc, will attempt to download in check_input_data phase
+File not found: rof2ocn_ice_rmapname = /sems-data-store/ACME/inputdata/cpl/cpl6/map_r05_to_oQU240_nn.160714.nc, will attempt to download in check_input_data phase
+   NOTE: ignoring setting of lnd2ocn_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of lnd2ocn_smapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_smapname=idmap in seq_maps.rc
+
+ ---------------------------------------------------
+2026-12-03 00:26:44: NLCOMP
+Missing baseline namelist '/sems-data-store/ACME/baselines/mappy/gnu/master/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu/CaseDocs/omega.yml'
+Missing baseline namelist '/sems-data-store/ACME/baselines/mappy/gnu/master/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu/CaseDocs/cpl_modelio.nml'
+Missing baseline namelist '/sems-data-store/ACME/baselines/mappy/gnu/master/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu/CaseDocs/atm_modelio.nml'
+Missing baseline namelist '/sems-data-store/ACME/baselines/mappy/gnu/master/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu/CaseDocs/lnd_modelio.nml'
+Missing baseline namelist '/sems-data-store/ACME/baselines/mappy/gnu/master/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu/CaseDocs/ice_modelio.nml'
+Missing baseline namelist '/sems-data-store/ACME/baselines/mappy/gnu/master/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu/CaseDocs/ocn_modelio.nml'
+Missing baseline namelist '/sems-data-store/ACME/baselines/mappy/gnu/master/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu/CaseDocs/rof_modelio.nml'
+Missing baseline namelist '/sems-data-store/ACME/baselines/mappy/gnu/master/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu/CaseDocs/glc_modelio.nml'
+Missing baseline namelist '/sems-data-store/ACME/baselines/mappy/gnu/master/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu/CaseDocs/wav_modelio.nml'
+Missing baseline namelist '/sems-data-store/ACME/baselines/mappy/gnu/master/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu/CaseDocs/iac_modelio.nml'
+Missing baseline namelist '/sems-data-store/ACME/baselines/mappy/gnu/master/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu/CaseDocs/esp_modelio.nml'
+Missing baseline namelist '/sems-data-store/ACME/baselines/mappy/gnu/master/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu/CaseDocs/lnd_in'
+Missing baseline namelist '/sems-data-store/ACME/baselines/mappy/gnu/master/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu/CaseDocs/mpassi_in'
+Missing baseline namelist '/sems-data-store/ACME/baselines/mappy/gnu/master/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu/CaseDocs/mosart_in'
+Missing baseline namelist '/sems-data-store/ACME/baselines/mappy/gnu/master/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu/CaseDocs/drv_in'
+Missing baseline namelist '/sems-data-store/ACME/baselines/mappy/gnu/master/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu/CaseDocs/seq_maps.rc'
+
+ ---------------------------------------------------
+2026-12-03 00:32:14: SHAREDLIB_BUILD PASSED for test 'ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu'.
+Command: ./case.build --sharedlib-only
+Output: WARNING: Found difference in test STOP_N: case: 3 original value 5
+Building case in directory /home/e3sm-jenkins/acme/scratch/J/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261203_002505
+sharedlib_only is True
+model_only is False
+Setting resource.RLIMIT_STACK to -1 from (8388608, -1)
+Generating component namelists as part of build
+  2026-12-03 00:26:45 atm 
+Create namelist for component scream
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/components/eamxx//cime_config/buildnml
+Regenerating /home/e3sm-jenkins/acme/scratch/J/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261203_002505/namelist_scream.xml. Manual edits will be lost.
+  2026-12-03 00:26:46 lnd 
+Create namelist for component elm
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/components/elm/cime_config/buildnml
+  2026-12-03 00:26:46 ice 
+Create namelist for component mpassi
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/components/mpas-seaice/cime_config/buildnml
+  2026-12-03 00:26:46 ocn 
+Create namelist for component omega
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/components/omega/cime_config/buildnml
+  2026-12-03 00:26:46 rof 
+Create namelist for component mosart
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/components/mosart//cime_config/buildnml
+MOSART::buildnml compset  1850%CMIP7_SCREAM_ELM%CNPRDCTCBCTOP_MPASSI_OMEGA_MOSART_SGLC_SWAV_SIAC_SESP
+False
+MOSART::buildnml final infile_text is: 
+  2026-12-03 00:26:47 glc 
+Create namelist for component sglc
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/components/stub_comps/sglc/cime_config/buildnml
+  2026-12-03 00:26:47 wav 
+Create namelist for component swav
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/components/stub_comps/swav/cime_config/buildnml
+  2026-12-03 00:26:47 iac 
+Create namelist for component siac
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/components/stub_comps/siac/cime_config/buildnml
+  2026-12-03 00:26:47 esp 
+Create namelist for component sesp
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/components/stub_comps/sesp/cime_config/buildnml
+  2026-12-03 00:26:47 cpl 
+Create namelist for component drv
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/driver-moab/cime_config/buildnml
+libs from case_support_libraries ['gptl', 'mct', 'spio', 'csm_share', 'ekat']
+Building gptl with output to file /home/e3sm-jenkins/acme/scratch/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261203_002505/bld/gptl.bldlog.261203-002645
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/share/build/buildlib.gptl
+Component gptl build complete with 1 warnings
+Building mct with output to file /home/e3sm-jenkins/acme/scratch/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261203_002505/bld/mct.bldlog.261203-002645
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/share/build/buildlib.mct
+Component mct build complete with 48 warnings
+Building spio with output to file /home/e3sm-jenkins/acme/scratch/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261203_002505/bld/spio.bldlog.261203-002645
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/share/build/buildlib.spio
+Building csm_share with output to file /home/e3sm-jenkins/acme/scratch/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261203_002505/bld/csm_share.bldlog.261203-002645
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/share/build/buildlib.csm_share
+Building ekat with output to file /home/e3sm-jenkins/acme/scratch/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261203_002505/bld/ekat.bldlog.261203-002645
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/share/build/buildlib.ekat
+build_indv complete
+Building test for ERS in directory /home/e3sm-jenkins/acme/scratch/J/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261203_002505
+File not found: atm2ocn_fmapname = /sems-data-store/ACME/inputdata/cpl/gridmaps/ne4pg2/map_ne4pg2_to_oQU240_traave.20260921.nc, will attempt to download in check_input_data phase
+File not found: atm2ocn_smapname = /sems-data-store/ACME/inputdata/cpl/gridmaps/ne4pg2/map_ne4pg2_to_oQU240_trbilin.20260921.nc, will attempt to download in check_input_data phase
+File not found: atm2ocn_vmapname = /sems-data-store/ACME/inputdata/cpl/gridmaps/ne4pg2/map_ne4pg2_to_oQU240_trbilin.20260921.nc, will attempt to download in check_input_data phase
+File not found: ocn2atm_fmapname = /sems-data-store/ACME/inputdata/cpl/gridmaps/oQU240/map_oQU240_to_ne4pg2_traave.20260921.nc, will attempt to download in check_input_data phase
+File not found: ocn2atm_smapname = /sems-data-store/ACME/inputdata/cpl/gridmaps/oQU240/map_oQU240_to_ne4pg2_traave.20260921.nc, will attempt to download in check_input_data phase
+File not found: atm2ice_fmapname = /sems-data-store/ACME/inputdata/cpl/gridmaps/ne4pg2/map_ne4pg2_to_oQU240_traave.20260921.nc, will attempt to download in check_input_data phase
+File not found: atm2ice_smapname = /sems-data-store/ACME/inputdata/cpl/gridmaps/ne4pg2/map_ne4pg2_to_oQU240_trbilin.20260921.nc, will attempt to download in check_input_data phase
+File not found: atm2ice_vmapname = /sems-data-store/ACME/inputdata/cpl/gridmaps/ne4pg2/map_ne4pg2_to_oQU240_trbilin.20260921.nc, will attempt to download in check_input_data phase
+File not found: ice2atm_fmapname = /sems-data-store/ACME/inputdata/cpl/gridmaps/oQU240/map_oQU240_to_ne4pg2_traave.20260921.nc, will attempt to download in check_input_data phase
+File not found: ice2atm_smapname = /sems-data-store/ACME/inputdata/cpl/gridmaps/oQU240/map_oQU240_to_ne4pg2_traave.20260921.nc, will attempt to download in check_input_data phase
+File not found: rof2ocn_liq_rmapname = /sems-data-store/ACME/inputdata/cpl/cpl6/map_r05_to_oQU240_nn.160714.nc, will attempt to download in check_input_data phase
+File not found: rof2ocn_ice_rmapname = /sems-data-store/ACME/inputdata/cpl/cpl6/map_r05_to_oQU240_nn.160714.nc, will attempt to download in check_input_data phase
+   NOTE: ignoring setting of lnd2ocn_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of lnd2ocn_smapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_smapname=idmap in seq_maps.rc
+
+ ---------------------------------------------------
+2026-12-03 00:38:23: MODEL_BUILD PASSED for test 'ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu'.
+Command: ./case.build --model-only
+Output: WARNING: Found difference in test STOP_N: case: 3 original value 5
+Building case in directory /home/e3sm-jenkins/acme/scratch/J/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261203_002505
+sharedlib_only is False
+model_only is True
+Setting resource.RLIMIT_STACK to -1 from (8388608, -1)
+building scream
+scream cmake options: ' -DSCREAM_NP=4 -DSCREAM_NUM_TRACERS=10 -DSCREAM_NUM_VERTICAL_LEV=128 -DSCREAM_DYN_TARGET=theta-l_kokkos -DSCREAM_CIME_BUILD=ON'
+building omega
+omega cmake options: ' -DOMEGA_BUILD_MODE=E3SM -DOMEGA_METIS_ROOT="/sems-data-store/ACME/mappy/metis" -DOMEGA_PARMETIS_ROOT="/sems-data-store/ACME/mappy/parmetis" -DOMEGA_MOAB_ROOT="/sems-data-store/ACME/mappy/moab"'
+Configuring full e3sm model with output to file /home/e3sm-jenkins/acme/scratch/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261203_002505/bld/e3sm.bldlog.261203-003338
+   Calling cmake directly, see top of log file for specific call
+Building e3sm model with output to file /home/e3sm-jenkins/acme/scratch/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261203_002505/bld/e3sm.bldlog.261203-003338
+   Calling make, see top of log file for specific call
+Total build time: 284.779166 seconds
+MODEL BUILD HAS FINISHED SUCCESSFULLY
+build_indv complete
+Building test for ERS in directory /home/e3sm-jenkins/acme/scratch/J/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261203_002505
+
+ ---------------------------------------------------
+2026-12-03 00:38:33: SUBMIT PASSED for test 'ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu'.
+Command: ./case.submit --skip-preview-namelist
+Output: Checking that inputdata is available as part of case submission
+Setting resource.RLIMIT_STACK to -1 from (8388608, -1)
+Loading input file list: 'Buildconf/mpassi.input_data_list'
+Loading input file list: 'Buildconf/omega.input_data_list'
+Loading input file list: 'Buildconf/scream.input_data_list'
+Loading input file list: 'Buildconf/elm.input_data_list'
+Model elm missing file stream_fldfilename_popdens = '/sems-data-store/ACME/inputdata/lnd/clm2/firedata/elmforc.popden_cmip7_gr_0.5x0.5_simyr1850-2025_c251024.nc'
+Loading input file list: 'Buildconf/mosart.input_data_list'
+Loading input file list: 'Buildconf/cpl.input_data_list'
+Model cpl missing file atm2ocn_fmapname = '/sems-data-store/ACME/inputdata/cpl/gridmaps/ne4pg2/map_ne4pg2_to_oQU240_traave.20260921.nc'
+Model cpl missing file atm2ocn_smapname = '/sems-data-store/ACME/inputdata/cpl/gridmaps/ne4pg2/map_ne4pg2_to_oQU240_trbilin.20260921.nc'
+Model cpl missing file atm2ocn_vmapname = '/sems-data-store/ACME/inputdata/cpl/gridmaps/ne4pg2/map_ne4pg2_to_oQU240_trbilin.20260921.nc'
+Model cpl missing file ocn2atm_fmapname = '/sems-data-store/ACME/inputdata/cpl/gridmaps/oQU240/map_oQU240_to_ne4pg2_traave.20260921.nc'
+Model cpl missing file ocn2atm_smapname = '/sems-data-store/ACME/inputdata/cpl/gridmaps/oQU240/map_oQU240_to_ne4pg2_traave.20260921.nc'
+Model cpl missing file atm2ice_fmapname = '/sems-data-store/ACME/inputdata/cpl/gridmaps/ne4pg2/map_ne4pg2_to_oQU240_traave.20260921.nc'
+Model cpl missing file atm2ice_smapname = '/sems-data-store/ACME/inputdata/cpl/gridmaps/ne4pg2/map_ne4pg2_to_oQU240_trbilin.20260921.nc'
+Model cpl missing file atm2ice_vmapname = '/sems-data-store/ACME/inputdata/cpl/gridmaps/ne4pg2/map_ne4pg2_to_oQU240_trbilin.20260921.nc'
+Model cpl missing file ice2atm_fmapname = '/sems-data-store/ACME/inputdata/cpl/gridmaps/oQU240/map_oQU240_to_ne4pg2_traave.20260921.nc'
+Model cpl missing file ice2atm_smapname = '/sems-data-store/ACME/inputdata/cpl/gridmaps/oQU240/map_oQU240_to_ne4pg2_traave.20260921.nc'
+Model cpl missing file rof2ocn_liq_rmapname = '/sems-data-store/ACME/inputdata/cpl/cpl6/map_r05_to_oQU240_nn.160714.nc'
+Model cpl missing file rof2ocn_ice_rmapname = '/sems-data-store/ACME/inputdata/cpl/cpl6/map_r05_to_oQU240_nn.160714.nc'
+Checking server https://web.lcrc.anl.gov/public/e3sm/inputdata/ with protocol wget
+Setting resource.RLIMIT_STACK to -1 from (-1, -1)
+Using protocol wget with user  and passwd 
+Loading input file list: 'Buildconf/mpassi.input_data_list'
+Loading input file list: 'Buildconf/omega.input_data_list'
+Loading input file list: 'Buildconf/scream.input_data_list'
+Loading input file list: 'Buildconf/elm.input_data_list'
+Model elm missing file stream_fldfilename_popdens = '/sems-data-store/ACME/inputdata/lnd/clm2/firedata/elmforc.popden_cmip7_gr_0.5x0.5_simyr1850-2025_c251024.nc'
+Trying to download file: 'lnd/clm2/firedata/elmforc.popden_cmip7_gr_0.5x0.5_simyr1850-2025_c251024.nc' to path '/sems-data-store/ACME/inputdata/lnd/clm2/firedata/elmforc.popden_cmip7_gr_0.5x0.5_simyr1850-2025_c251024.nc' using WGET protocol.
+SUCCESS
+
+Loading input file list: 'Buildconf/mosart.input_data_list'
+Loading input file list: 'Buildconf/cpl.input_data_list'
+Model cpl missing file atm2ocn_fmapname = '/sems-data-store/ACME/inputdata/cpl/gridmaps/ne4pg2/map_ne4pg2_to_oQU240_traave.20260921.nc'
+Trying to download file: 'cpl/gridmaps/ne4pg2/map_ne4pg2_to_oQU240_traave.20260921.nc' to path '/sems-data-store/ACME/inputdata/cpl/gridmaps/ne4pg2/map_ne4pg2_to_oQU240_traave.20260921.nc' using WGET protocol.
+SUCCESS
+
+Model cpl missing file atm2ocn_smapname = '/sems-data-store/ACME/inputdata/cpl/gridmaps/ne4pg2/map_ne4pg2_to_oQU240_trbilin.20260921.nc'
+Trying to download file: 'cpl/gridmaps/ne4pg2/map_ne4pg2_to_oQU240_trbilin.20260921.nc' to path '/sems-data-store/ACME/inputdata/cpl/gridmaps/ne4pg2/map_ne4pg2_to_oQU240_trbilin.20260921.nc' using WGET protocol.
+SUCCESS
+
+Model cpl missing file ocn2atm_fmapname = '/sems-data-store/ACME/inputdata/cpl/gridmaps/oQU240/map_oQU240_to_ne4pg2_traave.20260921.nc'
+Trying to download file: 'cpl/gridmaps/oQU240/map_oQU240_to_ne4pg2_traave.20260921.nc' to path '/sems-data-store/ACME/inputdata/cpl/gridmaps/oQU240/map_oQU240_to_ne4pg2_traave.20260921.nc' using WGET protocol.
+SUCCESS
+
+Model cpl missing file rof2ocn_liq_rmapname = '/sems-data-store/ACME/inputdata/cpl/cpl6/map_r05_to_oQU240_nn.160714.nc'
+Trying to download file: 'cpl/cpl6/map_r05_to_oQU240_nn.160714.nc' to path '/sems-data-store/ACME/inputdata/cpl/cpl6/map_r05_to_oQU240_nn.160714.nc' using WGET protocol.
+SUCCESS
+
+Check case OK
+Submitting job script sbatch --time 00:45:00 -p batch /home/e3sm-jenkins/acme/scratch/J/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261203_002505/.case.test --skip-preview-namelist
+Submitted job id is 2872186
+Submitted job case.test with id 2872186
+Model elm no file specified for finidat
+Connection established with nonzero code 0
+Model elm no file specified for finidat
+submit_jobs case.build
+Submit job case.test
+
+ ---------------------------------------------------
+2026-12-03 02:52:00: Copying hist files to suffix 'base'
+  Copying hist files for model 'cpl'
+    Copying '/home/e3sm-jenkins/acme/scratch/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261203_002505/run/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261203_002505.cpl.hi.0001-01-04-00000.nc' to '/home/e3sm-jenkins/acme/scratch/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261203_002505/run/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261203_002505.cpl.hi.0001-01-04-00000.nc.base'
+
+ ---------------------------------------------------
+2026-12-03 02:52:47: Copying hist files to suffix 'rest'
+  Copying hist files for model 'cpl'
+    Copying '/home/e3sm-jenkins/acme/scratch/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261203_002505/run/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261203_002505.cpl.hi.0001-01-04-00000.nc' to '/home/e3sm-jenkins/acme/scratch/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261203_002505/run/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261203_002505.cpl.hi.0001-01-04-00000.nc.rest'
+
+ ---------------------------------------------------
+2026-12-03 02:52:48: Comparing hists for case 'ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261203_002505' dir1='/home/e3sm-jenkins/acme/scratch/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261203_002505/run', suffix1='base',  dir2='/home/e3sm-jenkins/acme/scratch/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261203_002505/run' suffix2='rest'
+  comparing model 'scream'
+    no hist files found for model scream
+  comparing model 'elm'
+    no hist files found for model elm
+  comparing model 'sglc'
+    no hist files found for model sglc
+  comparing model 'swav'
+    no hist files found for model swav
+  comparing model 'siac'
+    no hist files found for model siac
+  comparing model 'sesp'
+    no hist files found for model sesp
+  comparing model 'cpl'
+    ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261203_002505.cpl.hi.0001-01-04-00000.nc.base matched ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261203_002505.cpl.hi.0001-01-04-00000.nc.rest
+PASS
+ ---------------------------------------------------
+2026-12-03 02:52:48: compared suffixes suffix1 'base' suffix2 'rest'
+
+tail -n20 /home/e3sm-jenkins/acme/scratch/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261203_002505/run/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261203_002505.cpl.hi.0001-01-04-00000.nc.base.cprnc.out
+
+                7153   0.000000000000000E+00   0.000000000000000E+00
+                7153   0.000000000000000E+00   0.000000000000000E+00
+                7153  (     1,     1,     1) (     1,     1,     1)
+          avg abs field values:    0.000000000000000E+00
+                                   0.000000000000000E+00
+************************************************************************************************************************************
+  
+SUMMARY of cprnc:
+ A total number of    460 fields were compared
+          of which      0 had non-zero differences
+               and      0 had differences in fill patterns
+               and      0 had different dimension sizes
+               and      0 had different data types
+ A total number of      0 fields could not be analyzed
+ A total number of      0 time-varying fields on file 1 were not found on file 2.
+ A total number of      0 time-constant fields on file 1 were not found on file 2.
+ A total number of      0 time-varying fields on file 2 were not found on file 1.
+ A total number of      0 time-constant fields on file 2 were not found on file 1.
+  diff_test: the two files seem to be IDENTICAL 
+  
+
+ ---------------------------------------------------
+2026-12-03 02:52:48: ERROR BFAIL baseline directory '/sems-data-store/ACME/baselines/mappy/gnu/master/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu' does not exist
+
+============ BASELINE COMPARE SYNOPSIS =============
+master: ERROR BFAIL baseline directory '/sems-data-store/ACME/baselines/mappy/gnu/master/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu' does not exist
+====================================================
+
+ ---------------------------------------------------
+2026-12-03 02:52:48: Found 1 memory usage samples, need atleast 4
+ ---------------------------------------------------
+2026-12-03 02:52:48: Could not compare throughput to baseline, as baseline had no value.
+ ---------------------------------------------------
+2026-12-03 02:52:48: insufficient data for memleak test
+ ---------------------------------------------------

@@ -1,0 +1,264 @@
+Command
+  '/home/runner/_work/E3SM/E3SM/components/eamxx/ctest-build/ghci-cuda/full_debug/externals/cprnc/cprnc /home/runner/_work/E3SM/E3SM/components/eamxx/ctest-build/ghci-cuda/full_debug/tests/single-process/homme/homme_standalone_output.INSTANT.nsteps_x4.np2.2021-10-12-45000.nc /projects/e3sm/data/baselines/scream/ghci-cuda/full_debug/data/homme_standalone_output.INSTANT.nsteps_x4.np2.2021-10-12-45000.nc'
+reported differences between the files. Here's the output from cprnc:
+
+ file 1=/home/runner/_work/E3SM/E3SM/components/eamxx/ctest-build/ghci-cuda/full_debug/tests/single-process/homme/homme_standalone_output.INSTANT.nsteps_x4.np2.2021-10-12-45000.nc
+ file 2=/projects/e3sm/data/baselines/scream/ghci-cuda/full_debug/data/homme_standalone_output.INSTANT.nsteps_x4.np2.2021-10-12-45000.nc
+ CASE 1 : EAMxx
+ CASE 2 : EAMxx
+ Attribute git_version from file1: 3c87c4fa992e43c14e8c3e7bde649fc099091383 does not match that found on file2: 87a98836ef6c89550f8857d0e2e1478a30e37b4d
+ Attribute hostname from file1: b08df45e5e98 does not match that found on file2: 960aae582153
+ Attribute history from file1: created on Sat Dec  5 08:55:12 2026 does not match that found on file2: created on Fri Dec  4 16:15:49 2026
+ Dimension time matches
+ Dimension dim2 matches
+ Dimension ilev matches
+ Dimension lev matches
+ Dimension ncol matches
+ P0   
+ area   (ncol)
+                 218  (    11) (     1)
+                 218   0.102454528212547E+00   0.989271141588688E-02
+                 218   0.102454528212547E+00   0.989271141588688E-02
+                 218  (    11) (     1)
+          avg abs field values:    5.764388293027878E-02
+                                   5.764388293027878E-02
+ hyai   (ilev)
+                  73  (    35) (    71)
+                  73   0.179385825991631E+00   0.000000000000000E+00
+                  73   0.179385825991631E+00   0.000000000000000E+00
+                  73  (    35) (    71)
+          avg abs field values:    6.226051598787308E-02
+                                   6.226051598787308E-02
+ hyam   (lev)
+                  72  (    34) (    71)
+                  72   0.178544789552689E+00   0.000000000000000E+00
+                  72   0.178544789552689E+00   0.000000000000000E+00
+                  72  (    34) (    71)
+          avg abs field values:    6.312456727027893E-02
+                                   6.312456727027893E-02
+ hybi   (ilev)
+                  73  (    73) (     1)
+                  73   0.100000000000000E+01   0.000000000000000E+00
+                  73   0.100000000000000E+01   0.000000000000000E+00
+                  73  (    73) (     1)
+          avg abs field values:    3.213712275028229E-01
+                                   3.213712275028229E-01
+ hybm   (lev)
+                  72  (    72) (     1)
+                  72   0.998496413230896E+00   0.000000000000000E+00
+                  72   0.998496413230896E+00   0.000000000000000E+00
+                  72  (    72) (     1)
+          avg abs field values:    3.188903331756592E-01
+                                   3.188903331756592E-01
+ ilev   (ilev)
+                  73  (    73) (     1)
+                  73   0.100000000000000E+04   0.100000001490116E+00
+                  73   0.100000000000000E+04   0.100000001490116E+00
+                  73  (    73) (     1)
+          avg abs field values:    3.836317749023438E+02
+                                   3.836317749023438E+02
+ lat   (ncol)
+                 218  (   202) (   177)
+                 218   0.900000000000000E+02  -0.900000000000000E+02
+                 218   0.900000000000000E+02  -0.900000000000000E+02
+                 218  (   202) (   177)
+          avg abs field values:    3.240985870361328E+01
+                                   3.240985870361328E+01
+ lev   (lev)
+                  72  (    72) (     1)
+                  72   0.998496459960938E+03   0.123825415968895E+00
+                  72   0.998496459960938E+03   0.123825415968895E+00
+                  72  (    72) (     1)
+          avg abs field values:    3.820149536132812E+02
+                                   3.820149536132812E+02
+ lon   (ncol)
+                 218  (     3) (     4)
+                 218   0.347562316894531E+03   0.000000000000000E+00
+                 218   0.347562316894531E+03   0.000000000000000E+00
+                 218  (     3) (     4)
+          avg abs field values:    1.692660522460938E+02
+                                   1.692660522460938E+02
+ time   (time)  t_index =      1     1
+                   1  (     1) (     1)
+                   1   0.000000000000000E+00   0.000000000000000E+00
+                   1   0.000000000000000E+00   0.000000000000000E+00
+                   1  (     1) (     1)
+          avg abs field values:    0.000000000000000E+00
+                                   0.000000000000000E+00
+ T_mid   (lev,ncol,time)  t_index =      1     1
+               15696  (     0,   154,     1) (    25,   113,     1)
+               15696   0.301112121582031E+03   0.184807342529297E+03
+               15696   0.301112121582031E+03   0.184807342529297E+03
+               15696  (     0,   154,     1) (    25,   113,     1)
+          avg abs field values:    2.431986541748047E+02
+                                   2.431986541748047E+02
+ qv   (lev,ncol,time)  t_index =      1     1
+               15696  (     0,   111,     1) (    26,   102,     1)
+               15696   0.179423838853836E-01   0.795324638147576E-06
+               15696   0.179423838853836E-01   0.795324638147576E-06
+               15696  (     0,   111,     1) (    26,   102,     1)
+          avg abs field values:    2.262690570205450E-03
+                                   2.262690570205450E-03
+ ps   (ncol,time)  t_index =      1     1
+                 218  (   128,     1) (    79,     1)
+                 218   0.101784539062500E+06   0.857658750000000E+05
+                 218   0.101784539062500E+06   0.857658750000000E+05
+                 218  (   128,     1) (    79,     1)
+          avg abs field values:    9.859410937500000E+04
+                                   9.859410937500000E+04
+ p_int   (ilev,ncol,time)  t_index =      1     1
+               15914  (     0,   129,     1) (     1,     1,     1)
+               15914   0.101784539062500E+06   0.100000000000000E+02
+               15914   0.101784539062500E+06   0.100000000000000E+02
+               15914  (     0,   129,     1) (     1,     1,     1)
+          avg abs field values:    3.791097656250000E+04
+                                   3.791097656250000E+04
+ p_mid   (lev,ncol,time)  t_index =      1     1
+               15696  (     0,   129,     1) (     1,     1,     1)
+               15696   0.101631500000000E+06   0.123825416564941E+02
+               15696   0.101631500000000E+06   0.123825416564941E+02
+               15696  (     0,   129,     1) (     1,     1,     1)
+          avg abs field values:    3.775354687500000E+04
+                                   3.775354687500000E+04
+ pseudo_density   (lev,ncol,time)  t_index =      1     1
+               15696  (    47,   128,     1) (     1,     1,     1)
+               15696   0.400983056640625E+04   0.476508188247681E+01
+               15696   0.400983056640625E+04   0.476508188247681E+01
+               15696  (    47,   128,     1) (     1,     1,     1)
+          avg abs field values:    1.369212158203125E+03
+                                   1.369212158203125E+03
+ horiz_winds   (lev,dim2,ncol,time)  t_index =      1     1
+               31392  (     1,     1,   194,     1) (     1,     1,    53,     1)
+               31392   0.807704162597656E+02         -0.547314414978027E+02
+               31392   0.807704162597656E+02         -0.547314414978027E+02
+               31392  (     1,     1,   194,     1) (     1,     1,    53,     1)
+          avg abs field values:    7.979922294616699E+00
+                                   7.979922294616699E+00
+ pseudo_density_dry   (lev,ncol,time)  t_index =      1     1
+               15696  (    47,   128,     1) (     1,     1,     1)
+               15696   0.400506396484375E+04   0.476506996154785E+01
+               15696   0.400506396484375E+04   0.476506996154785E+01
+               15696  (    47,   128,     1) (     1,     1,     1)
+          avg abs field values:    1.365838500976562E+03
+                                   1.365838500976562E+03
+ p_dry_int   (ilev,ncol,time)  t_index =      1     1
+               15914  (     0,   129,     1) (     1,     1,     1)
+               15914   0.101556476562500E+06   0.100000000000000E+02
+               15914   0.101556476562500E+06   0.100000000000000E+02
+               15914  (     0,   129,     1) (     1,     1,     1)
+          avg abs field values:    3.786061718750000E+04
+                                   3.786061718750000E+04
+ p_dry_mid   (lev,ncol,time)  t_index =      1     1
+               15696  (     0,   129,     1) (     1,     1,     1)
+               15696   0.101404734375000E+06   0.123825349807739E+02
+               15696   0.101404734375000E+06   0.123825349807739E+02
+               15696  (     0,   129,     1) (     1,     1,     1)
+          avg abs field values:    3.770421484375000E+04
+                                   3.770421484375000E+04
+ time   (time)  t_index =      2     2
+                   1  (     1) (     1)
+                   1   0.833333333333333E-01   0.833333333333333E-01
+                   1   0.833333333333333E-01   0.833333333333333E-01
+                   1  (     1) (     1)
+          avg abs field values:    8.333333333333333E-02
+                                   8.333333333333333E-02
+ T_mid   (lev,ncol,time)  t_index =      2     2
+        364    15696  (     0,   150,     1) (    25,   113,     1) (     1,    39,     1) (     1,    47,     1)
+               15696   3.029353637695312E+02   1.843966674804688E+02 7.6E-05  2.262371826171875E+02 2.0E-09  2.258926544189453E+02
+               15696   3.029353637695312E+02   1.843966674804688E+02          2.262372589111328E+02          2.258927307128906E+02
+               15696  (     0,   150,     1) (    25,   113,     1)
+          avg abs field values:    2.431817474365234E+02    rms diff: 3.5E-06   avg rel diff(npos):  2.0E-09
+                                   2.431817474365234E+02                        avg decimal digits(ndif):  7.1 worst:  6.5
+ RMS T_mid                            3.4685E-06            NORMALIZED  1.4263E-08
+
+ qv   (lev,ncol,time)  t_index =      2     2
+         12    15696  (     0,   111,     1) (    26,   102,     1) (    36,    50,     1) (    30,    57,     1)
+               15696   1.793066598474979E-02   7.988454058249772E-07 3.6E-12  4.590843309415504E-05 6.7E-11  3.896284397342242E-06
+               15696   1.793066598474979E-02   7.988454058249772E-07          4.590843673213385E-05          3.896283942594891E-06
+               15696  (     0,   111,     1) (    26,   102,     1)
+          avg abs field values:    2.270430326461792E-03    rms diff: 3.1E-14   avg rel diff(npos):  6.7E-11
+                                   2.270430326461792E-03                        avg decimal digits(ndif):  7.1 worst:  6.9
+ RMS qv                               3.0719E-14            NORMALIZED  1.3530E-11
+
+ ps   (ncol,time)  t_index =      2     2
+                 218  (   121,     1) (   185,     1)
+                 218   0.101615960937500E+06   0.939518515625000E+05
+                 218   0.101615960937500E+06   0.939518515625000E+05
+                 218  (   121,     1) (   185,     1)
+          avg abs field values:    9.855600000000000E+04
+                                   9.855600000000000E+04
+ p_int   (ilev,ncol,time)  t_index =      2     2
+          2    15914  (     0,   122,     1) (     1,     1,     1) (    53,   208,     1) (    53,   208,     1)
+               15914   1.016159609375000E+05   1.000000000000000E+01 7.8E-03  6.979200000000000E+04 1.2E-11  6.979200000000000E+04
+               15914   1.016159609375000E+05   1.000000000000000E+01          6.979199218750000E+04          6.979199218750000E+04
+               15914  (     0,   122,     1) (     1,     1,     1)
+          avg abs field values:    3.789875390625000E+04    rms diff: 8.8E-05   avg rel diff(npos):  1.2E-11
+                                   3.789875390625000E+04                        avg decimal digits(ndif):  7.0 worst:  7.0
+ RMS p_int                            8.7582E-05            NORMALIZED  2.3109E-09
+
+ p_mid   (lev,ncol,time)  t_index =      2     2
+               15696  (     0,   122,     1) (     1,     1,     1)
+               15696   0.101463179687500E+06   0.123825416564941E+02
+               15696   0.101463179687500E+06   0.123825416564941E+02
+               15696  (     0,   122,     1) (     1,     1,     1)
+          avg abs field values:    3.774137109375000E+04
+                                   3.774137109375000E+04
+ pseudo_density   (lev,ncol,time)  t_index =      2     2
+               15696  (    47,   121,     1) (     1,     1,     1)
+               15696   0.400171801757812E+04   0.476508188247681E+01
+               15696   0.400171801757812E+04   0.476508188247681E+01
+               15696  (    47,   121,     1) (     1,     1,     1)
+          avg abs field values:    1.368680053710938E+03
+                                   1.368680053710938E+03
+ horiz_winds   (lev,dim2,ncol,time)  t_index =      2     2
+       2909    31392  (     5,     1,    47,     1) (     1,     1,   202,     1) (     1,     1,    39,     1) (     5,     1,   174,     1)
+               31392   1.038430099487305E+02         -9.546480560302734E+01 7.6E-04  9.132871246337891E+01 3.2E-07  2.212575171142817E-03
+               31392   1.038430099487305E+02         -9.546426391601562E+01          9.132795715332031E+01          2.211651764810085E-03
+               31392  (     5,     1,    47,     1) (     1,     1,   202,     1)
+          avg abs field values:    9.837381362915039E+00    rms diff: 3.5E-05   avg rel diff(npos):  3.2E-07
+                                   9.837377548217773E+00                        avg decimal digits(ndif):  6.4 worst:  3.4
+ RMS horiz_winds                      3.5100E-05            NORMALIZED  3.5681E-06
+
+ pseudo_density_dry   (lev,ncol,time)  t_index =      2     2
+          1    15696  (    47,   121,     1) (     1,     1,     1) (    41,   151,     1) (    41,   151,     1)
+               15696   3.996166503906250E+03   4.765069961547852E+00 2.4E-04  2.628364990234375E+03 5.9E-12  2.628364990234375E+03
+               15696   3.996166503906250E+03   4.765069961547852E+00          2.628364746093750E+03          2.628364746093750E+03
+               15696  (    47,   121,     1) (     1,     1,     1)
+          avg abs field values:    1.365307250976562E+03    rms diff: 1.9E-06   avg rel diff(npos):  5.9E-12
+                                   1.365307250976562E+03                        avg decimal digits(ndif):  7.0 worst:  7.0
+ RMS pseudo_density_dry               1.9487E-06            NORMALIZED  1.4273E-09
+
+ p_dry_int   (ilev,ncol,time)  t_index =      2     2
+               15914  (     0,   122,     1) (     1,     1,     1)
+               15914   0.101371414062500E+06   0.100000000000000E+02
+               15914   0.101371414062500E+06   0.100000000000000E+02
+               15914  (     0,   122,     1) (     1,     1,     1)
+          avg abs field values:    3.784835546875000E+04
+                                   3.784835546875000E+04
+ p_dry_mid   (lev,ncol,time)  t_index =      2     2
+               15696  (     0,   122,     1) (     1,     1,     1)
+               15696   0.101220039062500E+06   0.123825349807739E+02
+               15696   0.101220039062500E+06   0.123825349807739E+02
+               15696  (     0,   122,     1) (     1,     1,     1)
+          avg abs field values:    3.769185156250000E+04
+                                   3.769185156250000E+04
+************************************************************************************************************************************
+  
+SUMMARY of cprnc:
+ A total number of     32 fields were compared
+          of which      5 had non-zero differences
+               and      0 had differences in fill patterns
+               and      0 had different dimension sizes
+               and      0 had different data types
+ A total number of      0 fields could not be analyzed
+ A total number of      0 time-varying fields on file 1 were not found on file 2.
+ A total number of      0 time-constant fields on file 1 were not found on file 2.
+ A total number of      0 time-varying fields on file 2 were not found on file 1.
+ A total number of      0 time-constant fields on file 2 were not found on file 1.
+  diff_test: the two files seem to be DIFFERENT 
+  
+
+CMake Error at /home/runner/_work/E3SM/E3SM/components/eamxx/ctest-build/ghci-cuda/full_debug/bin/CprncTest.cmake:47 (message):
+  Aborting.
+
+

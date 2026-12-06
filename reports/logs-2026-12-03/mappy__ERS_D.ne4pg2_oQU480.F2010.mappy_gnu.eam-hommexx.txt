@@ -1,0 +1,220 @@
+2026-12-03 00:25:12: CREATE_NEWCASE PASSED for test 'ERS_D.ne4pg2_oQU480.F2010.mappy_gnu.eam-hommexx'.
+Command: /projects/sems/install/rhel9-x86_64/sems/utility/gcc/11.5.0/python/3.13.5/bmsw6hg/bin/python3 /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/cime/CIME/scripts/create_newcase.py --case /home/e3sm-jenkins/acme/scratch/J/ERS_D.ne4pg2_oQU480.F2010.mappy_gnu.eam-hommexx.C.JNextDeveloper20261203_002505 --res ne4pg2_oQU480 --compset F2010 --test --machine mappy --compiler gnu --workflow default --srcroot /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM --driver moab --user-mods-dir /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/components/eam//cime_config/testdefs/testmods_dirs/eam/hommexx --walltime 01:26:42
+Output: Compset longname is 2010_EAM%CMIP6_ELM%CNPRDCTCBCTOP_MPASSI%PRES_DOCN%DOM_MOSART_SGLC_SWAV
+Compset specification file is /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/components/eam//cime_config/config_compsets.xml
+Automatically adding SIAC to compset
+Automatically adding SESP to compset
+Compset forcing is 
+ATM component is EAM with complete set of E3SM atmospheric mods for V3 (80 layers, P3, ZM  with convective microphysics, chemUCI, Linozv3, MAM5 and VBS SOA): CMIP6 forcings:
+LND component is ELM with :CN :C-N-P, nutrient competition via relative demand, ctc soil cascade with black carbon deposition :C-N-P, nutrient competition via relative demand, ctc soil cascade with black carbon deposition and subgrid solar radiation parameterization :
+ICE component is MPAS seaice:
+OCN component is DOCN   prescribed ocean mode
+ROF component is MOSART:
+GLC component is Stub glacier (land ice) component
+WAV component is Stub wave component
+IAC component is Stub iac component
+ESP component is Stub external system processing (ESP) component
+Pes     specification file is /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/components/eam/cime_config/config_pes.xml
+Machine is mappy
+Pes setting: grid match    is a%ne4np4.pg2 
+Pes setting: machine match is melvin|mappy 
+Pes setting: grid          is a%ne4np4.pg2_l%ne4np4.pg2_oi%oQU480_r%r2_g%null_w%null_z%null_m%oQU480 
+Pes setting: compset       is 2010_EAM%CMIP6_ELM%CNPRDCTCBCTOP_MPASSI%PRES_DOCN%DOM_MOSART_SGLC_SWAV_SIAC_SESP 
+Pes setting: tasks       is {'NTASKS_ATM': 48, 'NTASKS_LND': 48, 'NTASKS_ROF': 48, 'NTASKS_ICE': 48, 'NTASKS_OCN': 48, 'NTASKS_GLC': 48, 'NTASKS_WAV': 48, 'NTASKS_CPL': 48} 
+Pes setting: threads     is {} 
+Pes setting: rootpe      is {} 
+Pes setting: pstrid      is {} 
+Pes setting: excl_stride is {} 
+Pes other settings: {}
+Pes other settings append: {}
+Pes comments: ne4np4pg2 compset on melvin
+setting additional fields from config_pes: {}, append {}
+ Compset is: 2010_EAM%CMIP6_ELM%CNPRDCTCBCTOP_MPASSI%PRES_DOCN%DOM_MOSART_SGLC_SWAV_SIAC_SESP 
+ Grid is: a%ne4np4.pg2_l%ne4np4.pg2_oi%oQU480_r%r2_g%null_w%null_z%null_m%oQU480 
+ Components in compset are: ['eam', 'elm', 'mpassi', 'docn', 'mosart', 'sglc', 'swav', 'siac', 'sesp'] 
+No project info available
+No charge_account info available, using value from PROJECT
+e3sm model version found: b6f26158f8
+Batch_system_type is slurm_single_node
+job is case.build USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.test USER_REQUESTED_WALLTIME 01:26:42 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.post_run_io USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.st_archive USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+ Creating Case directory /home/e3sm-jenkins/acme/scratch/J/ERS_D.ne4pg2_oQU480.F2010.mappy_gnu.eam-hommexx.C.JNextDeveloper20261203_002505
+Adding user mods directory /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/components/eam/cime_config/testdefs/testmods_dirs/eam/hommexx
+RUN: /home/e3sm-jenkins/acme/scratch/J/ERS_D.ne4pg2_oQU480.F2010.mappy_gnu.eam-hommexx.C.JNextDeveloper20261203_002505/shell_commands
+FROM: /home/e3sm-jenkins/acme/scratch/J/ERS_D.ne4pg2_oQU480.F2010.mappy_gnu.eam-hommexx.C.JNextDeveloper20261203_002505
+Deprecated "arg" node detected in /home/e3sm-jenkins/acme/scratch/J/ERS_D.ne4pg2_oQU480.F2010.mappy_gnu.eam-hommexx.C.JNextDeveloper20261203_002505/env_batch.xml, check files /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /home/e3sm-jenkins/acme/scratch/J/ERS_D.ne4pg2_oQU480.F2010.mappy_gnu.eam-hommexx.C.JNextDeveloper20261203_002505/env_batch.xml, check files /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /home/e3sm-jenkins/acme/scratch/J/ERS_D.ne4pg2_oQU480.F2010.mappy_gnu.eam-hommexx.C.JNextDeveloper20261203_002505/env_batch.xml, check files /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /home/e3sm-jenkins/acme/scratch/J/ERS_D.ne4pg2_oQU480.F2010.mappy_gnu.eam-hommexx.C.JNextDeveloper20261203_002505/env_batch.xml, check files /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/cime_config/machines/config_batch.xml
+
+ ---------------------------------------------------
+2026-12-03 00:25:28: SETUP PASSED for test 'ERS_D.ne4pg2_oQU480.F2010.mappy_gnu.eam-hommexx'.
+Command: ./case.setup
+Output: WARNING: Found difference in test STOP_N: case: 11 original value 5
+Setting resource.RLIMIT_STACK to -1 from (8388608, -1)
+job is case.test USER_REQUESTED_WALLTIME 01:26:42 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+Creating batch scripts
+Writing case.build script from input template /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/cime_config/machines/template.case.build
+Creating file .case.build
+Writing case.test script from input template /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/cime_config/machines/template.case.test
+Creating file .case.test
+Writing case.post_run_io script from input template /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/cime_config/machines/template.post_run_io
+Creating file .case.post_run_io
+Writing case.st_archive script from input template /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/cime_config/machines/template.st_archive
+Creating file case.st_archive
+Creating user_nl_xxx files for components and cpl
+If an old case build already exists, might want to run 'case.build --clean' before building
+Generating component namelists as part of setup
+  2026-12-03 00:25:26 atm 
+Create namelist for component eam
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/components/eam//cime_config/buildnml
+  2026-12-03 00:25:26 lnd 
+Create namelist for component elm
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/components/elm/cime_config/buildnml
+  2026-12-03 00:25:27 ice 
+Create namelist for component mpassi
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/components/mpas-seaice/cime_config/buildnml
+  2026-12-03 00:25:27 ocn 
+Create namelist for component docn
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/components/data_comps/docn/cime_config/buildnml
+  2026-12-03 00:25:27 rof 
+Create namelist for component mosart
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/components/mosart//cime_config/buildnml
+MOSART::buildnml compset  2010_EAM%CMIP6_ELM%CNPRDCTCBCTOP_MPASSI%PRES_DOCN%DOM_MOSART_SGLC_SWAV_SIAC_SESP
+False
+MOSART::buildnml final infile_text is: 
+  2026-12-03 00:25:27 glc 
+Create namelist for component sglc
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/components/stub_comps/sglc/cime_config/buildnml
+  2026-12-03 00:25:27 wav 
+Create namelist for component swav
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/components/stub_comps/swav/cime_config/buildnml
+  2026-12-03 00:25:27 iac 
+Create namelist for component siac
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/components/stub_comps/siac/cime_config/buildnml
+  2026-12-03 00:25:27 esp 
+Create namelist for component sesp
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/components/stub_comps/sesp/cime_config/buildnml
+  2026-12-03 00:25:27 cpl 
+Create namelist for component drv
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/driver-moab/cime_config/buildnml
+You can now run './preview_run' to get more info on how your case will be run
+Setting up test for ERS in directory /home/e3sm-jenkins/acme/scratch/J/ERS_D.ne4pg2_oQU480.F2010.mappy_gnu.eam-hommexx.C.JNextDeveloper20261203_002505
+   NOTE: ignoring setting of lnd2ocn_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of lnd2ocn_smapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_smapname=idmap in seq_maps.rc
+
+ ---------------------------------------------------
+2026-12-03 00:25:29: NLCOMP
+
+ ---------------------------------------------------
+2026-12-03 00:30:43: SHAREDLIB_BUILD PASSED for test 'ERS_D.ne4pg2_oQU480.F2010.mappy_gnu.eam-hommexx'.
+Command: ./case.build --sharedlib-only
+Output: WARNING: Found difference in test STOP_N: case: 11 original value 5
+Building case in directory /home/e3sm-jenkins/acme/scratch/J/ERS_D.ne4pg2_oQU480.F2010.mappy_gnu.eam-hommexx.C.JNextDeveloper20261203_002505
+sharedlib_only is True
+model_only is False
+Setting resource.RLIMIT_STACK to -1 from (8388608, -1)
+Generating component namelists as part of build
+  2026-12-03 00:25:31 atm 
+Create namelist for component eam
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/components/eam//cime_config/buildnml
+  2026-12-03 00:25:31 lnd 
+Create namelist for component elm
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/components/elm/cime_config/buildnml
+  2026-12-03 00:25:32 ice 
+Create namelist for component mpassi
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/components/mpas-seaice/cime_config/buildnml
+  2026-12-03 00:25:32 ocn 
+Create namelist for component docn
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/components/data_comps/docn/cime_config/buildnml
+  2026-12-03 00:25:32 rof 
+Create namelist for component mosart
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/components/mosart//cime_config/buildnml
+MOSART::buildnml compset  2010_EAM%CMIP6_ELM%CNPRDCTCBCTOP_MPASSI%PRES_DOCN%DOM_MOSART_SGLC_SWAV_SIAC_SESP
+False
+MOSART::buildnml final infile_text is: 
+  2026-12-03 00:25:32 glc 
+Create namelist for component sglc
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/components/stub_comps/sglc/cime_config/buildnml
+  2026-12-03 00:25:32 wav 
+Create namelist for component swav
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/components/stub_comps/swav/cime_config/buildnml
+  2026-12-03 00:25:32 iac 
+Create namelist for component siac
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/components/stub_comps/siac/cime_config/buildnml
+  2026-12-03 00:25:32 esp 
+Create namelist for component sesp
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/components/stub_comps/sesp/cime_config/buildnml
+  2026-12-03 00:25:32 cpl 
+Create namelist for component drv
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/driver-moab/cime_config/buildnml
+libs from case_support_libraries ['gptl', 'mct', 'spio', 'csm_share', 'ekat']
+Building gptl with output to file /home/e3sm-jenkins/acme/scratch/ERS_D.ne4pg2_oQU480.F2010.mappy_gnu.eam-hommexx.C.JNextDeveloper20261203_002505/bld/gptl.bldlog.261203-002530
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/share/build/buildlib.gptl
+Component gptl build complete with 1 warnings
+Building mct with output to file /home/e3sm-jenkins/acme/scratch/ERS_D.ne4pg2_oQU480.F2010.mappy_gnu.eam-hommexx.C.JNextDeveloper20261203_002505/bld/mct.bldlog.261203-002530
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/share/build/buildlib.mct
+Component mct build complete with 48 warnings
+Building spio with output to file /home/e3sm-jenkins/acme/scratch/ERS_D.ne4pg2_oQU480.F2010.mappy_gnu.eam-hommexx.C.JNextDeveloper20261203_002505/bld/spio.bldlog.261203-002530
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/share/build/buildlib.spio
+Building csm_share with output to file /home/e3sm-jenkins/acme/scratch/ERS_D.ne4pg2_oQU480.F2010.mappy_gnu.eam-hommexx.C.JNextDeveloper20261203_002505/bld/csm_share.bldlog.261203-002530
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/share/build/buildlib.csm_share
+Component csm_share build complete with 231 warnings
+Building ekat with output to file /home/e3sm-jenkins/acme/scratch/ERS_D.ne4pg2_oQU480.F2010.mappy_gnu.eam-hommexx.C.JNextDeveloper20261203_002505/bld/ekat.bldlog.261203-002530
+   Calling /home/e3sm-jenkins/jenkins-ws/workspace/mappy_e3sm_next/E3SM/share/build/buildlib.ekat
+build_indv complete
+Building test for ERS in directory /home/e3sm-jenkins/acme/scratch/J/ERS_D.ne4pg2_oQU480.F2010.mappy_gnu.eam-hommexx.C.JNextDeveloper20261203_002505
+   NOTE: ignoring setting of lnd2ocn_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of lnd2ocn_smapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_smapname=idmap in seq_maps.rc
+
+ ---------------------------------------------------
+2026-12-03 00:34:49: MODEL_BUILD PASSED for test 'ERS_D.ne4pg2_oQU480.F2010.mappy_gnu.eam-hommexx'.
+Command: ./case.build --model-only
+Output: WARNING: Found difference in test STOP_N: case: 11 original value 5
+Building case in directory /home/e3sm-jenkins/acme/scratch/J/ERS_D.ne4pg2_oQU480.F2010.mappy_gnu.eam-hommexx.C.JNextDeveloper20261203_002505
+sharedlib_only is False
+model_only is True
+Setting resource.RLIMIT_STACK to -1 from (8388608, -1)
+Configuring full e3sm model with output to file /home/e3sm-jenkins/acme/scratch/ERS_D.ne4pg2_oQU480.F2010.mappy_gnu.eam-hommexx.C.JNextDeveloper20261203_002505/bld/e3sm.bldlog.261203-003142
+   Calling cmake directly, see top of log file for specific call
+Building e3sm model with output to file /home/e3sm-jenkins/acme/scratch/ERS_D.ne4pg2_oQU480.F2010.mappy_gnu.eam-hommexx.C.JNextDeveloper20261203_002505/bld/e3sm.bldlog.261203-003142
+   Calling make, see top of log file for specific call
+Total build time: 186.769949 seconds
+MODEL BUILD HAS FINISHED SUCCESSFULLY
+build_indv complete
+Building test for ERS in directory /home/e3sm-jenkins/acme/scratch/J/ERS_D.ne4pg2_oQU480.F2010.mappy_gnu.eam-hommexx.C.JNextDeveloper20261203_002505
+
+ ---------------------------------------------------
+2026-12-03 00:34:51: SUBMIT PASSED for test 'ERS_D.ne4pg2_oQU480.F2010.mappy_gnu.eam-hommexx'.
+Command: ./case.submit --skip-preview-namelist
+Output: Checking that inputdata is available as part of case submission
+Setting resource.RLIMIT_STACK to -1 from (8388608, -1)
+Loading input file list: 'Buildconf/mpassi.input_data_list'
+Loading input file list: 'Buildconf/eam.input_data_list'
+Loading input file list: 'Buildconf/elm.input_data_list'
+Loading input file list: 'Buildconf/docn.input_data_list'
+Loading input file list: 'Buildconf/mosart.input_data_list'
+Loading input file list: 'Buildconf/cpl.input_data_list'
+Check case OK
+Submitting job script sbatch --time 01:26:42 -p batch /home/e3sm-jenkins/acme/scratch/J/ERS_D.ne4pg2_oQU480.F2010.mappy_gnu.eam-hommexx.C.JNextDeveloper20261203_002505/.case.test --skip-preview-namelist
+Submitted job id is 2872182
+Submitted job case.test with id 2872182
+Model elm no file specified for finidat
+submit_jobs case.build
+Submit job case.test
+
+ ---------------------------------------------------
+2026-12-03 02:36:03: Copying hist files to suffix 'base'
+  Copying hist files for model 'cpl'
+    Copying '/home/e3sm-jenkins/acme/scratch/ERS_D.ne4pg2_oQU480.F2010.mappy_gnu.eam-hommexx.C.JNextDeveloper20261203_002505/run/ERS_D.ne4pg2_oQU480.F2010.mappy_gnu.eam-hommexx.C.JNextDeveloper20261203_002505.cpl.hi.0001-01-12-00000.nc' to '/home/e3sm-jenkins/acme/scratch/ERS_D.ne4pg2_oQU480.F2010.mappy_gnu.eam-hommexx.C.JNextDeveloper20261203_002505/run/ERS_D.ne4pg2_oQU480.F2010.mappy_gnu.eam-hommexx.C.JNextDeveloper20261203_002505.cpl.hi.0001-01-12-00000.nc.base'
+
+ ---------------------------------------------------
+2026-12-03 02:51:22: ERROR: RUN FAIL: Command 'srun  --cpu_bind=threads /home/e3sm-jenkins/acme/scratch/ERS_D.ne4pg2_oQU480.F2010.mappy_gnu.eam-hommexx.C.JNextDeveloper20261203_002505/bld/e3sm.exe   >> e3sm.log.$LID 2>&1 ' failed
+See log file for details: /home/e3sm-jenkins/acme/scratch/ERS_D.ne4pg2_oQU480.F2010.mappy_gnu.eam-hommexx.C.JNextDeveloper20261203_002505/run/e3sm.log.2872182.261203-023603
+ ---------------------------------------------------

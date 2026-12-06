@@ -1,0 +1,80 @@
+HAS RESOURCE SPECS
+RUN: OMP_PLACES=threads taskset -c 124 ./rayleigh_friction_tests --args -c -b /projects/e3sm/data/baselines/scream/ghci-gnu/full_debug/data
+FROM: /home/runner/_work/E3SM/E3SM/components/eamxx/ctest-build/ghci-gnu/full_debug/src/physics/rayleigh_friction/tests
+Calling initialize_kokkos
+ Default Execution Space name: OpenMP
+ #host threads: 1
+
+-------- EKAT CONFIGS --------
+
+Active AVX settings: 
+Compiler Id: GCC
+ Default Execution Space name: OpenMP
+ #host threads: 1
+
+-------- EAMXX CONFIGS --------
+
+ sizeof(Real) = 8
+ default pack size = 16
+ default FPE mask: 0 (NONE) 
+-------------------------------
+
+Starting catch session on rank 0 out of 1
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0;37mrayleigh_friction_tests is a Catch v2.13.8 host application.
+Run with -? for options
+
+[0m-------------------------------------------------------------------------------
+[0mrayleigh_friction_init_bfb
+[0m-------------------------------------------------------------------------------
+[0;37m/home/runner/_work/E3SM/E3SM/components/eamxx/src/physics/rayleigh_friction/tests/rayleigh_friction_init_tests.cpp:143
+...............................................................................
+
+[0m[0;37m/home/runner/_work/E3SM/E3SM/components/eamxx/src/physics/rayleigh_friction/tests/rayleigh_friction_init_tests.cpp:143: [0m[1;31mFAILED:
+[0mdue to unexpected exception with message:
+  Missing baselines: /projects/e3sm/data/baselines/scream/ghci-gnu/full_debug/
+  data/rayleigh_friction_init_bfb
+  
+FAILED CONDITION: 'm_ifile.good()'
+  
+BACKTRACE:
+  /home/runner/_work/E3SM/E3SM/components/eamxx/src/share/physics/
+  physics_test_data.hpp:509
+
+ For test rayleigh_friction_tend_property, random number generator seed: 221309271
+    Note: catch rng seed was 0 (default). We interpret that as a request to pick a random seed.
+    To reproduce a previous run, use --rng-seed N to provide the rng seed.
+
+-------------------------------------------------------------------------------
+[0mrayleigh_friction_tend_bfb
+[0m-------------------------------------------------------------------------------
+[0;37m/home/runner/_work/E3SM/E3SM/components/eamxx/src/physics/rayleigh_friction/tests/rayleigh_friction_tend_tests.cpp:176
+...............................................................................
+
+[0m[0;37m/home/runner/_work/E3SM/E3SM/components/eamxx/src/physics/rayleigh_friction/tests/rayleigh_friction_tend_tests.cpp:176: [0m[1;31mFAILED:
+[0mdue to unexpected exception with message:
+  Missing baselines: /projects/e3sm/data/baselines/scream/ghci-gnu/full_debug/
+  data/rayleigh_friction_tend_bfb
+  
+FAILED CONDITION: 'm_ifile.good()'
+  
+BACKTRACE:
+  /home/runner/_work/E3SM/E3SM/components/eamxx/src/share/physics/
+  physics_test_data.hpp:509
+
+[1;31m========================================[0m[1;33m[0m[0;32m=======================================[0m
+test cases:     4[0;37m | [0m[0;32m    2 passed[0m[0;37m | [0m[1;31m2 failed[0m
+assertions: 15909[0;37m | [0m[0;32m15907 passed[0m[0;37m | [0m[1;31m2 failed[0m
+
+--------------------------------------------------------------------------
+Primary job  terminated normally, but 1 process returned
+a non-zero exit code. Per user-direction, the job has been aborted.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+mpirun detected that one or more processes exited with non-zero status, thus causing
+the job to be terminated. The first process to do so was:
+
+  Process name: [[57632,1],0]
+  Exit code:    1
+--------------------------------------------------------------------------

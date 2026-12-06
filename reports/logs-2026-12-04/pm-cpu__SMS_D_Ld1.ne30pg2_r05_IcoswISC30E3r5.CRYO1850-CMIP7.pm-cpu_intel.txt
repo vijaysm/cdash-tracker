@@ -1,0 +1,303 @@
+2026-12-03 19:41:44: CREATE_NEWCASE PASSED for test 'SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-CMIP7.pm-cpu_intel'.
+Command: /global/common/software/e3sm/anaconda_envs/cime_env_1_10_0/pm-cpu/pixi/.pixi/envs/default/bin/python3 /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/cime/CIME/scripts/create_newcase.py --case /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-CMIP7.pm-cpu_intel.C.JNextProd20261203_194141 --res ne30pg2_r05_IcoswISC30E3r5 --compset CRYO1850-CMIP7 --test --machine pm-cpu --compiler intel --project e3sm  --workflow default --srcroot /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM --driver moab --walltime 00:33:13
+Output: Compset longname is 1850SOI%CMIP7_EAM_ELM%CNPRDCTCBCTOP_MPASSI%DIB_MPASO%IBPISMF_MOSART_SGLC_SWAV
+Compset specification file is /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/cime_config/allactive/config_compsets.xml
+Automatically adding SIAC to compset
+Automatically adding SESP to compset
+Compset forcing is 
+ATM component is EAM with complete set of E3SM atmospheric mods for V3 (80 layers, P3, ZM  with convective microphysics, chemUCI, Linozv3, MAM5 and VBS SOA): 
+LND component is ELM with :CN :C-N-P, nutrient competition via relative demand, ctc soil cascade with black carbon deposition :C-N-P, nutrient competition via relative demand, ctc soil cascade with black carbon deposition and subgrid solar radiation parameterization :
+ICE component is MPAS seaice:
+OCN component is mpas ocean default:
+ROF component is MOSART:
+GLC component is Stub glacier (land ice) component
+WAV component is Stub wave component
+IAC component is Stub iac component
+ESP component is Stub external system processing (ESP) component
+Pes     specification file is /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/cime_config/allactive/config_pesall.xml
+Machine is pm-cpu
+Pes setting: grid match    is a%ne30np4.pg2_l%r05_oi%IcoswISC30E3r5_r%r05_.+ 
+Pes setting: machine match is pm-cpu|muller-cpu|alvarez-cpu 
+Pes setting: compset_match is .*EAM.+ELM.+MPASSI.+MPASO.+MOSART.+SGLC.+SWAV.+ 
+Pes setting: grid          is a%ne30np4.pg2_l%r05_oi%IcoswISC30E3r5_r%r05_g%null_w%null_z%null_m%IcoswISC30E3r5 
+Pes setting: compset       is 1850SOI%CMIP7_EAM_ELM%CNPRDCTCBCTOP_MPASSI%DIB_MPASO%IBPISMF_MOSART_SGLC_SWAV_SIAC_SESP 
+Pes setting: tasks       is {'NTASKS_ATM': 1024, 'NTASKS_LND': 1024, 'NTASKS_ROF': 1024, 'NTASKS_ICE': 1024, 'NTASKS_OCN': 1024, 'NTASKS_CPL': 1024} 
+Pes setting: threads     is {'NTHRDS_ATM': 1, 'NTHRDS_LND': 1, 'NTHRDS_ROF': 1, 'NTHRDS_ICE': 1, 'NTHRDS_OCN': 1, 'NTHRDS_CPL': 1} 
+Pes setting: rootpe      is {} 
+Pes setting: pstrid      is {} 
+Pes setting: excl_stride is {} 
+Pes other settings: {'MAX_MPITASKS_PER_NODE': '128'}
+Pes other settings append: {}
+Pes comments:  pm-cpu --compset WCYCL* --res ne30pg2_r05_IcoswISC30E3r5 on 8 nodes, stacked layout, 128x1 4-5 sypd
+setting additional fields from config_pes: {'MAX_MPITASKS_PER_NODE': '128'}, append {}
+ Compset is: 1850SOI%CMIP7_EAM_ELM%CNPRDCTCBCTOP_MPASSI%DIB_MPASO%IBPISMF_MOSART_SGLC_SWAV_SIAC_SESP 
+ Grid is: a%ne30np4.pg2_l%r05_oi%IcoswISC30E3r5_r%r05_g%null_w%null_z%null_m%IcoswISC30E3r5 
+ Components in compset are: ['eam', 'elm', 'mpassi', 'mpaso', 'mosart', 'sglc', 'swav', 'siac', 'sesp'] 
+No charge_account info available, using value from PROJECT
+e3sm model version found: 8bfbb6c6bb
+Batch_system_type is nersc_slurm
+job is case.build USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.test USER_REQUESTED_WALLTIME 00:33:13 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.post_run_io USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.st_archive USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+ Creating Case directory /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-CMIP7.pm-cpu_intel.C.JNextProd20261203_194141
+WARNING: Requested walltime '02:00:00' could not be matched by any None queue
+  Using walltime '00:30:00' instead
+Deprecated "arg" node detected in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-CMIP7.pm-cpu_intel.C.JNextProd20261203_194141/env_batch.xml, check files /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-CMIP7.pm-cpu_intel.C.JNextProd20261203_194141/env_batch.xml, check files /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-CMIP7.pm-cpu_intel.C.JNextProd20261203_194141/env_batch.xml, check files /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-CMIP7.pm-cpu_intel.C.JNextProd20261203_194141/env_batch.xml, check files /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/cime_config/machines/config_batch.xml
+
+ ---------------------------------------------------
+2026-12-03 19:41:53: SETUP PASSED for test 'SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-CMIP7.pm-cpu_intel'.
+Command: ./case.setup
+Output: WARNING: Found difference in test STOP_N: case: 1 original value 5
+Setting resource.RLIMIT_STACK to -1 from (8388608, -1)
+job is case.test USER_REQUESTED_WALLTIME 00:33:13 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+Creating batch scripts
+Writing case.build script from input template /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/cime_config/machines/template.case.build
+Creating file .case.build
+Writing case.test script from input template /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/cime_config/machines/template.case.test
+Creating file .case.test
+Writing case.post_run_io script from input template /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/cime_config/machines/template.post_run_io
+Creating file .case.post_run_io
+Writing case.st_archive script from input template /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/cime_config/machines/template.st_archive
+Creating file case.st_archive
+Creating user_nl_xxx files for components and cpl
+If an old case build already exists, might want to run 'case.build --clean' before building
+Generating component namelists as part of setup
+  2026-12-03 19:41:51 atm 
+Create namelist for component eam
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/components/eam//cime_config/buildnml
+  2026-12-03 19:41:51 lnd 
+Create namelist for component elm
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/components/elm/cime_config/buildnml
+  2026-12-03 19:41:52 ice 
+Create namelist for component mpassi
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/components/mpas-seaice/cime_config/buildnml
+  2026-12-03 19:41:52 ocn 
+Create namelist for component mpaso
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/components/mpas-ocean/cime_config/buildnml
+  2026-12-03 19:41:52 rof 
+Create namelist for component mosart
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/components/mosart//cime_config/buildnml
+MOSART::buildnml compset  1850SOI%CMIP7_EAM_ELM%CNPRDCTCBCTOP_MPASSI%DIB_MPASO%IBPISMF_MOSART_SGLC_SWAV_SIAC_SESP
+False
+MOSART::buildnml final infile_text is: 
+  2026-12-03 19:41:52 glc 
+Create namelist for component sglc
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/components/stub_comps/sglc/cime_config/buildnml
+  2026-12-03 19:41:52 wav 
+Create namelist for component swav
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/components/stub_comps/swav/cime_config/buildnml
+  2026-12-03 19:41:52 iac 
+Create namelist for component siac
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/components/stub_comps/siac/cime_config/buildnml
+  2026-12-03 19:41:52 esp 
+Create namelist for component sesp
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/components/stub_comps/sesp/cime_config/buildnml
+  2026-12-03 19:41:52 cpl 
+Create namelist for component drv
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/driver-moab/cime_config/buildnml
+You can now run './preview_run' to get more info on how your case will be run
+Setting up test for SMS in directory /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-CMIP7.pm-cpu_intel.C.JNextProd20261203_194141
+   NOTE: ignoring setting of lnd2ocn_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of lnd2ocn_smapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_smapname=idmap in seq_maps.rc
+
+ ---------------------------------------------------
+2026-12-03 19:41:54: NLCOMP
+Comparison failed between '/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-CMIP7.pm-cpu_intel.C.JNextProd20261203_194141/CaseDocs/mpaso_in' with '/global/cfs/cdirs/e3sm/baselines/intel/master/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-CMIP7.pm-cpu_intel/CaseDocs/mpaso_in'
+Differences in namelist 'frazil_ice':
+  missing variable: 'config_frazil_heat_of_fusion'
+  missing variable: 'config_frazil_ice_density'
+  missing variable: 'config_frazil_sea_ice_reference_salinity'
+  missing variable: 'config_specific_heat_sea_water'
+Differences in namelist 'land_ice':
+  missing variable: 'config_land_ice_rho_ocean'
+  found extra variable: 'config_use_land_ice_pressure'
+Differences in namelist 'land_ice_fluxes':
+  missing variable: 'config_land_ice_flux_cp_ice'
+  BASE: config_land_ice_flux_mode = 'standalone'
+  COMP: config_land_ice_flux_mode = 'active'
+  missing variable: 'config_land_ice_flux_rho_ice'
+Missing namelist: ocean_constants
+
+ ---------------------------------------------------
+2026-12-03 19:45:42: SHAREDLIB_BUILD PASSED for test 'SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-CMIP7.pm-cpu_intel'.
+Command: ./case.build --sharedlib-only
+Output: WARNING: Found difference in test STOP_N: case: 1 original value 5
+Building case in directory /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-CMIP7.pm-cpu_intel.C.JNextProd20261203_194141
+sharedlib_only is True
+model_only is False
+Setting resource.RLIMIT_STACK to -1 from (8388608, -1)
+Generating component namelists as part of build
+  2026-12-03 19:41:56 atm 
+Create namelist for component eam
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/components/eam//cime_config/buildnml
+  2026-12-03 19:41:56 lnd 
+Create namelist for component elm
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/components/elm/cime_config/buildnml
+  2026-12-03 19:41:56 ice 
+Create namelist for component mpassi
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/components/mpas-seaice/cime_config/buildnml
+  2026-12-03 19:41:56 ocn 
+Create namelist for component mpaso
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/components/mpas-ocean/cime_config/buildnml
+  2026-12-03 19:41:57 rof 
+Create namelist for component mosart
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/components/mosart//cime_config/buildnml
+MOSART::buildnml compset  1850SOI%CMIP7_EAM_ELM%CNPRDCTCBCTOP_MPASSI%DIB_MPASO%IBPISMF_MOSART_SGLC_SWAV_SIAC_SESP
+False
+MOSART::buildnml final infile_text is: 
+  2026-12-03 19:41:57 glc 
+Create namelist for component sglc
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/components/stub_comps/sglc/cime_config/buildnml
+  2026-12-03 19:41:57 wav 
+Create namelist for component swav
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/components/stub_comps/swav/cime_config/buildnml
+  2026-12-03 19:41:57 iac 
+Create namelist for component siac
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/components/stub_comps/siac/cime_config/buildnml
+  2026-12-03 19:41:57 esp 
+Create namelist for component sesp
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/components/stub_comps/sesp/cime_config/buildnml
+  2026-12-03 19:41:57 cpl 
+Create namelist for component drv
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/driver-moab/cime_config/buildnml
+libs from case_support_libraries ['gptl', 'mct', 'spio', 'csm_share', 'ekat']
+Building gptl with output to file /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-CMIP7.pm-cpu_intel.C.JNextProd20261203_194141/bld/gptl.bldlog.261203-194155
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/share/build/buildlib.gptl
+Building mct with output to file /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-CMIP7.pm-cpu_intel.C.JNextProd20261203_194141/bld/mct.bldlog.261203-194155
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/share/build/buildlib.mct
+Component mct build complete with 110 warnings
+Building spio with output to file /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-CMIP7.pm-cpu_intel.C.JNextProd20261203_194141/bld/spio.bldlog.261203-194155
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/share/build/buildlib.spio
+Component spio build complete with 7 warnings
+Building csm_share with output to file /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-CMIP7.pm-cpu_intel.C.JNextProd20261203_194141/bld/csm_share.bldlog.261203-194155
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/share/build/buildlib.csm_share
+Component csm_share build complete with 15 warnings
+Building ekat with output to file /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-CMIP7.pm-cpu_intel.C.JNextProd20261203_194141/bld/ekat.bldlog.261203-194155
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/share/build/buildlib.ekat
+build_indv complete
+Building test for SMS in directory /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-CMIP7.pm-cpu_intel.C.JNextProd20261203_194141
+   NOTE: ignoring setting of lnd2ocn_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of lnd2ocn_smapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_smapname=idmap in seq_maps.rc
+
+ ---------------------------------------------------
+2026-12-03 19:57:50: MODEL_BUILD PASSED for test 'SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-CMIP7.pm-cpu_intel'.
+Command: ./case.build --model-only
+Output: WARNING: Found difference in test STOP_N: case: 1 original value 5
+Building case in directory /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-CMIP7.pm-cpu_intel.C.JNextProd20261203_194141
+sharedlib_only is False
+model_only is True
+Setting resource.RLIMIT_STACK to -1 from (8388608, -1)
+Configuring full e3sm model with output to file /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-CMIP7.pm-cpu_intel.C.JNextProd20261203_194141/bld/e3sm.bldlog.261203-194545
+   Calling cmake directly, see top of log file for specific call
+Building e3sm model with output to file /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-CMIP7.pm-cpu_intel.C.JNextProd20261203_194141/bld/e3sm.bldlog.261203-194545
+   Calling make, see top of log file for specific call
+Total build time: 725.832651 seconds
+MODEL BUILD HAS FINISHED SUCCESSFULLY
+build_indv complete
+Building test for SMS in directory /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-CMIP7.pm-cpu_intel.C.JNextProd20261203_194141
+
+ ---------------------------------------------------
+2026-12-03 19:58:56: SUBMIT PASSED for test 'SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-CMIP7.pm-cpu_intel'.
+Command: ./case.submit --skip-preview-namelist
+Output: Checking that inputdata is available as part of case submission
+Setting resource.RLIMIT_STACK to -1 from (8388608, -1)
+Loading input file list: 'Buildconf/mosart.input_data_list'
+Loading input file list: 'Buildconf/mpaso.input_data_list'
+Model mpaso missing file mesh = '/global/cfs/cdirs/e3sm/inputdata/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.rstFromG-chrysalis.20261118.nc'
+Model mpaso missing file ic = '/global/cfs/cdirs/e3sm/inputdata/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.rstFromG-chrysalis.20261118.nc'
+Loading input file list: 'Buildconf/cpl.input_data_list'
+Loading input file list: 'Buildconf/elm.input_data_list'
+Loading input file list: 'Buildconf/eam.input_data_list'
+Loading input file list: 'Buildconf/mpassi.input_data_list'
+Checking server https://web.lcrc.anl.gov/public/e3sm/inputdata/ with protocol wget
+Setting resource.RLIMIT_STACK to -1 from (-1, -1)
+Using protocol wget with user  and passwd 
+Loading input file list: 'Buildconf/mosart.input_data_list'
+Loading input file list: 'Buildconf/mpaso.input_data_list'
+Model mpaso missing file mesh = '/global/cfs/cdirs/e3sm/inputdata/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.rstFromG-chrysalis.20261118.nc'
+Trying to download file: 'ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.rstFromG-chrysalis.20261118.nc' to path '/global/cfs/cdirs/e3sm/inputdata/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.rstFromG-chrysalis.20261118.nc' using WGET protocol.
+SUCCESS
+
+Loading input file list: 'Buildconf/cpl.input_data_list'
+Loading input file list: 'Buildconf/elm.input_data_list'
+Loading input file list: 'Buildconf/eam.input_data_list'
+Loading input file list: 'Buildconf/mpassi.input_data_list'
+Check case OK
+Submitting job script sbatch --time 00:33:13 -q regular --account e3sm /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-CMIP7.pm-cpu_intel.C.JNextProd20261203_194141/.case.test --skip-preview-namelist
+Submitted job id is 62575143
+Submitted job case.test with id 62575143
+Model elm no file specified for finidat
+Connection established with nonzero code 0
+Model elm no file specified for finidat
+submit_jobs case.build
+Submit job case.test
+
+ ---------------------------------------------------
+2026-12-03 21:35:24: Copying hist files to suffix 'base'
+  Copying hist files for model 'cpl'
+    Copying '/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-CMIP7.pm-cpu_intel.C.JNextProd20261203_194141/run/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-CMIP7.pm-cpu_intel.C.JNextProd20261203_194141.cpl.hi.0001-01-02-00000.nc' to '/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-CMIP7.pm-cpu_intel.C.JNextProd20261203_194141/run/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-CMIP7.pm-cpu_intel.C.JNextProd20261203_194141.cpl.hi.0001-01-02-00000.nc.base'
+
+ ---------------------------------------------------
+2026-12-03 21:35:35: tail -n20 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-CMIP7.pm-cpu_intel.C.JNextProd20261203_194141/run/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-CMIP7.pm-cpu_intel.C.JNextProd20261203_194141.cpl.hi.0001-01-02-00000.nc.cprnc.out
+
+              463013   0.000000000000000E+00   0.000000000000000E+00
+              463013   0.000000000000000E+00   0.000000000000000E+00
+              465044  (     1,     1,     1) (     1,     1,     1)
+          avg abs field values:    0.000000000000000E+00
+                                   0.000000000000000E+00
+************************************************************************************************************************************
+  
+SUMMARY of cprnc:
+ A total number of    533 fields were compared
+          of which    382 had non-zero differences
+               and      0 had differences in fill patterns
+               and      0 had different dimension sizes
+               and      0 had different data types
+ A total number of      0 fields could not be analyzed
+ A total number of      0 time-varying fields on file 1 were not found on file 2.
+ A total number of      0 time-constant fields on file 1 were not found on file 2.
+ A total number of      0 time-varying fields on file 2 were not found on file 1.
+ A total number of      0 time-constant fields on file 2 were not found on file 1.
+  diff_test: the two files seem to be DIFFERENT 
+  
+
+ ---------------------------------------------------
+2026-12-03 21:35:35: Comparing hists for case 'SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-CMIP7.pm-cpu_intel.C.JNextProd20261203_194141' dir1='/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-CMIP7.pm-cpu_intel.C.JNextProd20261203_194141/run', suffix1='',  dir2='/global/cfs/cdirs/e3sm/baselines/intel/master/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-CMIP7.pm-cpu_intel' suffix2=''
+  comparing model 'eam'
+    no hist files found for model eam
+  comparing model 'elm'
+    no hist files found for model elm
+  comparing model 'sglc'
+    no hist files found for model sglc
+  comparing model 'swav'
+    no hist files found for model swav
+  comparing model 'siac'
+    no hist files found for model siac
+  comparing model 'sesp'
+    no hist files found for model sesp
+  comparing model 'cpl'
+    SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-CMIP7.pm-cpu_intel.C.JNextProd20261203_194141.cpl.hi.0001-01-02-00000.nc did NOT match cpl.hi.0001-01-02-00000.nc
+    cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-CMIP7.pm-cpu_intel.C.JNextProd20261203_194141/run/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-CMIP7.pm-cpu_intel.C.JNextProd20261203_194141.cpl.hi.0001-01-02-00000.nc.cprnc.out
+FAIL
+  Most recent bless: sha:dec2e3737a0beb73af5ba2a525d585fe7888f31b date:2026-11-17_11:57:44
+
+
+============ BASELINE COMPARE SYNOPSIS =============
+master: DIFF
+====================================================
+
+ ---------------------------------------------------
+2026-12-03 21:35:35: Found 1 memory usage samples, need atleast 4
+ ---------------------------------------------------
+2026-12-03 21:35:36: Could not compare throughput to baseline, as baseline had no value.
+ ---------------------------------------------------
+2026-12-03 21:35:36: insufficient data for memleak test
+ ---------------------------------------------------

@@ -1,0 +1,217 @@
+2026-12-03 19:13:17: CREATE_NEWCASE PASSED for test 'ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP'.
+Command: /global/common/software/e3sm/anaconda_envs/cime_env_1_10_0/pm-cpu/pixi/.pixi/envs/default/bin/python3 /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_intel/E3SM/cime/CIME/scripts/create_newcase.py --case /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JNextIntegration20261203_191055 --res ne30pg2_r05_EC30to60E2r2 --compset I1850WCCNPPHSWFMCROP --test --machine pm-cpu --compiler intel --project e3sm  --workflow default --srcroot /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_intel/E3SM --driver moab --user-mods-dir /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_intel/E3SM/components/elm/cime_config/testdefs/testmods_dirs/elm/elm_wc_I1850WCCNPPHSWFMCROP --walltime 00:42:43
+Output: Compset longname is 1850_DATM%E3SMWCv2_ELM%CNPRDCTCBCPHSWFMCROP_SICE_SOCN_MOSART_SGLC_SWAV
+Compset specification file is /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_intel/E3SM/components/elm/cime_config/config_compsets.xml
+Automatically adding SIAC to compset
+Automatically adding SESP to compset
+Compset forcing is 
+Com forcing is pre-industrial:
+ATM component is  Data driven ATM  Coupler hist data set (in this mode, it is strongly recommended that the model domain and the coupler history forcing are on the same domain)
+LND component is ELM with :CN :prognostic crop :C-N-P, nutrient competition via relative demand, ctc soil cascade with black carbon deposition :
+ICE component is Stub ice component
+OCN component is Stub ocn component
+ROF component is MOSART:
+GLC component is Stub glacier (land ice) component
+WAV component is Stub wave component
+IAC component is Stub iac component
+ESP component is Stub external system processing (ESP) component
+Pes     specification file is /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_intel/E3SM/components/elm/cime_config/config_pes.xml
+Machine is pm-cpu
+Pes setting: grid match    is .*ne30.* 
+Pes setting: machine match is pm-cpu|muller-cpu|alvarez-cpu 
+Pes setting: compset_match is .*_ELM%CNPRDCTCBCPHSWFMCROP_.* 
+Pes setting: grid          is a%ne30np4.pg2_l%r05_oi%null_r%r05_g%null_w%null_z%null_m%EC30to60E2r2 
+Pes setting: compset       is 1850_DATM%E3SMWCv2_ELM%CNPRDCTCBCPHSWFMCROP_SICE_SOCN_MOSART_SGLC_SWAV_SIAC_SESP 
+Pes setting: tasks       is {'NTASKS_ATM': -8, 'NTASKS_LND': -8, 'NTASKS_ROF': -8, 'NTASKS_CPL': -8, 'NTASKS_OCN': -8, 'NTASKS_WAV': -8, 'NTASKS_ICE': -8, 'NTASKS_GLC': -8} 
+Pes setting: threads     is {'NTHRDS_ATM': 1, 'NTHRDS_LND': 1, 'NTHRDS_ROF': 1, 'NTHRDS_CPL': 1, 'NTHRDS_OCN': 1, 'NTHRDS_WAV': 1, 'NTHRDS_ICE': 1, 'NTHRDS_GLC': 1} 
+Pes setting: rootpe      is {'ROOTPE_ATM': 0, 'ROOTPE_LND': 0, 'ROOTPE_ROF': 0, 'ROOTPE_CPL': 0, 'ROOTPE_OCN': 0, 'ROOTPE_WAV': 0, 'ROOTPE_ICE': 0, 'ROOTPE_GLC': 0} 
+Pes setting: pstrid      is {} 
+Pes setting: excl_stride is {} 
+Pes other settings: {}
+Pes other settings append: {}
+Pes comments: ELM BGC-Crop 8 node configuration for pm-cpu
+setting additional fields from config_pes: {}, append {}
+ Compset is: 1850_DATM%E3SMWCv2_ELM%CNPRDCTCBCPHSWFMCROP_SICE_SOCN_MOSART_SGLC_SWAV_SIAC_SESP 
+ Grid is: a%ne30np4.pg2_l%r05_oi%null_r%r05_g%null_w%null_z%null_m%EC30to60E2r2 
+ Components in compset are: ['datm', 'elm', 'sice', 'socn', 'mosart', 'sglc', 'swav', 'siac', 'sesp'] 
+No charge_account info available, using value from PROJECT
+e3sm model version found: 8bfbb6c6bb
+Batch_system_type is nersc_slurm
+job is case.build USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.test USER_REQUESTED_WALLTIME 00:42:43 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.post_run_io USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.st_archive USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+ Creating Case directory /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JNextIntegration20261203_191055
+Adding user mods directory /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_intel/E3SM/components/elm/cime_config/testdefs/testmods_dirs/elm/elm_wc_I1850WCCNPPHSWFMCROP
+RUN: /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JNextIntegration20261203_191055/shell_commands
+FROM: /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JNextIntegration20261203_191055
+WARNING: Requested walltime '02:00:00' could not be matched by any None queue
+  Using walltime '00:30:00' instead
+Deprecated "arg" node detected in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JNextIntegration20261203_191055/env_batch.xml, check files /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_intel/E3SM/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JNextIntegration20261203_191055/env_batch.xml, check files /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_intel/E3SM/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JNextIntegration20261203_191055/env_batch.xml, check files /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_intel/E3SM/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JNextIntegration20261203_191055/env_batch.xml, check files /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_intel/E3SM/cime_config/machines/config_batch.xml
+
+ ---------------------------------------------------
+2026-12-03 19:18:18: SETUP PASSED for test 'ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP'.
+Command: ./case.setup
+Output: WARNING: Found difference in test STOP_N: case: 11 original value 5
+Setting resource.RLIMIT_STACK to -1 from (8388608, -1)
+job is case.test USER_REQUESTED_WALLTIME 00:42:43 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+Creating batch scripts
+Writing case.build script from input template /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_intel/E3SM/cime_config/machines/template.case.build
+Creating file .case.build
+Writing case.test script from input template /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_intel/E3SM/cime_config/machines/template.case.test
+Creating file .case.test
+Writing case.post_run_io script from input template /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_intel/E3SM/cime_config/machines/template.post_run_io
+Creating file .case.post_run_io
+Writing case.st_archive script from input template /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_intel/E3SM/cime_config/machines/template.st_archive
+Creating file case.st_archive
+Creating user_nl_xxx files for components and cpl
+If an old case build already exists, might want to run 'case.build --clean' before building
+Generating component namelists as part of setup
+  2026-12-03 19:18:04 atm 
+Create namelist for component datm
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_intel/E3SM/components/data_comps/datm/cime_config/buildnml
+   ....  Obtaining DATM model domain info from first stream file: E3SMWCv2Forcing.Solar
+  2026-12-03 19:18:09 lnd 
+Create namelist for component elm
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_intel/E3SM/components/elm/cime_config/buildnml
+  2026-12-03 19:18:10 ice 
+Create namelist for component sice
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_intel/E3SM/components/stub_comps/sice/cime_config/buildnml
+  2026-12-03 19:18:10 ocn 
+Create namelist for component socn
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_intel/E3SM/components/stub_comps/socn/cime_config/buildnml
+  2026-12-03 19:18:10 rof 
+Create namelist for component mosart
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_intel/E3SM/components/mosart//cime_config/buildnml
+MOSART::buildnml compset  1850_DATM%E3SMWCv2_ELM%CNPRDCTCBCPHSWFMCROP_SICE_SOCN_MOSART_SGLC_SWAV_SIAC_SESP
+True
+Turning on v2_lnd_flags
+MOSART::buildnml final infile_text is:  wrmflag = .true. 
+ inundflag = .true. 
+ opt_elevprof = 1 
+ damconstructionflag = 1 
+
+  2026-12-03 19:18:11 glc 
+Create namelist for component sglc
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_intel/E3SM/components/stub_comps/sglc/cime_config/buildnml
+  2026-12-03 19:18:11 wav 
+Create namelist for component swav
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_intel/E3SM/components/stub_comps/swav/cime_config/buildnml
+  2026-12-03 19:18:11 iac 
+Create namelist for component siac
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_intel/E3SM/components/stub_comps/siac/cime_config/buildnml
+  2026-12-03 19:18:11 esp 
+Create namelist for component sesp
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_intel/E3SM/components/stub_comps/sesp/cime_config/buildnml
+  2026-12-03 19:18:11 cpl 
+Create namelist for component drv
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_intel/E3SM/driver-moab/cime_config/buildnml
+You can now run './preview_run' to get more info on how your case will be run
+Setting up test for ERS in directory /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JNextIntegration20261203_191055
+
+ ---------------------------------------------------
+2026-12-03 19:18:35: NLCOMP
+
+ ---------------------------------------------------
+2026-12-03 20:16:24: SHAREDLIB_BUILD PASSED for test 'ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP'.
+Command: ./case.build --sharedlib-only
+Output: WARNING: Found difference in test STOP_N: case: 11 original value 5
+Building case in directory /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JNextIntegration20261203_191055
+sharedlib_only is True
+model_only is False
+Setting resource.RLIMIT_STACK to -1 from (8388608, -1)
+Generating component namelists as part of build
+  2026-12-03 19:18:46 atm 
+Create namelist for component datm
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_intel/E3SM/components/data_comps/datm/cime_config/buildnml
+   ....  Obtaining DATM model domain info from first stream file: E3SMWCv2Forcing.Solar
+  2026-12-03 19:18:48 lnd 
+Create namelist for component elm
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_intel/E3SM/components/elm/cime_config/buildnml
+  2026-12-03 19:18:50 ice 
+Create namelist for component sice
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_intel/E3SM/components/stub_comps/sice/cime_config/buildnml
+  2026-12-03 19:18:50 ocn 
+Create namelist for component socn
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_intel/E3SM/components/stub_comps/socn/cime_config/buildnml
+  2026-12-03 19:18:50 rof 
+Create namelist for component mosart
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_intel/E3SM/components/mosart//cime_config/buildnml
+MOSART::buildnml compset  1850_DATM%E3SMWCv2_ELM%CNPRDCTCBCPHSWFMCROP_SICE_SOCN_MOSART_SGLC_SWAV_SIAC_SESP
+True
+Turning on v2_lnd_flags
+MOSART::buildnml final infile_text is:  wrmflag = .true. 
+ inundflag = .true. 
+ opt_elevprof = 1 
+ damconstructionflag = 1 
+
+  2026-12-03 19:18:51 glc 
+Create namelist for component sglc
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_intel/E3SM/components/stub_comps/sglc/cime_config/buildnml
+  2026-12-03 19:18:51 wav 
+Create namelist for component swav
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_intel/E3SM/components/stub_comps/swav/cime_config/buildnml
+  2026-12-03 19:18:51 iac 
+Create namelist for component siac
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_intel/E3SM/components/stub_comps/siac/cime_config/buildnml
+  2026-12-03 19:18:51 esp 
+Create namelist for component sesp
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_intel/E3SM/components/stub_comps/sesp/cime_config/buildnml
+  2026-12-03 19:18:51 cpl 
+Create namelist for component drv
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_intel/E3SM/driver-moab/cime_config/buildnml
+libs from case_support_libraries ['gptl', 'mct', 'spio', 'csm_share']
+Building gptl with output to file /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JNextIntegration20261203_191055/bld/gptl.bldlog.261203-191840
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_intel/E3SM/share/build/buildlib.gptl
+Building mct with output to file /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JNextIntegration20261203_191055/bld/mct.bldlog.261203-191840
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_intel/E3SM/share/build/buildlib.mct
+Component mct build complete with 110 warnings
+Building spio with output to file /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JNextIntegration20261203_191055/bld/spio.bldlog.261203-191840
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_intel/E3SM/share/build/buildlib.spio
+Component spio build complete with 7 warnings
+Building csm_share with output to file /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JNextIntegration20261203_191055/bld/csm_share.bldlog.261203-191840
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_intel/E3SM/share/build/buildlib.csm_share
+Component csm_share build complete with 15 warnings
+build_indv complete
+Building test for ERS in directory /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JNextIntegration20261203_191055
+
+ ---------------------------------------------------
+2026-12-03 20:45:24: MODEL_BUILD PASSED for test 'ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP'.
+Command: ./case.build --model-only
+Output: WARNING: Found difference in test STOP_N: case: 11 original value 5
+Building case in directory /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JNextIntegration20261203_191055
+sharedlib_only is False
+model_only is True
+Setting resource.RLIMIT_STACK to -1 from (8388608, -1)
+Configuring full e3sm model with output to file /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JNextIntegration20261203_191055/bld/e3sm.bldlog.261203-201908
+   Calling cmake directly, see top of log file for specific call
+Building e3sm model with output to file /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JNextIntegration20261203_191055/bld/e3sm.bldlog.261203-201908
+   Calling make, see top of log file for specific call
+Total build time: 1577.014934 seconds
+MODEL BUILD HAS FINISHED SUCCESSFULLY
+build_indv complete
+Building test for ERS in directory /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JNextIntegration20261203_191055
+
+ ---------------------------------------------------
+2026-12-03 20:45:49: SUBMIT PASSED for test 'ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP'.
+Command: ./case.submit --skip-preview-namelist
+Output: Checking that inputdata is available as part of case submission
+Setting resource.RLIMIT_STACK to -1 from (8388608, -1)
+Loading input file list: 'Buildconf/mosart.input_data_list'
+Loading input file list: 'Buildconf/cpl.input_data_list'
+Loading input file list: 'Buildconf/datm.input_data_list'
+Loading input file list: 'Buildconf/elm.input_data_list'
+Check case OK
+Submitting job script sbatch --time 00:42:43 -q regular --account e3sm /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JNextIntegration20261203_191055/.case.test --skip-preview-namelist
+Submitted job id is 62578735
+Submitted job case.test with id 62578735
+submit_jobs case.build
+Submit job case.test
+
+ ---------------------------------------------------
+2026-12-04 15:09:54: ERROR: RUN FAIL: Command 'srun  --label  -n 1024 -N 8  --kill-on-bad-exit -c 2  --cpu-bind=cores   -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JNextIntegration20261203_191055/bld/e3sm.exe   >> e3sm.log.$LID 2>&1 ' failed
+See log file for details: /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JNextIntegration20261203_191055/run/e3sm.log.62578735.261204-150309
+ ---------------------------------------------------

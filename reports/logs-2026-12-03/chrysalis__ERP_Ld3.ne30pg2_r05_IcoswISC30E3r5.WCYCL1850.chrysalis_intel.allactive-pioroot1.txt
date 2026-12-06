@@ -1,0 +1,497 @@
+2026-12-03 00:51:37: CREATE_NEWCASE PASSED for test 'ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1'.
+Command: /lcrc/soft/climate/e3sm-unified/cime_env_1_10_0/improv/pixi/.pixi/envs/default/bin/python3 /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/cime/CIME/scripts/create_newcase.py --case /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735 --res ne30pg2_r05_IcoswISC30E3r5 --compset WCYCL1850 --test --machine chrysalis --compiler intel --project e3sm  --output-root /lcrc/group/e3sm2/e3smtest/scratch/chrys  --workflow default --pesfile /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM_test_scripts/../E3SM/cime_config/testmods_dirs/config_pes_tests.xml  --srcroot /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM --driver moab --user-mods-dir /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/cime_config/testmods_dirs/allactive/pioroot1 --walltime 00:44:58
+Output: Compset longname is 1850SOI_EAM%CMIP6_ELM%CNPRDCTCBCTOP_MPASSI_MPASO_MOSART_SGLC_SWAV
+Compset specification file is /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/cime_config/allactive/config_compsets.xml
+Automatically adding SIAC to compset
+Automatically adding SESP to compset
+Compset forcing is 
+ATM component is EAM with complete set of E3SM atmospheric mods for V3 (80 layers, P3, ZM  with convective microphysics, chemUCI, Linozv3, MAM5 and VBS SOA): CMIP6 forcings:
+LND component is ELM with :CN :C-N-P, nutrient competition via relative demand, ctc soil cascade with black carbon deposition :C-N-P, nutrient competition via relative demand, ctc soil cascade with black carbon deposition and subgrid solar radiation parameterization :
+ICE component is MPAS seaice:
+OCN component is mpas ocean default:
+ROF component is MOSART:
+GLC component is Stub glacier (land ice) component
+WAV component is Stub wave component
+IAC component is Stub iac component
+ESP component is Stub external system processing (ESP) component
+Machine is chrysalis
+Pes setting: grid match    is a%ne30np4.pg.+_oi%IcoswISC30E3r5 
+Pes setting: machine match is chrysalis 
+Pes setting: compset_match is .*EAM.+ELM.+MPASSI.+MPASO.+MOSART.+SGLC.+_SESP$ 
+Pes setting: grid          is a%ne30np4.pg2_l%r05_oi%IcoswISC30E3r5_r%r05_g%null_w%null_z%null_m%IcoswISC30E3r5 
+Pes setting: compset       is 1850SOI_EAM%CMIP6_ELM%CNPRDCTCBCTOP_MPASSI_MPASO_MOSART_SGLC_SWAV_SIAC_SESP 
+Pes setting: tasks       is {'NTASKS_ATM': 320, 'NTASKS_LND': 320, 'NTASKS_ROF': 320, 'NTASKS_ICE': 320, 'NTASKS_OCN': 64, 'NTASKS_CPL': 320} 
+Pes setting: threads     is {} 
+Pes setting: rootpe      is {'ROOTPE_OCN': 320} 
+Pes setting: pstrid      is {} 
+Pes setting: excl_stride is {} 
+Pes other settings: {}
+Pes other settings append: {}
+Pes comments: tests+chrysalis: -compset WCYCL* -res ne30pg*IcoswISC30E3r5 on 6 nodes pure-MPI 
+setting additional fields from config_pes: {}, append {}
+ Compset is: 1850SOI_EAM%CMIP6_ELM%CNPRDCTCBCTOP_MPASSI_MPASO_MOSART_SGLC_SWAV_SIAC_SESP 
+ Grid is: a%ne30np4.pg2_l%r05_oi%IcoswISC30E3r5_r%r05_g%null_w%null_z%null_m%IcoswISC30E3r5 
+ Components in compset are: ['eam', 'elm', 'mpassi', 'mpaso', 'mosart', 'sglc', 'swav', 'siac', 'sesp'] 
+No charge_account info available, using value from PROJECT
+e3sm model version found: b6f26158f8
+Batch_system_type is slurm
+job is case.build USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.test USER_REQUESTED_WALLTIME 00:44:58 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.post_run_io USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.st_archive USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+ Creating Case directory /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735
+Adding user mods directory /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/cime_config/testmods_dirs/allactive/pioroot1
+RUN: /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735/shell_commands
+FROM: /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735
+Deprecated "arg" node detected in /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735/env_batch.xml, check files /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735/env_batch.xml, check files /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735/env_batch.xml, check files /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735/env_batch.xml, check files /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/cime_config/machines/config_batch.xml
+
+ ---------------------------------------------------
+2026-12-03 00:52:27: SETUP PASSED for test 'ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1'.
+Command: ./case.setup
+Output: WARNING: Found difference in test STOP_N: case: 3 original value 5
+job is case.test USER_REQUESTED_WALLTIME 00:44:58 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+Creating batch scripts
+Writing case.build script from input template /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/cime_config/machines/template.case.build
+Creating file .case.build
+Writing case.test script from input template /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/cime_config/machines/template.case.test
+Creating file .case.test
+Writing case.post_run_io script from input template /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/cime_config/machines/template.post_run_io
+Creating file .case.post_run_io
+Writing case.st_archive script from input template /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/cime_config/machines/template.st_archive
+Creating file case.st_archive
+Creating user_nl_xxx files for components and cpl
+If an old case build already exists, might want to run 'case.build --clean' before building
+Generating component namelists as part of setup
+  2026-12-03 00:51:48 atm 
+Create namelist for component eam
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/components/eam//cime_config/buildnml
+  2026-12-03 00:52:11 lnd 
+Create namelist for component elm
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/components/elm/cime_config/buildnml
+  2026-12-03 00:52:19 ice 
+Create namelist for component mpassi
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/components/mpas-seaice/cime_config/buildnml
+  2026-12-03 00:52:21 ocn 
+Create namelist for component mpaso
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/components/mpas-ocean/cime_config/buildnml
+  2026-12-03 00:52:22 rof 
+Create namelist for component mosart
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/components/mosart//cime_config/buildnml
+MOSART::buildnml compset  1850SOI_EAM%CMIP6_ELM%CNPRDCTCBCTOP_MPASSI_MPASO_MOSART_SGLC_SWAV_SIAC_SESP
+False
+MOSART::buildnml final infile_text is: 
+  2026-12-03 00:52:23 glc 
+Create namelist for component sglc
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/components/stub_comps/sglc/cime_config/buildnml
+  2026-12-03 00:52:23 wav 
+Create namelist for component swav
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/components/stub_comps/swav/cime_config/buildnml
+  2026-12-03 00:52:23 iac 
+Create namelist for component siac
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/components/stub_comps/siac/cime_config/buildnml
+  2026-12-03 00:52:23 esp 
+Create namelist for component sesp
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/components/stub_comps/sesp/cime_config/buildnml
+  2026-12-03 00:52:23 cpl 
+Create namelist for component drv
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/driver-moab/cime_config/buildnml
+You can now run './preview_run' to get more info on how your case will be run
+Setting up test for ERP in directory /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735
+   NOTE: ignoring setting of lnd2ocn_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of lnd2ocn_smapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_smapname=idmap in seq_maps.rc
+
+ ---------------------------------------------------
+2026-12-03 00:52:34: NLCOMP
+Comparison failed between '/lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735/CaseDocs/mpaso_in' with '/lcrc/group/e3sm/baselines/chrys/intel/master/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1/CaseDocs/mpaso_in'
+Differences in namelist 'frazil_ice':
+  missing variable: 'config_frazil_heat_of_fusion'
+  missing variable: 'config_frazil_ice_density'
+  missing variable: 'config_frazil_sea_ice_reference_salinity'
+  missing variable: 'config_specific_heat_sea_water'
+  missing variable: 'config_land_ice_flux_cp_ice'
+Missing namelist: ocean_constants
+
+ ---------------------------------------------------
+2026-12-03 01:36:12: SHAREDLIB_BUILD PASSED for test 'ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1'.
+Command: ./case.build --sharedlib-only
+Output: WARNING: Found difference in test STOP_N: case: 3 original value 5
+ Successfully created new case ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735 from clone case ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735 
+correcting calendar for no leap 0
+doing an 3 ndays initial test with restart file at 2 ndays
+Successfully cleaned .case.test
+Successfully cleaned env_mach_specific.xml
+Successfully cleaned Macros.cmake
+Successfully cleaned cmake_macros
+job is case.test USER_REQUESTED_WALLTIME 00:44:58 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+Creating batch scripts
+Writing case.build script from input template /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/cime_config/machines/template.case.build
+Creating file .case.build
+Writing case.test script from input template /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/cime_config/machines/template.case.test
+Creating file .case.test
+Writing case.post_run_io script from input template /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/cime_config/machines/template.post_run_io
+Creating file .case.post_run_io
+Writing case.st_archive script from input template /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/cime_config/machines/template.st_archive
+Creating file case.st_archive
+If an old case build already exists, might want to run 'case.build --clean' before building
+Generating component namelists as part of setup
+  2026-12-03 00:53:10 atm 
+Create namelist for component eam
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/components/eam//cime_config/buildnml
+  2026-12-03 00:53:17 lnd 
+Create namelist for component elm
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/components/elm/cime_config/buildnml
+  2026-12-03 00:53:25 ice 
+Create namelist for component mpassi
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/components/mpas-seaice/cime_config/buildnml
+  2026-12-03 00:53:27 ocn 
+Create namelist for component mpaso
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/components/mpas-ocean/cime_config/buildnml
+  2026-12-03 00:53:35 rof 
+Create namelist for component mosart
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/components/mosart//cime_config/buildnml
+MOSART::buildnml compset  1850SOI_EAM%CMIP6_ELM%CNPRDCTCBCTOP_MPASSI_MPASO_MOSART_SGLC_SWAV_SIAC_SESP
+False
+MOSART::buildnml final infile_text is: 
+  2026-12-03 00:53:36 glc 
+Create namelist for component sglc
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/components/stub_comps/sglc/cime_config/buildnml
+  2026-12-03 00:53:41 wav 
+Create namelist for component swav
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/components/stub_comps/swav/cime_config/buildnml
+  2026-12-03 00:53:41 iac 
+Create namelist for component siac
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/components/stub_comps/siac/cime_config/buildnml
+  2026-12-03 00:53:41 esp 
+Create namelist for component sesp
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/components/stub_comps/sesp/cime_config/buildnml
+  2026-12-03 00:53:41 cpl 
+Create namelist for component drv
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/driver-moab/cime_config/buildnml
+You can now run './preview_run' to get more info on how your case will be run
+Successfully cleaned env_mach_specific.xml
+job is case.test USER_REQUESTED_WALLTIME 00:44:58 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+Creating batch scripts
+Writing case.build script from input template /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/cime_config/machines/template.case.build
+Creating file .case.build
+Writing case.test script from input template /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/cime_config/machines/template.case.test
+Creating file .case.test
+Writing case.post_run_io script from input template /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/cime_config/machines/template.post_run_io
+Creating file .case.post_run_io
+Writing case.st_archive script from input template /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/cime_config/machines/template.st_archive
+Creating file case.st_archive
+If an old case build already exists, might want to run 'case.build --clean' before building
+Generating component namelists as part of setup
+  2026-12-03 00:56:51 atm 
+Create namelist for component eam
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/cime/../components/eam//cime_config/buildnml
+  2026-12-03 00:57:41 lnd 
+Create namelist for component elm
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/cime/../components/elm/cime_config/buildnml
+  2026-12-03 00:57:49 ice 
+Create namelist for component mpassi
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/cime/../components/mpas-seaice/cime_config/buildnml
+  2026-12-03 00:57:50 ocn 
+Create namelist for component mpaso
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/cime/../components/mpas-ocean/cime_config/buildnml
+  2026-12-03 00:57:50 rof 
+Create namelist for component mosart
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/cime/../components/mosart//cime_config/buildnml
+MOSART::buildnml compset  1850SOI_EAM%CMIP6_ELM%CNPRDCTCBCTOP_MPASSI_MPASO_MOSART_SGLC_SWAV_SIAC_SESP
+False
+MOSART::buildnml final infile_text is: 
+  2026-12-03 00:57:50 glc 
+Create namelist for component sglc
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/cime/../components/stub_comps/sglc/cime_config/buildnml
+  2026-12-03 00:57:50 wav 
+Create namelist for component swav
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/cime/../components/stub_comps/swav/cime_config/buildnml
+  2026-12-03 00:57:50 iac 
+Create namelist for component siac
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/cime/../components/stub_comps/siac/cime_config/buildnml
+  2026-12-03 00:57:50 esp 
+Create namelist for component sesp
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/cime/../components/stub_comps/sesp/cime_config/buildnml
+  2026-12-03 00:57:50 cpl 
+Create namelist for component drv
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/cime/../driver-moab/cime_config/buildnml
+You can now run './preview_run' to get more info on how your case will be run
+Building case in directory /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735
+sharedlib_only is True
+model_only is False
+Generating component namelists as part of build
+  2026-12-03 00:57:53 atm 
+Create namelist for component eam
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/components/eam//cime_config/buildnml
+  2026-12-03 00:57:57 lnd 
+Create namelist for component elm
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/components/elm/cime_config/buildnml
+  2026-12-03 00:58:08 ice 
+Create namelist for component mpassi
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/components/mpas-seaice/cime_config/buildnml
+  2026-12-03 00:58:23 ocn 
+Create namelist for component mpaso
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/components/mpas-ocean/cime_config/buildnml
+  2026-12-03 00:58:30 rof 
+Create namelist for component mosart
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/components/mosart//cime_config/buildnml
+MOSART::buildnml compset  1850SOI_EAM%CMIP6_ELM%CNPRDCTCBCTOP_MPASSI_MPASO_MOSART_SGLC_SWAV_SIAC_SESP
+False
+MOSART::buildnml final infile_text is: 
+  2026-12-03 00:58:36 glc 
+Create namelist for component sglc
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/components/stub_comps/sglc/cime_config/buildnml
+  2026-12-03 00:58:36 wav 
+Create namelist for component swav
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/components/stub_comps/swav/cime_config/buildnml
+  2026-12-03 00:58:36 iac 
+Create namelist for component siac
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/components/stub_comps/siac/cime_config/buildnml
+  2026-12-03 00:58:36 esp 
+Create namelist for component sesp
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/components/stub_comps/sesp/cime_config/buildnml
+  2026-12-03 00:58:36 cpl 
+Create namelist for component drv
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/driver-moab/cime_config/buildnml
+libs from case_support_libraries ['gptl', 'mct', 'spio', 'csm_share', 'ekat']
+Building gptl with output to file /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735/bld/gptl.bldlog.261203-005753
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/share/build/buildlib.gptl
+Building mct with output to file /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735/bld/mct.bldlog.261203-005753
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/share/build/buildlib.mct
+Component mct build complete with 110 warnings
+Building spio with output to file /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735/bld/spio.bldlog.261203-005753
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/share/build/buildlib.spio
+Component spio build complete with 7 warnings
+Building csm_share with output to file /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735/bld/csm_share.bldlog.261203-005753
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/share/build/buildlib.csm_share
+Component csm_share build complete with 19 warnings
+Building ekat with output to file /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735/bld/ekat.bldlog.261203-005753
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/share/build/buildlib.ekat
+build_indv complete
+Building case in directory /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735/case2/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735
+sharedlib_only is True
+model_only is False
+Generating component namelists as part of build
+  2026-12-03 01:27:01 atm 
+Create namelist for component eam
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/cime/../components/eam//cime_config/buildnml
+  2026-12-03 01:27:04 lnd 
+Create namelist for component elm
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/cime/../components/elm/cime_config/buildnml
+  2026-12-03 01:27:06 ice 
+Create namelist for component mpassi
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/cime/../components/mpas-seaice/cime_config/buildnml
+  2026-12-03 01:27:08 ocn 
+Create namelist for component mpaso
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/cime/../components/mpas-ocean/cime_config/buildnml
+  2026-12-03 01:27:09 rof 
+Create namelist for component mosart
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/cime/../components/mosart//cime_config/buildnml
+MOSART::buildnml compset  1850SOI_EAM%CMIP6_ELM%CNPRDCTCBCTOP_MPASSI_MPASO_MOSART_SGLC_SWAV_SIAC_SESP
+False
+MOSART::buildnml final infile_text is: 
+  2026-12-03 01:27:10 glc 
+Create namelist for component sglc
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/cime/../components/stub_comps/sglc/cime_config/buildnml
+  2026-12-03 01:27:10 wav 
+Create namelist for component swav
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/cime/../components/stub_comps/swav/cime_config/buildnml
+  2026-12-03 01:27:10 iac 
+Create namelist for component siac
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/cime/../components/stub_comps/siac/cime_config/buildnml
+  2026-12-03 01:27:10 esp 
+Create namelist for component sesp
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/cime/../components/stub_comps/sesp/cime_config/buildnml
+  2026-12-03 01:27:10 cpl 
+Create namelist for component drv
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/cime/../driver-moab/cime_config/buildnml
+libs from case_support_libraries ['gptl', 'mct', 'spio', 'csm_share', 'ekat']
+Building gptl with output to file /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735/bld/case2bld/gptl.bldlog.261203-012701
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/share/build/buildlib.gptl
+Building mct with output to file /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735/bld/case2bld/mct.bldlog.261203-012701
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/share/build/buildlib.mct
+Component mct build complete with 110 warnings
+Building spio with output to file /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735/bld/case2bld/spio.bldlog.261203-012701
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/share/build/buildlib.spio
+Component spio build complete with 7 warnings
+Building csm_share with output to file /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735/bld/case2bld/csm_share.bldlog.261203-012701
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/share/build/buildlib.csm_share
+Component csm_share build complete with 19 warnings
+Building ekat with output to file /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735/bld/case2bld/ekat.bldlog.261203-012701
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_next/E3SM/share/build/buildlib.ekat
+build_indv complete
+Building test for ERP in directory /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735
+   NOTE: ignoring setting of lnd2ocn_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of lnd2ocn_smapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_smapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of lnd2ocn_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of lnd2ocn_smapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_smapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of lnd2ocn_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of lnd2ocn_smapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_smapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of lnd2ocn_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of lnd2ocn_smapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_smapname=idmap in seq_maps.rc
+
+ ---------------------------------------------------
+2026-12-03 02:18:40: MODEL_BUILD PASSED for test 'ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1'.
+Command: ./case.build --model-only
+Output: WARNING: Found difference in test STOP_N: case: 3 original value 5
+Building case in directory /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735
+sharedlib_only is False
+model_only is True
+Configuring full e3sm model with output to file /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735/bld/e3sm.bldlog.261203-013634
+   Calling cmake directly, see top of log file for specific call
+Building e3sm model with output to file /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735/bld/e3sm.bldlog.261203-013634
+   Calling make, see top of log file for specific call
+Total build time: 1670.700948 seconds
+MODEL BUILD HAS FINISHED SUCCESSFULLY
+build_indv complete
+Building case in directory /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735/case2/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735
+sharedlib_only is False
+model_only is True
+Configuring full e3sm model with output to file /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735/bld/case2bld/e3sm.bldlog.261203-020425
+   Calling cmake directly, see top of log file for specific call
+Building e3sm model with output to file /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735/bld/case2bld/e3sm.bldlog.261203-020425
+   Calling make, see top of log file for specific call
+Total build time: 854.981467 seconds
+MODEL BUILD HAS FINISHED SUCCESSFULLY
+build_indv complete
+Building test for ERP in directory /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735
+
+ ---------------------------------------------------
+2026-12-03 02:18:48: SUBMIT PASSED for test 'ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1'.
+Command: ./case.submit --skip-preview-namelist
+Output: Checking that inputdata is available as part of case submission
+Loading input file list: 'Buildconf/cpl.input_data_list'
+Loading input file list: 'Buildconf/mpassi.input_data_list'
+Loading input file list: 'Buildconf/elm.input_data_list'
+Loading input file list: 'Buildconf/mosart.input_data_list'
+Loading input file list: 'Buildconf/mpaso.input_data_list'
+Loading input file list: 'Buildconf/eam.input_data_list'
+Check case OK
+Submitting job script sbatch --time 00:44:58 -p debug --account e3sm /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735/.case.test --skip-preview-namelist
+Submitted job id is 1339395
+Submitted job case.test with id 1339395
+Model elm no file specified for finidat
+submit_jobs case.build
+Submit job case.test
+
+ ---------------------------------------------------
+2026-12-03 02:51:41: Copying hist files to suffix 'base'
+  Copying hist files for model 'cpl'
+    Copying '/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735/run/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735.cpl.hi.0001-01-04-00000.nc' to '/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735/run/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735.cpl.hi.0001-01-04-00000.nc.base'
+
+ ---------------------------------------------------
+2026-12-03 03:00:17: Copying hist files to suffix 'rest'
+  Copying hist files for model 'cpl'
+    Copying '/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735/run/case2run/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735.cpl.hi.0001-01-04-00000.nc' to '/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735/run/case2run/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735.cpl.hi.0001-01-04-00000.nc.rest'
+
+ ---------------------------------------------------
+2026-12-03 03:00:28: Comparing hists for case 'ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735' dir1='/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735/run', suffix1='base',  dir2='/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735/run' suffix2='rest'
+  comparing model 'eam'
+    no hist files found for model eam
+  comparing model 'elm'
+    no hist files found for model elm
+  comparing model 'sglc'
+    no hist files found for model sglc
+  comparing model 'swav'
+    no hist files found for model swav
+  comparing model 'siac'
+    no hist files found for model siac
+  comparing model 'sesp'
+    no hist files found for model sesp
+  comparing model 'cpl'
+    ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735.cpl.hi.0001-01-04-00000.nc.base matched ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735.cpl.hi.0001-01-04-00000.nc.rest
+PASS
+ ---------------------------------------------------
+2026-12-03 03:00:28: compared suffixes suffix1 'base' suffix2 'rest'
+
+tail -n20 /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735/run/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735.cpl.hi.0001-01-04-00000.nc.base.cprnc.out
+
+              463013   0.000000000000000E+00   0.000000000000000E+00
+              463013   0.000000000000000E+00   0.000000000000000E+00
+              465044  (     1,     1,     1) (     1,     1,     1)
+          avg abs field values:    0.000000000000000E+00
+                                   0.000000000000000E+00
+************************************************************************************************************************************
+  
+SUMMARY of cprnc:
+ A total number of    519 fields were compared
+          of which      0 had non-zero differences
+               and      0 had differences in fill patterns
+               and      0 had different dimension sizes
+               and      0 had different data types
+ A total number of      0 fields could not be analyzed
+ A total number of      0 time-varying fields on file 1 were not found on file 2.
+ A total number of      0 time-constant fields on file 1 were not found on file 2.
+ A total number of      0 time-varying fields on file 2 were not found on file 1.
+ A total number of      0 time-constant fields on file 2 were not found on file 1.
+  diff_test: the two files seem to be IDENTICAL 
+  
+
+ ---------------------------------------------------
+2026-12-03 03:00:46: tail -n20 /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735/run/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735.cpl.hi.0001-01-04-00000.nc.cprnc.out
+
+              463013   0.000000000000000E+00   0.000000000000000E+00
+              463013   0.000000000000000E+00   0.000000000000000E+00
+              465044  (     1,     1,     1) (     1,     1,     1)
+          avg abs field values:    0.000000000000000E+00
+                                   0.000000000000000E+00
+************************************************************************************************************************************
+  
+SUMMARY of cprnc:
+ A total number of    519 fields were compared
+          of which    366 had non-zero differences
+               and      0 had differences in fill patterns
+               and      0 had different dimension sizes
+               and      0 had different data types
+ A total number of      0 fields could not be analyzed
+ A total number of      0 time-varying fields on file 1 were not found on file 2.
+ A total number of      0 time-constant fields on file 1 were not found on file 2.
+ A total number of      0 time-varying fields on file 2 were not found on file 1.
+ A total number of      0 time-constant fields on file 2 were not found on file 1.
+  diff_test: the two files seem to be DIFFERENT 
+  
+
+ ---------------------------------------------------
+2026-12-03 03:00:46: Comparing hists for case 'ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735' dir1='/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735/run', suffix1='',  dir2='/lcrc/group/e3sm/baselines/chrys/intel/master/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1' suffix2=''
+  comparing model 'eam'
+    no hist files found for model eam
+  comparing model 'elm'
+    no hist files found for model elm
+  comparing model 'sglc'
+    no hist files found for model sglc
+  comparing model 'swav'
+    no hist files found for model swav
+  comparing model 'siac'
+    no hist files found for model siac
+  comparing model 'sesp'
+    no hist files found for model sesp
+  comparing model 'cpl'
+    ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735.cpl.hi.0001-01-04-00000.nc did NOT match cpl.hi.0001-01-04-00000.nc
+    cat /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735/run/ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-pioroot1.C.JNextIntegration20261202_233735.cpl.hi.0001-01-04-00000.nc.cprnc.out
+FAIL
+  Most recent bless: sha:dec2e3737a0beb73af5ba2a525d585fe7888f31b date:2026-11-17_13:34:32
+
+
+============ BASELINE COMPARE SYNOPSIS =============
+master: DIFF
+====================================================
+
+ ---------------------------------------------------
+2026-12-03 03:00:46: Found 3 memory usage samples, need atleast 4
+ ---------------------------------------------------
+2026-12-03 03:00:46: Could not compare throughput to baseline, as baseline had no value.
+ ---------------------------------------------------
+2026-12-03 03:00:46: insufficient data for memleak test
+ ---------------------------------------------------

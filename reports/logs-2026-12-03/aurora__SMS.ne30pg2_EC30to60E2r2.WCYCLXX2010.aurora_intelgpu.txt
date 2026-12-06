@@ -1,0 +1,1219 @@
+2026-12-03 09:08:51: CREATE_NEWCASE PASSED for test 'SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.aurora_intelgpu'.
+Command: /opt/aurora/26.181.0/spack/unified/1.1.1/install/linux-x86_64/python-3.12.12-nfnvk7c/bin/python3 /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime/CIME/scripts/create_newcase.py --case /lus/flare/projects/E3SM_Dec/azamat/scratch/J/SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.aurora_intelgpu.JNextEamxx_v1_release20261203_090848 --res ne30pg2_EC30to60E2r2 --compset WCYCLXX2010 --test --machine aurora --compiler intelgpu --project E3SM_Dec  --workflow default --srcroot /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next --driver moab --walltime 00:34:04
+Output: Compset longname is 2010_SCREAM_ELM%SPBC_MPASSI_MPASO_MOSART_SGLC_SWAV
+Compset specification file is /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime_config/allactive/config_compsets.xml
+Automatically adding SIAC to compset
+Automatically adding SESP to compset
+Compset forcing is 
+ATM component is scream default
+LND component is ELM with :Satellite phenology :Satellite phenology with black carbon deposition :
+ICE component is MPAS seaice:
+OCN component is mpas ocean default:
+ROF component is MOSART:
+GLC component is Stub glacier (land ice) component
+WAV component is Stub wave component
+IAC component is Stub iac component
+ESP component is Stub external system processing (ESP) component
+Pes     specification file is /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime_config/allactive/config_pesall.xml
+Machine is aurora
+Pes setting: grid match    is a%ne30np4 
+Pes setting: machine match is polaris|aurora 
+Pes setting: compset_match is .*SCREAM.* 
+Pes setting: grid          is a%ne30np4.pg2_l%ne30np4.pg2_oi%EC30to60E2r2_r%r05_g%null_w%null_z%null_m%EC30to60E2r2 
+Pes setting: compset       is 2010_SCREAM_ELM%SPBC_MPASSI_MPASO_MOSART_SGLC_SWAV_SIAC_SESP 
+Pes setting: tasks       is {'NTASKS_ATM': -4, 'NTASKS_LND': -4, 'NTASKS_ROF': -4, 'NTASKS_ICE': -4, 'NTASKS_OCN': -4, 'NTASKS_CPL': -4, 'NTASKS_GLC': -4, 'NTASKS_WAV': -4} 
+Pes setting: threads     is {} 
+Pes setting: rootpe      is {} 
+Pes setting: pstrid      is {} 
+Pes setting: excl_stride is {} 
+Pes other settings: {}
+Pes other settings append: {}
+Pes comments: polaris: SCREAM atm compset on ne30np4 grid
+setting additional fields from config_pes: {}, append {}
+ Compset is: 2010_SCREAM_ELM%SPBC_MPASSI_MPASO_MOSART_SGLC_SWAV_SIAC_SESP 
+ Grid is: a%ne30np4.pg2_l%ne30np4.pg2_oi%EC30to60E2r2_r%r05_g%null_w%null_z%null_m%EC30to60E2r2 
+ Components in compset are: ['scream', 'elm', 'mpassi', 'mpaso', 'mosart', 'sglc', 'swav', 'siac', 'sesp'] 
+No charge_account info available, using value from PROJECT
+e3sm model version found: b6f26158f8
+Batch_system_type is pbspro
+job is case.build USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.test USER_REQUESTED_WALLTIME 00:34:04 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.post_run_io USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.st_archive USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+ Creating Case directory /lus/flare/projects/E3SM_Dec/azamat/scratch/J/SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.aurora_intelgpu.JNextEamxx_v1_release20261203_090848
+Deprecated "arg" node detected in /lus/flare/projects/E3SM_Dec/azamat/scratch/J/SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.aurora_intelgpu.JNextEamxx_v1_release20261203_090848/env_batch.xml, check files /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /lus/flare/projects/E3SM_Dec/azamat/scratch/J/SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.aurora_intelgpu.JNextEamxx_v1_release20261203_090848/env_batch.xml, check files /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /lus/flare/projects/E3SM_Dec/azamat/scratch/J/SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.aurora_intelgpu.JNextEamxx_v1_release20261203_090848/env_batch.xml, check files /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /lus/flare/projects/E3SM_Dec/azamat/scratch/J/SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.aurora_intelgpu.JNextEamxx_v1_release20261203_090848/env_batch.xml, check files /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime_config/machines/config_batch.xml
+
+ ---------------------------------------------------
+2026-12-03 09:09:03: SETUP PASSED for test 'SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.aurora_intelgpu'.
+Command: ./case.setup
+Output: WARNING: Found difference in test REST_OPTION: case: none original value $STOP_OPTION
+Setting resource.RLIMIT_STACK to -1 from (-1, -1)
+job is case.test USER_REQUESTED_WALLTIME 00:34:04 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+Creating batch scripts
+Writing case.build script from input template /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime_config/machines/template.case.build
+Creating file .case.build
+Writing case.test script from input template /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime_config/machines/template.case.test
+Creating file .case.test
+Writing case.post_run_io script from input template /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime_config/machines/template.post_run_io
+Creating file .case.post_run_io
+Writing case.st_archive script from input template /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime_config/machines/template.st_archive
+Creating file case.st_archive
+Creating user_nl_xxx files for components and cpl
+If an old case build already exists, might want to run 'case.build --clean' before building
+Generating component namelists as part of setup
+  2026-12-03 09:08:56 atm 
+Create namelist for component scream
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/eamxx//cime_config/buildnml
+Regenerating /lus/flare/projects/E3SM_Dec/azamat/scratch/J/SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.aurora_intelgpu.JNextEamxx_v1_release20261203_090848/namelist_scream.xml. Manual edits will be lost.
+  2026-12-03 09:08:56 lnd 
+Create namelist for component elm
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/elm/cime_config/buildnml
+  2026-12-03 09:08:58 ice 
+Create namelist for component mpassi
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/mpas-seaice/cime_config/buildnml
+  2026-12-03 09:08:58 ocn 
+Create namelist for component mpaso
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/mpas-ocean/cime_config/buildnml
+  2026-12-03 09:08:59 rof 
+Create namelist for component mosart
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/mosart//cime_config/buildnml
+MOSART::buildnml compset  2010_SCREAM_ELM%SPBC_MPASSI_MPASO_MOSART_SGLC_SWAV_SIAC_SESP
+False
+MOSART::buildnml final infile_text is: 
+  2026-12-03 09:08:59 glc 
+Create namelist for component sglc
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/stub_comps/sglc/cime_config/buildnml
+  2026-12-03 09:08:59 wav 
+Create namelist for component swav
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/stub_comps/swav/cime_config/buildnml
+  2026-12-03 09:08:59 iac 
+Create namelist for component siac
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/stub_comps/siac/cime_config/buildnml
+  2026-12-03 09:08:59 esp 
+Create namelist for component sesp
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/stub_comps/sesp/cime_config/buildnml
+  2026-12-03 09:08:59 cpl 
+Create namelist for component drv
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/driver-moab/cime_config/buildnml
+You can now run './preview_run' to get more info on how your case will be run
+Setting up test for SMS in directory /lus/flare/projects/E3SM_Dec/azamat/scratch/J/SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.aurora_intelgpu.JNextEamxx_v1_release20261203_090848
+   NOTE: ignoring setting of lnd2ocn_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of lnd2ocn_smapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_smapname=idmap in seq_maps.rc
+
+ ---------------------------------------------------
+2026-12-03 09:11:46: SHAREDLIB_BUILD PASSED for test 'SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.aurora_intelgpu'.
+Command: ./case.build --sharedlib-only
+Output: WARNING: Found difference in test REST_OPTION: case: none original value $STOP_OPTION
+Building case in directory /lus/flare/projects/E3SM_Dec/azamat/scratch/J/SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.aurora_intelgpu.JNextEamxx_v1_release20261203_090848
+sharedlib_only is True
+model_only is False
+Setting resource.RLIMIT_STACK to -1 from (-1, -1)
+Generating component namelists as part of build
+  2026-12-03 09:09:05 atm 
+Create namelist for component scream
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/eamxx//cime_config/buildnml
+Regenerating /lus/flare/projects/E3SM_Dec/azamat/scratch/J/SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.aurora_intelgpu.JNextEamxx_v1_release20261203_090848/namelist_scream.xml. Manual edits will be lost.
+  2026-12-03 09:09:05 lnd 
+Create namelist for component elm
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/elm/cime_config/buildnml
+  2026-12-03 09:09:06 ice 
+Create namelist for component mpassi
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/mpas-seaice/cime_config/buildnml
+  2026-12-03 09:09:06 ocn 
+Create namelist for component mpaso
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/mpas-ocean/cime_config/buildnml
+  2026-12-03 09:09:06 rof 
+Create namelist for component mosart
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/mosart//cime_config/buildnml
+MOSART::buildnml compset  2010_SCREAM_ELM%SPBC_MPASSI_MPASO_MOSART_SGLC_SWAV_SIAC_SESP
+False
+MOSART::buildnml final infile_text is: 
+  2026-12-03 09:09:06 glc 
+Create namelist for component sglc
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/stub_comps/sglc/cime_config/buildnml
+  2026-12-03 09:09:06 wav 
+Create namelist for component swav
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/stub_comps/swav/cime_config/buildnml
+  2026-12-03 09:09:06 iac 
+Create namelist for component siac
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/stub_comps/siac/cime_config/buildnml
+  2026-12-03 09:09:06 esp 
+Create namelist for component sesp
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/stub_comps/sesp/cime_config/buildnml
+  2026-12-03 09:09:06 cpl 
+Create namelist for component drv
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/driver-moab/cime_config/buildnml
+libs from case_support_libraries ['gptl', 'mct', 'spio', 'csm_share', 'ekat']
+Building gptl with output to file /lus/flare/projects/E3SM_Dec/azamat/scratch/SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.aurora_intelgpu.JNextEamxx_v1_release20261203_090848/bld/gptl.bldlog.261203-090903
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/share/build/buildlib.gptl
+Building mct with output to file /lus/flare/projects/E3SM_Dec/azamat/scratch/SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.aurora_intelgpu.JNextEamxx_v1_release20261203_090848/bld/mct.bldlog.261203-090903
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/share/build/buildlib.mct
+Component mct build complete with 110 warnings
+Building spio with output to file /lus/flare/projects/E3SM_Dec/azamat/scratch/SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.aurora_intelgpu.JNextEamxx_v1_release20261203_090848/bld/spio.bldlog.261203-090903
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/share/build/buildlib.spio
+Component spio build complete with 7 warnings
+Building csm_share with output to file /lus/flare/projects/E3SM_Dec/azamat/scratch/SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.aurora_intelgpu.JNextEamxx_v1_release20261203_090848/bld/csm_share.bldlog.261203-090903
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/share/build/buildlib.csm_share
+Component csm_share build complete with 15 warnings
+Building ekat with output to file /lus/flare/projects/E3SM_Dec/azamat/scratch/SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.aurora_intelgpu.JNextEamxx_v1_release20261203_090848/bld/ekat.bldlog.261203-090903
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/share/build/buildlib.ekat
+build_indv complete
+Building test for SMS in directory /lus/flare/projects/E3SM_Dec/azamat/scratch/J/SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.aurora_intelgpu.JNextEamxx_v1_release20261203_090848
+   NOTE: ignoring setting of lnd2ocn_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of lnd2ocn_smapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_smapname=idmap in seq_maps.rc
+
+ ---------------------------------------------------
+2026-12-03 09:26:19: MODEL_BUILD PASSED for test 'SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.aurora_intelgpu'.
+Command: ./case.build --model-only
+Output: WARNING: Found difference in test REST_OPTION: case: none original value $STOP_OPTION
+Building case in directory /lus/flare/projects/E3SM_Dec/azamat/scratch/J/SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.aurora_intelgpu.JNextEamxx_v1_release20261203_090848
+sharedlib_only is False
+model_only is True
+Setting resource.RLIMIT_STACK to -1 from (-1, -1)
+building scream
+scream cmake options: ' -DSCREAM_NP=4 -DSCREAM_NUM_TRACERS=10 -DSCREAM_NUM_VERTICAL_LEV=128 -DSCREAM_DYN_TARGET=theta-l_kokkos -DSCREAM_CIME_BUILD=ON'
+Configuring full e3sm model with output to file /lus/flare/projects/E3SM_Dec/azamat/scratch/SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.aurora_intelgpu.JNextEamxx_v1_release20261203_090848/bld/e3sm.bldlog.261203-091147
+   Calling cmake directly, see top of log file for specific call
+Building e3sm model with output to file /lus/flare/projects/E3SM_Dec/azamat/scratch/SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.aurora_intelgpu.JNextEamxx_v1_release20261203_090848/bld/e3sm.bldlog.261203-091147
+   Calling make, see top of log file for specific call
+Total build time: 872.167742 seconds
+MODEL BUILD HAS FINISHED SUCCESSFULLY
+build_indv complete
+Building test for SMS in directory /lus/flare/projects/E3SM_Dec/azamat/scratch/J/SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.aurora_intelgpu.JNextEamxx_v1_release20261203_090848
+
+ ---------------------------------------------------
+2026-12-03 09:26:28: RUN FAILED for test 'SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.aurora_intelgpu'.
+Command: ./case.submit --skip-preview-namelist
+Output: Checking that inputdata is available as part of case submission
+Setting resource.RLIMIT_STACK to -1 from (-1, -1)
+Loading input file list: 'Buildconf/scream.input_data_list'
+Loading input file list: 'Buildconf/mpassi.input_data_list'
+Loading input file list: 'Buildconf/mpaso.input_data_list'
+Model mpaso missing file mesh = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/EC30to60E2r2/ocean.EC30to60E2r2.20261118.nc'
+Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/EC30to60E2r2/ocean.EC30to60E2r2.20261118.nc'
+Loading input file list: 'Buildconf/mosart.input_data_list'
+Loading input file list: 'Buildconf/elm.input_data_list'
+Loading input file list: 'Buildconf/cpl.input_data_list'
+Checking server https://web.lcrc.anl.gov/public/e3sm/inputdata/ with protocol wget
+Setting resource.RLIMIT_STACK to -1 from (-1, -1)
+Using protocol wget with user  and passwd 
+Loading input file list: 'Buildconf/scream.input_data_list'
+Loading input file list: 'Buildconf/mpassi.input_data_list'
+Loading input file list: 'Buildconf/mpaso.input_data_list'
+Model mpaso missing file mesh = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/EC30to60E2r2/ocean.EC30to60E2r2.20261118.nc'
+Trying to download file: 'ocn/mpas-o/EC30to60E2r2/ocean.EC30to60E2r2.20261118.nc' to path '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/EC30to60E2r2/ocean.EC30to60E2r2.20261118.nc' using WGET protocol.
+Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/EC30to60E2r2/ocean.EC30to60E2r2.20261118.nc'
+Trying to download file: 'ocn/mpas-o/EC30to60E2r2/ocean.EC30to60E2r2.20261118.nc' to path '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/EC30to60E2r2/ocean.EC30to60E2r2.20261118.nc' using WGET protocol.
+Loading input file list: 'Buildconf/mosart.input_data_list'
+Loading input file list: 'Buildconf/elm.input_data_list'
+Loading input file list: 'Buildconf/cpl.input_data_list'
+Checking server https://svn-ccsm-inputdata.cgd.ucar.edu/trunk/inputdata with protocol svn
+Setting resource.RLIMIT_STACK to -1 from (-1, -1)
+Client protocol svn not enabled
+Checking server None with protocol None
+Setting resource.RLIMIT_STACK to -1 from (-1, -1)
+Model elm no file specified for finidat
+Connection established with nonzero code 0
+wget failed with output:  and errput --2026-12-03 09:26:23--  https://web.lcrc.anl.gov/public/e3sm/inputdata/ocn/mpas-o/EC30to60E2r2/ocean.EC30to60E2r2.20261118.nc
+Resolving web.lcrc.anl.gov (web.lcrc.anl.gov)... 140.221.25.4
+Connecting to web.lcrc.anl.gov (web.lcrc.anl.gov)|140.221.25.4|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 1225975028 (1.1G) [application/x-netcdf]
+Saving to: /lus/flare/projects/E3SMinput/data/ocn/mpas-o/EC30to60E2r2/ocean.EC30to60E2r2.20261118.nc.tmp.c60682fb86cb48d8adb0088648aa2180
+
+     0K .......... .......... .......... .......... ..........  0% 25.1M 47s
+    50K .......... .......... .......... .......... ..........  0%  118M 28s
+   100K .......... .......... .......... .......... ..........  0%  678K 10m8s
+   150K .......... .......... .......... .......... ..........  0% 84.3M 7m39s
+   200K .......... .......... .......... .......... ..........  0% 61.5M 6m11s
+   250K .......... .......... .......... .......... ..........  0% 89.6M 5m12s
+   300K .......... .......... .......... .......... ..........  0%  142M 4m28s
+   350K .......... .......... .......... .......... ..........  0% 97.3M 3m56s
+   400K .......... .......... .......... .......... ..........  0% 84.0M 3m31s
+   450K .......... .......... .......... .......... ..........  0%  107M 3m11s
+   500K .......... .......... .......... .......... ..........  0% 60.8M 2m56s
+   550K .......... .......... .......... .......... ..........  0%  303M 2m41s
+   600K .......... .......... .......... .......... ..........  0%  114M 2m30s
+   650K .......... .......... .......... .......... ..........  0% 84.2M 2m20s
+   700K .......... .......... .......... .......... ..........  0% 81.5M 2m12s
+   750K .......... .......... .......... .......... ..........  0%  138M 2m4s
+   800K .......... .......... .......... .......... ..........  0%  130M 1m57s
+   850K .......... .......... .......... .......... ..........  0% 75.8M 1m52s
+   900K .......... .......... .......... .......... ..........  0%  128M 1m46s
+   950K .......... .......... .......... .......... ..........  0%  102M 1m41s
+  1000K .......... .......... .......... .......... ..........  0% 69.1M 97s
+  1050K .......... .......... .......... .......... ..........  0%  127M 93s
+  1100K .......... .......... .......... .......... ..........  0% 82.2M 90s
+  1150K .......... .......... .......... .......... ..........  0% 90.8M 87s
+  1200K .......... .......... .......... .......... ..........  0% 84.4M 84s
+  1250K .......... .......... .......... .......... ..........  0% 89.6M 81s
+  1300K .......... .......... .......... .......... ..........  0% 86.8M 79s
+  1350K .......... .......... .......... .......... ..........  0%  115M 76s
+  1400K .......... .......... .......... .......... ..........  0% 61.9M 74s
+  1450K .......... .......... .......... .......... ..........  0%  118M 72s
+  1500K .......... .......... .......... .......... ..........  0%  139M 70s
+  1550K .......... .......... .......... .......... ..........  0% 98.2M 68s
+  1600K .......... .......... .......... .......... ..........  0% 95.8M 66s
+  1650K .......... .......... .......... .......... ..........  0% 95.9M 65s
+  1700K .......... .......... .......... .......... ..........  0% 82.9M 63s
+  1750K .......... .......... .......... .......... ..........  0%  139M 62s
+  1800K .......... .......... .......... .......... ..........  0% 74.9M 61s
+  1850K .......... .......... .......... .......... ..........  0%  112M 59s
+  1900K .......... .......... .......... .......... ..........  0%  133M 58s
+  1950K .......... .......... .......... .......... ..........  0% 87.6M 57s
+  2000K .......... .......... .......... .......... ..........  0%  136M 56s
+  2050K .......... .......... .......... .......... ..........  0% 86.0M 55s
+  2100K .......... .......... .......... .......... ..........  0% 91.3M 54s
+  2150K .......... .......... .......... .......... ..........  0%  104M 53s
+  2200K .......... .......... .......... .......... ..........  0% 70.2M 52s
+  2250K .......... .......... .......... .......... ..........  0% 96.2M 51s
+  2300K .......... .......... .......... .......... ..........  0% 62.6M 50s
+  2350K .......... .......... .......... .......... ..........  0%  134M 49s
+  2400K .......... .......... .......... .......... ..........  0%  131M 49s
+  2450K .......... .......... .......... .......... ..........  0% 85.2M 48s
+  2500K .......... .......... .......... .......... ..........  0% 74.9M 47s
+  2550K .......... .......... .......... .......... ..........  0%  114M 47s
+  2600K .......... .......... .......... .......... ..........  0% 75.8M 46s
+  2650K .......... .......... .......... .......... ..........  0%  102M 45s
+  2700K .......... .......... .......... .......... ..........  0%  108M 45s
+  2750K .......... .......... .......... .......... ..........  0% 81.6M 44s
+  2800K .......... .......... .......... .......... ..........  0%  108M 44s
+  2850K .......... .......... .......... .......... ..........  0% 81.5M 43s
+  2900K .......... .......... .......... .......... ..........  0%  138M 43s
+  2950K .......... .......... .......... .......... ..........  0% 80.0M 42s
+  3000K .......... .......... .......... .......... ..........  0%  128M 42s
+  3050K .......... .......... .......... .......... ..........  0% 62.8M 41s
+  3100K .......... .......... .......... .......... ..........  0%  108M 41s
+  3150K .......... .......... .......... .......... ..........  0%  145M 40s
+  3200K .......... .......... .......... .......... ..........  0% 92.5M 40s
+  3250K .......... .......... .......... .......... ..........  0% 84.9M 39s
+  3300K .......... .......... .......... .......... ..........  0% 83.0M 39s
+  3350K .......... .......... .......... .......... ..........  0%  143M 38s
+  3400K .......... .......... .......... .......... ..........  0%  138M 38s
+  3450K .......... .......... .......... .......... ..........  0%  105M 38s
+  3500K .......... .......... .......... .......... ..........  0% 93.3M 37s
+  3550K .......... .......... .......... .......... ..........  0%  144M 37s
+  3600K .......... .......... .......... .......... ..........  0%  130M 37s
+  3650K .......... .......... .......... .......... ..........  0%  202M 36s
+  3700K .......... .......... .......... .......... ..........  0%  118M 36s
+  3750K .......... .......... .......... .......... ..........  0% 79.3M 35s
+  3800K .......... .......... .......... .......... ..........  0%  142M 35s
+  3850K .......... .......... .......... .......... ..........  0% 90.3M 35s
+  3900K .......... .......... .......... .......... ..........  0% 99.4M 35s
+  3950K .......... .......... .......... .......... ..........  0%  102M 34s
+  4000K .......... .......... .......... .......... ..........  0% 93.7M 34s
+  4050K .......... .......... .......... .......... ..........  0%  280M 34s
+  4100K .......... .......... .......... .......... ..........  0% 79.7M 33s
+  4150K .......... .......... .......... .......... ..........  0% 87.4M 33s
+  4200K .......... .......... .......... .......... ..........  0%  136M 33s
+  4250K .......... .......... .......... .......... ..........  0%  112M 33s
+  4300K .......... .......... .......... .......... ..........  0% 66.9M 32s
+  4350K .......... .......... .......... .......... ..........  0% 86.3M 32s
+  4400K .......... .......... .......... .......... ..........  0%  297M 32s
+  4450K .......... .......... .......... .......... ..........  0%  121M 32s
+  4500K .......... .......... .......... .......... ..........  0%  111M 31s
+  4550K .......... .......... .......... .......... ..........  0%  118M 31s
+  4600K .......... .......... .......... .......... ..........  0% 71.4M 31s
+  4650K .......... .......... .......... .......... ..........  0%  294M 31s
+  4700K .......... .......... .......... .......... ..........  0%  112M 30s
+  4750K .......... .......... .......... .......... ..........  0% 77.8M 30s
+  4800K .......... .......... .......... .......... ..........  0%  123M 30s
+  4850K .......... .......... .......... .......... ..........  0%  122M 30s
+  4900K .......... .......... .......... .......... ..........  0% 61.9M 30s
+  4950K .......... .......... .......... .......... ..........  0%  224M 30s
+  5000K .......... .......... .......... .......... ..........  0%  112M 29s
+  5050K .......... .......... .......... .......... ..........  0% 97.9M 29s
+  5100K .......... .......... .......... .......... ..........  0% 76.7M 29s
+  5150K .......... .......... .......... .......... ..........  0%  125M 29s
+  5200K .......... .......... .......... .......... ..........  0%  133M 29s
+  5250K .......... .......... .......... .......... ..........  0%  118M 28s
+  5300K .......... .......... .......... .......... ..........  0%  357M 28s
+  5350K .......... .......... .......... .......... ..........  0% 97.9M 28s
+  5400K .......... .......... .......... .......... ..........  0% 82.4M 28s
+  5450K .......... .......... .......... .......... ..........  0%  140M 28s
+  5500K .......... .......... .......... .......... ..........  0% 79.5M 28s
+  5550K .......... .......... .......... .......... ..........  0% 88.1M 28s
+  5600K .......... .......... .......... .......... ..........  0% 68.3M 27s
+  5650K .......... .......... .......... .......... ..........  0%  121M 27s
+  5700K .......... .......... .......... .......... ..........  0% 91.4M 27s
+  5750K .......... .......... .......... .......... ..........  0%  128M 27s
+  5800K .......... .......... .......... .......... ..........  0%  100M 27s
+  5850K .......... .......... .......... .......... ..........  0% 97.5M 27s
+  5900K .......... .......... .......... .......... ..........  0%  140M 27s
+  5950K .......... .......... .......... .......... ..........  0%  130M 26s
+  6000K .......... .......... .......... .......... ..........  0%  130M 26s
+  6050K .......... .......... .......... .......... ..........  0% 81.3M 26s
+  6100K .......... .......... .......... .......... ..........  0%  183M 26s
+  6150K .......... .......... .......... .......... ..........  0%  132M 26s
+  6200K .......... .......... .......... .......... ..........  0% 56.8M 26s
+  6250K .......... .......... .......... .......... ..........  0%  185M 26s
+  6300K .......... .......... .......... .......... ..........  0%  139M 26s
+  6350K .......... .......... .......... .......... ..........  0% 85.1M 25s
+  6400K .......... .......... .......... .......... ..........  0%  309M 25s
+  6450K .......... .......... .......... .......... ..........  0%  146M 25s
+  6500K .......... .......... .......... .......... ..........  0% 35.2M 25s
+  6550K .......... .......... .......... .......... ..........  0%  143M 25s
+  6600K .......... .......... .......... .......... ..........  0% 55.8M 25s
+  6650K .......... .......... .......... .......... ..........  0% 51.7M 25s
+  6700K .......... .......... .......... .......... ..........  0% 56.5M 25s
+  6750K .......... .......... .......... .......... ..........  0% 53.4M 25s
+  6800K .......... .......... .......... .......... ..........  0% 75.7M 25s
+  6850K .......... .......... .......... .......... ..........  0% 50.3M 25s
+  6900K .......... .......... .......... .......... ..........  0% 32.4M 25s
+  6950K .......... .......... .......... .......... ..........  0% 63.9M 25s
+  7000K .......... .......... .......... .......... ..........  0% 42.6M 25s
+  7050K .......... .......... .......... .......... ..........  0% 79.0M 25s
+  7100K .......... .......... .......... .......... ..........  0% 44.4M 25s
+  7150K .......... .......... .......... .......... ..........  0% 51.1M 25s
+  7200K .......... .......... .......... .......... ..........  0% 62.3M 25s
+  7250K .......... .......... .......... .......... ..........  0% 43.5M 25s
+  7300K .......... .......... .......... .......... ..........  0% 75.1M 25s
+  7350K .......... .......... .......... .......... ..........  0% 56.8M 25s
+  7400K .......... .......... .......... .......... ..........  0% 69.7M 25s
+  7450K .......... .......... .......... .......... ..........  0% 74.8M 25s
+  7500K .......... .......... .......... .......... ..........  0% 64.3M 25s
+  7550K .......... .......... .......... .......... ..........  0% 33.7M 25s
+  7600K .......... .......... .......... .......... ..........  0% 78.4M 25s
+  7650K .......... .......... .......... .......... ..........  0% 37.6M 25s
+  7700K .......... .......... .......... .......... ..........  0% 56.5M 25s
+  7750K .......... .......... .......... .......... ..........  0% 46.0M 25s
+  7800K .......... .......... .......... .......... ..........  0% 43.2M 25s
+  7850K .......... .......... .......... .......... ..........  0% 46.7M 25s
+  7900K .......... .......... .......... .......... ..........  0% 45.6M 25s
+  7950K .......... .......... .......... .......... ..........  0% 54.9M 25s
+  8000K .......... .......... .......... .......... ..........  0% 83.3M 25s
+  8050K .......... .......... .......... .......... ..........  0% 52.7M 24s
+  8100K .......... .......... .......... .......... ..........  0% 97.4M 24s
+  8150K .......... .......... .......... .......... ..........  0% 64.0M 24s
+  8200K .......... .......... .......... .......... ..........  0% 51.4M 24s
+  8250K .......... .......... .......... .......... ..........  0% 62.8M 24s
+  8300K .......... .......... .......... .......... ..........  0% 49.9M 24s
+  8350K .......... .......... .......... .......... ..........  0% 67.8M 24s
+  8400K .......... .......... .......... .......... ..........  0% 83.8M 24s
+  8450K .......... .......... .......... .......... ..........  0% 49.6M 24s
+  8500K .......... .......... .......... .......... ..........  0% 59.1M 24s
+  8550K .......... .......... .......... .......... ..........  0% 67.8M 24s
+  8600K .......... .......... .......... .......... ..........  0% 63.4M 24s
+  8650K .......... .......... .......... .......... ..........  0% 68.7M 24s
+  8700K .......... .......... .......... .......... ..........  0% 40.9M 24s
+  8750K .......... .......... .......... .......... ..........  0% 87.7M 24s
+  8800K .......... .......... .......... .......... ..........  0% 45.2M 24s
+  8850K .......... .......... .......... .......... ..........  0% 78.0M 24s
+  8900K .......... .......... .......... .......... ..........  0% 73.3M 24s
+  8950K .......... .......... .......... .......... ..........  0% 42.4M 24s
+  9000K .......... .......... .......... .......... ..........  0% 70.6M 24s
+  9050K .......... .......... .......... .......... ..........  0% 69.4M 24s
+  9100K .......... .......... .......... .......... ..........  0% 45.6M 24s
+  9150K .......... .......... .......... .......... ..........  0% 54.3M 24s
+  9200K .......... .......... .......... .......... ..........  0% 40.9M 24s
+  9250K .......... .......... .......... .......... ..........  0%  116M 24s
+  9300K .......... .......... .......... .......... ..........  0% 61.3M 24s
+  9350K .......... .......... .......... .......... ..........  0% 56.6M 24s
+  9400K .......... .......... .......... .......... ..........  0% 59.0M 24s
+  9450K .......... .......... .......... .......... ..........  0% 43.4M 24s
+  9500K .......... .......... .......... .......... ..........  0% 94.5M 24s
+  9550K .......... .......... .......... .......... ..........  0% 89.0M 24s
+  9600K .......... .......... .......... .......... ..........  0% 50.6M 24s
+  9650K .......... .......... .......... .......... ..........  0% 64.5M 24s
+  9700K .......... .......... .......... .......... ..........  0% 41.8M 24s
+  9750K .......... .......... .......... .......... ..........  0% 60.8M 24s
+  9800K .......... .......... .......... .......... ..........  0% 76.2M 24s
+  9850K .......... .......... .......... .......... ..........  0% 38.0M 24s
+  9900K .......... .......... .......... .......... ..........  0% 79.7M 24s
+  9950K .......... .......... .......... .......... ..........  0% 40.5M 24s
+ 10000K .......... .......... .......... .......... ..........  0% 82.8M 24s
+ 10050K .......... .......... .......... .......... ..........  0% 75.8M 23s
+ 10100K .......... .......... .......... .......... ..........  0% 43.5M 23s
+ 10150K .......... .......... .......... .......... ..........  0% 94.0M 23s
+ 10200K .......... .......... .......... .......... ..........  0% 47.0M 23s
+ 10250K .......... .......... .......... .......... ..........  0% 47.2M 23s
+ 10300K .......... .......... .......... .......... ..........  0% 92.7M 23s
+ 10350K .......... .......... .......... .......... ..........  0% 38.8M 23s
+ 10400K .......... .......... .......... .......... ..........  0% 85.2M 23s
+ 10450K .......... .......... .......... .......... ..........  0% 60.5M 23s
+ 10500K .......... .......... .......... .......... ..........  0% 31.9M 23s
+ 10550K .......... .......... .......... .......... ..........  0% 64.6M 23s
+ 10600K .......... .......... .......... .......... ..........  0% 58.8M 23s
+ 10650K .......... .......... .......... .......... ..........  0% 64.3M 23s
+ 10700K .......... .......... .......... .......... ..........  0% 73.8M 23s
+ 10750K .......... .......... .......... .......... ..........  0% 51.1M 23s
+ 10800K .......... .......... .......... .......... ..........  0% 84.8M 23s
+ 10850K .......... .......... .......... .......... ..........  0% 42.8M 23s
+ 10900K .......... .......... .......... .......... ..........  0%  111M 23s
+ 10950K .......... .......... .......... .......... ..........  0% 59.4M 23s
+ 11000K .......... .......... .......... .......... ..........  0% 62.2M 23s
+ 11050K .......... .......... .......... .......... ..........  0% 81.0M 23s
+ 11100K .......... .......... .......... .......... ..........  0% 49.2M 23s
+ 11150K .......... .......... .......... .......... ..........  0% 96.9M 23s
+ 11200K .......... .......... .......... .......... ..........  0% 66.0M 23s
+ 11250K .......... .......... .......... .......... ..........  0% 51.9M 23s
+ 11300K .......... .......... .......... .......... ..........  0% 98.5M 23s
+ 11350K .......... .......... .......... .......... ..........  0% 53.5M 23s
+ 11400K .......... .......... .......... .......... ..........  0% 66.2M 23s
+ 11450K .......... .......... .......... .......... ..........  0% 60.7M 23s
+ 11500K .......... .......... .......... .......... ..........  0% 49.8M 23s
+ 11550K .......... .......... .......... .......... ..........  0% 91.4M 23s
+ 11600K .......... .......... .......... .......... ..........  0% 59.1M 23s
+ 11650K .......... .......... .......... .......... ..........  0% 80.5M 23s
+ 11700K .......... .......... .......... .......... ..........  0% 48.8M 23s
+ 11750K .......... .......... .......... .......... ..........  0% 61.4M 23s
+ 11800K .......... .......... .......... .......... ..........  0% 87.8M 23s
+ 11850K .......... .......... .......... .......... ..........  0% 57.1M 23s
+ 11900K .......... .......... .......... .......... ..........  0% 50.4M 23s
+ 11950K .......... .......... .......... .......... ..........  1% 88.7M 23s
+ 12000K .......... .......... .......... .......... ..........  1% 87.9M 23s
+ 12050K .......... .......... .......... .......... ..........  1% 54.3M 23s
+ 12100K .......... .......... .......... .......... ..........  1% 70.3M 23s
+ 12150K .......... .......... .......... .......... ..........  1% 45.5M 23s
+ 12200K .......... .......... .......... .......... ..........  1% 83.6M 23s
+ 12250K .......... .......... .......... .......... ..........  1% 64.7M 23s
+ 12300K .......... .......... .......... .......... ..........  1% 64.2M 23s
+ 12350K .......... .......... .......... .......... ..........  1% 58.7M 23s
+ 12400K .......... .......... .......... .......... ..........  1% 50.2M 23s
+ 12450K .......... .......... .......... .......... ..........  1% 55.2M 23s
+ 12500K .......... .......... .......... .......... ..........  1%  106M 23s
+ 12550K .......... .......... .......... .......... ..........  1% 50.6M 23s
+ 12600K .......... .......... .......... .......... ..........  1% 78.0M 22s
+ 12650K .......... .......... .......... .......... ..........  1% 42.8M 23s
+ 12700K .......... .......... .......... .......... ..........  1% 74.5M 22s
+ 12750K .......... .......... .......... .......... ..........  1%  105M 22s
+ 12800K .......... .......... .......... .......... ..........  1% 53.7M 22s
+ 12850K .......... .......... .......... .......... ..........  1% 62.0M 22s
+ 12900K .......... .......... .......... .......... ..........  1% 58.6M 22s
+ 12950K .......... .......... .......... .......... ..........  1% 51.3M 22s
+ 13000K .......... .......... .......... .......... ..........  1% 35.9M 22s
+ 13050K .......... .......... .......... .......... ..........  1% 47.5M 22s
+ 13100K .......... .......... .......... .......... ..........  1% 75.2M 22s
+ 13150K .......... .......... .......... .......... ..........  1% 32.0M 22s
+ 13200K .......... .......... .......... .......... ..........  1% 49.7M 22s
+ 13250K .......... .......... .......... .......... ..........  1% 52.5M 22s
+ 13300K .......... .......... .......... .......... ..........  1% 35.8M 23s
+ 13350K .......... .......... .......... .......... ..........  1% 70.5M 22s
+ 13400K .......... .......... .......... .......... ..........  1% 34.7M 23s
+ 13450K .......... .......... .......... .......... ..........  1% 51.3M 23s
+ 13500K .......... .......... .......... .......... ..........  1% 91.0M 22s
+ 13550K .......... .......... .......... .......... ..........  1% 35.2M 23s
+ 13600K .......... .......... .......... .......... ..........  1% 63.2M 23s
+ 13650K .......... .......... .......... .......... ..........  1% 75.4M 22s
+ 13700K .......... .......... .......... .......... ..........  1% 43.0M 22s
+ 13750K .......... .......... .......... .......... ..........  1% 62.5M 22s
+ 13800K .......... .......... .......... .......... ..........  1% 53.0M 22s
+ 13850K .......... .......... .......... .......... ..........  1% 69.4M 22s
+ 13900K .......... .......... .......... .......... ..........  1% 95.9M 22s
+ 13950K .......... .......... .......... .......... ..........  1% 41.4M 22s
+ 14000K .......... .......... .......... .......... ..........  1% 80.8M 22s
+ 14050K .......... .......... .......... .......... ..........  1% 48.0M 22s
+ 14100K .......... .......... .......... .......... ..........  1% 76.6M 22s
+ 14150K .......... .......... .......... .......... ..........  1% 71.1M 22s
+ 14200K .......... .......... .......... .......... ..........  1% 58.1M 22s
+ 14250K .......... .......... .......... .......... ..........  1% 70.3M 22s
+ 14300K .......... .......... .......... .......... ..........  1% 78.7M 22s
+ 14350K .......... .......... .......... .......... ..........  1% 51.9M 22s
+ 14400K .......... .......... .......... .......... ..........  1% 62.1M 22s
+ 14450K .......... .......... .......... .......... ..........  1% 57.0M 22s
+ 14500K .......... .......... .......... .......... ..........  1% 71.2M 22s
+ 14550K .......... .......... .......... .......... ..........  1% 56.0M 22s
+ 14600K .......... .......... .......... .......... ..........  1% 50.5M 22s
+ 14650K .......... .......... .......... .......... ..........  1%  112M 22s
+ 14700K .......... .......... .......... .......... ..........  1% 44.5M 22s
+ 14750K .......... .......... .......... .......... ..........  1% 82.4M 22s
+ 14800K .......... .......... .......... .......... ..........  1% 68.5M 22s
+ 14850K .......... .......... .......... .......... ..........  1% 58.7M 22s
+ 14900K .......... .......... .......... .......... ..........  1% 74.5M 22s
+ 14950K .......... .......... .......... .......... ..........  1% 39.5M 22s
+ 15000K .......... .......... .......... .......... ..........  1%  107M 22s
+ 15050K .......... .......... .......... .......... ..........  1% 79.0M 22s
+ 15100K .......... .......... .......... .......... ..........  1% 42.4M 22s
+ 15150K .......... .......... .......... .......... ..........  1%  119M 22s
+ 15200K .......... .......... .......... .......... ..........  1% 36.9M 22s
+ 15250K .......... .......... .......... .......... ..........  1% 85.1M 22s
+ 15300K .......... .......... .......... .......... ..........  1% 81.0M 22s
+ 15350K .......... .......... .......... .......... ..........  1% 43.5M 22s
+ 15400K .......... .......... .......... .......... ..........  1%  102M 22s
+ 15450K .......... .......... .......... .......... ..........  1% 35.5M 22s
+ 15500K .......... .......... .......... .......... ..........  1% 81.1M 22s
+ 15550K .......... .......... .......... .......... ..........  1%  106M 22s
+ 15600K .......... .......... .......... .......... ..........  1% 37.1M 22s
+ 15650K .......... .......... .......... .......... ..........  1%  120M 22s
+ 15700K .......... .......... .......... .......... ..........  1% 50.8M 22s
+ 15750K .......... .......... .......... .......... ..........  1% 70.4M 22s
+ 15800K .......... .......... .......... .......... ..........  1% 66.1M 22s
+ 15850K .......... .......... .......... .......... ..........  1% 42.7M 22s
+ 15900K .......... .......... .......... .......... ..........  1% 92.1M 22s
+ 15950K .......... .......... .......... .......... ..........  1% 43.4M 22s
+ 16000K .......... .......... .......... .......... ..........  1% 68.7M 22s
+ 16050K .......... .......... .......... .......... ..........  1%  104M 22s
+ 16100K .......... .......... .......... .......... ..........  1% 37.1M 22s
+ 16150K .......... .......... .......... .......... ..........  1%  159M 22s
+ 16200K .......... .......... .......... .......... ..........  1% 41.6M 22s
+ 16250K .......... .......... .......... .......... ..........  1% 97.0M 22s
+ 16300K .......... .......... .......... .......... ..........  1% 61.8M 22s
+ 16350K .......... .......... .......... .......... ..........  1% 52.5M 22s
+ 16400K .......... .......... .......... .......... ..........  1% 82.8M 22s
+ 16450K .......... .......... .......... .......... ..........  1% 52.6M 22s
+ 16500K .......... .......... .......... .......... ..........  1% 50.2M 22s
+ 16550K .......... .......... .......... .......... ..........  1% 67.8M 22s
+ 16600K .......... .......... .......... .......... ..........  1% 81.2M 22s
+ 16650K .......... .......... .......... .......... ..........  1% 68.8M 22s
+ 16700K .......... .......... .......... .......... ..........  1% 61.4M 22s
+ 16750K .......... .......... .......... .......... ..........  1% 49.0M 22s
+ 16800K .......... .......... .......... .......... ..........  1%  101M 22s
+ 16850K .......... .......... .......... .......... ..........  1% 53.5M 22s
+ 16900K .......... .......... .......... .......... ..........  1% 90.0M 22s
+ 16950K .......... .......... .......... .......... ..........  1% 71.9M 22s
+ 17000K .......... .......... .......... .......... ..........  1% 46.3M 22s
+ 17050K .......... .......... .......... .......... ..........  1%  142M 22s
+ 17100K .......... .......... .......... .......... ..........  1% 56.6M 22s
+ 17150K .......... .......... .......... .......... ..........  1% 49.1M 22s
+ 17200K .......... .......... .......... .......... ..........  1% 74.6M 22s
+ 17250K .......... .......... .......... .......... ..........  1% 44.7M 22s
+ 17300K .......... .......... .......... .......... ..........  1% 89.7M 22s
+ 17350K .......... .......... .......... .......... ..........  1% 66.2M 22s
+ 17400K .......... .......... .......... .......... ..........  1% 48.9M 22s
+ 17450K .......... .......... .......... .......... ..........  1% 76.5M 22s
+ 17500K .......... .......... .......... .......... ..........  1% 37.2M 22s
+ 17550K .......... .......... .......... .......... ..........  1% 82.3M 22s
+ 17600K .......... .......... .......... .......... ..........  1% 45.7M 22s
+ 17650K .......... .......... .......... .......... ..........  1% 36.9M 22s
+ 17700K .......... .......... .......... .......... ..........  1% 63.6M 22s
+ 17750K .......... .......... .......... .......... ..........  1% 66.8M 22s
+ 17800K .......... .......... .......... .......... ..........  1% 68.0M 22s
+ 17850K .......... .......... .......... .......... ..........  1% 69.0M 22s
+ 17900K .......... .......... .......... .......... ..........  1% 54.6M 22s
+ 17950K .......... .......... .......... .......... ..........  1% 88.8M 22s
+ 18000K .......... .......... .......... .......... ..........  1% 65.2M 22s
+ 18050K .......... .......... .......... .......... ..........  1% 58.4M 22s
+ 18100K .......... .......... .......... .......... ..........  1% 63.3M 22s
+ 18150K .......... .......... .......... .......... ..........  1% 40.3M 22s
+ 18200K .......... .......... .......... .......... ..........  1% 55.7M 22s
+ 18250K .......... .......... .......... .......... ..........  1% 74.9M 22s
+ 18300K .......... .......... .......... .......... ..........  1% 59.5M 22s
+ 18350K .......... .......... .......... .......... ..........  1% 59.8M 22s
+ 18400K .......... .......... .......... .......... ..........  1%  110M 21s
+ 18450K .......... .......... .......... .......... ..........  1% 48.6M 21s
+ 18500K .......... .......... .......... .......... ..........  1% 59.0M 21s
+ 18550K .......... .......... .......... .......... ..........  1% 51.0M 21s
+ 18600K .......... .......... .......... .......... ..........  1% 83.3M 21s
+ 18650K .......... .......... .......... .......... ..........  1% 85.6M 21s
+ 18700K .......... .......... .......... .......... ..........  1% 33.8M 21s
+ 18750K .......... .......... .......... .......... ..........  1% 84.8M 21s
+ 18800K .......... .......... .......... .......... ..........  1% 51.3M 21s
+ 18850K .......... .......... .......... .......... ..........  1% 77.2M 21s
+ 18900K .......... .......... .......... .......... ..........  1% 63.9M 21s
+ 18950K .......... .......... .......... .......... ..........  1% 50.0M 21s
+ 19000K .......... .......... .......... .......... ..........  1% 80.9M 21s
+ 19050K .......... .......... .......... .......... ..........  1% 42.5M 21s
+ 19100K .......... .......... .......... .......... ..........  1% 76.7M 21s
+ 19150K .......... .......... .......... .......... ..........  1% 76.3M 21s
+ 19200K .......... .......... .......... .......... ..........  1% 53.0M 21s
+ 19250K .......... .......... .......... .......... ..........  1% 58.8M 21s
+ 19300K .......... .......... .......... .......... ..........  1% 47.2M 21s
+ 19350K .......... .......... .......... .......... ..........  1% 95.6M 21s
+ 19400K .......... .......... .......... .......... ..........  1% 60.5M 21s
+ 19450K .......... .......... .......... .......... ..........  1% 41.1M 21s
+ 19500K .......... .......... .......... .......... ..........  1% 84.4M 21s
+ 19550K .......... .......... .......... .......... ..........  1% 53.1M 21s
+ 19600K .......... .......... .......... .......... ..........  1% 68.6M 21s
+ 19650K .......... .......... .......... .......... ..........  1% 47.7M 21s
+ 19700K .......... .......... .......... .......... ..........  1% 59.5M 21s
+ 19750K .......... .......... .......... .......... ..........  1% 65.2M 21s
+ 19800K .......... .......... .......... .......... ..........  1% 50.4M 21s
+ 19850K .......... .......... .......... .......... ..........  1% 92.7M 21s
+ 19900K .......... .......... .......... .......... ..........  1% 53.7M 21s
+ 19950K .......... .......... .......... .......... ..........  1% 47.4M 21s
+ 20000K .......... .......... .......... .......... ..........  1% 80.7M 21s
+ 20050K .......... .......... .......... .......... ..........  1% 71.6M 21s
+ 20100K .......... .......... .......... .......... ..........  1% 55.3M 21s
+ 20150K .......... .......... .......... .......... ..........  1% 62.7M 21s
+ 20200K .......... .......... .......... .......... ..........  1% 49.0M 21s
+ 20250K .......... .......... .......... .......... ..........  1% 70.2M 21s
+ 20300K .......... .......... .......... .......... ..........  1% 68.5M 21s
+ 20350K .......... .......... .......... .......... ..........  1% 40.4M 21s
+ 20400K .......... .......... .......... .......... ..........  1% 89.4M 21s
+ 20450K .......... .......... .......... .......... ..........  1% 53.8M 21s
+ 20500K .......... .......... .......... .......... ..........  1% 93.7M 21s
+ 20550K .......... .......... .......... .......... ..........  1% 65.6M 21s
+ 20600K .......... .......... .......... .......... ..........  1% 43.5M 21s
+ 20650K .......... .......... .......... .......... ..........  1% 55.4M 21s
+ 20700K .......... .......... .......... .......... ..........  1% 54.4M 21s
+ 20750K .......... .......... .......... .......... ..........  1% 65.8M 21s
+ 20800K .......... .......... .......... .......... ..........  1% 97.6M 21s
+ 20850K .......... .......... .......... .......... ..........  1% 40.7M 21s
+ 20900K .......... .......... .......... .......... ..........  1%  101M 21s
+ 20950K .......... ........                                     1% 36.3M=0.4s
+
+
+Cannot write to /lus/flare/projects/E3SMinput/data/ocn/mpas-o/EC30to60E2r2/ocean.EC30to60E2r2.20261118.nc.tmp.c60682fb86cb48d8adb0088648aa2180 (Disk quota exceeded).
+
+wget failed with output:  and errput --2026-12-03 09:26:23--  https://web.lcrc.anl.gov/public/e3sm/inputdata/ocn/mpas-o/EC30to60E2r2/ocean.EC30to60E2r2.20261118.nc
+Resolving web.lcrc.anl.gov (web.lcrc.anl.gov)... 140.221.25.4
+Connecting to web.lcrc.anl.gov (web.lcrc.anl.gov)|140.221.25.4|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 1225975028 (1.1G) [application/x-netcdf]
+Saving to: /lus/flare/projects/E3SMinput/data/ocn/mpas-o/EC30to60E2r2/ocean.EC30to60E2r2.20261118.nc.tmp.4791b0f3c158403cbca599e7cff858d9
+
+     0K .......... .......... .......... .......... ..........  0% 31.7M 37s
+    50K .......... .......... .......... .......... ..........  0% 56.2M 29s
+   100K .......... .......... .......... .......... ..........  0%  114M 23s
+   150K .......... .......... .......... .......... ..........  0%  156M 19s
+   200K .......... .......... .......... .......... ..........  0%  359M 16s
+   250K .......... .......... .......... .......... ..........  0%  294M 14s
+   300K .......... .......... .......... .......... ..........  0%  382M 12s
+   350K .......... .......... .......... .......... ..........  0%  334M 11s
+   400K .......... .......... .......... .......... ..........  0%  413M 10s
+   450K .......... .......... .......... .......... ..........  0%  327M 10s
+   500K .......... .......... .......... .......... ..........  0%  361M 9s
+   550K .......... .......... .......... .......... ..........  0%  402M 8s
+   600K .......... .......... .......... .......... ..........  0%  335M 8s
+   650K .......... .......... .......... .......... ..........  0%  372M 8s
+   700K .......... .......... .......... .......... ..........  0%  331M 7s
+   750K .......... .......... .......... .......... ..........  0%  391M 7s
+   800K .......... .......... .......... .......... ..........  0%  392M 7s
+   850K .......... .......... .......... .......... ..........  0%  322M 7s
+   900K .......... .......... .......... .......... ..........  0%  389M 7s
+   950K .......... .......... .......... .......... ..........  0%  343M 6s
+  1000K .......... .......... .......... .......... ..........  0%  382M 6s
+  1050K .......... .......... .......... .......... ..........  0%  384M 6s
+  1100K .......... .......... .......... .......... ..........  0%  330M 6s
+  1150K .......... .......... .......... .......... ..........  0%  388M 6s
+  1200K .......... .......... .......... .......... ..........  0% 83.1M 6s
+  1250K .......... .......... .......... .......... ..........  0%  110M 6s
+  1300K .......... .......... .......... .......... ..........  0% 57.8M 7s
+  1350K .......... .......... .......... .......... ..........  0% 81.4M 7s
+  1400K .......... .......... .......... .......... ..........  0% 86.2M 7s
+  1450K .......... .......... .......... .......... ..........  0% 71.6M 8s
+  1500K .......... .......... .......... .......... ..........  0% 70.1M 8s
+  1550K .......... .......... .......... .......... ..........  0% 71.7M 8s
+  1600K .......... .......... .......... .......... ..........  0% 64.8M 8s
+  1650K .......... .......... .......... .......... ..........  0% 73.3M 9s
+  1700K .......... .......... .......... .......... ..........  0% 75.8M 9s
+  1750K .......... .......... .......... .......... ..........  0% 88.6M 9s
+  1800K .......... .......... .......... .......... ..........  0% 86.5M 9s
+  1850K .......... .......... .......... .......... ..........  0% 68.5M 9s
+  1900K .......... .......... .......... .......... ..........  0% 72.6M 10s
+  1950K .......... .......... .......... .......... ..........  0% 63.8M 10s
+  2000K .......... .......... .......... .......... ..........  0% 85.8M 10s
+  2050K .......... .......... .......... .......... ..........  0% 70.9M 10s
+  2100K .......... .......... .......... .......... ..........  0% 94.6M 10s
+  2150K .......... .......... .......... .......... ..........  0% 79.7M 10s
+  2200K .......... .......... .......... .......... ..........  0% 72.6M 10s
+  2250K .......... .......... .......... .......... ..........  0% 79.0M 10s
+  2300K .......... .......... .......... .......... ..........  0% 86.5M 10s
+  2350K .......... .......... .......... .......... ..........  0% 71.7M 11s
+  2400K .......... .......... .......... .......... ..........  0% 92.7M 11s
+  2450K .......... .......... .......... .......... ..........  0% 58.7M 11s
+  2500K .......... .......... .......... .......... ..........  0% 82.4M 11s
+  2550K .......... .......... .......... .......... ..........  0%  147M 11s
+  2600K .......... .......... .......... .......... ..........  0% 60.2M 11s
+  2650K .......... .......... .......... .......... ..........  0%  119M 11s
+  2700K .......... .......... .......... .......... ..........  0% 82.1M 11s
+  2750K .......... .......... .......... .......... ..........  0% 75.1M 11s
+  2800K .......... .......... .......... .......... ..........  0% 76.4M 11s
+  2850K .......... .......... .......... .......... ..........  0% 90.1M 11s
+  2900K .......... .......... .......... .......... ..........  0% 71.9M 11s
+  2950K .......... .......... .......... .......... ..........  0% 72.7M 11s
+  3000K .......... .......... .......... .......... ..........  0% 82.8M 11s
+  3050K .......... .......... .......... .......... ..........  0% 76.9M 11s
+  3100K .......... .......... .......... .......... ..........  0% 70.3M 12s
+  3150K .......... .......... .......... .......... ..........  0% 79.8M 12s
+  3200K .......... .......... .......... .......... ..........  0% 74.5M 12s
+  3250K .......... .......... .......... .......... ..........  0% 84.7M 12s
+  3300K .......... .......... .......... .......... ..........  0% 99.4M 12s
+  3350K .......... .......... .......... .......... ..........  0% 70.5M 12s
+  3400K .......... .......... .......... .......... ..........  0%  132M 12s
+  3450K .......... .......... .......... .......... ..........  0% 69.0M 12s
+  3500K .......... .......... .......... .......... ..........  0% 91.7M 12s
+  3550K .......... .......... .......... .......... ..........  0% 73.5M 12s
+  3600K .......... .......... .......... .......... ..........  0% 64.2M 12s
+  3650K .......... .......... .......... .......... ..........  0% 79.8M 12s
+  3700K .......... .......... .......... .......... ..........  0%  114M 12s
+  3750K .......... .......... .......... .......... ..........  0% 81.8M 12s
+  3800K .......... .......... .......... .......... ..........  0%  123M 12s
+  3850K .......... .......... .......... .......... ..........  0% 85.8M 12s
+  3900K .......... .......... .......... .......... ..........  0% 81.0M 12s
+  3950K .......... .......... .......... .......... ..........  0% 70.9M 12s
+  4000K .......... .......... .......... .......... ..........  0%  118M 12s
+  4050K .......... .......... .......... .......... ..........  0% 84.7M 12s
+  4100K .......... .......... .......... .......... ..........  0% 75.2M 12s
+  4150K .......... .......... .......... .......... ..........  0%  116M 12s
+  4200K .......... .......... .......... .......... ..........  0% 75.8M 12s
+  4250K .......... .......... .......... .......... ..........  0% 99.0M 12s
+  4300K .......... .......... .......... .......... ..........  0% 71.6M 12s
+  4350K .......... .......... .......... .......... ..........  0%  106M 12s
+  4400K .......... .......... .......... .......... ..........  0% 65.9M 12s
+  4450K .......... .......... .......... .......... ..........  0%  120M 12s
+  4500K .......... .......... .......... .......... ..........  0% 77.1M 12s
+  4550K .......... .......... .......... .......... ..........  0% 44.2M 12s
+  4600K .......... .......... .......... .......... ..........  0% 76.7M 12s
+  4650K .......... .......... .......... .......... ..........  0% 98.8M 12s
+  4700K .......... .......... .......... .......... ..........  0%  142M 12s
+  4750K .......... .......... .......... .......... ..........  0%  115M 12s
+  4800K .......... .......... .......... .......... ..........  0% 70.6M 12s
+  4850K .......... .......... .......... .......... ..........  0%  128M 12s
+  4900K .......... .......... .......... .......... ..........  0% 69.6M 12s
+  4950K .......... .......... .......... .......... ..........  0% 73.7M 12s
+  5000K .......... .......... .......... .......... ..........  0%  153M 12s
+  5050K .......... .......... .......... .......... ..........  0% 70.6M 12s
+  5100K .......... .......... .......... .......... ..........  0% 82.6M 12s
+  5150K .......... .......... .......... .......... ..........  0%  119M 12s
+  5200K .......... .......... .......... .......... ..........  0% 93.4M 12s
+  5250K .......... .......... .......... .......... ..........  0%  113M 12s
+  5300K .......... .......... .......... .......... ..........  0% 86.8M 12s
+  5350K .......... .......... .......... .......... ..........  0% 78.8M 12s
+  5400K .......... .......... .......... .......... ..........  0% 76.5M 12s
+  5450K .......... .......... .......... .......... ..........  0% 67.4M 12s
+  5500K .......... .......... .......... .......... ..........  0%  198M 12s
+  5550K .......... .......... .......... .......... ..........  0% 72.5M 12s
+  5600K .......... .......... .......... .......... ..........  0% 93.5M 12s
+  5650K .......... .......... .......... .......... ..........  0% 76.2M 12s
+  5700K .......... .......... .......... .......... ..........  0% 75.2M 12s
+  5750K .......... .......... .......... .......... ..........  0%  126M 12s
+  5800K .......... .......... .......... .......... ..........  0%  125M 12s
+  5850K .......... .......... .......... .......... ..........  0% 79.0M 12s
+  5900K .......... .......... .......... .......... ..........  0% 79.2M 12s
+  5950K .......... .......... .......... .......... ..........  0% 77.2M 12s
+  6000K .......... .......... .......... .......... ..........  0% 73.0M 13s
+  6050K .......... .......... .......... .......... ..........  0%  227M 12s
+  6100K .......... .......... .......... .......... ..........  0% 79.4M 12s
+  6150K .......... .......... .......... .......... ..........  0% 72.7M 12s
+  6200K .......... .......... .......... .......... ..........  0% 74.2M 13s
+  6250K .......... .......... .......... .......... ..........  0%  133M 12s
+  6300K .......... .......... .......... .......... ..........  0%  125M 12s
+  6350K .......... .......... .......... .......... ..........  0% 69.8M 12s
+  6400K .......... .......... .......... .......... ..........  0%  125M 12s
+  6450K .......... .......... .......... .......... ..........  0% 65.4M 13s
+  6500K .......... .......... .......... .......... ..........  0% 60.5M 13s
+  6550K .......... .......... .......... .......... ..........  0%  138M 13s
+  6600K .......... .......... .......... .......... ..........  0%  125M 12s
+  6650K .......... .......... .......... .......... ..........  0%  113M 12s
+  6700K .......... .......... .......... .......... ..........  0%  115M 12s
+  6750K .......... .......... .......... .......... ..........  0% 87.6M 12s
+  6800K .......... .......... .......... .......... ..........  0% 79.7M 12s
+  6850K .......... .......... .......... .......... ..........  0% 91.4M 12s
+  6900K .......... .......... .......... .......... ..........  0%  169M 12s
+  6950K .......... .......... .......... .......... ..........  0% 67.9M 12s
+  7000K .......... .......... .......... .......... ..........  0%  123M 12s
+  7050K .......... .......... .......... .......... ..........  0% 68.7M 12s
+  7100K .......... .......... .......... .......... ..........  0% 87.2M 12s
+  7150K .......... .......... .......... .......... ..........  0% 69.4M 13s
+  7200K .......... .......... .......... .......... ..........  0% 94.3M 13s
+  7250K .......... .......... .......... .......... ..........  0%  122M 12s
+  7300K .......... .......... .......... .......... ..........  0%  123M 12s
+  7350K .......... .......... .......... .......... ..........  0% 66.9M 13s
+  7400K .......... .......... .......... .......... ..........  0%  127M 12s
+  7450K .......... .......... .......... .......... ..........  0% 69.3M 13s
+  7500K .......... .......... .......... .......... ..........  0%  117M 12s
+  7550K .......... .......... .......... .......... ..........  0% 89.3M 12s
+  7600K .......... .......... .......... .......... ..........  0% 64.1M 13s
+  7650K .......... .......... .......... .......... ..........  0%  121M 13s
+  7700K .......... .......... .......... .......... ..........  0% 90.4M 13s
+  7750K .......... .......... .......... .......... ..........  0% 84.8M 13s
+  7800K .......... .......... .......... .......... ..........  0%  104M 13s
+  7850K .......... .......... .......... .......... ..........  0% 65.7M 13s
+  7900K .......... .......... .......... .......... ..........  0% 46.5M 13s
+  7950K .......... .......... .......... .......... ..........  0% 85.4M 13s
+  8000K .......... .......... .......... .......... ..........  0%  103M 13s
+  8050K .......... .......... .......... .......... ..........  0%  159M 13s
+  8100K .......... .......... .......... .......... ..........  0% 69.6M 13s
+  8150K .......... .......... .......... .......... ..........  0%  207M 13s
+  8200K .......... .......... .......... .......... ..........  0% 64.7M 13s
+  8250K .......... .......... .......... .......... ..........  0%  108M 13s
+  8300K .......... .......... .......... .......... ..........  0% 72.2M 13s
+  8350K .......... .......... .......... .......... ..........  0% 75.2M 13s
+  8400K .......... .......... .......... .......... ..........  0%  152M 13s
+  8450K .......... .......... .......... .......... ..........  0% 80.4M 13s
+  8500K .......... .......... .......... .......... ..........  0% 85.0M 13s
+  8550K .......... .......... .......... .......... ..........  0%  135M 13s
+  8600K .......... .......... .......... .......... ..........  0% 62.8M 13s
+  8650K .......... .......... .......... .......... ..........  0%  119M 13s
+  8700K .......... .......... .......... .......... ..........  0% 75.4M 13s
+  8750K .......... .......... .......... .......... ..........  0% 85.8M 13s
+  8800K .......... .......... .......... .......... ..........  0% 79.2M 13s
+  8850K .......... .......... .......... .......... ..........  0% 78.0M 13s
+  8900K .......... .......... .......... .......... ..........  0%  122M 13s
+  8950K .......... .......... .......... .......... ..........  0% 77.5M 13s
+  9000K .......... .......... .......... .......... ..........  0% 92.7M 13s
+  9050K .......... .......... .......... .......... ..........  0% 62.8M 13s
+  9100K .......... .......... .......... .......... ..........  0%  128M 13s
+  9150K .......... .......... .......... .......... ..........  0%  120M 13s
+  9200K .......... .......... .......... .......... ..........  0% 75.7M 13s
+  9250K .......... .......... .......... .......... ..........  0% 76.0M 13s
+  9300K .......... .......... .......... .......... ..........  0% 98.7M 13s
+  9350K .......... .......... .......... .......... ..........  0% 91.6M 13s
+  9400K .......... .......... .......... .......... ..........  0%  103M 13s
+  9450K .......... .......... .......... .......... ..........  0% 72.6M 13s
+  9500K .......... .......... .......... .......... ..........  0%  118M 13s
+  9550K .......... .......... .......... .......... ..........  0% 74.5M 13s
+  9600K .......... .......... .......... .......... ..........  0% 94.2M 13s
+  9650K .......... .......... .......... .......... ..........  0%  125M 13s
+  9700K .......... .......... .......... .......... ..........  0% 78.7M 13s
+  9750K .......... .......... .......... .......... ..........  0% 69.9M 13s
+  9800K .......... .......... .......... .......... ..........  0%  118M 13s
+  9850K .......... .......... .......... .......... ..........  0% 95.9M 13s
+  9900K .......... .......... .......... .......... ..........  0% 78.0M 13s
+  9950K .......... .......... .......... .......... ..........  0%  102M 13s
+ 10000K .......... .......... .......... .......... ..........  0% 89.8M 13s
+ 10050K .......... .......... .......... .......... ..........  0% 85.4M 13s
+ 10100K .......... .......... .......... .......... ..........  0% 75.4M 13s
+ 10150K .......... .......... .......... .......... ..........  0%  113M 13s
+ 10200K .......... .......... .......... .......... ..........  0% 65.2M 13s
+ 10250K .......... .......... .......... .......... ..........  0%  103M 13s
+ 10300K .......... .......... .......... .......... ..........  0% 74.2M 13s
+ 10350K .......... .......... .......... .......... ..........  0%  125M 13s
+ 10400K .......... .......... .......... .......... ..........  0% 98.4M 13s
+ 10450K .......... .......... .......... .......... ..........  0% 49.6M 13s
+ 10500K .......... .......... .......... .......... ..........  0%  101M 13s
+ 10550K .......... .......... .......... .......... ..........  0%  105M 13s
+ 10600K .......... .......... .......... .......... ..........  0%  268M 13s
+ 10650K .......... .......... .......... .......... ..........  0% 75.9M 13s
+ 10700K .......... .......... .......... .......... ..........  0%  120M 13s
+ 10750K .......... .......... .......... .......... ..........  0% 67.8M 13s
+ 10800K .......... .......... .......... .......... ..........  0%  148M 13s
+ 10850K .......... .......... .......... .......... ..........  0% 71.1M 13s
+ 10900K .......... .......... .......... .......... ..........  0% 82.1M 13s
+ 10950K .......... .......... .......... .......... ..........  0%  112M 13s
+ 11000K .......... .......... .......... .......... ..........  0%  122M 13s
+ 11050K .......... .......... .......... .......... ..........  0% 69.5M 13s
+ 11100K .......... .......... .......... .......... ..........  0% 78.7M 13s
+ 11150K .......... .......... .......... .......... ..........  0%  113M 13s
+ 11200K .......... .......... .......... .......... ..........  0% 88.7M 13s
+ 11250K .......... .......... .......... .......... ..........  0% 70.9M 13s
+ 11300K .......... .......... .......... .......... ..........  0%  126M 13s
+ 11350K .......... .......... .......... .......... ..........  0% 73.8M 13s
+ 11400K .......... .......... .......... .......... ..........  0% 83.3M 13s
+ 11450K .......... .......... .......... .......... ..........  0%  107M 13s
+ 11500K .......... .......... .......... .......... ..........  0% 86.0M 13s
+ 11550K .......... .......... .......... .......... ..........  0% 79.0M 13s
+ 11600K .......... .......... .......... .......... ..........  0% 81.6M 13s
+ 11650K .......... .......... .......... .......... ..........  0%  138M 13s
+ 11700K .......... .......... .......... .......... ..........  0% 70.6M 13s
+ 11750K .......... .......... .......... .......... ..........  0%  133M 13s
+ 11800K .......... .......... .......... .......... ..........  0% 79.0M 13s
+ 11850K .......... .......... .......... .......... ..........  0%  123M 13s
+ 11900K .......... .......... .......... .......... ..........  0%  105M 13s
+ 11950K .......... .......... .......... .......... ..........  1% 81.7M 13s
+ 12000K .......... .......... .......... .......... ..........  1% 71.1M 13s
+ 12050K .......... .......... .......... .......... ..........  1% 81.2M 13s
+ 12100K .......... .......... .......... .......... ..........  1%  125M 13s
+ 12150K .......... .......... .......... .......... ..........  1%  111M 13s
+ 12200K .......... .......... .......... .......... ..........  1% 74.9M 13s
+ 12250K .......... .......... .......... .......... ..........  1%  124M 13s
+ 12300K .......... .......... .......... .......... ..........  1% 74.7M 13s
+ 12350K .......... .......... .......... .......... ..........  1%  113M 13s
+ 12400K .......... .......... .......... .......... ..........  1% 84.5M 13s
+ 12450K .......... .......... .......... .......... ..........  1% 70.1M 13s
+ 12500K .......... .......... .......... .......... ..........  1%  118M 13s
+ 12550K .......... .......... .......... .......... ..........  1%  122M 13s
+ 12600K .......... .......... .......... .......... ..........  1% 56.3M 13s
+ 12650K .......... .......... .......... .......... ..........  1%  194M 13s
+ 12700K .......... .......... .......... .......... ..........  1% 69.5M 13s
+ 12750K .......... .......... .......... .......... ..........  1%  128M 13s
+ 12800K .......... .......... .......... .......... ..........  1% 89.4M 13s
+ 12850K .......... .......... .......... .......... ..........  1% 57.4M 13s
+ 12900K .......... .......... .......... .......... ..........  1%  130M 13s
+ 12950K .......... .......... .......... .......... ..........  1% 87.6M 13s
+ 13000K .......... .......... .......... .......... ..........  1%  115M 13s
+ 13050K .......... .......... .......... .......... ..........  1% 72.8M 13s
+ 13100K .......... .......... .......... .......... ..........  1% 96.3M 13s
+ 13150K .......... .......... .......... .......... ..........  1% 96.6M 13s
+ 13200K .......... .......... .......... .......... ..........  1% 91.9M 13s
+ 13250K .......... .......... .......... .......... ..........  1% 79.5M 13s
+ 13300K .......... .......... .......... .......... ..........  1% 89.4M 13s
+ 13350K .......... .......... .......... .......... ..........  1% 78.6M 13s
+ 13400K .......... .......... .......... .......... ..........  1% 77.7M 13s
+ 13450K .......... .......... .......... .......... ..........  1% 70.1M 13s
+ 13500K .......... .......... .......... .......... ..........  1%  116M 13s
+ 13550K .......... .......... .......... .......... ..........  1% 75.8M 13s
+ 13600K .......... .......... .......... .......... ..........  1%  100M 13s
+ 13650K .......... .......... .......... .......... ..........  1%  113M 13s
+ 13700K .......... .......... .......... .......... ..........  1% 81.0M 13s
+ 13750K .......... .......... .......... .......... ..........  1% 71.3M 13s
+ 13800K .......... .......... .......... .......... ..........  1% 84.9M 13s
+ 13850K .......... .......... .......... .......... ..........  1%  117M 13s
+ 13900K .......... .......... .......... .......... ..........  1%  101M 13s
+ 13950K .......... .......... .......... .......... ..........  1% 58.6M 13s
+ 14000K .......... .......... .......... .......... ..........  1%  117M 13s
+ 14050K .......... .......... .......... .......... ..........  1%  123M 13s
+ 14100K .......... .......... .......... .......... ..........  1% 78.5M 13s
+ 14150K .......... .......... .......... .......... ..........  1% 67.8M 13s
+ 14200K .......... .......... .......... .......... ..........  1%  105M 13s
+ 14250K .......... .......... .......... .......... ..........  1% 70.5M 13s
+ 14300K .......... .......... .......... .......... ..........  1%  117M 13s
+ 14350K .......... .......... .......... .......... ..........  1% 65.8M 13s
+ 14400K .......... .......... .......... .......... ..........  1%  118M 13s
+ 14450K .......... .......... .......... .......... ..........  1%  124M 13s
+ 14500K .......... .......... .......... .......... ..........  1% 73.1M 13s
+ 14550K .......... .......... .......... .......... ..........  1% 76.1M 13s
+ 14600K .......... .......... .......... .......... ..........  1%  142M 13s
+ 14650K .......... .......... .......... .......... ..........  1% 96.6M 13s
+ 14700K .......... .......... .......... .......... ..........  1% 66.0M 13s
+ 14750K .......... .......... .......... .......... ..........  1%  116M 13s
+ 14800K .......... .......... .......... .......... ..........  1% 70.7M 13s
+ 14850K .......... .......... .......... .......... ..........  1% 90.5M 13s
+ 14900K .......... .......... .......... .......... ..........  1% 69.2M 13s
+ 14950K .......... .......... .......... .......... ..........  1% 76.0M 13s
+ 15000K .......... .......... .......... .......... ..........  1% 82.3M 13s
+ 15050K .......... .......... .......... .......... ..........  1%  122M 13s
+ 15100K .......... .......... .......... .......... ..........  1% 60.5M 13s
+ 15150K .......... .......... .......... .......... ..........  1%  129M 13s
+ 15200K .......... .......... .......... .......... ..........  1% 59.4M 13s
+ 15250K .......... .......... .......... .......... ..........  1%  109M 13s
+ 15300K .......... .......... .......... .......... ..........  1% 92.6M 13s
+ 15350K .......... .......... .......... .......... ..........  1% 76.7M 13s
+ 15400K .......... .......... .......... .......... ..........  1% 96.4M 13s
+ 15450K .......... .......... .......... .......... ..........  1% 65.4M 13s
+ 15500K .......... .......... .......... .......... ..........  1% 65.3M 13s
+ 15550K .......... .......... .......... .......... ..........  1%  126M 13s
+ 15600K .......... .......... .......... .......... ..........  1% 67.6M 13s
+ 15650K .......... .......... .......... .......... ..........  1% 78.5M 13s
+ 15700K .......... .......... .......... .......... ..........  1%  105M 13s
+ 15750K .......... .......... .......... .......... ..........  1% 87.1M 13s
+ 15800K .......... .......... .......... .......... ..........  1% 87.3M 13s
+ 15850K .......... .......... .......... .......... ..........  1% 61.1M 13s
+ 15900K .......... .......... .......... .......... ..........  1%  134M 13s
+ 15950K .......... .......... .......... .......... ..........  1% 65.9M 13s
+ 16000K .......... .......... .......... .......... ..........  1% 76.7M 13s
+ 16050K .......... .......... .......... .......... ..........  1% 92.6M 13s
+ 16100K .......... .......... .......... .......... ..........  1% 65.7M 13s
+ 16150K .......... .......... .......... .......... ..........  1%  107M 13s
+ 16200K .......... .......... .......... .......... ..........  1% 62.5M 13s
+ 16250K .......... .......... .......... .......... ..........  1% 96.7M 13s
+ 16300K .......... .......... .......... .......... ..........  1% 91.9M 13s
+ 16350K .......... .......... .......... .......... ..........  1% 63.5M 13s
+ 16400K .......... .......... .......... .......... ..........  1% 77.0M 13s
+ 16450K .......... .......... .......... .......... ..........  1% 76.6M 13s
+ 16500K .......... .......... .......... .......... ..........  1% 70.2M 13s
+ 16550K .......... .......... .......... .......... ..........  1% 89.4M 13s
+ 16600K .......... .......... .......... .......... ..........  1% 89.0M 13s
+ 16650K .......... .......... .......... .......... ..........  1% 94.2M 13s
+ 16700K .......... .......... .......... .......... ..........  1% 92.4M 13s
+ 16750K .......... .......... .......... .......... ..........  1% 96.3M 13s
+ 16800K .......... .......... .......... .......... ..........  1% 96.0M 13s
+ 16850K .......... .......... .......... .......... ..........  1% 62.8M 13s
+ 16900K .......... .......... .......... .......... ..........  1%  127M 13s
+ 16950K .......... .......... .......... .......... ..........  1% 70.3M 13s
+ 17000K .......... .......... .......... .......... ..........  1%  115M 13s
+ 17050K .......... .......... .......... .......... ..........  1%  141M 13s
+ 17100K .......... .......... .......... .......... ..........  1% 55.1M 13s
+ 17150K .......... .......... .......... .......... ..........  1%  144M 13s
+ 17200K .......... .......... .......... .......... ..........  1%  136M 13s
+ 17250K .......... .......... .......... .......... ..........  1% 91.5M 13s
+ 17300K .......... .......... .......... .......... ..........  1% 67.8M 13s
+ 17350K .......... .......... .......... .......... ..........  1%  132M 13s
+ 17400K .......... .......... .......... .......... ..........  1% 76.2M 13s
+ 17450K .......... .......... .......... .......... ..........  1%  115M 13s
+ 17500K .......... .......... .......... .......... ..........  1%  112M 13s
+ 17550K .......... .......... .......... .......... ..........  1%  108M 13s
+ 17600K .......... .......... .......... .......... ..........  1%  102M 13s
+ 17650K .......... .......... .......... .......... ..........  1% 71.0M 13s
+ 17700K .......... .......... .......... .......... ..........  1% 68.5M 13s
+ 17750K .......... .......... .......... .......... ..........  1%  115M 13s
+ 17800K .......... .......... .......... .......... ..........  1%  222M 13s
+ 17850K .......... .......... .......... .......... ..........  1% 82.9M 13s
+ 17900K .......... .......... .......... .......... ..........  1%  164M 13s
+ 17950K .......... .......... .......... .......... ..........  1% 77.1M 13s
+ 18000K .......... .......... .......... .......... ..........  1% 96.2M 13s
+ 18050K .......... .......... .......... .......... ..........  1% 67.2M 13s
+ 18100K .......... .......... .......... .......... ..........  1%  107M 13s
+ 18150K .......... .......... .......... .......... ..........  1%  117M 13s
+ 18200K .......... .......... .......... .......... ..........  1% 73.5M 13s
+ 18250K .......... .......... .......... .......... ..........  1% 81.3M 13s
+ 18300K .......... .......... .......... .......... ..........  1%  137M 13s
+ 18350K .......... .......... .......... .......... ..........  1%  102M 13s
+ 18400K .......... .......... .......... .......... ..........  1%  114M 13s
+ 18450K .......... .......... .......... .......... ..........  1% 74.3M 13s
+ 18500K .......... .......... .......... .......... ..........  1%  132M 13s
+ 18550K .......... .......... .......... .......... ..........  1%  123M 13s
+ 18600K .......... .......... .......... .......... ..........  1% 68.3M 13s
+ 18650K .......... .......... .......... .......... ..........  1% 80.1M 13s
+ 18700K .......... .......... .......... .......... ..........  1% 97.9M 13s
+ 18750K .......... .......... .......... .......... ..........  1%  106M 13s
+ 18800K .......... .......... .......... .......... ..........  1%  127M 13s
+ 18850K .......... .......... .......... .......... ..........  1% 65.5M 13s
+ 18900K .......... .......... .......... .......... ..........  1%  114M 13s
+ 18950K .......... .......... .......... .......... ..........  1% 68.8M 13s
+ 19000K .......... .......... .......... .......... ..........  1%  121M 13s
+ 19050K .......... .......... .......... .......... ..........  1%  111M 13s
+ 19100K .......... .......... .......... .......... ..........  1% 64.1M 13s
+ 19150K .......... .......... .......... .......... ..........  1% 75.8M 13s
+ 19200K .......... .......... .......... .......... ..........  1%  109M 13s
+ 19250K .......... .......... .......... .......... ..........  1%  110M 13s
+ 19300K .......... .......... .......... .......... ..........  1%  109M 13s
+ 19350K .......... .......... .......... .......... ..........  1% 69.6M 13s
+ 19400K .......... .......... .......... .......... ..........  1% 78.0M 13s
+ 19450K .......... .......... .......... .......... ..........  1%  103M 13s
+ 19500K .......... .......... .......... .......... ..........  1%  119M 13s
+ 19550K .......... .......... .......... .......... ..........  1% 64.2M 13s
+ 19600K .......... .......... .......... .......... ..........  1% 88.1M 13s
+ 19650K .......... .......... .......... .......... ..........  1%  113M 13s
+ 19700K .......... .......... .......... .......... ..........  1% 74.2M 13s
+ 19750K .......... .......... .......... .......... ..........  1%  116M 13s
+ 19800K .......... .......... .......... .......... ..........  1% 77.0M 13s
+ 19850K .......... .......... .......... .......... ..........  1%  117M 13s
+ 19900K .......... .......... .......... .......... ..........  1% 98.7M 13s
+ 19950K .......... .......... .......... .......... ..........  1% 52.8M 13s
+ 20000K .......... .......... .......... .......... ..........  1%  138M 13s
+ 20050K .......... .......... .......... .......... ..........  1%  112M 13s
+ 20100K .......... .......... .......... .......... ..........  1%  121M 13s
+ 20150K .......... .......... .......... .......... ..........  1% 80.4M 13s
+ 20200K .......... .......... .......... .......... ..........  1% 79.9M 13s
+ 20250K .......... .......... .......... .......... ..........  1%  106M 13s
+ 20300K .......... .......... .......... .......... ..........  1% 68.8M 13s
+ 20350K .......... .......... .......... .......... ..........  1%  105M 13s
+ 20400K .......... .......... .......... .......... ..........  1% 80.5M 13s
+ 20450K .......... .......... .......... .......... ..........  1%  113M 13s
+ 20500K .......... .......... .......... .......... ..........  1% 73.7M 13s
+ 20550K .......... .......... .......... .......... ..........  1% 98.1M 13s
+ 20600K .......... .......... .......... .......... ..........  1% 68.9M 13s
+ 20650K .......... .......... .......... .......... ..........  1%  113M 13s
+ 20700K .......... .......... .......... .......... ..........  1%  128M 13s
+ 20750K .......... .......... .......... .......... ..........  1% 68.7M 13s
+ 20800K .......... .......... .......... .......... ..........  1%  113M 13s
+ 20850K .......... .......... .......... .......... ..........  1% 80.1M 13s
+ 20900K .......... .......... .......... .......... ..........  1%  113M 13s
+ 20950K .......... .......... .......... .......... ..........  1% 60.0M 13s
+ 21000K .......... .......... .......... .......... ..........  1%  104M 13s
+ 21050K .......... .......... .......... .......... ..........  1%  126M 13s
+ 21100K .......... .......... .......... .......... ..........  1% 68.4M 13s
+ 21150K .......... .......... .......... .......... ..........  1% 83.7M 13s
+ 21200K .......... .......... .......... .......... ..........  1% 67.1M 13s
+ 21250K .......... .......... .......... .......... ..........  1% 55.0M 13s
+ 21300K .......... .......... .......... .......... ..........  1% 63.2M 13s
+ 21350K .......... .......... .......... .......... ..........  1% 41.4M 13s
+ 21400K .......... .......... .......... .......... ..........  1%  120M 13s
+ 21450K .......... .......... .......... .......... ..........  1% 76.7M 13s
+ 21500K .......... .......... .......... .......... ..........  1% 60.6M 13s
+ 21550K .......... .......... .......... .......... ..........  1% 71.6M 13s
+ 21600K .......... .......... .......... .......... ..........  1% 41.9M 13s
+ 21650K .......... .......... .......... .......... ..........  1%  113M 13s
+ 21700K .......... .......... .......... .......... ..........  1% 79.4M 13s
+ 21750K .......... .......... .......... .......... ..........  1% 54.6M 13s
+ 21800K .......... .......... .......... .......... ..........  1% 92.1M 13s
+ 21850K .......... .......... .......... .......... ..........  1% 55.4M 13s
+ 21900K .......... .......... .......... .......... ..........  1% 92.6M 13s
+ 21950K .......... .......... .......... .......... ..........  1% 58.0M 13s
+ 22000K .......... .......... .......... .......... ..........  1% 73.8M 13s
+ 22050K .......... .......... .......... .......... ..........  1% 75.7M 13s
+ 22100K .......... .......... .......... .......... ..........  1% 70.9M 13s
+ 22150K .......... .......... .......... .......... ..........  1% 47.7M 13s
+ 22200K .......... .......... .......... .......... ..........  1% 82.3M 13s
+ 22250K .......... .......... .......... .......... ..........  1% 67.1M 13s
+ 22300K .......... .......... .......... .......... ..........  1% 85.1M 13s
+ 22350K .......... .......... .......... .......... ..........  1% 85.7M 13s
+ 22400K .......... .......... .......... .......... ..........  1% 58.5M 13s
+ 22450K .......... .......... .......... .......... ..........  1% 64.1M 13s
+ 22500K .......... .......... .......... .......... ..........  1% 52.6M 13s
+ 22550K .......... .......... .......... .......... ..........  1% 95.9M 13s
+ 22600K .......... .......... .......... .......... ..........  1% 54.9M 13s
+ 22650K .......... .......... .......... .......... ..........  1% 54.4M 13s
+ 22700K .......... .......... .......... .......... ..........  1% 70.0M 13s
+ 22750K .......... .......... .......... .......... ..........  1% 48.7M 13s
+ 22800K .......... .......... .......... .......... ..........  1% 84.5M 13s
+ 22850K .......... .......... .......... .......... ..........  1% 88.5M 13s
+ 22900K .......... .......... .......... .......... ..........  1% 78.9M 13s
+ 22950K .......... .......... .......... .......... ..........  1% 59.0M 13s
+ 23000K .......... .......... .......... .......... ..........  1%  113M 13s
+ 23050K .......... .......... .......... .......... ..........  1% 70.3M 13s
+ 23100K .......... .......... .......... .......... ..........  1% 57.2M 13s
+ 23150K .......... .......... .......... .......... ..........  1% 62.8M 13s
+ 23200K .......... .......... .......... .......... ..........  1% 64.3M 13s
+ 23250K .......... .......... .......... .......... ..........  1%  104M 13s
+ 23300K .......... .......... .......... .......... ..........  1% 49.7M 13s
+ 23350K .......... .......... .......... .......... ..........  1%  113M 13s
+ 23400K .......... .......... .......... .......... ..........  1% 78.7M 13s
+ 23450K .......... .......... .......... .......... ..........  1% 67.6M 13s
+ 23500K .......... .......... .......... .......... ..........  1%  113M 13s
+ 23550K .......... .......... .......... .......... ..........  1% 51.5M 13s
+ 23600K .......... .......... .......... .......... ..........  1% 59.9M 13s
+ 23650K .......... .......... .......... .......... ..........  1% 70.2M 13s
+ 23700K .......... .......... .......... .......... ..........  1% 52.3M 13s
+ 23750K .......... .......... .......... .......... ..........  1% 98.9M 13s
+ 23800K .......... .......... .......... .......... ..........  1% 62.0M 13s
+ 23850K .......... .......... .......... .......... ..........  1% 71.2M 13s
+ 23900K .......... .......... .......... .......... ..........  2% 66.1M 13s
+ 23950K .......... .......... .......... .......... ..........  2% 53.1M 13s
+ 24000K .......... .......... .......... .......... ..........  2% 72.0M 13s
+ 24050K .......... .......... .......... .......... ..........  2% 57.0M 13s
+ 24100K .......... .......... .......... .......... ..........  2%  116M 13s
+ 24150K .......... .......... .......... .......... ..........  2% 71.1M 13s
+ 24200K .......... .......... .......... .......... ..........  2% 52.0M 13s
+ 24250K .......... .......... .......... .......... ..........  2%  119M 13s
+ 24300K .......... .......... .......... .......... ..........  2% 71.4M 13s
+ 24350K .......... .......... .......... .......... ..........  2% 68.7M 13s
+ 24400K .......... .......... .......... .......... ..........  2%  110M 13s
+ 24450K .......... .......... .......... .......... ..........  2% 60.8M 13s
+ 24500K .......... .......... .......... .......... ..........  2% 77.2M 13s
+ 24550K .......... .......... .......... .......... ..........  2% 58.9M 13s
+ 24600K .......... .......... .......... .......... ..........  2% 80.2M 13s
+ 24650K .......... .......... .......... .......... ..........  2% 93.2M 13s
+ 24700K .......... .......... .......... .......... ..........  2% 79.2M 13s
+ 24750K .......... .......... .......... .......... ..........  2%  103M 13s
+ 24800K .......... .......... .......... .......... ..........  2% 69.9M 13s
+ 24850K .......... .......... .......... .......... ..........  2% 47.2M 13s
+ 24900K .......... .......... .......... .......... ..........  2% 98.5M 13s
+ 24950K .......... .......... .......... .......... ..........  2% 55.8M 13s
+ 25000K .......... .......... .......... .......... ..........  2%  128M 13s
+ 25050K .......... .......... .......... .......... ..........  2% 59.5M 13s
+ 25100K .......... .......... .......... .......... ..........  2% 57.0M 13s
+ 25150K .......... .......... .......... .......... ..........  2%  133M 13s
+ 25200K .......... .......... .......... .......... ..........  2% 62.5M 13s
+ 25250K .......... .......... .......... .......... ..........  2% 74.2M 13s
+ 25300K .......... .......... .......... .......... ..........  2% 65.0M 13s
+ 25350K .......... .......... .......... .......... ..........  2% 48.5M 13s
+ 25400K .......... .......... .......... .......... ..........  2% 78.8M 13s
+ 25450K .......... .......... .......... .......... ..........  2% 44.9M 13s
+ 25500K .......... .......... .......... .......... ..........  2% 65.8M 13s
+ 25550K .......... .......... .......... .......... ..........  2% 67.6M 13s
+ 25600K .......... .......... .......... .......... ..........  2% 54.9M 13s
+ 25650K .......... .......... .......... .......... ..........  2%  116M 13s
+ 25700K .......... .......... .......... .......... ..........  2% 38.6M 13s
+ 25750K .......... .......... .......... .......... ..........  2% 88.1M 13s
+ 25800K .......... .......... .......... .......... ..........  2%  108M 13s
+ 25850K .......... .......... .......... .......... ..........  2% 70.0M 13s
+ 25900K .......... .......... .......... .......... ..........  2% 94.8M 13s
+ 25950K .......... .......... .......... .......... ..........  2% 46.5M 13s
+ 26000K .......... .......... .......... .......... ..........  2%  116M 13s
+ 26050K .......... .......... .......... .......... ..........  2% 77.7M 13s
+ 26100K .......... .......... .......... .......... ..........  2% 55.1M 13s
+ 26150K .......... .......... .......... .......... ..........  2% 95.8M 13s
+ 26200K .......... .......... .......... .......... ..........  2% 48.2M 13s
+ 26250K .......... .......... .......... .......... ..........  2% 95.8M 13s
+ 26300K .......... .......... .......... .......... ..........  2% 92.3M 13s
+ 26350K .......... .......... .......... .......... ..........  2% 45.9M 14s
+ 26400K .......... .......... .......... .......... ..........  2% 96.1M 13s
+ 26450K .......... .......... .......... .......... ..........  2% 76.9M 14s
+ 26500K .......... .......... .......... .......... ..........  2% 55.8M 14s
+ 26550K .......... .......... .......... .......... ..........  2% 90.9M 14s
+ 26600K .......... .......... .......... .......... ..........  2% 43.4M 14s
+ 26650K .......... .......... .......... .......... ..........  2% 96.2M 14s
+ 26700K .......... .......... .......... .......... ..........  2% 62.2M 14s
+ 26750K .......... .......... .......... .......... ..........  2% 61.4M 14s
+ 26800K .......... .......... .......... .......... ..........  2% 79.2M 14s
+ 26850K .......... .......... .......... .......... ..........  2% 43.1M 14s
+ 26900K .......... .......... .......... .......... ..........  2% 71.0M 14s
+ 26950K .......... .......... .......... .......... ..........  2% 77.7M 14s
+ 27000K .......... .......... .......... .......... ..........  2% 62.3M 14s
+ 27050K .......... .......... .......... .......... ..........  2% 85.2M 14s
+ 27100K .......... .......... .......... .......... ..........  2% 66.7M 14s
+ 27150K .......... .......... .......... .......... ..........  2% 66.0M 14s
+ 27200K .......... .......... .......... .......... ..........  2% 63.8M 14s
+ 27250K .......... .......... .......... .......... ..........  2% 59.7M 14s
+ 27300K .......... .......... .......... .......... ..........  2%  108M 14s
+ 27350K .......... .......... .......... .......... ..........  2% 61.4M 14s
+ 27400K .......... .......... .......... .......... ..........  2% 67.0M 14s
+ 27450K ..                                                      2% 21.7M=0.3s
+
+
+Cannot write to /lus/flare/projects/E3SMinput/data/ocn/mpas-o/EC30to60E2r2/ocean.EC30to60E2r2.20261118.nc.tmp.4791b0f3c158403cbca599e7cff858d9 (Disk quota exceeded).
+
+Model elm no file specified for finidat
+ERROR: Could not find all inputdata on any server
+
+ ---------------------------------------------------

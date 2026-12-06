@@ -1,0 +1,256 @@
+2026-12-04 08:00:16: CREATE_NEWCASE PASSED for test 'SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.polaris_gnu.allactive-wcprodssp'.
+Command: /opt/cray/pe/python/3.12.12/bin/python3 /lus/eagle/projects/E3SMinput/gitlabci/E3SM/cime/CIME/scripts/create_newcase.py --case /eagle/E3SMinput/azamat/scratch/polaris/J/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.polaris_gnu.allactive-wcprodssp.JNextIntegration20261204_070806 --res ne30pg2_r05_IcoswISC30E3r5 --compset WCYCLSSP370 --test --machine polaris --compiler gnu --project E3SMinput  --output-root /eagle/E3SMinput/azamat/scratch/polaris  --workflow default --srcroot /lus/eagle/projects/E3SMinput/gitlabci/E3SM --driver moab --user-mods-dir /lus/eagle/projects/E3SMinput/gitlabci/E3SM/cime_config/testmods_dirs/allactive/wcprodssp --walltime 01:00:02
+Output: Compset longname is SSP370SOI_EAM%CMIP6_ELM%CNPRDCTCBCTOP_MPASSI_MPASO_MOSART_SGLC_SWAV
+Compset specification file is /lus/eagle/projects/E3SMinput/gitlabci/E3SM/cime_config/allactive/config_compsets.xml
+Automatically adding SIAC to compset
+Automatically adding SESP to compset
+Compset forcing is 
+ATM component is EAM with complete set of E3SM atmospheric mods for V3 (80 layers, P3, ZM  with convective microphysics, chemUCI, Linozv3, MAM5 and VBS SOA): CMIP6 forcings:
+LND component is ELM with :CN :C-N-P, nutrient competition via relative demand, ctc soil cascade with black carbon deposition :C-N-P, nutrient competition via relative demand, ctc soil cascade with black carbon deposition and subgrid solar radiation parameterization :
+ICE component is MPAS seaice:
+OCN component is mpas ocean default:
+ROF component is MOSART:
+GLC component is Stub glacier (land ice) component
+WAV component is Stub wave component
+IAC component is Stub iac component
+ESP component is Stub external system processing (ESP) component
+Pes     specification file is /lus/eagle/projects/E3SMinput/gitlabci/E3SM/cime_config/allactive/config_pesall.xml
+Compset specific settings: name is RUN_STARTDATE and value is 2015-01-01
+Machine is polaris
+Pes setting: grid match    is a%ne30np4 
+Pes setting: machine match is polaris|aurora 
+Pes setting: grid          is a%ne30np4.pg2_l%r05_oi%IcoswISC30E3r5_r%r05_g%null_w%null_z%null_m%IcoswISC30E3r5 
+Pes setting: compset       is SSP370SOI_EAM%CMIP6_ELM%CNPRDCTCBCTOP_MPASSI_MPASO_MOSART_SGLC_SWAV_SIAC_SESP 
+Pes setting: tasks       is {'NTASKS_ATM': -2, 'NTASKS_LND': -2, 'NTASKS_ROF': -2, 'NTASKS_ICE': -2, 'NTASKS_OCN': -2, 'NTASKS_CPL': -2, 'NTASKS_GLC': -2, 'NTASKS_WAV': -2} 
+Pes setting: threads     is {} 
+Pes setting: rootpe      is {} 
+Pes setting: pstrid      is {} 
+Pes setting: excl_stride is {} 
+Pes other settings: {}
+Pes other settings append: {}
+Pes comments: polaris|aurora: any compset ne30np4 grid on 2 nodes
+setting additional fields from config_pes: {}, append {}
+ Compset is: SSP370SOI_EAM%CMIP6_ELM%CNPRDCTCBCTOP_MPASSI_MPASO_MOSART_SGLC_SWAV_SIAC_SESP 
+ Grid is: a%ne30np4.pg2_l%r05_oi%IcoswISC30E3r5_r%r05_g%null_w%null_z%null_m%IcoswISC30E3r5 
+ Components in compset are: ['eam', 'elm', 'mpassi', 'mpaso', 'mosart', 'sglc', 'swav', 'siac', 'sesp'] 
+Using charge_account from config_machines.xml: E3SMinput
+e3sm model version found: c2c9ad6723
+Batch_system_type is pbspro
+job is case.build USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.test USER_REQUESTED_WALLTIME 01:00:02 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.post_run_io USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.st_archive USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+ Creating Case directory /eagle/E3SMinput/azamat/scratch/polaris/J/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.polaris_gnu.allactive-wcprodssp.JNextIntegration20261204_070806
+Adding user mods directory /lus/eagle/projects/E3SMinput/gitlabci/E3SM/cime_config/testmods_dirs/allactive/wcprodssp
+RUN: /eagle/E3SMinput/azamat/scratch/polaris/J/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.polaris_gnu.allactive-wcprodssp.JNextIntegration20261204_070806/shell_commands
+FROM: /lus/eagle/projects/E3SMinput/azamat/scratch/polaris/J/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.polaris_gnu.allactive-wcprodssp.JNextIntegration20261204_070806
+WARNING: Requested walltime '02:00:00' could not be matched by any None queue
+  Using walltime '01:00:00' instead
+WARNING: Requested walltime '01:00:02' could not be matched by any None queue
+  Using walltime '01:00:00' instead
+Deprecated "arg" node detected in /eagle/E3SMinput/azamat/scratch/polaris/J/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.polaris_gnu.allactive-wcprodssp.JNextIntegration20261204_070806/env_batch.xml, check files /lus/eagle/projects/E3SMinput/gitlabci/E3SM/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /eagle/E3SMinput/azamat/scratch/polaris/J/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.polaris_gnu.allactive-wcprodssp.JNextIntegration20261204_070806/env_batch.xml, check files /lus/eagle/projects/E3SMinput/gitlabci/E3SM/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /eagle/E3SMinput/azamat/scratch/polaris/J/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.polaris_gnu.allactive-wcprodssp.JNextIntegration20261204_070806/env_batch.xml, check files /lus/eagle/projects/E3SMinput/gitlabci/E3SM/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /eagle/E3SMinput/azamat/scratch/polaris/J/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.polaris_gnu.allactive-wcprodssp.JNextIntegration20261204_070806/env_batch.xml, check files /lus/eagle/projects/E3SMinput/gitlabci/E3SM/cime_config/machines/config_batch.xml
+
+ ---------------------------------------------------
+2026-12-04 08:00:34: SETUP PASSED for test 'SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.polaris_gnu.allactive-wcprodssp'.
+Command: ./case.setup
+Output: WARNING: Found difference in test STOP_N: case: 1 original value 5
+job is case.test USER_REQUESTED_WALLTIME 01:00:02 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+Creating batch scripts
+Writing case.build script from input template /lus/eagle/projects/E3SMinput/gitlabci/E3SM/cime_config/machines/template.case.build
+Creating file .case.build
+Writing case.test script from input template /lus/eagle/projects/E3SMinput/gitlabci/E3SM/cime_config/machines/template.case.test
+Creating file .case.test
+Writing case.post_run_io script from input template /lus/eagle/projects/E3SMinput/gitlabci/E3SM/cime_config/machines/template.post_run_io
+Creating file .case.post_run_io
+Writing case.st_archive script from input template /lus/eagle/projects/E3SMinput/gitlabci/E3SM/cime_config/machines/template.st_archive
+Creating file case.st_archive
+Creating user_nl_xxx files for components and cpl
+If an old case build already exists, might want to run 'case.build --clean' before building
+Generating component namelists as part of setup
+ - Prestaging REFCASE (/grand/E3SMinput/data/e3sm_init/v3.SSP.ne30pg2_r05_IcoswISC30E3r5/v3.LR.historical_0101/2015-01-01-00000) to /eagle/E3SMinput/azamat/scratch/polaris/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.polaris_gnu.allactive-wcprodssp.JNextIntegration20261204_070806/run
+Copy rpointer /grand/E3SMinput/data/e3sm_init/v3.SSP.ne30pg2_r05_IcoswISC30E3r5/v3.LR.historical_0101/2015-01-01-00000/rpointer.ice
+Copy rpointer /grand/E3SMinput/data/e3sm_init/v3.SSP.ne30pg2_r05_IcoswISC30E3r5/v3.LR.historical_0101/2015-01-01-00000/rpointer.lnd
+Copy rpointer /grand/E3SMinput/data/e3sm_init/v3.SSP.ne30pg2_r05_IcoswISC30E3r5/v3.LR.historical_0101/2015-01-01-00000/rpointer.ocn
+Copy rpointer /grand/E3SMinput/data/e3sm_init/v3.SSP.ne30pg2_r05_IcoswISC30E3r5/v3.LR.historical_0101/2015-01-01-00000/rpointer.rof
+Copy rpointer /grand/E3SMinput/data/e3sm_init/v3.SSP.ne30pg2_r05_IcoswISC30E3r5/v3.LR.historical_0101/2015-01-01-00000/rpointer.atm
+Copy rpointer /grand/E3SMinput/data/e3sm_init/v3.SSP.ne30pg2_r05_IcoswISC30E3r5/v3.LR.historical_0101/2015-01-01-00000/rpointer.drv
+Staging file /grand/E3SMinput/data/e3sm_init/v3.SSP.ne30pg2_r05_IcoswISC30E3r5/v3.LR.historical_0101/2015-01-01-00000/v3.LR.historical_0101.mpassi.rst.2015-01-01_00000.nc
+Staging file /grand/E3SMinput/data/e3sm_init/v3.SSP.ne30pg2_r05_IcoswISC30E3r5/v3.LR.historical_0101/2015-01-01-00000/v3.LR.historical_0101.eam.h2.2014-12-17-00000.nc
+Staging file /grand/E3SMinput/data/e3sm_init/v3.SSP.ne30pg2_r05_IcoswISC30E3r5/v3.LR.historical_0101/2015-01-01-00000/v3.LR.historical_0101.mosart.r.2015-01-01-00000.nc
+Staging file /grand/E3SMinput/data/e3sm_init/v3.SSP.ne30pg2_r05_IcoswISC30E3r5/v3.LR.historical_0101/2015-01-01-00000/v3.LR.historical_0101.elm.r.2015-01-01-00000.nc
+Staging file /grand/E3SMinput/data/e3sm_init/v3.SSP.ne30pg2_r05_IcoswISC30E3r5/v3.LR.historical_0101/2015-01-01-00000/v3.LR.historical_0101.elm.rh0.2015-01-01-00000.nc
+Staging file /grand/E3SMinput/data/e3sm_init/v3.SSP.ne30pg2_r05_IcoswISC30E3r5/v3.LR.historical_0101/2015-01-01-00000/v3.LR.historical_0101.mpaso.rst.2015-01-01_00000.nc
+Staging file /grand/E3SMinput/data/e3sm_init/v3.SSP.ne30pg2_r05_IcoswISC30E3r5/v3.LR.historical_0101/2015-01-01-00000/v3.LR.historical_0101.eam.h1.2014-12-17-00000.nc
+Staging file /grand/E3SMinput/data/e3sm_init/v3.SSP.ne30pg2_r05_IcoswISC30E3r5/v3.LR.historical_0101/2015-01-01-00000/v3.LR.historical_0101.elm.h0.2014-12.nc
+Staging file /grand/E3SMinput/data/e3sm_init/v3.SSP.ne30pg2_r05_IcoswISC30E3r5/v3.LR.historical_0101/2015-01-01-00000/v3.LR.historical_0101.mosart.rh1.2015-01-01-00000.nc
+Staging file /grand/E3SMinput/data/e3sm_init/v3.SSP.ne30pg2_r05_IcoswISC30E3r5/v3.LR.historical_0101/2015-01-01-00000/v3.LR.historical_0101.elm.h1.2015-01-01-00000.nc
+Staging file /grand/E3SMinput/data/e3sm_init/v3.SSP.ne30pg2_r05_IcoswISC30E3r5/v3.LR.historical_0101/2015-01-01-00000/v3.LR.historical_0101.eam.i.2015-01-01-00000.nc
+Staging file /grand/E3SMinput/data/e3sm_init/v3.SSP.ne30pg2_r05_IcoswISC30E3r5/v3.LR.historical_0101/2015-01-01-00000/v3.LR.historical_0101.cpl.r.2015-01-01-00000.nc
+Staging file /grand/E3SMinput/data/e3sm_init/v3.SSP.ne30pg2_r05_IcoswISC30E3r5/v3.LR.historical_0101/2015-01-01-00000/v3.LR.historical_0101.eam.h0.2014-12.nc
+Staging file /grand/E3SMinput/data/e3sm_init/v3.SSP.ne30pg2_r05_IcoswISC30E3r5/v3.LR.historical_0101/2015-01-01-00000/v3.LR.historical_0101.eam.r.2015-01-01-00000.nc
+Staging file /grand/E3SMinput/data/e3sm_init/v3.SSP.ne30pg2_r05_IcoswISC30E3r5/v3.LR.historical_0101/2015-01-01-00000/v3.LR.historical_0101.eam.h3.2014-12-17-00000.nc
+Staging file /grand/E3SMinput/data/e3sm_init/v3.SSP.ne30pg2_r05_IcoswISC30E3r5/v3.LR.historical_0101/2015-01-01-00000/v3.LR.historical_0101.eam.h5.2014-12.nc
+Staging file /grand/E3SMinput/data/e3sm_init/v3.SSP.ne30pg2_r05_IcoswISC30E3r5/v3.LR.historical_0101/2015-01-01-00000/v3.LR.historical_0101.eam.rs.2015-01-01-00000.nc
+Staging file /grand/E3SMinput/data/e3sm_init/v3.SSP.ne30pg2_r05_IcoswISC30E3r5/v3.LR.historical_0101/2015-01-01-00000/v3.LR.historical_0101.mosart.rh0.2015-01-01-00000.nc
+Staging file /grand/E3SMinput/data/e3sm_init/v3.SSP.ne30pg2_r05_IcoswISC30E3r5/v3.LR.historical_0101/2015-01-01-00000/v3.LR.historical_0101.eam.h4.2014-12-17-00000.nc
+Staging file /grand/E3SMinput/data/e3sm_init/v3.SSP.ne30pg2_r05_IcoswISC30E3r5/v3.LR.historical_0101/2015-01-01-00000/v3.LR.historical_0101.elm.rh1.2015-01-01-00000.nc
+  2026-12-04 08:00:20 atm 
+Create namelist for component eam
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/eam//cime_config/buildnml
+  2026-12-04 08:00:20 lnd 
+Create namelist for component elm
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/elm/cime_config/buildnml
+  2026-12-04 08:00:20 ice 
+Create namelist for component mpassi
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/mpas-seaice/cime_config/buildnml
+  2026-12-04 08:00:25 ocn 
+Create namelist for component mpaso
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/mpas-ocean/cime_config/buildnml
+  2026-12-04 08:00:32 rof 
+Create namelist for component mosart
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/mosart//cime_config/buildnml
+MOSART::buildnml compset  SSP370SOI_EAM%CMIP6_ELM%CNPRDCTCBCTOP_MPASSI_MPASO_MOSART_SGLC_SWAV_SIAC_SESP
+False
+MOSART::buildnml final infile_text is: finidat_rtm = '/eagle/E3SMinput/azamat/scratch/polaris/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.polaris_gnu.allactive-wcprodssp.JNextIntegration20261204_070806/run/v3.LR.historical_0101.mosart.r.2015-01-01-00000.nc'
+
+  2026-12-04 08:00:32 glc 
+Create namelist for component sglc
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/stub_comps/sglc/cime_config/buildnml
+  2026-12-04 08:00:32 wav 
+Create namelist for component swav
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/stub_comps/swav/cime_config/buildnml
+  2026-12-04 08:00:32 iac 
+Create namelist for component siac
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/stub_comps/siac/cime_config/buildnml
+  2026-12-04 08:00:32 esp 
+Create namelist for component sesp
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/stub_comps/sesp/cime_config/buildnml
+  2026-12-04 08:00:32 cpl 
+Create namelist for component drv
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/driver-moab/cime_config/buildnml
+You can now run './preview_run' to get more info on how your case will be run
+Setting up test for SMS in directory /lus/eagle/projects/E3SMinput/azamat/scratch/polaris/J/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.polaris_gnu.allactive-wcprodssp.JNextIntegration20261204_070806
+WARNING: Requested walltime '01:00:02' could not be matched by any None queue
+  Using walltime '01:00:00' instead
+   NOTE: ignoring setting of lnd2ocn_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of lnd2ocn_smapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_smapname=idmap in seq_maps.rc
+
+ ---------------------------------------------------
+2026-12-04 08:03:52: SHAREDLIB_BUILD PASSED for test 'SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.polaris_gnu.allactive-wcprodssp'.
+Command: ./case.build --sharedlib-only
+Output: WARNING: Found difference in test STOP_N: case: 1 original value 5
+Building case in directory /eagle/E3SMinput/azamat/scratch/polaris/J/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.polaris_gnu.allactive-wcprodssp.JNextIntegration20261204_070806
+sharedlib_only is True
+model_only is False
+Generating component namelists as part of build
+ - Prestaging REFCASE (/grand/E3SMinput/data/e3sm_init/v3.SSP.ne30pg2_r05_IcoswISC30E3r5/v3.LR.historical_0101/2015-01-01-00000) to /eagle/E3SMinput/azamat/scratch/polaris/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.polaris_gnu.allactive-wcprodssp.JNextIntegration20261204_070806/run
+Copy rpointer /grand/E3SMinput/data/e3sm_init/v3.SSP.ne30pg2_r05_IcoswISC30E3r5/v3.LR.historical_0101/2015-01-01-00000/rpointer.ice
+Copy rpointer /grand/E3SMinput/data/e3sm_init/v3.SSP.ne30pg2_r05_IcoswISC30E3r5/v3.LR.historical_0101/2015-01-01-00000/rpointer.lnd
+Copy rpointer /grand/E3SMinput/data/e3sm_init/v3.SSP.ne30pg2_r05_IcoswISC30E3r5/v3.LR.historical_0101/2015-01-01-00000/rpointer.ocn
+Copy rpointer /grand/E3SMinput/data/e3sm_init/v3.SSP.ne30pg2_r05_IcoswISC30E3r5/v3.LR.historical_0101/2015-01-01-00000/rpointer.rof
+Copy rpointer /grand/E3SMinput/data/e3sm_init/v3.SSP.ne30pg2_r05_IcoswISC30E3r5/v3.LR.historical_0101/2015-01-01-00000/rpointer.atm
+Copy rpointer /grand/E3SMinput/data/e3sm_init/v3.SSP.ne30pg2_r05_IcoswISC30E3r5/v3.LR.historical_0101/2015-01-01-00000/rpointer.drv
+  2026-12-04 08:00:37 atm 
+Create namelist for component eam
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/eam//cime_config/buildnml
+  2026-12-04 08:00:38 lnd 
+Create namelist for component elm
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/elm/cime_config/buildnml
+  2026-12-04 08:00:38 ice 
+Create namelist for component mpassi
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/mpas-seaice/cime_config/buildnml
+  2026-12-04 08:00:38 ocn 
+Create namelist for component mpaso
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/mpas-ocean/cime_config/buildnml
+  2026-12-04 08:00:39 rof 
+Create namelist for component mosart
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/mosart//cime_config/buildnml
+MOSART::buildnml compset  SSP370SOI_EAM%CMIP6_ELM%CNPRDCTCBCTOP_MPASSI_MPASO_MOSART_SGLC_SWAV_SIAC_SESP
+False
+MOSART::buildnml final infile_text is: finidat_rtm = '/eagle/E3SMinput/azamat/scratch/polaris/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.polaris_gnu.allactive-wcprodssp.JNextIntegration20261204_070806/run/v3.LR.historical_0101.mosart.r.2015-01-01-00000.nc'
+
+  2026-12-04 08:00:39 glc 
+Create namelist for component sglc
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/stub_comps/sglc/cime_config/buildnml
+  2026-12-04 08:00:39 wav 
+Create namelist for component swav
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/stub_comps/swav/cime_config/buildnml
+  2026-12-04 08:00:39 iac 
+Create namelist for component siac
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/stub_comps/siac/cime_config/buildnml
+  2026-12-04 08:00:39 esp 
+Create namelist for component sesp
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/stub_comps/sesp/cime_config/buildnml
+  2026-12-04 08:00:39 cpl 
+Create namelist for component drv
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/driver-moab/cime_config/buildnml
+libs from case_support_libraries ['gptl', 'mct', 'spio', 'csm_share', 'ekat']
+Building gptl with output to file /eagle/E3SMinput/azamat/scratch/polaris/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.polaris_gnu.allactive-wcprodssp.JNextIntegration20261204_070806/bld/gptl.bldlog.261204-080036
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/share/build/buildlib.gptl
+Component gptl build complete with 2 warnings
+Building mct with output to file /eagle/E3SMinput/azamat/scratch/polaris/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.polaris_gnu.allactive-wcprodssp.JNextIntegration20261204_070806/bld/mct.bldlog.261204-080036
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/share/build/buildlib.mct
+Component mct build complete with 48 warnings
+Building spio with output to file /eagle/E3SMinput/azamat/scratch/polaris/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.polaris_gnu.allactive-wcprodssp.JNextIntegration20261204_070806/bld/spio.bldlog.261204-080036
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/share/build/buildlib.spio
+Building csm_share with output to file /eagle/E3SMinput/azamat/scratch/polaris/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.polaris_gnu.allactive-wcprodssp.JNextIntegration20261204_070806/bld/csm_share.bldlog.261204-080036
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/share/build/buildlib.csm_share
+Component csm_share build complete with 231 warnings
+Building ekat with output to file /eagle/E3SMinput/azamat/scratch/polaris/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.polaris_gnu.allactive-wcprodssp.JNextIntegration20261204_070806/bld/ekat.bldlog.261204-080036
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/share/build/buildlib.ekat
+build_indv complete
+Building test for SMS in directory /lus/eagle/projects/E3SMinput/azamat/scratch/polaris/J/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.polaris_gnu.allactive-wcprodssp.JNextIntegration20261204_070806
+   NOTE: ignoring setting of lnd2ocn_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of lnd2ocn_smapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_smapname=idmap in seq_maps.rc
+
+ ---------------------------------------------------
+2026-12-04 08:10:24: MODEL_BUILD PASSED for test 'SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.polaris_gnu.allactive-wcprodssp'.
+Command: ./case.build --model-only
+Output: WARNING: Found difference in test STOP_N: case: 1 original value 5
+Building case in directory /eagle/E3SMinput/azamat/scratch/polaris/J/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.polaris_gnu.allactive-wcprodssp.JNextIntegration20261204_070806
+sharedlib_only is False
+model_only is True
+Configuring full e3sm model with output to file /eagle/E3SMinput/azamat/scratch/polaris/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.polaris_gnu.allactive-wcprodssp.JNextIntegration20261204_070806/bld/e3sm.bldlog.261204-080353
+   Calling cmake directly, see top of log file for specific call
+Building e3sm model with output to file /eagle/E3SMinput/azamat/scratch/polaris/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.polaris_gnu.allactive-wcprodssp.JNextIntegration20261204_070806/bld/e3sm.bldlog.261204-080353
+   Calling make, see top of log file for specific call
+Total build time: 390.638092 seconds
+MODEL BUILD HAS FINISHED SUCCESSFULLY
+build_indv complete
+Building test for SMS in directory /lus/eagle/projects/E3SMinput/azamat/scratch/polaris/J/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.polaris_gnu.allactive-wcprodssp.JNextIntegration20261204_070806
+
+ ---------------------------------------------------
+2026-12-04 09:16:42: SUBMIT PASSED for test 'SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.polaris_gnu.allactive-wcprodssp'.
+Command: ./case.submit --skip-preview-namelist
+Output: Checking that inputdata is available as part of case submission
+Loading input file list: 'Buildconf/mpassi.input_data_list'
+Loading input file list: 'Buildconf/mpaso.input_data_list'
+Loading input file list: 'Buildconf/mosart.input_data_list'
+Loading input file list: 'Buildconf/elm.input_data_list'
+Loading input file list: 'Buildconf/eam.input_data_list'
+Loading input file list: 'Buildconf/cpl.input_data_list'
+ - Prestaging REFCASE (/grand/E3SMinput/data/e3sm_init/v3.SSP.ne30pg2_r05_IcoswISC30E3r5/v3.LR.historical_0101/2015-01-01-00000) to /eagle/E3SMinput/azamat/scratch/polaris/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.polaris_gnu.allactive-wcprodssp.JNextIntegration20261204_070806/run
+Copy rpointer /grand/E3SMinput/data/e3sm_init/v3.SSP.ne30pg2_r05_IcoswISC30E3r5/v3.LR.historical_0101/2015-01-01-00000/rpointer.ice
+Copy rpointer /grand/E3SMinput/data/e3sm_init/v3.SSP.ne30pg2_r05_IcoswISC30E3r5/v3.LR.historical_0101/2015-01-01-00000/rpointer.lnd
+Copy rpointer /grand/E3SMinput/data/e3sm_init/v3.SSP.ne30pg2_r05_IcoswISC30E3r5/v3.LR.historical_0101/2015-01-01-00000/rpointer.ocn
+Copy rpointer /grand/E3SMinput/data/e3sm_init/v3.SSP.ne30pg2_r05_IcoswISC30E3r5/v3.LR.historical_0101/2015-01-01-00000/rpointer.rof
+Copy rpointer /grand/E3SMinput/data/e3sm_init/v3.SSP.ne30pg2_r05_IcoswISC30E3r5/v3.LR.historical_0101/2015-01-01-00000/rpointer.atm
+Copy rpointer /grand/E3SMinput/data/e3sm_init/v3.SSP.ne30pg2_r05_IcoswISC30E3r5/v3.LR.historical_0101/2015-01-01-00000/rpointer.drv
+Check case OK
+Submitting job script /grand/E3SMinput/soft/qsub/throttle -q debug -l walltime=01:00:00 -A E3SMinput -v ARGS_FOR_SCRIPT='--skip-preview-namelist' /lus/eagle/projects/E3SMinput/azamat/scratch/polaris/J/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.polaris_gnu.allactive-wcprodssp.JNextIntegration20261204_070806/.case.test
+Submitted job id is 7948230
+Submitted job case.test with id 7948230
+submit_jobs case.build
+Submit job case.test
+
+ ---------------------------------------------------
+2026-12-04 10:27:37: ERROR: RUN FAIL: Command 'mpiexec -np 64 --label -ppn 32 --cpu-bind core  -d 1   /eagle/E3SMinput/azamat/scratch/polaris/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.polaris_gnu.allactive-wcprodssp.JNextIntegration20261204_070806/bld/e3sm.exe   >> e3sm.log.$LID 2>&1 ' failed
+See log file for details: /eagle/E3SMinput/azamat/scratch/polaris/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.polaris_gnu.allactive-wcprodssp.JNextIntegration20261204_070806/run/e3sm.log.7948230.261204-102613
+ ---------------------------------------------------

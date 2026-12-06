@@ -1,0 +1,69 @@
+Calling initialize_kokkos
+ Default Execution Space name: HIP
+ #host threads: 1
+
+-------- EKAT CONFIGS --------
+
+Active AVX settings: 
+Compiler Id: AMD Clang
+ Default Execution Space name: HIP
+ #host threads: 1
+
+-------- EAMXX CONFIGS --------
+
+ sizeof(Real) = 4
+ default pack size = 1
+ default FPE mask: 0 (NONE) 
+-------------------------------
+
+Starting catch session on rank 0 out of 1
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+rayleigh_friction_tests is a Catch v2.13.8 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+rayleigh_friction_init_bfb
+-------------------------------------------------------------------------------
+/home/runner/_work/E3SM/E3SM/components/eamxx/src/physics/rayleigh_friction/tests/rayleigh_friction_init_tests.cpp:143
+...............................................................................
+
+/home/runner/_work/E3SM/E3SM/components/eamxx/src/physics/rayleigh_friction/tests/rayleigh_friction_init_tests.cpp:143: FAILED:
+due to unexpected exception with message:
+  Missing baselines: /projects/e3sm/data/baselines/scream/ghci-hip/
+  full_sp_debug/data/rayleigh_friction_init_bfb
+  
+FAILED CONDITION: 'm_ifile.good()'
+  
+BACKTRACE:
+  /home/runner/_work/E3SM/E3SM/components/eamxx/src/share/physics/
+  physics_test_data.hpp:509
+
+ For test rayleigh_friction_tend_property, random number generator seed: 820151663
+    Note: catch rng seed was 0 (default). We interpret that as a request to pick a random seed.
+    To reproduce a previous run, use --rng-seed N to provide the rng seed.
+
+-------------------------------------------------------------------------------
+rayleigh_friction_tend_bfb
+-------------------------------------------------------------------------------
+/home/runner/_work/E3SM/E3SM/components/eamxx/src/physics/rayleigh_friction/tests/rayleigh_friction_tend_tests.cpp:176
+...............................................................................
+
+/home/runner/_work/E3SM/E3SM/components/eamxx/src/physics/rayleigh_friction/tests/rayleigh_friction_tend_tests.cpp:176: FAILED:
+due to unexpected exception with message:
+  Missing baselines: /projects/e3sm/data/baselines/scream/ghci-hip/
+  full_sp_debug/data/rayleigh_friction_tend_bfb
+  
+FAILED CONDITION: 'm_ifile.good()'
+  
+BACKTRACE:
+  /home/runner/_work/E3SM/E3SM/components/eamxx/src/share/physics/
+  physics_test_data.hpp:509
+
+===============================================================================
+test cases:     4 |     2 passed | 2 failed
+assertions: 15909 | 15907 passed | 2 failed
+
+HAS RESOURCE SPECS
+RUN: OMP_PROC_BIND=spread OMP_PLACES=threads ./rayleigh_friction_tests --args -c -b /projects/e3sm/data/baselines/scream/ghci-hip/full_sp_debug/data
+FROM: /home/runner/_work/E3SM/E3SM/components/eamxx/ctest-build/ghci-hip/full_sp_debug/src/physics/rayleigh_friction/tests

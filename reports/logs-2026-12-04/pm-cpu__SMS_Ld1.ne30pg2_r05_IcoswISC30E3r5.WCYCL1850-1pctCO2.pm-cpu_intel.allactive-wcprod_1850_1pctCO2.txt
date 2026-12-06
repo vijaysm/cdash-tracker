@@ -1,0 +1,511 @@
+2026-12-03 19:41:44: CREATE_NEWCASE PASSED for test 'SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2'.
+Command: /global/common/software/e3sm/anaconda_envs/cime_env_1_10_0/pm-cpu/pixi/.pixi/envs/default/bin/python3 /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/cime/CIME/scripts/create_newcase.py --case /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141 --res ne30pg2_r05_IcoswISC30E3r5 --compset WCYCL1850-1pctCO2 --test --machine pm-cpu --compiler intel --project e3sm  --workflow default --srcroot /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM --driver moab --user-mods-dir /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/cime_config/testmods_dirs/allactive/wcprod_1850_1pctCO2 --walltime 00:31:40
+Output: Compset longname is 1850SOI_EAM%CMIP6-1pctCO2_ELM%CNPRDCTCBCTOP_MPASSI_MPASO_MOSART_SGLC_SWAV
+Compset specification file is /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/cime_config/allactive/config_compsets.xml
+Automatically adding SIAC to compset
+Automatically adding SESP to compset
+Compset forcing is 
+ATM component is EAM with complete set of E3SM atmospheric mods for V3 (80 layers, P3, ZM  with convective microphysics, chemUCI, Linozv3, MAM5 and VBS SOA): CMIP6 forcings:
+LND component is ELM with :CN :C-N-P, nutrient competition via relative demand, ctc soil cascade with black carbon deposition :C-N-P, nutrient competition via relative demand, ctc soil cascade with black carbon deposition and subgrid solar radiation parameterization :
+ICE component is MPAS seaice:
+OCN component is mpas ocean default:
+ROF component is MOSART:
+GLC component is Stub glacier (land ice) component
+WAV component is Stub wave component
+IAC component is Stub iac component
+ESP component is Stub external system processing (ESP) component
+Pes     specification file is /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/cime_config/allactive/config_pesall.xml
+Machine is pm-cpu
+Pes setting: grid match    is a%ne30np4.pg2_l%r05_oi%IcoswISC30E3r5_r%r05_.+ 
+Pes setting: machine match is pm-cpu|muller-cpu|alvarez-cpu 
+Pes setting: compset_match is .*EAM.+ELM.+MPASSI.+MPASO.+MOSART.+SGLC.+SWAV.+ 
+Pes setting: grid          is a%ne30np4.pg2_l%r05_oi%IcoswISC30E3r5_r%r05_g%null_w%null_z%null_m%IcoswISC30E3r5 
+Pes setting: compset       is 1850SOI_EAM%CMIP6-1pctCO2_ELM%CNPRDCTCBCTOP_MPASSI_MPASO_MOSART_SGLC_SWAV_SIAC_SESP 
+Pes setting: tasks       is {'NTASKS_ATM': 1024, 'NTASKS_LND': 1024, 'NTASKS_ROF': 1024, 'NTASKS_ICE': 1024, 'NTASKS_OCN': 1024, 'NTASKS_CPL': 1024} 
+Pes setting: threads     is {'NTHRDS_ATM': 1, 'NTHRDS_LND': 1, 'NTHRDS_ROF': 1, 'NTHRDS_ICE': 1, 'NTHRDS_OCN': 1, 'NTHRDS_CPL': 1} 
+Pes setting: rootpe      is {} 
+Pes setting: pstrid      is {} 
+Pes setting: excl_stride is {} 
+Pes other settings: {'MAX_MPITASKS_PER_NODE': '128'}
+Pes other settings append: {}
+Pes comments:  pm-cpu --compset WCYCL* --res ne30pg2_r05_IcoswISC30E3r5 on 8 nodes, stacked layout, 128x1 4-5 sypd
+setting additional fields from config_pes: {'MAX_MPITASKS_PER_NODE': '128'}, append {}
+ Compset is: 1850SOI_EAM%CMIP6-1pctCO2_ELM%CNPRDCTCBCTOP_MPASSI_MPASO_MOSART_SGLC_SWAV_SIAC_SESP 
+ Grid is: a%ne30np4.pg2_l%r05_oi%IcoswISC30E3r5_r%r05_g%null_w%null_z%null_m%IcoswISC30E3r5 
+ Components in compset are: ['eam', 'elm', 'mpassi', 'mpaso', 'mosart', 'sglc', 'swav', 'siac', 'sesp'] 
+No charge_account info available, using value from PROJECT
+e3sm model version found: 8bfbb6c6bb
+Batch_system_type is nersc_slurm
+job is case.build USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.test USER_REQUESTED_WALLTIME 00:31:40 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.post_run_io USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.st_archive USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+ Creating Case directory /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141
+Adding user mods directory /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/cime_config/testmods_dirs/allactive/wcprod_1850_1pctCO2
+RUN: /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/shell_commands
+FROM: /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141
+WARNING: Requested walltime '02:00:00' could not be matched by any None queue
+  Using walltime '00:30:00' instead
+Deprecated "arg" node detected in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/env_batch.xml, check files /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/env_batch.xml, check files /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/env_batch.xml, check files /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/env_batch.xml, check files /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/cime_config/machines/config_batch.xml
+
+ ---------------------------------------------------
+2026-12-03 19:41:54: SETUP PASSED for test 'SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2'.
+Command: ./case.setup
+Output: WARNING: Found difference in test STOP_N: case: 1 original value 5
+Setting resource.RLIMIT_STACK to -1 from (8388608, -1)
+job is case.test USER_REQUESTED_WALLTIME 00:31:40 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+Creating batch scripts
+Writing case.build script from input template /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/cime_config/machines/template.case.build
+Creating file .case.build
+Writing case.test script from input template /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/cime_config/machines/template.case.test
+Creating file .case.test
+Writing case.post_run_io script from input template /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/cime_config/machines/template.post_run_io
+Creating file .case.post_run_io
+Writing case.st_archive script from input template /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/cime_config/machines/template.st_archive
+Creating file case.st_archive
+Creating user_nl_xxx files for components and cpl
+If an old case build already exists, might want to run 'case.build --clean' before building
+Generating component namelists as part of setup
+  2026-12-03 19:41:52 atm 
+Create namelist for component eam
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/components/eam//cime_config/buildnml
+  2026-12-03 19:41:53 lnd 
+Create namelist for component elm
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/components/elm/cime_config/buildnml
+  2026-12-03 19:41:53 ice 
+Create namelist for component mpassi
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/components/mpas-seaice/cime_config/buildnml
+  2026-12-03 19:41:53 ocn 
+Create namelist for component mpaso
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/components/mpas-ocean/cime_config/buildnml
+  2026-12-03 19:41:53 rof 
+Create namelist for component mosart
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/components/mosart//cime_config/buildnml
+MOSART::buildnml compset  1850SOI_EAM%CMIP6-1pctCO2_ELM%CNPRDCTCBCTOP_MPASSI_MPASO_MOSART_SGLC_SWAV_SIAC_SESP
+False
+MOSART::buildnml final infile_text is: 
+  2026-12-03 19:41:53 glc 
+Create namelist for component sglc
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/components/stub_comps/sglc/cime_config/buildnml
+  2026-12-03 19:41:53 wav 
+Create namelist for component swav
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/components/stub_comps/swav/cime_config/buildnml
+  2026-12-03 19:41:53 iac 
+Create namelist for component siac
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/components/stub_comps/siac/cime_config/buildnml
+  2026-12-03 19:41:53 esp 
+Create namelist for component sesp
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/components/stub_comps/sesp/cime_config/buildnml
+  2026-12-03 19:41:53 cpl 
+Create namelist for component drv
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/driver-moab/cime_config/buildnml
+You can now run './preview_run' to get more info on how your case will be run
+Setting up test for SMS in directory /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141
+   NOTE: ignoring setting of lnd2ocn_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of lnd2ocn_smapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_smapname=idmap in seq_maps.rc
+
+ ---------------------------------------------------
+2026-12-03 19:41:55: NLCOMP
+Comparison failed between '/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/CaseDocs/mpaso_in' with '/global/cfs/cdirs/e3sm/baselines/intel/master/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2/CaseDocs/mpaso_in'
+Differences in namelist 'frazil_ice':
+  missing variable: 'config_frazil_heat_of_fusion'
+  missing variable: 'config_frazil_ice_density'
+  missing variable: 'config_frazil_sea_ice_reference_salinity'
+  missing variable: 'config_specific_heat_sea_water'
+Differences in namelist 'land_ice':
+  missing variable: 'config_land_ice_rho_ocean'
+  found extra variable: 'config_use_land_ice_pressure'
+Differences in namelist 'land_ice_fluxes':
+  missing variable: 'config_land_ice_flux_cp_ice'
+  BASE: config_land_ice_flux_mode = 'pressure_only'
+  COMP: config_land_ice_flux_mode = 'off'
+  missing variable: 'config_land_ice_flux_rho_ice'
+Missing namelist: ocean_constants
+
+ ---------------------------------------------------
+2026-12-03 19:46:01: SHAREDLIB_BUILD PASSED for test 'SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2'.
+Command: ./case.build --sharedlib-only
+Output: WARNING: Found difference in test STOP_N: case: 1 original value 5
+Building case in directory /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141
+sharedlib_only is True
+model_only is False
+Setting resource.RLIMIT_STACK to -1 from (8388608, -1)
+Generating component namelists as part of build
+  2026-12-03 19:41:57 atm 
+Create namelist for component eam
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/components/eam//cime_config/buildnml
+  2026-12-03 19:41:57 lnd 
+Create namelist for component elm
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/components/elm/cime_config/buildnml
+  2026-12-03 19:41:57 ice 
+Create namelist for component mpassi
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/components/mpas-seaice/cime_config/buildnml
+  2026-12-03 19:41:57 ocn 
+Create namelist for component mpaso
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/components/mpas-ocean/cime_config/buildnml
+  2026-12-03 19:41:58 rof 
+Create namelist for component mosart
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/components/mosart//cime_config/buildnml
+MOSART::buildnml compset  1850SOI_EAM%CMIP6-1pctCO2_ELM%CNPRDCTCBCTOP_MPASSI_MPASO_MOSART_SGLC_SWAV_SIAC_SESP
+False
+MOSART::buildnml final infile_text is: 
+  2026-12-03 19:41:58 glc 
+Create namelist for component sglc
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/components/stub_comps/sglc/cime_config/buildnml
+  2026-12-03 19:41:58 wav 
+Create namelist for component swav
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/components/stub_comps/swav/cime_config/buildnml
+  2026-12-03 19:41:58 iac 
+Create namelist for component siac
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/components/stub_comps/siac/cime_config/buildnml
+  2026-12-03 19:41:58 esp 
+Create namelist for component sesp
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/components/stub_comps/sesp/cime_config/buildnml
+  2026-12-03 19:41:58 cpl 
+Create namelist for component drv
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/driver-moab/cime_config/buildnml
+libs from case_support_libraries ['gptl', 'mct', 'spio', 'csm_share', 'ekat']
+Building gptl with output to file /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/bld/gptl.bldlog.261203-194156
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/share/build/buildlib.gptl
+Building mct with output to file /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/bld/mct.bldlog.261203-194156
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/share/build/buildlib.mct
+Component mct build complete with 110 warnings
+Building spio with output to file /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/bld/spio.bldlog.261203-194156
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/share/build/buildlib.spio
+Component spio build complete with 7 warnings
+Building csm_share with output to file /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/bld/csm_share.bldlog.261203-194156
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/share/build/buildlib.csm_share
+Component csm_share build complete with 23 warnings
+Building ekat with output to file /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/bld/ekat.bldlog.261203-194156
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/share/build/buildlib.ekat
+build_indv complete
+Building test for SMS in directory /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141
+   NOTE: ignoring setting of lnd2ocn_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of lnd2ocn_smapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_smapname=idmap in seq_maps.rc
+
+ ---------------------------------------------------
+2026-12-03 20:01:35: MODEL_BUILD PASSED for test 'SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2'.
+Command: ./case.build --model-only
+Output: WARNING: Found difference in test STOP_N: case: 1 original value 5
+Building case in directory /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141
+sharedlib_only is False
+model_only is True
+Setting resource.RLIMIT_STACK to -1 from (8388608, -1)
+Configuring full e3sm model with output to file /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/bld/e3sm.bldlog.261203-194601
+   Calling cmake directly, see top of log file for specific call
+Building e3sm model with output to file /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/bld/e3sm.bldlog.261203-194601
+   Calling make, see top of log file for specific call
+Total build time: 933.796426 seconds
+MODEL BUILD HAS FINISHED SUCCESSFULLY
+build_indv complete
+Building test for SMS in directory /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141
+
+ ---------------------------------------------------
+2026-12-03 20:01:38: SUBMIT PASSED for test 'SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2'.
+Command: ./case.submit --skip-preview-namelist
+Output: Checking that inputdata is available as part of case submission
+Setting resource.RLIMIT_STACK to -1 from (8388608, -1)
+Loading input file list: 'Buildconf/mosart.input_data_list'
+Loading input file list: 'Buildconf/mpaso.input_data_list'
+Loading input file list: 'Buildconf/cpl.input_data_list'
+Loading input file list: 'Buildconf/elm.input_data_list'
+Loading input file list: 'Buildconf/eam.input_data_list'
+Loading input file list: 'Buildconf/mpassi.input_data_list'
+Check case OK
+Submitting job script sbatch --time 00:31:40 -q regular --account e3sm /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/.case.test --skip-preview-namelist
+Submitted job id is 62575309
+Submitted job case.test with id 62575309
+Model elm no file specified for finidat
+submit_jobs case.build
+Submit job case.test
+
+ ---------------------------------------------------
+2026-12-04 03:07:48: Copying hist files to suffix 'base'
+  Copying hist files for model 'eam'
+    Copying '/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/run/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.eam.h0.0001-01-02-00000.nc' to '/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/run/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.eam.h0.0001-01-02-00000.nc.base'
+  Copying hist files for model 'eam'
+    Copying '/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/run/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.eam.h1.0001-01-01-00000.nc' to '/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/run/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.eam.h1.0001-01-01-00000.nc.base'
+  Copying hist files for model 'eam'
+    Copying '/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/run/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.eam.h2.0001-01-01-00000.nc' to '/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/run/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.eam.h2.0001-01-01-00000.nc.base'
+  Copying hist files for model 'eam'
+    Copying '/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/run/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.eam.h3.0001-01-01-00000.nc' to '/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/run/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.eam.h3.0001-01-01-00000.nc.base'
+  Copying hist files for model 'eam'
+    Copying '/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/run/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.eam.h4.0001-01-01-00000.nc' to '/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/run/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.eam.h4.0001-01-01-00000.nc.base'
+  Copying hist files for model 'eam'
+    Copying '/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/run/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.eam.h5.0001-01-02-00000.nc' to '/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/run/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.eam.h5.0001-01-02-00000.nc.base'
+  Copying hist files for model 'elm'
+    Copying '/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/run/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.elm.h0.0001-01-02-00000.nc' to '/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/run/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.elm.h0.0001-01-02-00000.nc.base'
+  Copying hist files for model 'elm'
+    Copying '/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/run/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.elm.h1.0001-01-01-00000.nc' to '/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/run/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.elm.h1.0001-01-01-00000.nc.base'
+  Copying hist files for model 'cpl'
+    Copying '/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/run/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.cpl.hi.0001-01-02-00000.nc' to '/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/run/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.cpl.hi.0001-01-02-00000.nc.base'
+
+ ---------------------------------------------------
+2026-12-04 03:08:20: tail -n20 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/run/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.eam.h5.0001-01-02-00000.nc.cprnc.out
+
+               21600  (  1887,     1) ( 16515,     1)
+          avg abs field values:    5.425831768661737E-04    rms diff: 3.3E-06   avg rel diff(npos):  2.2E-03
+                                   5.425782292149961E-04                        avg decimal digits(ndif):  3.2 worst:  0.7
+ RMS O3_2DMSD_trop                    3.3120E-06            NORMALIZED  6.1042E-03
+
+************************************************************************************************************************************
+  
+SUMMARY of cprnc:
+ A total number of     61 fields were compared
+          of which      5 had non-zero differences
+               and      0 had differences in fill patterns
+               and      0 had different dimension sizes
+               and      0 had different data types
+ A total number of      2 fields could not be analyzed
+ A total number of      0 time-varying fields on file 1 were not found on file 2.
+ A total number of      0 time-constant fields on file 1 were not found on file 2.
+ A total number of      0 time-varying fields on file 2 were not found on file 1.
+ A total number of      0 time-constant fields on file 2 were not found on file 1.
+  diff_test: the two files seem to be DIFFERENT 
+  
+
+ ---------------------------------------------------
+2026-12-04 03:08:20: tail -n20 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/run/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.elm.h0.0001-01-02-00000.nc.cprnc.out
+
+              259200  (   253,    15,     1) (    52,     6,     1)
+          avg abs field values:    1.454157114028931E+00    rms diff: 2.5E-02   avg rel diff(npos):  4.5E-03
+                                   1.453945398330688E+00                        avg decimal digits(ndif):  1.4 worst:  0.0
+ RMS ZWT_PERCH                        2.5182E-02            NORMALIZED  1.7318E-02
+
+************************************************************************************************************************************
+  
+SUMMARY of cprnc:
+ A total number of    394 fields were compared
+          of which    327 had non-zero differences
+               and      1 had differences in fill patterns
+               and      0 had different dimension sizes
+               and      0 had different data types
+ A total number of      2 fields could not be analyzed
+ A total number of      0 time-varying fields on file 1 were not found on file 2.
+ A total number of      0 time-constant fields on file 1 were not found on file 2.
+ A total number of      0 time-varying fields on file 2 were not found on file 1.
+ A total number of      0 time-constant fields on file 2 were not found on file 1.
+  diff_test: the two files seem to be DIFFERENT 
+  
+
+ ---------------------------------------------------
+2026-12-04 03:08:20: tail -n20 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/run/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.elm.h1.0001-01-01-00000.nc.cprnc.out
+
+              259200  (   415,   308,     1) (   222,    71,     1)
+          avg abs field values:    4.344973604020197E-06    rms diff: 2.5E-07   avg rel diff(npos):  9.6E-02
+                                   4.336788606451591E-06                        avg decimal digits(ndif):  1.8 worst:  0.0
+ RMS SNOW                             2.4699E-07            NORMALIZED  5.6899E-02
+
+************************************************************************************************************************************
+  
+SUMMARY of cprnc:
+ A total number of     53 fields were compared
+          of which     17 had non-zero differences
+               and      1 had differences in fill patterns
+               and      0 had different dimension sizes
+               and      0 had different data types
+ A total number of      4 fields could not be analyzed
+ A total number of      0 time-varying fields on file 1 were not found on file 2.
+ A total number of      0 time-constant fields on file 1 were not found on file 2.
+ A total number of      0 time-varying fields on file 2 were not found on file 1.
+ A total number of      0 time-constant fields on file 2 were not found on file 1.
+  diff_test: the two files seem to be DIFFERENT 
+  
+
+ ---------------------------------------------------
+2026-12-04 03:08:20: tail -n20 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/run/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.cpl.hi.0001-01-02-00000.nc.cprnc.out
+
+              463013   0.000000000000000E+00   0.000000000000000E+00
+              463013   0.000000000000000E+00   0.000000000000000E+00
+              465044  (     1,     1,     1) (     1,     1,     1)
+          avg abs field values:    0.000000000000000E+00
+                                   0.000000000000000E+00
+************************************************************************************************************************************
+  
+SUMMARY of cprnc:
+ A total number of    519 fields were compared
+          of which    366 had non-zero differences
+               and      0 had differences in fill patterns
+               and      0 had different dimension sizes
+               and      0 had different data types
+ A total number of      0 fields could not be analyzed
+ A total number of      0 time-varying fields on file 1 were not found on file 2.
+ A total number of      0 time-constant fields on file 1 were not found on file 2.
+ A total number of      0 time-varying fields on file 2 were not found on file 1.
+ A total number of      0 time-constant fields on file 2 were not found on file 1.
+  diff_test: the two files seem to be DIFFERENT 
+  
+
+ ---------------------------------------------------
+2026-12-04 03:08:20: tail -n20 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/run/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.eam.h0.0001-01-02-00000.nc.cprnc.out
+
+               21600  (  2011,     1) ( 19152,     1)
+          avg abs field values:    2.792804778672248E-13    rms diff: 2.2E-14   avg rel diff(npos):  2.9E-02
+                                   2.793179641573384E-13                        avg decimal digits(ndif):  2.0 worst:  0.1
+ RMS soa_a3_sfgaex1                   2.1731E-14            NORMALIZED  7.7806E-02
+
+************************************************************************************************************************************
+  
+SUMMARY of cprnc:
+ A total number of    263 fields were compared
+          of which    191 had non-zero differences
+               and      8 had differences in fill patterns
+               and      0 had different dimension sizes
+               and      0 had different data types
+ A total number of      2 fields could not be analyzed
+ A total number of      0 time-varying fields on file 1 were not found on file 2.
+ A total number of      0 time-constant fields on file 1 were not found on file 2.
+ A total number of      0 time-varying fields on file 2 were not found on file 1.
+ A total number of      0 time-constant fields on file 2 were not found on file 1.
+  diff_test: the two files seem to be DIFFERENT 
+  
+
+ ---------------------------------------------------
+2026-12-04 03:08:20: tail -n20 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/run/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.eam.h1.0001-01-01-00000.nc.cprnc.out
+
+               21600  ( 14036,     1) ( 17014,     1)
+          avg abs field values:    3.767510414123535E+00    rms diff: 7.9E-02   avg rel diff(npos):  4.4E-02
+                                   3.766707897186279E+00                        avg decimal digits(ndif):  2.2 worst: -0.3
+ RMS V850                             7.9447E-02            NORMALIZED  2.1090E-02
+
+************************************************************************************************************************************
+  
+SUMMARY of cprnc:
+ A total number of     97 fields were compared
+          of which     18 had non-zero differences
+               and      0 had differences in fill patterns
+               and      0 had different dimension sizes
+               and      0 had different data types
+ A total number of      4 fields could not be analyzed
+ A total number of      0 time-varying fields on file 1 were not found on file 2.
+ A total number of      0 time-constant fields on file 1 were not found on file 2.
+ A total number of      0 time-varying fields on file 2 were not found on file 1.
+ A total number of      0 time-constant fields on file 2 were not found on file 1.
+  diff_test: the two files seem to be DIFFERENT 
+  
+
+ ---------------------------------------------------
+2026-12-04 03:08:20: tail -n20 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/run/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.eam.h2.0001-01-01-00000.nc.cprnc.out
+
+               21600  (  6767,     1) ( 17010,     1)
+          avg abs field values:    3.037700439453125E+03    rms diff: 2.8E-01   avg rel diff(npos):  5.3E-05
+                                   3.037716796875000E+03                        avg decimal digits(ndif):  4.6 worst:  2.8
+ RMS Z700                             2.7565E-01            NORMALIZED  9.0744E-05
+
+************************************************************************************************************************************
+  
+SUMMARY of cprnc:
+ A total number of    206 fields were compared
+          of which     73 had non-zero differences
+               and      0 had differences in fill patterns
+               and      0 had different dimension sizes
+               and      0 had different data types
+ A total number of     10 fields could not be analyzed
+ A total number of      0 time-varying fields on file 1 were not found on file 2.
+ A total number of      0 time-constant fields on file 1 were not found on file 2.
+ A total number of      0 time-varying fields on file 2 were not found on file 1.
+ A total number of      0 time-constant fields on file 2 were not found on file 1.
+  diff_test: the two files seem to be DIFFERENT 
+  
+
+ ---------------------------------------------------
+2026-12-04 03:08:20: tail -n20 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/run/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.eam.h4.0001-01-01-00000.nc.cprnc.out
+
+               21600  (  2009,     1) (  6678,     1)
+          avg abs field values:    2.423272427165557E-08    rms diff: 3.5E-10   avg rel diff(npos):  8.3E-03
+                                   2.423381673111180E-08                        avg decimal digits(ndif):  2.7 worst:  0.3
+ RMS O3_SRF                           3.5477E-10            NORMALIZED  1.4640E-02
+
+************************************************************************************************************************************
+  
+SUMMARY of cprnc:
+ A total number of    441 fields were compared
+          of which     25 had non-zero differences
+               and      0 had differences in fill patterns
+               and      0 had different dimension sizes
+               and      0 had different data types
+ A total number of     50 fields could not be analyzed
+ A total number of      0 time-varying fields on file 1 were not found on file 2.
+ A total number of      0 time-constant fields on file 1 were not found on file 2.
+ A total number of      0 time-varying fields on file 2 were not found on file 1.
+ A total number of      0 time-constant fields on file 2 were not found on file 1.
+  diff_test: the two files seem to be DIFFERENT 
+  
+
+ ---------------------------------------------------
+2026-12-04 03:08:20: tail -n20 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/run/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.eam.h3.0001-01-01-00000.nc.cprnc.out
+
+               21600  (  4540,     1) (     3,     1)
+          avg abs field values:    3.149022731463447E-08    rms diff: 2.3E-08   avg rel diff(npos):  3.2E-01
+                                   3.140510784760409E-08                        avg decimal digits(ndif):  0.8 worst:  0.0
+ RMS PRECT                            2.2932E-08            NORMALIZED  7.2921E-01
+
+************************************************************************************************************************************
+  
+SUMMARY of cprnc:
+ A total number of    185 fields were compared
+          of which      8 had non-zero differences
+               and      0 had differences in fill patterns
+               and      0 had different dimension sizes
+               and      0 had different data types
+ A total number of     18 fields could not be analyzed
+ A total number of      0 time-varying fields on file 1 were not found on file 2.
+ A total number of      0 time-constant fields on file 1 were not found on file 2.
+ A total number of      0 time-varying fields on file 2 were not found on file 1.
+ A total number of      0 time-constant fields on file 2 were not found on file 1.
+  diff_test: the two files seem to be DIFFERENT 
+  
+
+ ---------------------------------------------------
+2026-12-04 03:08:20: Comparing hists for case 'SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141' dir1='/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/run', suffix1='',  dir2='/global/cfs/cdirs/e3sm/baselines/intel/master/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2' suffix2=''
+  comparing model 'eam'
+    SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.eam.h0.0001-01-02-00000.nc did NOT match eam.h0.0001-01-02-00000.nc
+    cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/run/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.eam.h0.0001-01-02-00000.nc.cprnc.out
+    SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.eam.h1.0001-01-01-00000.nc did NOT match eam.h1.0001-01-01-00000.nc
+    cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/run/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.eam.h1.0001-01-01-00000.nc.cprnc.out
+    SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.eam.h2.0001-01-01-00000.nc did NOT match eam.h2.0001-01-01-00000.nc
+    cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/run/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.eam.h2.0001-01-01-00000.nc.cprnc.out
+    SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.eam.h3.0001-01-01-00000.nc did NOT match eam.h3.0001-01-01-00000.nc
+    cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/run/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.eam.h3.0001-01-01-00000.nc.cprnc.out
+    SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.eam.h4.0001-01-01-00000.nc did NOT match eam.h4.0001-01-01-00000.nc
+    cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/run/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.eam.h4.0001-01-01-00000.nc.cprnc.out
+    SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.eam.h5.0001-01-02-00000.nc did NOT match eam.h5.0001-01-02-00000.nc
+    cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/run/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.eam.h5.0001-01-02-00000.nc.cprnc.out
+  comparing model 'elm'
+    SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.elm.h0.0001-01-02-00000.nc did NOT match elm.h0.0001-01-02-00000.nc
+    cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/run/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.elm.h0.0001-01-02-00000.nc.cprnc.out
+    SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.elm.h1.0001-01-01-00000.nc did NOT match elm.h1.0001-01-01-00000.nc
+    cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/run/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.elm.h1.0001-01-01-00000.nc.cprnc.out
+  comparing model 'sglc'
+    no hist files found for model sglc
+  comparing model 'swav'
+    no hist files found for model swav
+  comparing model 'siac'
+    no hist files found for model siac
+  comparing model 'sesp'
+    no hist files found for model sesp
+  comparing model 'cpl'
+    SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.cpl.hi.0001-01-02-00000.nc did NOT match cpl.hi.0001-01-02-00000.nc
+    cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141/run/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2.C.JNextProd20261203_194141.cpl.hi.0001-01-02-00000.nc.cprnc.out
+FAIL
+  Most recent bless: sha:dec2e3737a0beb73af5ba2a525d585fe7888f31b date:2026-11-17_11:56:44
+
+
+============ BASELINE COMPARE SYNOPSIS =============
+master: DIFF
+====================================================
+
+ ---------------------------------------------------
+2026-12-04 03:08:20: Found 1 memory usage samples, need atleast 4
+ ---------------------------------------------------
+2026-12-04 03:08:20: Could not compare throughput to baseline, as baseline had no value.
+ ---------------------------------------------------
+2026-12-04 03:08:20: insufficient data for memleak test
+ ---------------------------------------------------

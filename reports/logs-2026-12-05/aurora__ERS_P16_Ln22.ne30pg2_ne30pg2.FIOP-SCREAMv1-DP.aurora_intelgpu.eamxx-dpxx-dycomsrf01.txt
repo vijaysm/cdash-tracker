@@ -1,0 +1,223 @@
+2026-12-05 11:59:00: CREATE_NEWCASE PASSED for test 'ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.aurora_intelgpu.eamxx-dpxx-dycomsrf01'.
+Command: /opt/aurora/26.181.0/spack/unified/1.1.1/install/linux-x86_64/python-3.12.12-nfnvk7c/bin/python3 /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime/CIME/scripts/create_newcase.py --case /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.aurora_intelgpu.eamxx-dpxx-dycomsrf01.JNextEamxx_v1_release20261205_085611 --res ne30pg2_ne30pg2 --compset FIOP-SCREAMv1-DP --test --machine aurora --compiler intelgpu --project E3SM_Dec  --output-root /lus/flare/projects/E3SM_Dec/azamat/scratch  --workflow default --srcroot /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next --pecount 16 --driver moab --user-mods-dir /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/eamxx//cime_config/testdefs/testmods_dirs/eamxx/dpxx/dycomsrf01 --walltime 00:31:40
+Output: Compset longname is 2010_SCREAM_ELM%SPBC_CICE%PRES_DOCN%DOM_SROF_SGLC_SWAV_SIAC_SESP%DP-EAMxx%IOP
+Compset specification file is /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/eamxx//cime_config/config_compsets.xml
+Compset forcing is 
+ATM component is scream default
+LND component is ELM with :Satellite phenology :Satellite phenology with black carbon deposition :
+ICE component is prescribed cice:
+OCN component is DOCN   prescribed ocean mode
+ROF component is Stub river component
+GLC component is Stub glacier (land ice) component
+WAV component is Stub wave component
+IAC component is Stub iac component
+ESP component is 
+Pes     specification file is /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/eamxx/cime_config/config_pes.xml
+Compset specific settings: name is ATM_NCPL and value is 864
+Compset specific settings: name is PTS_MULTCOLS_MODE and value is TRUE
+Compset specific settings: name is PTS_MODE and value is TRUE
+Compset specific settings: name is PTS_NX and value is 100
+Compset specific settings: name is PTS_NY and value is 1
+Compset specific settings: name is ICE_NX and value is 100
+Compset specific settings: name is ICE_NY and value is 1
+Machine is aurora
+Pes setting: grid match    is a%ne30np4 
+Pes setting: machine match is aurora 
+Pes setting: grid          is a%ne30np4.pg2_l%ne30np4.pg2_oi%ne30np4.pg2_r%null_g%null_w%null_z%null_m%gx1v6 
+Pes setting: compset       is 2010_SCREAM_ELM%SPBC_CICE%PRES_DOCN%DOM_SROF_SGLC_SWAV_SIAC_SESP%DP-EAMxx%IOP 
+Pes setting: tasks       is {'NTASKS_ATM': -2, 'NTASKS_CPL': -2, 'NTASKS_ICE': -2, 'NTASKS_LND': -2, 'NTASKS_ROF': -2, 'NTASKS_OCN': -2} 
+Pes setting: threads     is {} 
+Pes setting: rootpe      is {} 
+Pes setting: pstrid      is {} 
+Pes setting: excl_stride is {} 
+Pes other settings: {}
+Pes other settings append: {}
+Pes comments: aurora: ne30 eamxx 2 nodes
+setting additional fields from config_pes: {}, append {}
+ Compset is: 2010_SCREAM_ELM%SPBC_CICE%PRES_DOCN%DOM_SROF_SGLC_SWAV_SIAC_SESP%DP-EAMxx%IOP 
+ Grid is: a%ne30np4.pg2_l%ne30np4.pg2_oi%ne30np4.pg2_r%null_g%null_w%null_z%null_m%gx1v6 
+ Components in compset are: ['scream', 'elm', 'cice', 'docn', 'srof', 'sglc', 'swav', 'siac', 'sesp'] 
+No charge_account info available, using value from PROJECT
+e3sm model version found: 11f0a8b835
+Batch_system_type is pbspro
+job is case.build USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.test USER_REQUESTED_WALLTIME 00:31:40 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.post_run_io USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.st_archive USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+ Creating Case directory /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.aurora_intelgpu.eamxx-dpxx-dycomsrf01.JNextEamxx_v1_release20261205_085611
+Adding user mods directory /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/eamxx/cime_config/testdefs/testmods_dirs/eamxx/dpxx/dycomsrf01
+RUN: /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.aurora_intelgpu.eamxx-dpxx-dycomsrf01.JNextEamxx_v1_release20261205_085611/shell_commands
+FROM: /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.aurora_intelgpu.eamxx-dpxx-dycomsrf01.JNextEamxx_v1_release20261205_085611
+  errput: /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/eamxx/scripts/utils.py:384: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import parse_version
+/lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/eamxx/scripts/utils.py:384: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import parse_version
+/lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/eamxx/scripts/utils.py:384: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import parse_version
+/lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/eamxx/scripts/utils.py:384: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import parse_version
+/lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/eamxx/scripts/utils.py:384: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import parse_version
+Deprecated "arg" node detected in /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.aurora_intelgpu.eamxx-dpxx-dycomsrf01.JNextEamxx_v1_release20261205_085611/env_batch.xml, check files /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.aurora_intelgpu.eamxx-dpxx-dycomsrf01.JNextEamxx_v1_release20261205_085611/env_batch.xml, check files /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.aurora_intelgpu.eamxx-dpxx-dycomsrf01.JNextEamxx_v1_release20261205_085611/env_batch.xml, check files /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.aurora_intelgpu.eamxx-dpxx-dycomsrf01.JNextEamxx_v1_release20261205_085611/env_batch.xml, check files /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime_config/machines/config_batch.xml
+
+ ---------------------------------------------------
+2026-12-05 11:59:07: SETUP PASSED for test 'ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.aurora_intelgpu.eamxx-dpxx-dycomsrf01'.
+Command: ./case.setup
+Output: WARNING: Found difference in test STOP_OPTION: case: nsteps original value ndays
+Setting resource.RLIMIT_STACK to -1 from (-1, -1)
+job is case.test USER_REQUESTED_WALLTIME 00:31:40 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+Creating batch scripts
+Writing case.build script from input template /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime_config/machines/template.case.build
+Creating file .case.build
+Writing case.test script from input template /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime_config/machines/template.case.test
+Creating file .case.test
+Writing case.post_run_io script from input template /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime_config/machines/template.post_run_io
+Creating file .case.post_run_io
+Writing case.st_archive script from input template /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/cime_config/machines/template.st_archive
+Creating file case.st_archive
+Creating user_nl_xxx files for components and cpl
+If an old case build already exists, might want to run 'case.build --clean' before building
+Generating component namelists as part of setup
+  2026-12-05 11:59:03 atm 
+Create namelist for component scream
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/eamxx//cime_config/buildnml
+Regenerating /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.aurora_intelgpu.eamxx-dpxx-dycomsrf01.JNextEamxx_v1_release20261205_085611/namelist_scream.xml. Manual edits will be lost.
+  2026-12-05 11:59:03 lnd 
+Create namelist for component elm
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/elm/cime_config/buildnml
+  2026-12-05 11:59:04 ice 
+Create namelist for component cice
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/cice/cime_config/buildnml
+  2026-12-05 11:59:04 ocn 
+Create namelist for component docn
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/data_comps/docn/cime_config/buildnml
+  2026-12-05 11:59:04 rof 
+Create namelist for component srof
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/stub_comps/srof/cime_config/buildnml
+  2026-12-05 11:59:04 glc 
+Create namelist for component sglc
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/stub_comps/sglc/cime_config/buildnml
+  2026-12-05 11:59:04 wav 
+Create namelist for component swav
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/stub_comps/swav/cime_config/buildnml
+  2026-12-05 11:59:04 iac 
+Create namelist for component siac
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/stub_comps/siac/cime_config/buildnml
+  2026-12-05 11:59:04 esp 
+Create namelist for component sesp
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/stub_comps/sesp/cime_config/buildnml
+  2026-12-05 11:59:04 cpl 
+Create namelist for component drv
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/driver-moab/cime_config/buildnml
+You can now run './preview_run' to get more info on how your case will be run
+Setting up test for ERS in directory /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.aurora_intelgpu.eamxx-dpxx-dycomsrf01.JNextEamxx_v1_release20261205_085611
+   NOTE: ignoring setting of lnd2ocn_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of lnd2ocn_smapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_smapname=idmap in seq_maps.rc
+
+ ---------------------------------------------------
+2026-12-05 12:01:41: SHAREDLIB_BUILD PASSED for test 'ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.aurora_intelgpu.eamxx-dpxx-dycomsrf01'.
+Command: ./case.build --sharedlib-only
+Output: WARNING: Found difference in test STOP_OPTION: case: nsteps original value ndays
+Building case in directory /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.aurora_intelgpu.eamxx-dpxx-dycomsrf01.JNextEamxx_v1_release20261205_085611
+sharedlib_only is True
+model_only is False
+Setting resource.RLIMIT_STACK to -1 from (-1, -1)
+Generating component namelists as part of build
+  2026-12-05 11:59:09 atm 
+Create namelist for component scream
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/eamxx//cime_config/buildnml
+Regenerating /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.aurora_intelgpu.eamxx-dpxx-dycomsrf01.JNextEamxx_v1_release20261205_085611/namelist_scream.xml. Manual edits will be lost.
+  2026-12-05 11:59:10 lnd 
+Create namelist for component elm
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/elm/cime_config/buildnml
+  2026-12-05 11:59:10 ice 
+Create namelist for component cice
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/cice/cime_config/buildnml
+  2026-12-05 11:59:10 ocn 
+Create namelist for component docn
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/data_comps/docn/cime_config/buildnml
+  2026-12-05 11:59:10 rof 
+Create namelist for component srof
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/stub_comps/srof/cime_config/buildnml
+  2026-12-05 11:59:10 glc 
+Create namelist for component sglc
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/stub_comps/sglc/cime_config/buildnml
+  2026-12-05 11:59:10 wav 
+Create namelist for component swav
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/stub_comps/swav/cime_config/buildnml
+  2026-12-05 11:59:10 iac 
+Create namelist for component siac
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/stub_comps/siac/cime_config/buildnml
+  2026-12-05 11:59:10 esp 
+Create namelist for component sesp
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/components/stub_comps/sesp/cime_config/buildnml
+  2026-12-05 11:59:10 cpl 
+Create namelist for component drv
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/driver-moab/cime_config/buildnml
+libs from case_support_libraries ['gptl', 'mct', 'spio', 'csm_share', 'ekat']
+Building gptl with output to file /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.aurora_intelgpu.eamxx-dpxx-dycomsrf01.JNextEamxx_v1_release20261205_085611/bld/gptl.bldlog.261205-115908
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/share/build/buildlib.gptl
+Building mct with output to file /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.aurora_intelgpu.eamxx-dpxx-dycomsrf01.JNextEamxx_v1_release20261205_085611/bld/mct.bldlog.261205-115908
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/share/build/buildlib.mct
+Component mct build complete with 110 warnings
+Building spio with output to file /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.aurora_intelgpu.eamxx-dpxx-dycomsrf01.JNextEamxx_v1_release20261205_085611/bld/spio.bldlog.261205-115908
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/share/build/buildlib.spio
+Component spio build complete with 7 warnings
+Building csm_share with output to file /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.aurora_intelgpu.eamxx-dpxx-dycomsrf01.JNextEamxx_v1_release20261205_085611/bld/csm_share.bldlog.261205-115908
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/share/build/buildlib.csm_share
+Component csm_share build complete with 15 warnings
+Building ekat with output to file /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.aurora_intelgpu.eamxx-dpxx-dycomsrf01.JNextEamxx_v1_release20261205_085611/bld/ekat.bldlog.261205-115908
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-next/share/build/buildlib.ekat
+build_indv complete
+Building test for ERS in directory /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.aurora_intelgpu.eamxx-dpxx-dycomsrf01.JNextEamxx_v1_release20261205_085611
+   NOTE: ignoring setting of lnd2ocn_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of lnd2ocn_smapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_smapname=idmap in seq_maps.rc
+
+ ---------------------------------------------------
+2026-12-05 12:12:57: MODEL_BUILD PASSED for test 'ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.aurora_intelgpu.eamxx-dpxx-dycomsrf01'.
+Command: ./case.build --model-only
+Output: WARNING: Found difference in test STOP_OPTION: case: nsteps original value ndays
+Building case in directory /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.aurora_intelgpu.eamxx-dpxx-dycomsrf01.JNextEamxx_v1_release20261205_085611
+sharedlib_only is False
+model_only is True
+Setting resource.RLIMIT_STACK to -1 from (-1, -1)
+building scream
+scream cmake options: ' -DSCREAM_NP=4 -DSCREAM_NUM_TRACERS=10 -DSCREAM_NUM_VERTICAL_LEV=128 -DSCREAM_DYN_TARGET=theta-l_kokkos -DSCREAM_CIME_BUILD=ON'
+Configuring full e3sm model with output to file /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.aurora_intelgpu.eamxx-dpxx-dycomsrf01.JNextEamxx_v1_release20261205_085611/bld/e3sm.bldlog.261205-120142
+   Calling cmake directly, see top of log file for specific call
+Building e3sm model with output to file /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.aurora_intelgpu.eamxx-dpxx-dycomsrf01.JNextEamxx_v1_release20261205_085611/bld/e3sm.bldlog.261205-120142
+   Calling make, see top of log file for specific call
+Total build time: 675.442510 seconds
+MODEL BUILD HAS FINISHED SUCCESSFULLY
+build_indv complete
+Building test for ERS in directory /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.aurora_intelgpu.eamxx-dpxx-dycomsrf01.JNextEamxx_v1_release20261205_085611
+
+ ---------------------------------------------------
+2026-12-05 12:13:21: SUBMIT PASSED for test 'ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.aurora_intelgpu.eamxx-dpxx-dycomsrf01'.
+Command: ./case.submit --skip-preview-namelist
+Output: Checking that inputdata is available as part of case submission
+Setting resource.RLIMIT_STACK to -1 from (-1, -1)
+Loading input file list: 'Buildconf/scream.input_data_list'
+Loading input file list: 'Buildconf/docn.input_data_list'
+Loading input file list: 'Buildconf/elm.input_data_list'
+Loading input file list: 'Buildconf/cpl.input_data_list'
+Loading input file list: 'Buildconf/cice.input_data_list'
+Check case OK
+Submitting job script /lus/flare/projects/E3SMinput/tools/qsub/throttle -q debug -l walltime=00:31:40 -A E3SM_Dec -v ARGS_FOR_SCRIPT='--skip-preview-namelist' /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.aurora_intelgpu.eamxx-dpxx-dycomsrf01.JNextEamxx_v1_release20261205_085611/.case.test
+Submitted job id is 9169659
+Submitted job case.test with id 9169659
+Model elm no file specified for finidat
+submit_jobs case.build
+Submit job case.test
+
+ ---------------------------------------------------
+2026-12-05 12:23:24: ERROR: RUN FAIL: Command 'mpiexec --label -np 16 -ppn 12 -d 1 --cpu-bind list:1-8:9-16:17-24:25-32:33-40:41-48:53-60:61-68:69-76:77-84:85-92:93-100 --gpu-bind list:0.0:0.1:1.0:1.1:2.0:2.1:3.0:3.1:4.0:4.1:5.0:5.1 --mem-bind list:0:0:0:0:0:0:1:1:1:1:1:1   /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.aurora_intelgpu.eamxx-dpxx-dycomsrf01.JNextEamxx_v1_release20261205_085611/bld/e3sm.exe   >> e3sm.log.$LID 2>&1 ' failed
+See log file for details: /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.aurora_intelgpu.eamxx-dpxx-dycomsrf01.JNextEamxx_v1_release20261205_085611/run/e3sm.log.9169659.261205-121934
+ ---------------------------------------------------

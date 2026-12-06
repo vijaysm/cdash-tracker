@@ -1,0 +1,199 @@
+2026-12-02 22:05:56: CREATE_NEWCASE PASSED for test 'ERS.ne4pg2_u03-oi240-lr240.WCYCL1850NS.pm-cpu_gnu'.
+Command: /global/common/software/e3sm/anaconda_envs/cime_env_1_10_0/pm-cpu/pixi/.pixi/envs/default/bin/python3 /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next/E3SM/cime/CIME/scripts/create_newcase.py --case /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS.ne4pg2_u03-oi240-lr240.WCYCL1850NS.pm-cpu_gnu.C.JNextDeveloper20261202_220548 --res ne4pg2_u03-oi240-lr240 --compset WCYCL1850NS --test --machine pm-cpu --compiler gnu --project e3sm  --workflow default --srcroot /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next/E3SM --driver moab --walltime 00:31:40
+Output: Compset longname is 1850_EAM%CMIP6_ELM%CNPRDCTCBCTOP_MPASSI_MPASO_MOSART_SGLC_SWAV
+Compset specification file is /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next/E3SM/cime_config/allactive/config_compsets.xml
+Automatically adding SIAC to compset
+Automatically adding SESP to compset
+Compset forcing is 
+Com forcing is pre-industrial:
+ATM component is EAM with complete set of E3SM atmospheric mods for V3 (80 layers, P3, ZM  with convective microphysics, chemUCI, Linozv3, MAM5 and VBS SOA): CMIP6 forcings:
+LND component is ELM with :CN :C-N-P, nutrient competition via relative demand, ctc soil cascade with black carbon deposition :C-N-P, nutrient competition via relative demand, ctc soil cascade with black carbon deposition and subgrid solar radiation parameterization :
+ICE component is MPAS seaice:
+OCN component is mpas ocean default:
+ROF component is MOSART:
+GLC component is Stub glacier (land ice) component
+WAV component is Stub wave component
+IAC component is Stub iac component
+ESP component is Stub external system processing (ESP) component
+Pes     specification file is /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next/E3SM/cime_config/allactive/config_pesall.xml
+Machine is pm-cpu
+Pes setting: grid match    is a%ne4np4.* 
+Pes setting: machine match is pm-cpu|muller-cpu|alvarez-cpu 
+Pes setting: grid          is a%ne4np4.pg2_l%u03-lr240_oi%u03-oi240_r%u03-lr240_g%null_w%null_z%null_m%u03-oi240 
+Pes setting: compset       is 1850_EAM%CMIP6_ELM%CNPRDCTCBCTOP_MPASSI_MPASO_MOSART_SGLC_SWAV_SIAC_SESP 
+Pes setting: tasks       is {'NTASKS_ATM': 96, 'NTASKS_LND': 96, 'NTASKS_ROF': 96, 'NTASKS_ICE': 96, 'NTASKS_OCN': 96, 'NTASKS_GLC': 96, 'NTASKS_WAV': 96, 'NTASKS_CPL': 96} 
+Pes setting: threads     is {} 
+Pes setting: rootpe      is {} 
+Pes setting: pstrid      is {} 
+Pes setting: excl_stride is {} 
+Pes other settings: {}
+Pes other settings append: {}
+Pes comments: allactive+pm-cpu: default, 1 node, 96 tasks, 1 thread
+setting additional fields from config_pes: {}, append {}
+ Compset is: 1850_EAM%CMIP6_ELM%CNPRDCTCBCTOP_MPASSI_MPASO_MOSART_SGLC_SWAV_SIAC_SESP 
+ Grid is: a%ne4np4.pg2_l%u03-lr240_oi%u03-oi240_r%u03-lr240_g%null_w%null_z%null_m%u03-oi240 
+ Components in compset are: ['eam', 'elm', 'mpassi', 'mpaso', 'mosart', 'sglc', 'swav', 'siac', 'sesp'] 
+No charge_account info available, using value from PROJECT
+e3sm model version found: b6f26158f8
+Batch_system_type is nersc_slurm
+job is case.build USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.test USER_REQUESTED_WALLTIME 00:31:40 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.post_run_io USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.st_archive USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+ Creating Case directory /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS.ne4pg2_u03-oi240-lr240.WCYCL1850NS.pm-cpu_gnu.C.JNextDeveloper20261202_220548
+WARNING: Requested walltime '02:00:00' could not be matched by any None queue
+  Using walltime '00:30:00' instead
+Deprecated "arg" node detected in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS.ne4pg2_u03-oi240-lr240.WCYCL1850NS.pm-cpu_gnu.C.JNextDeveloper20261202_220548/env_batch.xml, check files /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next/E3SM/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS.ne4pg2_u03-oi240-lr240.WCYCL1850NS.pm-cpu_gnu.C.JNextDeveloper20261202_220548/env_batch.xml, check files /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next/E3SM/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS.ne4pg2_u03-oi240-lr240.WCYCL1850NS.pm-cpu_gnu.C.JNextDeveloper20261202_220548/env_batch.xml, check files /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next/E3SM/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS.ne4pg2_u03-oi240-lr240.WCYCL1850NS.pm-cpu_gnu.C.JNextDeveloper20261202_220548/env_batch.xml, check files /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next/E3SM/cime_config/machines/config_batch.xml
+
+ ---------------------------------------------------
+2026-12-02 22:07:50: SETUP PASSED for test 'ERS.ne4pg2_u03-oi240-lr240.WCYCL1850NS.pm-cpu_gnu'.
+Command: ./case.setup
+Output: WARNING: Found difference in test STOP_N: case: 11 original value 5
+Setting resource.RLIMIT_STACK to -1 from (8388608, -1)
+job is case.test USER_REQUESTED_WALLTIME 00:31:40 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+Creating batch scripts
+Writing case.build script from input template /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next/E3SM/cime_config/machines/template.case.build
+Creating file .case.build
+Writing case.test script from input template /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next/E3SM/cime_config/machines/template.case.test
+Creating file .case.test
+Writing case.post_run_io script from input template /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next/E3SM/cime_config/machines/template.post_run_io
+Creating file .case.post_run_io
+Writing case.st_archive script from input template /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next/E3SM/cime_config/machines/template.st_archive
+Creating file case.st_archive
+Creating user_nl_xxx files for components and cpl
+If an old case build already exists, might want to run 'case.build --clean' before building
+Generating component namelists as part of setup
+  2026-12-02 22:07:45 atm 
+Create namelist for component eam
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next/E3SM/components/eam//cime_config/buildnml
+  2026-12-02 22:07:45 lnd 
+Create namelist for component elm
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next/E3SM/components/elm/cime_config/buildnml
+  2026-12-02 22:07:45 ice 
+Create namelist for component mpassi
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next/E3SM/components/mpas-seaice/cime_config/buildnml
+  2026-12-02 22:07:46 ocn 
+Create namelist for component mpaso
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next/E3SM/components/mpas-ocean/cime_config/buildnml
+  2026-12-02 22:07:46 rof 
+Create namelist for component mosart
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next/E3SM/components/mosart//cime_config/buildnml
+MOSART::buildnml compset  1850_EAM%CMIP6_ELM%CNPRDCTCBCTOP_MPASSI_MPASO_MOSART_SGLC_SWAV_SIAC_SESP
+False
+MOSART::buildnml final infile_text is: 
+  2026-12-02 22:07:46 glc 
+Create namelist for component sglc
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next/E3SM/components/stub_comps/sglc/cime_config/buildnml
+  2026-12-02 22:07:46 wav 
+Create namelist for component swav
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next/E3SM/components/stub_comps/swav/cime_config/buildnml
+  2026-12-02 22:07:46 iac 
+Create namelist for component siac
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next/E3SM/components/stub_comps/siac/cime_config/buildnml
+  2026-12-02 22:07:46 esp 
+Create namelist for component sesp
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next/E3SM/components/stub_comps/sesp/cime_config/buildnml
+  2026-12-02 22:07:46 cpl 
+Create namelist for component drv
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next/E3SM/driver-moab/cime_config/buildnml
+You can now run './preview_run' to get more info on how your case will be run
+Setting up test for ERS in directory /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS.ne4pg2_u03-oi240-lr240.WCYCL1850NS.pm-cpu_gnu.C.JNextDeveloper20261202_220548
+   NOTE: ignoring setting of lnd2ocn_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of lnd2ocn_smapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_smapname=idmap in seq_maps.rc
+
+ ---------------------------------------------------
+2026-12-02 22:07:59: NLCOMP
+Comparison failed between '/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS.ne4pg2_u03-oi240-lr240.WCYCL1850NS.pm-cpu_gnu.C.JNextDeveloper20261202_220548/CaseDocs/mpaso_in' with '/global/cfs/cdirs/e3sm/baselines/gnu/master/ERS.ne4pg2_u03-oi240-lr240.WCYCL1850NS.pm-cpu_gnu/CaseDocs/mpaso_in'
+Differences in namelist 'frazil_ice':
+  missing variable: 'config_frazil_heat_of_fusion'
+  missing variable: 'config_frazil_ice_density'
+  missing variable: 'config_frazil_sea_ice_reference_salinity'
+  missing variable: 'config_specific_heat_sea_water'
+  missing variable: 'config_land_ice_flux_cp_ice'
+Missing namelist: ocean_constants
+
+ ---------------------------------------------------
+2026-12-02 22:21:18: SHAREDLIB_BUILD PASSED for test 'ERS.ne4pg2_u03-oi240-lr240.WCYCL1850NS.pm-cpu_gnu'.
+Command: ./case.build --sharedlib-only
+Output: WARNING: Found difference in test STOP_N: case: 11 original value 5
+Building case in directory /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS.ne4pg2_u03-oi240-lr240.WCYCL1850NS.pm-cpu_gnu.C.JNextDeveloper20261202_220548
+sharedlib_only is True
+model_only is False
+Setting resource.RLIMIT_STACK to -1 from (8388608, -1)
+Generating component namelists as part of build
+  2026-12-02 22:08:08 atm 
+Create namelist for component eam
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next/E3SM/components/eam//cime_config/buildnml
+  2026-12-02 22:08:09 lnd 
+Create namelist for component elm
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next/E3SM/components/elm/cime_config/buildnml
+  2026-12-02 22:08:09 ice 
+Create namelist for component mpassi
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next/E3SM/components/mpas-seaice/cime_config/buildnml
+  2026-12-02 22:08:09 ocn 
+Create namelist for component mpaso
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next/E3SM/components/mpas-ocean/cime_config/buildnml
+  2026-12-02 22:08:09 rof 
+Create namelist for component mosart
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next/E3SM/components/mosart//cime_config/buildnml
+MOSART::buildnml compset  1850_EAM%CMIP6_ELM%CNPRDCTCBCTOP_MPASSI_MPASO_MOSART_SGLC_SWAV_SIAC_SESP
+False
+MOSART::buildnml final infile_text is: 
+  2026-12-02 22:08:09 glc 
+Create namelist for component sglc
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next/E3SM/components/stub_comps/sglc/cime_config/buildnml
+  2026-12-02 22:08:09 wav 
+Create namelist for component swav
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next/E3SM/components/stub_comps/swav/cime_config/buildnml
+  2026-12-02 22:08:10 iac 
+Create namelist for component siac
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next/E3SM/components/stub_comps/siac/cime_config/buildnml
+  2026-12-02 22:08:10 esp 
+Create namelist for component sesp
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next/E3SM/components/stub_comps/sesp/cime_config/buildnml
+  2026-12-02 22:08:10 cpl 
+Create namelist for component drv
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next/E3SM/driver-moab/cime_config/buildnml
+libs from case_support_libraries ['gptl', 'mct', 'spio', 'csm_share', 'ekat']
+Building gptl with output to file /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS.ne4pg2_u03-oi240-lr240.WCYCL1850NS.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/gptl.bldlog.261202-220806
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next/E3SM/share/build/buildlib.gptl
+Component gptl build complete with 2 warnings
+Building mct with output to file /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS.ne4pg2_u03-oi240-lr240.WCYCL1850NS.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/mct.bldlog.261202-220806
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next/E3SM/share/build/buildlib.mct
+Component mct build complete with 48 warnings
+Building spio with output to file /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS.ne4pg2_u03-oi240-lr240.WCYCL1850NS.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/spio.bldlog.261202-220806
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next/E3SM/share/build/buildlib.spio
+Building csm_share with output to file /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS.ne4pg2_u03-oi240-lr240.WCYCL1850NS.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/csm_share.bldlog.261202-220806
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next/E3SM/share/build/buildlib.csm_share
+Building ekat with output to file /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS.ne4pg2_u03-oi240-lr240.WCYCL1850NS.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/ekat.bldlog.261202-220806
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next/E3SM/share/build/buildlib.ekat
+build_indv complete
+Building test for ERS in directory /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS.ne4pg2_u03-oi240-lr240.WCYCL1850NS.pm-cpu_gnu.C.JNextDeveloper20261202_220548
+   NOTE: ignoring setting of lnd2ocn_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of lnd2ocn_smapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_smapname=idmap in seq_maps.rc
+
+ ---------------------------------------------------
+2026-12-03 00:00:10: ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS.ne4pg2_u03-oi240-lr240.WCYCL1850NS.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222122
+ ---------------------------------------------------
+2026-12-03 00:00:10: MODEL_BUILD FAILED for test 'ERS.ne4pg2_u03-oi240-lr240.WCYCL1850NS.pm-cpu_gnu'.
+Command: ./case.build --model-only
+Output: WARNING: Found difference in test STOP_N: case: 11 original value 5
+Building case in directory /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS.ne4pg2_u03-oi240-lr240.WCYCL1850NS.pm-cpu_gnu.C.JNextDeveloper20261202_220548
+sharedlib_only is False
+model_only is True
+Setting resource.RLIMIT_STACK to -1 from (8388608, -1)
+Configuring full e3sm model with output to file /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS.ne4pg2_u03-oi240-lr240.WCYCL1850NS.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222122
+   Calling cmake directly, see top of log file for specific call
+Building e3sm model with output to file /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS.ne4pg2_u03-oi240-lr240.WCYCL1850NS.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222122
+   Calling make, see top of log file for specific call
+Building test for ERS in directory /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS.ne4pg2_u03-oi240-lr240.WCYCL1850NS.pm-cpu_gnu.C.JNextDeveloper20261202_220548
+ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS.ne4pg2_u03-oi240-lr240.WCYCL1850NS.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222122
+
+ ---------------------------------------------------

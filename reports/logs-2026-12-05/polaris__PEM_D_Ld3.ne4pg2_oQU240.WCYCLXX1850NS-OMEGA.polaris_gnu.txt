@@ -1,0 +1,327 @@
+2026-12-04 12:15:49: CREATE_NEWCASE PASSED for test 'PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.polaris_gnu'.
+Command: /opt/cray/pe/python/3.12.12/bin/python3 /lus/eagle/projects/E3SMinput/gitlabci/E3SM/cime/CIME/scripts/create_newcase.py --case /eagle/E3SMinput/azamat/scratch/polaris/J/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.polaris_gnu.JNextIntegration20261204_070806 --res ne4pg2_oQU240 --compset WCYCLXX1850NS-OMEGA --test --machine polaris --compiler gnu --project E3SMinput  --output-root /eagle/E3SMinput/azamat/scratch/polaris  --workflow default --srcroot /lus/eagle/projects/E3SMinput/gitlabci/E3SM --driver moab --walltime 00:50:05
+Output: Compset longname is 1850%CMIP7_SCREAM_ELM%CNPRDCTCBCTOP_MPASSI_OMEGA_MOSART_SGLC_SWAV
+Compset specification file is /lus/eagle/projects/E3SMinput/gitlabci/E3SM/cime_config/allactive/config_compsets.xml
+Automatically adding SIAC to compset
+Automatically adding SESP to compset
+Compset forcing is 
+ATM component is scream default
+LND component is ELM with :CN :C-N-P, nutrient competition via relative demand, ctc soil cascade with black carbon deposition :C-N-P, nutrient competition via relative demand, ctc soil cascade with black carbon deposition and subgrid solar radiation parameterization :
+ICE component is MPAS seaice:
+OCN component is omega ocean default:
+ROF component is MOSART:
+GLC component is Stub glacier (land ice) component
+WAV component is Stub wave component
+IAC component is Stub iac component
+ESP component is Stub external system processing (ESP) component
+Pes     specification file is /lus/eagle/projects/E3SMinput/gitlabci/E3SM/cime_config/allactive/config_pesall.xml
+Machine is polaris
+Pes setting: grid          is a%ne4np4.pg2_l%ne4np4.pg2_oi%oQU240_r%r05_g%null_w%null_z%null_m%oQU240 
+Pes setting: compset       is 1850%CMIP7_SCREAM_ELM%CNPRDCTCBCTOP_MPASSI_OMEGA_MOSART_SGLC_SWAV_SIAC_SESP 
+Pes setting: tasks       is {'NTASKS_ATM': -1, 'NTASKS_LND': -1, 'NTASKS_ROF': -1, 'NTASKS_ICE': -1, 'NTASKS_OCN': -1, 'NTASKS_GLC': -1, 'NTASKS_WAV': -1, 'NTASKS_CPL': -1} 
+Pes setting: threads     is {} 
+Pes setting: rootpe      is {} 
+Pes setting: pstrid      is {} 
+Pes setting: excl_stride is {} 
+Pes other settings: {}
+Pes other settings append: {}
+Pes comments: allactive: any grid, any compset, any machine, any pesize, 1 node
+setting additional fields from config_pes: {}, append {}
+ Compset is: 1850%CMIP7_SCREAM_ELM%CNPRDCTCBCTOP_MPASSI_OMEGA_MOSART_SGLC_SWAV_SIAC_SESP 
+ Grid is: a%ne4np4.pg2_l%ne4np4.pg2_oi%oQU240_r%r05_g%null_w%null_z%null_m%oQU240 
+ Components in compset are: ['scream', 'elm', 'mpassi', 'omega', 'mosart', 'sglc', 'swav', 'siac', 'sesp'] 
+Using charge_account from config_machines.xml: E3SMinput
+e3sm model version found: c2c9ad6723
+Batch_system_type is pbspro
+job is case.build USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.test USER_REQUESTED_WALLTIME 00:50:05 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.post_run_io USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.st_archive USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+ Creating Case directory /eagle/E3SMinput/azamat/scratch/polaris/J/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.polaris_gnu.JNextIntegration20261204_070806
+WARNING: Requested walltime '02:00:00' could not be matched by any None queue
+  Using walltime '01:00:00' instead
+Deprecated "arg" node detected in /eagle/E3SMinput/azamat/scratch/polaris/J/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.polaris_gnu.JNextIntegration20261204_070806/env_batch.xml, check files /lus/eagle/projects/E3SMinput/gitlabci/E3SM/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /eagle/E3SMinput/azamat/scratch/polaris/J/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.polaris_gnu.JNextIntegration20261204_070806/env_batch.xml, check files /lus/eagle/projects/E3SMinput/gitlabci/E3SM/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /eagle/E3SMinput/azamat/scratch/polaris/J/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.polaris_gnu.JNextIntegration20261204_070806/env_batch.xml, check files /lus/eagle/projects/E3SMinput/gitlabci/E3SM/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /eagle/E3SMinput/azamat/scratch/polaris/J/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.polaris_gnu.JNextIntegration20261204_070806/env_batch.xml, check files /lus/eagle/projects/E3SMinput/gitlabci/E3SM/cime_config/machines/config_batch.xml
+
+ ---------------------------------------------------
+2026-12-04 12:15:56: SETUP PASSED for test 'PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.polaris_gnu'.
+Command: ./case.setup
+Output: WARNING: Found difference in test STOP_N: case: 3 original value 5
+job is case.test USER_REQUESTED_WALLTIME 00:50:05 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+Creating batch scripts
+Writing case.build script from input template /lus/eagle/projects/E3SMinput/gitlabci/E3SM/cime_config/machines/template.case.build
+Creating file .case.build
+Writing case.test script from input template /lus/eagle/projects/E3SMinput/gitlabci/E3SM/cime_config/machines/template.case.test
+Creating file .case.test
+Writing case.post_run_io script from input template /lus/eagle/projects/E3SMinput/gitlabci/E3SM/cime_config/machines/template.post_run_io
+Creating file .case.post_run_io
+Writing case.st_archive script from input template /lus/eagle/projects/E3SMinput/gitlabci/E3SM/cime_config/machines/template.st_archive
+Creating file case.st_archive
+Creating user_nl_xxx files for components and cpl
+If an old case build already exists, might want to run 'case.build --clean' before building
+Generating component namelists as part of setup
+  2026-12-04 12:15:53 atm 
+Create namelist for component scream
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/eamxx//cime_config/buildnml
+Regenerating /eagle/E3SMinput/azamat/scratch/polaris/J/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.polaris_gnu.JNextIntegration20261204_070806/namelist_scream.xml. Manual edits will be lost.
+  2026-12-04 12:15:54 lnd 
+Create namelist for component elm
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/elm/cime_config/buildnml
+  2026-12-04 12:15:54 ice 
+Create namelist for component mpassi
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/mpas-seaice/cime_config/buildnml
+  2026-12-04 12:15:54 ocn 
+Create namelist for component omega
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/omega/cime_config/buildnml
+  2026-12-04 12:15:55 rof 
+Create namelist for component mosart
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/mosart//cime_config/buildnml
+MOSART::buildnml compset  1850%CMIP7_SCREAM_ELM%CNPRDCTCBCTOP_MPASSI_OMEGA_MOSART_SGLC_SWAV_SIAC_SESP
+False
+MOSART::buildnml final infile_text is: 
+  2026-12-04 12:15:55 glc 
+Create namelist for component sglc
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/stub_comps/sglc/cime_config/buildnml
+  2026-12-04 12:15:55 wav 
+Create namelist for component swav
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/stub_comps/swav/cime_config/buildnml
+  2026-12-04 12:15:55 iac 
+Create namelist for component siac
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/stub_comps/siac/cime_config/buildnml
+  2026-12-04 12:15:55 esp 
+Create namelist for component sesp
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/stub_comps/sesp/cime_config/buildnml
+  2026-12-04 12:15:55 cpl 
+Create namelist for component drv
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/driver-moab/cime_config/buildnml
+You can now run './preview_run' to get more info on how your case will be run
+Setting up test for PEM in directory /lus/eagle/projects/E3SMinput/azamat/scratch/polaris/J/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.polaris_gnu.JNextIntegration20261204_070806
+   NOTE: ignoring setting of lnd2ocn_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of lnd2ocn_smapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_smapname=idmap in seq_maps.rc
+
+ ---------------------------------------------------
+2026-12-04 12:19:40: SHAREDLIB_BUILD PASSED for test 'PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.polaris_gnu'.
+Command: ./case.build --sharedlib-only
+Output: WARNING: Found difference in test STOP_N: case: 3 original value 5
+ Successfully created new case PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.polaris_gnu.JNextIntegration20261204_070806 from clone case PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.polaris_gnu.JNextIntegration20261204_070806 
+Successfully cleaned .case.test
+Successfully cleaned env_mach_specific.xml
+Successfully cleaned Macros.cmake
+Successfully cleaned cmake_macros
+job is case.test USER_REQUESTED_WALLTIME 00:50:05 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+Creating batch scripts
+Writing case.build script from input template /lus/eagle/projects/E3SMinput/gitlabci/E3SM/cime_config/machines/template.case.build
+Creating file .case.build
+Writing case.test script from input template /lus/eagle/projects/E3SMinput/gitlabci/E3SM/cime_config/machines/template.case.test
+Creating file .case.test
+Writing case.post_run_io script from input template /lus/eagle/projects/E3SMinput/gitlabci/E3SM/cime_config/machines/template.post_run_io
+Creating file .case.post_run_io
+Writing case.st_archive script from input template /lus/eagle/projects/E3SMinput/gitlabci/E3SM/cime_config/machines/template.st_archive
+Creating file case.st_archive
+If an old case build already exists, might want to run 'case.build --clean' before building
+Generating component namelists as part of setup
+  2026-12-04 12:16:00 atm 
+Create namelist for component scream
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/eamxx//cime_config/buildnml
+Regenerating /eagle/E3SMinput/azamat/scratch/polaris/J/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.polaris_gnu.JNextIntegration20261204_070806/namelist_scream.xml. Manual edits will be lost.
+  2026-12-04 12:16:01 lnd 
+Create namelist for component elm
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/elm/cime_config/buildnml
+  2026-12-04 12:16:01 ice 
+Create namelist for component mpassi
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/mpas-seaice/cime_config/buildnml
+  2026-12-04 12:16:02 ocn 
+Create namelist for component omega
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/omega/cime_config/buildnml
+  2026-12-04 12:16:02 rof 
+Create namelist for component mosart
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/mosart//cime_config/buildnml
+MOSART::buildnml compset  1850%CMIP7_SCREAM_ELM%CNPRDCTCBCTOP_MPASSI_OMEGA_MOSART_SGLC_SWAV_SIAC_SESP
+False
+MOSART::buildnml final infile_text is: 
+  2026-12-04 12:16:02 glc 
+Create namelist for component sglc
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/stub_comps/sglc/cime_config/buildnml
+  2026-12-04 12:16:02 wav 
+Create namelist for component swav
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/stub_comps/swav/cime_config/buildnml
+  2026-12-04 12:16:02 iac 
+Create namelist for component siac
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/stub_comps/siac/cime_config/buildnml
+  2026-12-04 12:16:02 esp 
+Create namelist for component sesp
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/stub_comps/sesp/cime_config/buildnml
+  2026-12-04 12:16:02 cpl 
+Create namelist for component drv
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/driver-moab/cime_config/buildnml
+You can now run './preview_run' to get more info on how your case will be run
+Successfully cleaned env_mach_specific.xml
+job is case.test USER_REQUESTED_WALLTIME 00:50:05 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+Creating batch scripts
+Writing case.build script from input template /lus/eagle/projects/E3SMinput/gitlabci/E3SM/cime_config/machines/template.case.build
+Creating file .case.build
+Writing case.test script from input template /lus/eagle/projects/E3SMinput/gitlabci/E3SM/cime_config/machines/template.case.test
+Creating file .case.test
+Writing case.post_run_io script from input template /lus/eagle/projects/E3SMinput/gitlabci/E3SM/cime_config/machines/template.post_run_io
+Creating file .case.post_run_io
+Writing case.st_archive script from input template /lus/eagle/projects/E3SMinput/gitlabci/E3SM/cime_config/machines/template.st_archive
+Creating file case.st_archive
+If an old case build already exists, might want to run 'case.build --clean' before building
+Generating component namelists as part of setup
+  2026-12-04 12:16:05 atm 
+Create namelist for component scream
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/cime/../components/eamxx//cime_config/buildnml
+Regenerating /eagle/E3SMinput/azamat/scratch/polaris/J/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.polaris_gnu.JNextIntegration20261204_070806/case2/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.polaris_gnu.JNextIntegration20261204_070806/namelist_scream.xml. Manual edits will be lost.
+  2026-12-04 12:16:05 lnd 
+Create namelist for component elm
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/cime/../components/elm/cime_config/buildnml
+  2026-12-04 12:16:06 ice 
+Create namelist for component mpassi
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/cime/../components/mpas-seaice/cime_config/buildnml
+  2026-12-04 12:16:06 ocn 
+Create namelist for component omega
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/cime/../components/omega/cime_config/buildnml
+  2026-12-04 12:16:06 rof 
+Create namelist for component mosart
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/cime/../components/mosart//cime_config/buildnml
+MOSART::buildnml compset  1850%CMIP7_SCREAM_ELM%CNPRDCTCBCTOP_MPASSI_OMEGA_MOSART_SGLC_SWAV_SIAC_SESP
+False
+MOSART::buildnml final infile_text is: 
+  2026-12-04 12:16:06 glc 
+Create namelist for component sglc
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/cime/../components/stub_comps/sglc/cime_config/buildnml
+  2026-12-04 12:16:06 wav 
+Create namelist for component swav
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/cime/../components/stub_comps/swav/cime_config/buildnml
+  2026-12-04 12:16:06 iac 
+Create namelist for component siac
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/cime/../components/stub_comps/siac/cime_config/buildnml
+  2026-12-04 12:16:06 esp 
+Create namelist for component sesp
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/cime/../components/stub_comps/sesp/cime_config/buildnml
+  2026-12-04 12:16:06 cpl 
+Create namelist for component drv
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/cime/../driver-moab/cime_config/buildnml
+You can now run './preview_run' to get more info on how your case will be run
+Building case in directory /eagle/E3SMinput/azamat/scratch/polaris/J/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.polaris_gnu.JNextIntegration20261204_070806
+sharedlib_only is True
+model_only is False
+Generating component namelists as part of build
+  2026-12-04 12:16:10 atm 
+Create namelist for component scream
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/eamxx//cime_config/buildnml
+Regenerating /eagle/E3SMinput/azamat/scratch/polaris/J/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.polaris_gnu.JNextIntegration20261204_070806/namelist_scream.xml. Manual edits will be lost.
+  2026-12-04 12:16:10 lnd 
+Create namelist for component elm
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/elm/cime_config/buildnml
+  2026-12-04 12:16:10 ice 
+Create namelist for component mpassi
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/mpas-seaice/cime_config/buildnml
+  2026-12-04 12:16:11 ocn 
+Create namelist for component omega
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/omega/cime_config/buildnml
+  2026-12-04 12:16:11 rof 
+Create namelist for component mosart
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/mosart//cime_config/buildnml
+MOSART::buildnml compset  1850%CMIP7_SCREAM_ELM%CNPRDCTCBCTOP_MPASSI_OMEGA_MOSART_SGLC_SWAV_SIAC_SESP
+False
+MOSART::buildnml final infile_text is: 
+  2026-12-04 12:16:11 glc 
+Create namelist for component sglc
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/stub_comps/sglc/cime_config/buildnml
+  2026-12-04 12:16:11 wav 
+Create namelist for component swav
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/stub_comps/swav/cime_config/buildnml
+  2026-12-04 12:16:11 iac 
+Create namelist for component siac
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/stub_comps/siac/cime_config/buildnml
+  2026-12-04 12:16:11 esp 
+Create namelist for component sesp
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/stub_comps/sesp/cime_config/buildnml
+  2026-12-04 12:16:11 cpl 
+Create namelist for component drv
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/driver-moab/cime_config/buildnml
+libs from case_support_libraries ['gptl', 'mct', 'spio', 'csm_share', 'ekat']
+Building gptl with output to file /eagle/E3SMinput/azamat/scratch/polaris/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.polaris_gnu.JNextIntegration20261204_070806/bld/gptl.bldlog.261204-121610
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/share/build/buildlib.gptl
+Component gptl build complete with 2 warnings
+Building mct with output to file /eagle/E3SMinput/azamat/scratch/polaris/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.polaris_gnu.JNextIntegration20261204_070806/bld/mct.bldlog.261204-121610
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/share/build/buildlib.mct
+Component mct build complete with 48 warnings
+Building spio with output to file /eagle/E3SMinput/azamat/scratch/polaris/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.polaris_gnu.JNextIntegration20261204_070806/bld/spio.bldlog.261204-121610
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/share/build/buildlib.spio
+Building csm_share with output to file /eagle/E3SMinput/azamat/scratch/polaris/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.polaris_gnu.JNextIntegration20261204_070806/bld/csm_share.bldlog.261204-121610
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/share/build/buildlib.csm_share
+Component csm_share build complete with 231 warnings
+Building ekat with output to file /eagle/E3SMinput/azamat/scratch/polaris/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.polaris_gnu.JNextIntegration20261204_070806/bld/ekat.bldlog.261204-121610
+   Calling /lus/eagle/projects/E3SMinput/gitlabci/E3SM/share/build/buildlib.ekat
+build_indv complete
+Building test for PEM in directory /lus/eagle/projects/E3SMinput/azamat/scratch/polaris/J/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.polaris_gnu.JNextIntegration20261204_070806
+
+WARNING: Creating a clone with --keepexe before building the original case may cause PIO_TYPENAME to be invalid in the clone
+Avoid this message by building case one before you clone.
+
+   NOTE: ignoring setting of lnd2ocn_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of lnd2ocn_smapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_smapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of lnd2ocn_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of lnd2ocn_smapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_smapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of lnd2ocn_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of lnd2ocn_smapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_smapname=idmap in seq_maps.rc
+
+ ---------------------------------------------------
+2026-12-04 12:36:05: MODEL_BUILD PASSED for test 'PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.polaris_gnu'.
+Command: ./case.build --model-only
+Output: WARNING: Found difference in test STOP_N: case: 3 original value 5
+Building case in directory /eagle/E3SMinput/azamat/scratch/polaris/J/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.polaris_gnu.JNextIntegration20261204_070806
+sharedlib_only is False
+model_only is True
+building scream
+scream cmake options: ' -DSCREAM_NP=4 -DSCREAM_NUM_TRACERS=10 -DSCREAM_NUM_VERTICAL_LEV=128 -DSCREAM_DYN_TARGET=theta-l_kokkos -DSCREAM_CIME_BUILD=ON'
+building omega
+omega cmake options: ' -DOMEGA_BUILD_MODE=E3SM -DOMEGA_METIS_ROOT="/grand/E3SMinput/soft/parmetis/4.0.3/gcc14" -DOMEGA_PARMETIS_ROOT="/grand/E3SMinput/soft/parmetis/4.0.3/gcc14" -DOMEGA_MOAB_ROOT="/grand/E3SMinput/soft/moab/gnu"'
+Configuring full e3sm model with output to file /eagle/E3SMinput/azamat/scratch/polaris/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.polaris_gnu.JNextIntegration20261204_070806/bld/e3sm.bldlog.261204-121943
+   Calling cmake directly, see top of log file for specific call
+Building e3sm model with output to file /eagle/E3SMinput/azamat/scratch/polaris/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.polaris_gnu.JNextIntegration20261204_070806/bld/e3sm.bldlog.261204-121943
+   Calling make, see top of log file for specific call
+Total build time: 981.713882 seconds
+MODEL BUILD HAS FINISHED SUCCESSFULLY
+build_indv complete
+Building test for PEM in directory /lus/eagle/projects/E3SMinput/azamat/scratch/polaris/J/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.polaris_gnu.JNextIntegration20261204_070806
+
+ ---------------------------------------------------
+2026-12-04 16:13:06: SUBMIT PASSED for test 'PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.polaris_gnu'.
+Command: ./case.submit --skip-preview-namelist
+Output: Checking that inputdata is available as part of case submission
+Loading input file list: 'Buildconf/mpassi.input_data_list'
+Loading input file list: 'Buildconf/mosart.input_data_list'
+Loading input file list: 'Buildconf/omega.input_data_list'
+Loading input file list: 'Buildconf/elm.input_data_list'
+Loading input file list: 'Buildconf/scream.input_data_list'
+Loading input file list: 'Buildconf/cpl.input_data_list'
+Check case OK
+Submitting job script /grand/E3SMinput/soft/qsub/throttle -q debug -l walltime=00:50:05 -A E3SMinput -v ARGS_FOR_SCRIPT='--skip-preview-namelist' /lus/eagle/projects/E3SMinput/azamat/scratch/polaris/J/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.polaris_gnu.JNextIntegration20261204_070806/.case.test
+Submitted job id is 7949331
+Submitted job case.test with id 7949331
+Model elm no file specified for finidat
+submit_jobs case.build
+Submit job case.test
+
+ ---------------------------------------------------
+2026-12-04 16:37:18: Copying hist files to suffix 'base'
+  Copying hist files for model 'cpl'
+    Copying '/eagle/E3SMinput/azamat/scratch/polaris/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.polaris_gnu.JNextIntegration20261204_070806/run/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.polaris_gnu.JNextIntegration20261204_070806.cpl.hi.0001-01-04-00000.nc' to '/eagle/E3SMinput/azamat/scratch/polaris/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.polaris_gnu.JNextIntegration20261204_070806/run/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.polaris_gnu.JNextIntegration20261204_070806.cpl.hi.0001-01-04-00000.nc.base'
+
+ ---------------------------------------------------
+2026-12-04 17:03:32: ERROR: RUN FAIL: Command 'mpiexec -np 16 --label -ppn 16 --cpu-bind core  -d 2   /eagle/E3SMinput/azamat/scratch/polaris/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.polaris_gnu.JNextIntegration20261204_070806/bld/e3sm.exe   >> e3sm.log.$LID 2>&1 ' failed
+See log file for details: /eagle/E3SMinput/azamat/scratch/polaris/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.polaris_gnu.JNextIntegration20261204_070806/run/case2run/e3sm.log.7949331.261204-163720
+ ---------------------------------------------------

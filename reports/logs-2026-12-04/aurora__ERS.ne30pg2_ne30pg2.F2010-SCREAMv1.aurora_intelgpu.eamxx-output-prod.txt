@@ -1,0 +1,362 @@
+2026-12-04 07:10:48: CREATE_NEWCASE PASSED for test 'ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod'.
+Command: /opt/aurora/26.181.0/spack/unified/1.1.1/install/linux-x86_64/python-3.12.12-nfnvk7c/bin/python3 /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/cime/CIME/scripts/create_newcase.py --case /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034 --res ne30pg2_ne30pg2 --compset F2010-SCREAMv1 --test --machine aurora --compiler intelgpu --project E3SM_Dec  --workflow default --srcroot /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master --driver moab --user-mods-dir /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/components/eamxx//cime_config/testdefs/testmods_dirs/eamxx/output/prod --walltime 00:41:40
+Output: Compset longname is 2010_SCREAM_ELM%SPBC_CICE%PRES_DOCN%DOM_SROF_SGLC_SWAV_SIAC_SESP
+Compset specification file is /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/components/eamxx//cime_config/config_compsets.xml
+Compset forcing is 
+ATM component is scream default
+LND component is ELM with :Satellite phenology :Satellite phenology with black carbon deposition :
+ICE component is prescribed cice:
+OCN component is DOCN   prescribed ocean mode
+ROF component is Stub river component
+GLC component is Stub glacier (land ice) component
+WAV component is Stub wave component
+IAC component is Stub iac component
+ESP component is Stub external system processing (ESP) component
+Pes     specification file is /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/components/eamxx/cime_config/config_pes.xml
+Machine is aurora
+Pes setting: grid match    is a%ne30np4 
+Pes setting: machine match is aurora 
+Pes setting: grid          is a%ne30np4.pg2_l%ne30np4.pg2_oi%ne30np4.pg2_r%null_g%null_w%null_z%null_m%gx1v6 
+Pes setting: compset       is 2010_SCREAM_ELM%SPBC_CICE%PRES_DOCN%DOM_SROF_SGLC_SWAV_SIAC_SESP 
+Pes setting: tasks       is {'NTASKS_ATM': -2, 'NTASKS_CPL': -2, 'NTASKS_ICE': -2, 'NTASKS_LND': -2, 'NTASKS_ROF': -2, 'NTASKS_OCN': -2} 
+Pes setting: threads     is {} 
+Pes setting: rootpe      is {} 
+Pes setting: pstrid      is {} 
+Pes setting: excl_stride is {} 
+Pes other settings: {}
+Pes other settings append: {}
+Pes comments: aurora: ne30 eamxx 2 nodes
+setting additional fields from config_pes: {}, append {}
+ Compset is: 2010_SCREAM_ELM%SPBC_CICE%PRES_DOCN%DOM_SROF_SGLC_SWAV_SIAC_SESP 
+ Grid is: a%ne30np4.pg2_l%ne30np4.pg2_oi%ne30np4.pg2_r%null_g%null_w%null_z%null_m%gx1v6 
+ Components in compset are: ['scream', 'elm', 'cice', 'docn', 'srof', 'sglc', 'swav', 'siac', 'sesp'] 
+No charge_account info available, using value from PROJECT
+e3sm model version found: 87a98836ef
+Batch_system_type is pbspro
+job is case.build USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.test USER_REQUESTED_WALLTIME 00:41:40 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.post_run_io USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.st_archive USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+ Creating Case directory /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034
+Adding user mods directory /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/components/eamxx/cime_config/testdefs/testmods_dirs/eamxx/output/prod
+RUN: /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/shell_commands
+FROM: /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034
+  output: '/lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/cime/../components/eamxx/cime_config/testdefs/testmods_dirs/eamxx/output/prod/yaml_outs/eamxx_output.decadal.hourlyAVG_coarse.yaml' -> './eamxx_output.decadal.hourlyAVG_coarse.yaml'
+'/lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/cime/../components/eamxx/cime_config/testdefs/testmods_dirs/eamxx/output/prod/yaml_outs/eamxx_output.decadal.1hourlyINST_arm.yaml' -> './eamxx_output.decadal.1hourlyINST_arm.yaml'
+'/lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/cime/../components/eamxx/cime_config/testdefs/testmods_dirs/eamxx/output/prod/yaml_outs/eamxx_output.decadal.4hourlyAVG_coarse.yaml' -> './eamxx_output.decadal.4hourlyAVG_coarse.yaml'
+'/lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/cime/../components/eamxx/cime_config/testdefs/testmods_dirs/eamxx/output/prod/yaml_outs/eamxx_output.decadal.1hourlyAVG_native.yaml' -> './eamxx_output.decadal.1hourlyAVG_native.yaml'
+'/lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/cime/../components/eamxx/cime_config/testdefs/testmods_dirs/eamxx/output/prod/yaml_outs/eamxx_output.decadal.4hourlyINST_coarse.yaml' -> './eamxx_output.decadal.4hourlyINST_coarse.yaml'
+'/lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/cime/../components/eamxx/cime_config/testdefs/testmods_dirs/eamxx/output/prod/yaml_outs/eamxx_output.decadal.1hourlyINST_latlon.yaml' -> './eamxx_output.decadal.1hourlyINST_latlon.yaml'
+'/lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/cime/../components/eamxx/cime_config/testdefs/testmods_dirs/eamxx/output/prod/yaml_outs/eamxx_output.decadal.1hourlyMAX_native.yaml' -> './eamxx_output.decadal.1hourlyMAX_native.yaml'
+'/lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/cime/../components/eamxx/cime_config/testdefs/testmods_dirs/eamxx/output/prod/yaml_outs/eamxx_output.decadal.3hourlyAVG_coarse.yaml' -> './eamxx_output.decadal.3hourlyAVG_coarse.yaml'
+'/lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/cime/../components/eamxx/cime_config/testdefs/testmods_dirs/eamxx/output/prod/yaml_outs/eamxx_output.decadal.4hourlyINST_native.yaml' -> './eamxx_output.decadal.4hourlyINST_native.yaml'
+'/lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/cime/../components/eamxx/cime_config/testdefs/testmods_dirs/eamxx/output/prod/yaml_outs/eamxx_output.decadal.1hourlyMIN_native.yaml' -> './eamxx_output.decadal.1hourlyMIN_native.yaml'
+'/lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/cime/../components/eamxx/cime_config/testdefs/testmods_dirs/eamxx/output/prod/yaml_outs/eamxx_output.decadal.1hourlyINST_native.yaml' -> './eamxx_output.decadal.1hourlyINST_native.yaml'
+'/lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/cime/../components/eamxx/cime_config/testdefs/testmods_dirs/eamxx/output/prod/yaml_outs/eamxx_output.decadal.3hourlyINST_coarse.yaml' -> './eamxx_output.decadal.3hourlyINST_coarse.yaml'
+
+  errput: /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/components/eamxx/scripts/utils.py:384: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import parse_version
+/lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/components/eamxx/scripts/utils.py:384: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import parse_version
+/lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/components/eamxx/scripts/utils.py:384: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import parse_version
+/lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/components/eamxx/scripts/utils.py:384: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import parse_version
+/lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/components/eamxx/scripts/utils.py:384: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import parse_version
+/lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/components/eamxx/scripts/utils.py:384: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import parse_version
+/lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/components/eamxx/scripts/utils.py:384: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import parse_version
+/lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/components/eamxx/scripts/utils.py:384: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import parse_version
+/lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/components/eamxx/scripts/utils.py:384: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import parse_version
+/lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/components/eamxx/scripts/utils.py:384: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import parse_version
+/lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/components/eamxx/scripts/utils.py:384: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import parse_version
+/lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/components/eamxx/scripts/utils.py:384: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import parse_version
+/lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/components/eamxx/scripts/utils.py:384: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import parse_version
+/lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/components/eamxx/scripts/utils.py:384: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import parse_version
+/lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/components/eamxx/scripts/utils.py:384: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import parse_version
+/lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/components/eamxx/scripts/utils.py:384: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import parse_version
+/lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/components/eamxx/scripts/utils.py:384: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import parse_version
+/lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/components/eamxx/scripts/utils.py:384: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import parse_version
+/lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/components/eamxx/scripts/utils.py:384: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import parse_version
+Deprecated "arg" node detected in /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/env_batch.xml, check files /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/env_batch.xml, check files /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/env_batch.xml, check files /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/env_batch.xml, check files /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/cime_config/machines/config_batch.xml
+
+ ---------------------------------------------------
+2026-12-04 07:10:55: SETUP PASSED for test 'ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod'.
+Command: ./case.setup
+Output: WARNING: Found difference in test STOP_N: case: 11 original value 5
+Setting resource.RLIMIT_STACK to -1 from (-1, -1)
+job is case.test USER_REQUESTED_WALLTIME 00:41:40 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+Creating batch scripts
+Writing case.build script from input template /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/cime_config/machines/template.case.build
+Creating file .case.build
+Writing case.test script from input template /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/cime_config/machines/template.case.test
+Creating file .case.test
+Writing case.post_run_io script from input template /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/cime_config/machines/template.post_run_io
+Creating file .case.post_run_io
+Writing case.st_archive script from input template /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/cime_config/machines/template.st_archive
+Creating file case.st_archive
+Creating user_nl_xxx files for components and cpl
+If an old case build already exists, might want to run 'case.build --clean' before building
+Generating component namelists as part of setup
+  2026-12-04 07:10:51 atm 
+Create namelist for component scream
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/components/eamxx//cime_config/buildnml
+Regenerating /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/namelist_scream.xml. Manual edits will be lost.
+ERS/ERP test with INSTANT output detected. Adjusting output control specs:
+
+  - setting skip_t0_output=true
+
+  - setting freq and freq_units to HIST_N and HIST_OPTION respectively
+
+ERS/ERP test with INSTANT output detected. Adjusting output control specs:
+
+  - setting skip_t0_output=true
+
+  - setting freq and freq_units to HIST_N and HIST_OPTION respectively
+
+ERS/ERP test with INSTANT output detected. Adjusting output control specs:
+
+  - setting skip_t0_output=true
+
+  - setting freq and freq_units to HIST_N and HIST_OPTION respectively
+
+ERS/ERP test with INSTANT output detected. Adjusting output control specs:
+
+  - setting skip_t0_output=true
+
+  - setting freq and freq_units to HIST_N and HIST_OPTION respectively
+
+ERS/ERP test with INSTANT output detected. Adjusting output control specs:
+
+  - setting skip_t0_output=true
+
+  - setting freq and freq_units to HIST_N and HIST_OPTION respectively
+
+ERS/ERP test with INSTANT output detected. Adjusting output control specs:
+
+  - setting skip_t0_output=true
+
+  - setting freq and freq_units to HIST_N and HIST_OPTION respectively
+
+  2026-12-04 07:10:52 lnd 
+Create namelist for component elm
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/components/elm/cime_config/buildnml
+  2026-12-04 07:10:52 ice 
+Create namelist for component cice
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/components/cice/cime_config/buildnml
+  2026-12-04 07:10:52 ocn 
+Create namelist for component docn
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/components/data_comps/docn/cime_config/buildnml
+  2026-12-04 07:10:52 rof 
+Create namelist for component srof
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/components/stub_comps/srof/cime_config/buildnml
+  2026-12-04 07:10:52 glc 
+Create namelist for component sglc
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/components/stub_comps/sglc/cime_config/buildnml
+  2026-12-04 07:10:52 wav 
+Create namelist for component swav
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/components/stub_comps/swav/cime_config/buildnml
+  2026-12-04 07:10:52 iac 
+Create namelist for component siac
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/components/stub_comps/siac/cime_config/buildnml
+  2026-12-04 07:10:52 esp 
+Create namelist for component sesp
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/components/stub_comps/sesp/cime_config/buildnml
+  2026-12-04 07:10:52 cpl 
+Create namelist for component drv
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/driver-moab/cime_config/buildnml
+You can now run './preview_run' to get more info on how your case will be run
+Setting up test for ERS in directory /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034
+   NOTE: ignoring setting of lnd2ocn_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of lnd2ocn_smapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_smapname=idmap in seq_maps.rc
+
+ ---------------------------------------------------
+2026-12-04 07:13:24: SHAREDLIB_BUILD PASSED for test 'ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod'.
+Command: ./case.build --sharedlib-only
+Output: WARNING: Found difference in test STOP_N: case: 11 original value 5
+Building case in directory /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034
+sharedlib_only is True
+model_only is False
+Setting resource.RLIMIT_STACK to -1 from (-1, -1)
+Generating component namelists as part of build
+  2026-12-04 07:10:57 atm 
+Create namelist for component scream
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/components/eamxx//cime_config/buildnml
+Regenerating /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/namelist_scream.xml. Manual edits will be lost.
+ERS/ERP test with INSTANT output detected. Adjusting output control specs:
+
+  - setting skip_t0_output=true
+
+  - setting freq and freq_units to HIST_N and HIST_OPTION respectively
+
+ERS/ERP test with INSTANT output detected. Adjusting output control specs:
+
+  - setting skip_t0_output=true
+
+  - setting freq and freq_units to HIST_N and HIST_OPTION respectively
+
+ERS/ERP test with INSTANT output detected. Adjusting output control specs:
+
+  - setting skip_t0_output=true
+
+  - setting freq and freq_units to HIST_N and HIST_OPTION respectively
+
+ERS/ERP test with INSTANT output detected. Adjusting output control specs:
+
+  - setting skip_t0_output=true
+
+  - setting freq and freq_units to HIST_N and HIST_OPTION respectively
+
+ERS/ERP test with INSTANT output detected. Adjusting output control specs:
+
+  - setting skip_t0_output=true
+
+  - setting freq and freq_units to HIST_N and HIST_OPTION respectively
+
+ERS/ERP test with INSTANT output detected. Adjusting output control specs:
+
+  - setting skip_t0_output=true
+
+  - setting freq and freq_units to HIST_N and HIST_OPTION respectively
+
+  2026-12-04 07:10:58 lnd 
+Create namelist for component elm
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/components/elm/cime_config/buildnml
+  2026-12-04 07:10:58 ice 
+Create namelist for component cice
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/components/cice/cime_config/buildnml
+  2026-12-04 07:10:58 ocn 
+Create namelist for component docn
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/components/data_comps/docn/cime_config/buildnml
+  2026-12-04 07:10:58 rof 
+Create namelist for component srof
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/components/stub_comps/srof/cime_config/buildnml
+  2026-12-04 07:10:58 glc 
+Create namelist for component sglc
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/components/stub_comps/sglc/cime_config/buildnml
+  2026-12-04 07:10:58 wav 
+Create namelist for component swav
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/components/stub_comps/swav/cime_config/buildnml
+  2026-12-04 07:10:58 iac 
+Create namelist for component siac
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/components/stub_comps/siac/cime_config/buildnml
+  2026-12-04 07:10:58 esp 
+Create namelist for component sesp
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/components/stub_comps/sesp/cime_config/buildnml
+  2026-12-04 07:10:58 cpl 
+Create namelist for component drv
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/driver-moab/cime_config/buildnml
+libs from case_support_libraries ['gptl', 'mct', 'spio', 'csm_share', 'ekat']
+Building gptl with output to file /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/bld/gptl.bldlog.261204-071055
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/share/build/buildlib.gptl
+Building mct with output to file /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/bld/mct.bldlog.261204-071055
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/share/build/buildlib.mct
+Component mct build complete with 110 warnings
+Building spio with output to file /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/bld/spio.bldlog.261204-071055
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/share/build/buildlib.spio
+Component spio build complete with 7 warnings
+Building csm_share with output to file /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/bld/csm_share.bldlog.261204-071055
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/share/build/buildlib.csm_share
+Component csm_share build complete with 15 warnings
+Building ekat with output to file /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/bld/ekat.bldlog.261204-071055
+   Calling /lus/flare/projects/E3SM_Dec/gitlabci/E3SM-master/share/build/buildlib.ekat
+build_indv complete
+Building test for ERS in directory /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034
+   NOTE: ignoring setting of lnd2ocn_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of lnd2ocn_smapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_smapname=idmap in seq_maps.rc
+
+ ---------------------------------------------------
+2026-12-04 07:26:37: MODEL_BUILD PASSED for test 'ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod'.
+Command: ./case.build --model-only
+Output: WARNING: Found difference in test STOP_N: case: 11 original value 5
+Building case in directory /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034
+sharedlib_only is False
+model_only is True
+Setting resource.RLIMIT_STACK to -1 from (-1, -1)
+building scream
+scream cmake options: ' -DSCREAM_NP=4 -DSCREAM_NUM_TRACERS=10 -DSCREAM_NUM_VERTICAL_LEV=128 -DSCREAM_DYN_TARGET=theta-l_kokkos -DSCREAM_CIME_BUILD=ON'
+Configuring full e3sm model with output to file /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/bld/e3sm.bldlog.261204-071325
+   Calling cmake directly, see top of log file for specific call
+Building e3sm model with output to file /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/bld/e3sm.bldlog.261204-071325
+   Calling make, see top of log file for specific call
+Total build time: 792.179983 seconds
+MODEL BUILD HAS FINISHED SUCCESSFULLY
+build_indv complete
+Building test for ERS in directory /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034
+
+ ---------------------------------------------------
+2026-12-04 07:26:41: SUBMIT PASSED for test 'ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod'.
+Command: ./case.submit --skip-preview-namelist
+Output: Checking that inputdata is available as part of case submission
+Setting resource.RLIMIT_STACK to -1 from (-1, -1)
+Loading input file list: 'Buildconf/scream.input_data_list'
+Loading input file list: 'Buildconf/docn.input_data_list'
+Loading input file list: 'Buildconf/elm.input_data_list'
+Loading input file list: 'Buildconf/cpl.input_data_list'
+Loading input file list: 'Buildconf/cice.input_data_list'
+Check case OK
+Submitting job script /lus/flare/projects/E3SMinput/tools/qsub/throttle -q debug -l walltime=00:41:40 -A E3SM_Dec -v ARGS_FOR_SCRIPT='--skip-preview-namelist' /lus/flare/projects/E3SM_Dec/azamat/scratch/J/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/.case.test
+Submitted job id is 9159652
+Submitted job case.test with id 9159652
+Model elm no file specified for finidat
+submit_jobs case.build
+Submit job case.test
+
+ ---------------------------------------------------
+2026-12-04 07:41:12: Copying hist files to suffix 'base'
+  Copying hist files for model 'scream'
+    Copying '/lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/run/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034.scream.1hourlyAVG_native.h.AVERAGE.nhours_x1.0001-01-11-82800.nc' to '/lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/run/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034.scream.1hourlyAVG_native.h.AVERAGE.nhours_x1.0001-01-11-82800.nc.base'
+  Copying hist files for model 'scream'
+    Copying '/lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/run/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034.scream.1hourlyINST_arm.h.INSTANT.ndays_x11.0001-01-12-00000.nc' to '/lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/run/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034.scream.1hourlyINST_arm.h.INSTANT.ndays_x11.0001-01-12-00000.nc.base'
+  Copying hist files for model 'scream'
+    Copying '/lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/run/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034.scream.1hourlyINST_latlon.h.INSTANT.ndays_x11.0001-01-12-00000.nc' to '/lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/run/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034.scream.1hourlyINST_latlon.h.INSTANT.ndays_x11.0001-01-12-00000.nc.base'
+  Copying hist files for model 'scream'
+    Copying '/lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/run/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034.scream.1hourlyINST_native.h.INSTANT.ndays_x11.0001-01-12-00000.nc' to '/lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/run/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034.scream.1hourlyINST_native.h.INSTANT.ndays_x11.0001-01-12-00000.nc.base'
+  Copying hist files for model 'scream'
+    Copying '/lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/run/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034.scream.1hourlyMAX_native.h.MAX.nhours_x1.0001-01-11-82800.nc' to '/lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/run/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034.scream.1hourlyMAX_native.h.MAX.nhours_x1.0001-01-11-82800.nc.base'
+  Copying hist files for model 'scream'
+    Copying '/lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/run/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034.scream.1hourlyMIN_native.h.MIN.nhours_x1.0001-01-11-82800.nc' to '/lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/run/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034.scream.1hourlyMIN_native.h.MIN.nhours_x1.0001-01-11-82800.nc.base'
+  Copying hist files for model 'scream'
+    Copying '/lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/run/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034.scream.3hourlyAVG_coarse.h.AVERAGE.nhours_x3.0001-01-11-75600.nc' to '/lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/run/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034.scream.3hourlyAVG_coarse.h.AVERAGE.nhours_x3.0001-01-11-75600.nc.base'
+  Copying hist files for model 'scream'
+    Copying '/lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/run/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034.scream.3hourlyINST_coarse.h.INSTANT.ndays_x11.0001-01-12-00000.nc' to '/lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/run/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034.scream.3hourlyINST_coarse.h.INSTANT.ndays_x11.0001-01-12-00000.nc.base'
+  Copying hist files for model 'scream'
+    Copying '/lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/run/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034.scream.4hourlyAVG_coarse.h.AVERAGE.nhours_x4.0001-01-11-72000.nc' to '/lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/run/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034.scream.4hourlyAVG_coarse.h.AVERAGE.nhours_x4.0001-01-11-72000.nc.base'
+  Copying hist files for model 'scream'
+    Copying '/lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/run/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034.scream.4hourlyINST_coarse.h.INSTANT.ndays_x11.0001-01-12-00000.nc' to '/lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/run/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034.scream.4hourlyINST_coarse.h.INSTANT.ndays_x11.0001-01-12-00000.nc.base'
+  Copying hist files for model 'scream'
+    Copying '/lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/run/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034.scream.4hourlyINST_native.h.INSTANT.ndays_x11.0001-01-12-00000.nc' to '/lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/run/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034.scream.4hourlyINST_native.h.INSTANT.ndays_x11.0001-01-12-00000.nc.base'
+  Copying hist files for model 'scream'
+    Copying '/lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/run/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034.scream.hourlyAVG_coarse.h.AVERAGE.nhours_x1.0001-01-11-82800.nc' to '/lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/run/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034.scream.hourlyAVG_coarse.h.AVERAGE.nhours_x1.0001-01-11-82800.nc.base'
+  Copying hist files for model 'elm'
+    Copying '/lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/run/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034.elm.h0.0001-01-12-00000.nc' to '/lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/run/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034.elm.h0.0001-01-12-00000.nc.base'
+  Copying hist files for model 'elm'
+    Copying '/lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/run/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034.elm.h1.0001-01-12-00000.nc' to '/lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/run/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034.elm.h1.0001-01-12-00000.nc.base'
+  Copying hist files for model 'cpl'
+    Copying '/lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/run/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034.cpl.hi.0001-01-12-00000.nc' to '/lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/run/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034.cpl.hi.0001-01-12-00000.nc.base'
+
+ ---------------------------------------------------
+2026-12-04 07:46:05: ERROR: RUN FAIL: Command 'mpiexec --label -np 24 -ppn 12 -d 1 --cpu-bind list:1-8:9-16:17-24:25-32:33-40:41-48:53-60:61-68:69-76:77-84:85-92:93-100 --gpu-bind list:0.0:0.1:1.0:1.1:2.0:2.1:3.0:3.1:4.0:4.1:5.0:5.1 --mem-bind list:0:0:0:0:0:0:1:1:1:1:1:1   /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/bld/e3sm.exe   >> e3sm.log.$LID 2>&1 ' failed
+See log file for details: /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/run/e3sm.log.9159652.261204-074114
+ ---------------------------------------------------

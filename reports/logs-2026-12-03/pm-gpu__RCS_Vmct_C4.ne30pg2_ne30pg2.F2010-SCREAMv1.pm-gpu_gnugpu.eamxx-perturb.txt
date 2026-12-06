@@ -1,0 +1,251 @@
+2026-12-03 05:43:42: CREATE_NEWCASE PASSED for test 'RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb'.
+Command: /global/common/software/e3sm/anaconda_envs/cime_env_1_10_0/pm-cpu/pixi/.pixi/envs/default/bin/python3 /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Perlmutter_Cime/ACME/cime/CIME/scripts/create_newcase.py --case /pscratch/sd/e/e3smtest/e3sm_scratch/pm-gpu/J/RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336 --res ne30pg2_ne30pg2 --compset F2010-SCREAMv1 --test --machine pm-gpu --compiler gnugpu --project e3sm_g  --workflow default --srcroot /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Perlmutter_Cime/ACME --ninst 4 --multi-driver --driver mct --user-mods-dir /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Perlmutter_Cime/ACME/components/eamxx//cime_config/testdefs/testmods_dirs/eamxx/perturb --walltime 02:37:56
+Output: Compset longname is 2010_SCREAM_ELM%SPBC_CICE%PRES_DOCN%DOM_SROF_SGLC_SWAV_SIAC_SESP
+Compset specification file is /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Perlmutter_Cime/ACME/components/eamxx//cime_config/config_compsets.xml
+Compset forcing is 
+ATM component is scream default
+LND component is ELM with :Satellite phenology :Satellite phenology with black carbon deposition :
+ICE component is prescribed cice:
+OCN component is DOCN   prescribed ocean mode
+ROF component is Stub river component
+GLC component is Stub glacier (land ice) component
+WAV component is Stub wave component
+IAC component is Stub iac component
+ESP component is Stub external system processing (ESP) component
+Pes     specification file is /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Perlmutter_Cime/ACME/components/eamxx/cime_config/config_pes.xml
+Pes setting: grid match    is a%ne30np4 
+Pes setting: machine match is pm-gpu|muller-gpu|alvarez-gpu|tuo 
+Pes setting: compset_match is .*EAM.+ELM.+DOCN 
+Pes setting: grid          is a%ne30np4.pg2_l%ne30np4.pg2_oi%ne30np4.pg2_r%null_g%null_w%null_z%null_m%gx1v6 
+Pes setting: compset       is 2010_SCREAM_ELM%SPBC_CICE%PRES_DOCN%DOM_SROF_SGLC_SWAV_SIAC_SESP 
+Pes setting: tasks       is {'NTASKS_ATM': -2, 'NTASKS_CPL': -2, 'NTASKS_ICE': -2, 'NTASKS_LND': -2, 'NTASKS_ROF': -2, 'NTASKS_OCN': -2, 'NTASKS_GLC': 1, 'NTASKS_WAV': 1} 
+Pes setting: threads     is {'NTHRDS_LND': 16, 'NTHRDS_ICE': 16} 
+Pes setting: rootpe      is {} 
+Pes setting: pstrid      is {} 
+Pes setting: excl_stride is {} 
+Pes other settings: {}
+Pes other settings append: {}
+Pes comments: pm-gpu: ne30 eamxx F case, 2 nodes, 4x1
+setting additional fields from config_pes: {}, append {}
+ Driver/Coupler has 4 instances
+ Compset is: 2010_SCREAM_ELM%SPBC_CICE%PRES_DOCN%DOM_SROF_SGLC_SWAV_SIAC_SESP 
+ Grid is: a%ne30np4.pg2_l%ne30np4.pg2_oi%ne30np4.pg2_r%null_g%null_w%null_z%null_m%gx1v6 
+ Components in compset are: ['scream', 'elm', 'cice', 'docn', 'srof', 'sglc', 'swav', 'siac', 'sesp'] 
+No charge_account info available, using value from PROJECT
+e3sm model version found: fb1596f32c
+Batch_system_type is nersc_slurm
+job is case.build USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.test USER_REQUESTED_WALLTIME 02:37:56 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.post_run_io USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.st_archive USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+ Creating Case directory /pscratch/sd/e/e3smtest/e3sm_scratch/pm-gpu/J/RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336
+Adding user mods directory /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Perlmutter_Cime/ACME/components/eamxx/cime_config/testdefs/testmods_dirs/eamxx/perturb
+RUN: /pscratch/sd/e/e3smtest/e3sm_scratch/pm-gpu/J/RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336/shell_commands
+FROM: /pscratch/sd/e/e3smtest/e3sm_scratch/pm-gpu/J/RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336
+WARNING: User-selected machine 'pm-gpu' does not match probed machine 'pm-cpu'
+WARNING: Requested walltime '02:00:00' could not be matched by any None queue
+  Using walltime '00:45:00' instead
+Deprecated "arg" node detected in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-gpu/J/RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336/env_batch.xml, check files /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Perlmutter_Cime/ACME/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-gpu/J/RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336/env_batch.xml, check files /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Perlmutter_Cime/ACME/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-gpu/J/RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336/env_batch.xml, check files /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Perlmutter_Cime/ACME/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-gpu/J/RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336/env_batch.xml, check files /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Perlmutter_Cime/ACME/cime_config/machines/config_batch.xml
+
+ ---------------------------------------------------
+2026-12-03 05:43:54: SETUP PASSED for test 'RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb'.
+Command: ./case.setup
+Output: WARNING: Found difference in test STOP_OPTION: case: nmonths original value ndays
+Setting resource.RLIMIT_STACK to -1 from (8388608, -1)
+job is case.test USER_REQUESTED_WALLTIME 02:37:56 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+Creating batch scripts
+Writing case.build script from input template /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Perlmutter_Cime/ACME/cime_config/machines/template.case.build
+Creating file .case.build
+Writing case.test script from input template /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Perlmutter_Cime/ACME/cime_config/machines/template.case.test
+Creating file .case.test
+Writing case.post_run_io script from input template /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Perlmutter_Cime/ACME/cime_config/machines/template.post_run_io
+Creating file .case.post_run_io
+Writing case.st_archive script from input template /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Perlmutter_Cime/ACME/cime_config/machines/template.st_archive
+Creating file case.st_archive
+If an old case build already exists, might want to run 'case.build --clean' before building
+Generating component namelists as part of setup
+  2026-12-03 05:43:51 atm 
+Create namelist for component scream
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Perlmutter_Cime/ACME/components/eamxx//cime_config/buildnml
+Regenerating /pscratch/sd/e/e3smtest/e3sm_scratch/pm-gpu/J/RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336/namelist_scream.xml. Manual edits will be lost.
+  2026-12-03 05:43:51 lnd 
+Create namelist for component elm
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Perlmutter_Cime/ACME/components/elm/cime_config/buildnml
+  2026-12-03 05:43:52 ice 
+Create namelist for component cice
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Perlmutter_Cime/ACME/components/cice/cime_config/buildnml
+  2026-12-03 05:43:53 ocn 
+Create namelist for component docn
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Perlmutter_Cime/ACME/components/data_comps/docn/cime_config/buildnml
+  2026-12-03 05:43:53 rof 
+Create namelist for component srof
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Perlmutter_Cime/ACME/components/stub_comps/srof/cime_config/buildnml
+  2026-12-03 05:43:53 glc 
+Create namelist for component sglc
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Perlmutter_Cime/ACME/components/stub_comps/sglc/cime_config/buildnml
+  2026-12-03 05:43:53 wav 
+Create namelist for component swav
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Perlmutter_Cime/ACME/components/stub_comps/swav/cime_config/buildnml
+  2026-12-03 05:43:53 iac 
+Create namelist for component siac
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Perlmutter_Cime/ACME/components/stub_comps/siac/cime_config/buildnml
+  2026-12-03 05:43:53 esp 
+Create namelist for component sesp
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Perlmutter_Cime/ACME/components/stub_comps/sesp/cime_config/buildnml
+  2026-12-03 05:43:53 cpl 
+Create namelist for component drv
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Perlmutter_Cime/ACME/driver-mct/cime_config/buildnml
+You can now run './preview_run' to get more info on how your case will be run
+Setting up test for RCS in directory /pscratch/sd/e/e3smtest/e3sm_scratch/pm-gpu/J/RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336
+   NOTE: ignoring setting of lnd2ocn_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of lnd2ocn_smapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_smapname=idmap in seq_maps.rc
+
+ ---------------------------------------------------
+2026-12-03 05:43:55: NLCOMP
+
+ ---------------------------------------------------
+2026-12-03 05:47:06: SHAREDLIB_BUILD PASSED for test 'RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb'.
+Command: ./case.build --sharedlib-only
+Output: WARNING: Found difference in test STOP_OPTION: case: nmonths original value ndays
+Building case in directory /pscratch/sd/e/e3smtest/e3sm_scratch/pm-gpu/J/RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336
+sharedlib_only is True
+model_only is False
+Setting resource.RLIMIT_STACK to -1 from (8388608, -1)
+Generating component namelists as part of build
+  2026-12-03 05:43:57 atm 
+Create namelist for component scream
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Perlmutter_Cime/ACME/components/eamxx//cime_config/buildnml
+Regenerating /pscratch/sd/e/e3smtest/e3sm_scratch/pm-gpu/J/RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336/namelist_scream.xml. Manual edits will be lost.
+  2026-12-03 05:43:57 lnd 
+Create namelist for component elm
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Perlmutter_Cime/ACME/components/elm/cime_config/buildnml
+  2026-12-03 05:43:58 ice 
+Create namelist for component cice
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Perlmutter_Cime/ACME/components/cice/cime_config/buildnml
+  2026-12-03 05:43:59 ocn 
+Create namelist for component docn
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Perlmutter_Cime/ACME/components/data_comps/docn/cime_config/buildnml
+  2026-12-03 05:43:59 rof 
+Create namelist for component srof
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Perlmutter_Cime/ACME/components/stub_comps/srof/cime_config/buildnml
+  2026-12-03 05:43:59 glc 
+Create namelist for component sglc
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Perlmutter_Cime/ACME/components/stub_comps/sglc/cime_config/buildnml
+  2026-12-03 05:43:59 wav 
+Create namelist for component swav
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Perlmutter_Cime/ACME/components/stub_comps/swav/cime_config/buildnml
+  2026-12-03 05:43:59 iac 
+Create namelist for component siac
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Perlmutter_Cime/ACME/components/stub_comps/siac/cime_config/buildnml
+  2026-12-03 05:43:59 esp 
+Create namelist for component sesp
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Perlmutter_Cime/ACME/components/stub_comps/sesp/cime_config/buildnml
+  2026-12-03 05:43:59 cpl 
+Create namelist for component drv
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Perlmutter_Cime/ACME/driver-mct/cime_config/buildnml
+libs from case_support_libraries ['gptl', 'mct', 'spio', 'csm_share', 'ekat']
+Building gptl with output to file /pscratch/sd/e/e3smtest/e3sm_scratch/pm-gpu/RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336/bld/gptl.bldlog.261203-054356
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Perlmutter_Cime/ACME/share/build/buildlib.gptl
+Component gptl build complete with 3 warnings
+Building mct with output to file /pscratch/sd/e/e3smtest/e3sm_scratch/pm-gpu/RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336/bld/mct.bldlog.261203-054356
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Perlmutter_Cime/ACME/share/build/buildlib.mct
+Component mct build complete with 48 warnings
+Building spio with output to file /pscratch/sd/e/e3smtest/e3sm_scratch/pm-gpu/RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336/bld/spio.bldlog.261203-054356
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Perlmutter_Cime/ACME/share/build/buildlib.spio
+Building csm_share with output to file /pscratch/sd/e/e3smtest/e3sm_scratch/pm-gpu/RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336/bld/csm_share.bldlog.261203-054356
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Perlmutter_Cime/ACME/share/build/buildlib.csm_share
+Building ekat with output to file /pscratch/sd/e/e3smtest/e3sm_scratch/pm-gpu/RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336/bld/ekat.bldlog.261203-054356
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Perlmutter_Cime/ACME/share/build/buildlib.ekat
+build_indv complete
+Building test for RCS in directory /pscratch/sd/e/e3smtest/e3sm_scratch/pm-gpu/J/RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336
+   NOTE: ignoring setting of lnd2ocn_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of lnd2ocn_smapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_smapname=idmap in seq_maps.rc
+
+ ---------------------------------------------------
+2026-12-03 06:13:27: MODEL_BUILD PASSED for test 'RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb'.
+Command: ./case.build --model-only
+Output: WARNING: Found difference in test STOP_OPTION: case: nmonths original value ndays
+Building case in directory /pscratch/sd/e/e3smtest/e3sm_scratch/pm-gpu/J/RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336
+sharedlib_only is False
+model_only is True
+Setting resource.RLIMIT_STACK to -1 from (8388608, -1)
+building scream
+scream cmake options: ' -DSCREAM_NP=4 -DSCREAM_NUM_TRACERS=10 -DSCREAM_NUM_VERTICAL_LEV=128 -DSCREAM_DYN_TARGET=theta-l_kokkos -DSCREAM_CIME_BUILD=ON'
+Configuring full e3sm model with output to file /pscratch/sd/e/e3smtest/e3sm_scratch/pm-gpu/RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336/bld/e3sm.bldlog.261203-054707
+   Calling cmake directly, see top of log file for specific call
+Building e3sm model with output to file /pscratch/sd/e/e3smtest/e3sm_scratch/pm-gpu/RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336/bld/e3sm.bldlog.261203-054707
+   Calling make, see top of log file for specific call
+Total build time: 1580.820175 seconds
+MODEL BUILD HAS FINISHED SUCCESSFULLY
+build_indv complete
+Building test for RCS in directory /pscratch/sd/e/e3smtest/e3sm_scratch/pm-gpu/J/RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336
+
+ ---------------------------------------------------
+2026-12-03 06:13:30: SUBMIT PASSED for test 'RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb'.
+Command: ./case.submit --skip-preview-namelist
+Output: Checking that inputdata is available as part of case submission
+Setting resource.RLIMIT_STACK to -1 from (8388608, -1)
+Loading input file list: 'Buildconf/scream.input_data_list'
+Loading input file list: 'Buildconf/cice.input_data_list'
+Loading input file list: 'Buildconf/cpl.input_data_list'
+Loading input file list: 'Buildconf/elm.input_data_list'
+Loading input file list: 'Buildconf/docn.input_data_list'
+Check case OK
+Submitting job script sbatch --time 02:37:56 -q regular --account e3sm_g /pscratch/sd/e/e3smtest/e3sm_scratch/pm-gpu/J/RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336/.case.test --skip-preview-namelist
+Submitted job id is 62501663
+Submitted job case.test with id 62501663
+Model elm no file specified for finidat
+Model elm no file specified for finidat
+Model elm no file specified for finidat
+Model elm no file specified for finidat
+submit_jobs case.build
+Submit job case.test
+
+ ---------------------------------------------------
+2026-12-03 09:45:39: Copying hist files to suffix 'base'
+  Copying hist files for model 'cpl'
+    Copying '/pscratch/sd/e/e3smtest/e3sm_scratch/pm-gpu/RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336/run/RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336.cpl_0001.hi.2011-01-01-00000.nc' to '/pscratch/sd/e/e3smtest/e3sm_scratch/pm-gpu/RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336/run/RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336.cpl_0001.hi.2011-01-01-00000.nc.base'
+  Copying hist files for model 'cpl'
+    Copying '/pscratch/sd/e/e3smtest/e3sm_scratch/pm-gpu/RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336/run/RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336.cpl_0002.hi.2011-01-01-00000.nc' to '/pscratch/sd/e/e3smtest/e3sm_scratch/pm-gpu/RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336/run/RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336.cpl_0002.hi.2011-01-01-00000.nc.base'
+  Copying hist files for model 'cpl'
+    Copying '/pscratch/sd/e/e3smtest/e3sm_scratch/pm-gpu/RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336/run/RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336.cpl_0003.hi.2011-01-01-00000.nc' to '/pscratch/sd/e/e3smtest/e3sm_scratch/pm-gpu/RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336/run/RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336.cpl_0003.hi.2011-01-01-00000.nc.base'
+  Copying hist files for model 'cpl'
+    Copying '/pscratch/sd/e/e3smtest/e3sm_scratch/pm-gpu/RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336/run/RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336.cpl_0004.hi.2011-01-01-00000.nc' to '/pscratch/sd/e/e3smtest/e3sm_scratch/pm-gpu/RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336/run/RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336.cpl_0004.hi.2011-01-01-00000.nc.base'
+
+ ---------------------------------------------------
+2026-12-03 09:45:47: Exception during BASELINE:
+Missing scream output in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-gpu/RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336/run or /global/cfs/cdirs/e3sm/baselines/gnugpu/master/RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb
+Traceback (most recent call last):
+  File "/pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Perlmutter_Cime/ACME/cime/CIME/SystemTests/system_tests_common.py", line 850, in _phase_modifying_call
+    is_pass, short_comment, long_comment = function()
+                                           ~~~~~~~~^^
+  File "/pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Perlmutter_Cime/ACME/cime/CIME/SystemTests/system_tests_common.py", line 993, in _compare_baseline
+    return self.compare_baseline_phase()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Perlmutter_Cime/ACME/components/eamxx/cime_config/SystemTests/rcs.py", line 166, in compare_baseline_phase
+    comments, new_ts = rcss.run_stats_comparison(
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        run_dir,
+        ^^^^^^^^
+    ...<5 lines>...
+        base_file_pattern=self.ENSEMBLE_FILE_PATTERN,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Perlmutter_Cime/ACME/components/eamxx/cime_config/SystemTests/rcs_stats.py", line 784, in run_stats_comparison
+    raise FileNotFoundError(
+        f"Missing scream output in {run_dir} or {base_dir}")
+FileNotFoundError: Missing scream output in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-gpu/RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336/run or /global/cfs/cdirs/e3sm/baselines/gnugpu/master/RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb
+
+ ---------------------------------------------------
+2026-12-03 09:45:47: MEMCOMP: Memory usage highwater changed by 0.00%: baseline=0.000 MB, tolerance=20%, current=5064.790 MB
+ ---------------------------------------------------
+2026-12-03 09:45:47: Could not compare throughput to baseline, as baseline had no value.
+ ---------------------------------------------------

@@ -1,0 +1,173 @@
+2026-12-02 21:41:15: CREATE_NEWCASE PASSED for test 'ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-prod'.
+Command: /global/common/software/e3sm/anaconda_envs/cime_env_1_10_0/pm-cpu/pixi/.pixi/envs/default/bin/python3 /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_PerlmutterCPU_Cime/ACME/cime/CIME/scripts/create_newcase.py --case /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-prod.C.JMasterEamxx_v1_medres20261202_214055 --res ne30pg2_ne30pg2 --compset F2010-SCREAMv1 --test --machine pm-cpu --compiler gnu --project e3sm  --workflow default --srcroot /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_PerlmutterCPU_Cime/ACME --driver moab --user-mods-dir /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_PerlmutterCPU_Cime/ACME/components/eamxx//cime_config/testdefs/testmods_dirs/eamxx/output/prod --walltime 00:55:32
+Output: Compset longname is 2010_SCREAM_ELM%SPBC_CICE%PRES_DOCN%DOM_SROF_SGLC_SWAV_SIAC_SESP
+Compset specification file is /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_PerlmutterCPU_Cime/ACME/components/eamxx//cime_config/config_compsets.xml
+Compset forcing is 
+ATM component is scream default
+LND component is ELM with :Satellite phenology :Satellite phenology with black carbon deposition :
+ICE component is prescribed cice:
+OCN component is DOCN   prescribed ocean mode
+ROF component is Stub river component
+GLC component is Stub glacier (land ice) component
+WAV component is Stub wave component
+IAC component is Stub iac component
+ESP component is Stub external system processing (ESP) component
+Pes     specification file is /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_PerlmutterCPU_Cime/ACME/components/eamxx/cime_config/config_pes.xml
+Machine is pm-cpu
+Pes setting: grid match    is a%ne30np4 
+Pes setting: machine match is pm-cpu|muller-cpu|alvarez-cpu 
+Pes setting: grid          is a%ne30np4.pg2_l%ne30np4.pg2_oi%ne30np4.pg2_r%null_g%null_w%null_z%null_m%gx1v6 
+Pes setting: compset       is 2010_SCREAM_ELM%SPBC_CICE%PRES_DOCN%DOM_SROF_SGLC_SWAV_SIAC_SESP 
+Pes setting: tasks       is {'NTASKS_ATM': -2, 'NTASKS_CPL': -2, 'NTASKS_ICE': -2, 'NTASKS_LND': -2, 'NTASKS_ROF': -2, 'NTASKS_OCN': -2, 'NTASKS_GLC': 1, 'NTASKS_WAV': 1} 
+Pes setting: threads     is {} 
+Pes setting: rootpe      is {} 
+Pes setting: pstrid      is {} 
+Pes setting: excl_stride is {} 
+Pes other settings: {}
+Pes other settings append: {}
+Pes comments: pm-cpu: ne30 eamxx 2 nodes, 128x1
+setting additional fields from config_pes: {}, append {}
+ Compset is: 2010_SCREAM_ELM%SPBC_CICE%PRES_DOCN%DOM_SROF_SGLC_SWAV_SIAC_SESP 
+ Grid is: a%ne30np4.pg2_l%ne30np4.pg2_oi%ne30np4.pg2_r%null_g%null_w%null_z%null_m%gx1v6 
+ Components in compset are: ['scream', 'elm', 'cice', 'docn', 'srof', 'sglc', 'swav', 'siac', 'sesp'] 
+No charge_account info available, using value from PROJECT
+e3sm model version found: fb1596f32c
+Batch_system_type is nersc_slurm
+job is case.build USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.test USER_REQUESTED_WALLTIME 00:55:32 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.post_run_io USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.st_archive USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+ Creating Case directory /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-prod.C.JMasterEamxx_v1_medres20261202_214055
+Adding user mods directory /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_PerlmutterCPU_Cime/ACME/components/eamxx/cime_config/testdefs/testmods_dirs/eamxx/output/prod
+RUN: /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-prod.C.JMasterEamxx_v1_medres20261202_214055/shell_commands
+FROM: /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-prod.C.JMasterEamxx_v1_medres20261202_214055
+  output: '/pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_PerlmutterCPU_Cime/ACME/cime/../components/eamxx/cime_config/testdefs/testmods_dirs/eamxx/output/prod/yaml_outs/eamxx_output.decadal.1hourlyINST_arm.yaml' -> './eamxx_output.decadal.1hourlyINST_arm.yaml'
+'/pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_PerlmutterCPU_Cime/ACME/cime/../components/eamxx/cime_config/testdefs/testmods_dirs/eamxx/output/prod/yaml_outs/eamxx_output.decadal.hourlyAVG_coarse.yaml' -> './eamxx_output.decadal.hourlyAVG_coarse.yaml'
+'/pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_PerlmutterCPU_Cime/ACME/cime/../components/eamxx/cime_config/testdefs/testmods_dirs/eamxx/output/prod/yaml_outs/eamxx_output.decadal.1hourlyAVG_native.yaml' -> './eamxx_output.decadal.1hourlyAVG_native.yaml'
+'/pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_PerlmutterCPU_Cime/ACME/cime/../components/eamxx/cime_config/testdefs/testmods_dirs/eamxx/output/prod/yaml_outs/eamxx_output.decadal.1hourlyINST_native.yaml' -> './eamxx_output.decadal.1hourlyINST_native.yaml'
+'/pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_PerlmutterCPU_Cime/ACME/cime/../components/eamxx/cime_config/testdefs/testmods_dirs/eamxx/output/prod/yaml_outs/eamxx_output.decadal.3hourlyAVG_coarse.yaml' -> './eamxx_output.decadal.3hourlyAVG_coarse.yaml'
+'/pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_PerlmutterCPU_Cime/ACME/cime/../components/eamxx/cime_config/testdefs/testmods_dirs/eamxx/output/prod/yaml_outs/eamxx_output.decadal.4hourlyINST_coarse.yaml' -> './eamxx_output.decadal.4hourlyINST_coarse.yaml'
+'/pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_PerlmutterCPU_Cime/ACME/cime/../components/eamxx/cime_config/testdefs/testmods_dirs/eamxx/output/prod/yaml_outs/eamxx_output.decadal.4hourlyAVG_coarse.yaml' -> './eamxx_output.decadal.4hourlyAVG_coarse.yaml'
+'/pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_PerlmutterCPU_Cime/ACME/cime/../components/eamxx/cime_config/testdefs/testmods_dirs/eamxx/output/prod/yaml_outs/eamxx_output.decadal.1hourlyMAX_native.yaml' -> './eamxx_output.decadal.1hourlyMAX_native.yaml'
+'/pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_PerlmutterCPU_Cime/ACME/cime/../components/eamxx/cime_config/testdefs/testmods_dirs/eamxx/output/prod/yaml_outs/eamxx_output.decadal.1hourlyMIN_native.yaml' -> './eamxx_output.decadal.1hourlyMIN_native.yaml'
+'/pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_PerlmutterCPU_Cime/ACME/cime/../components/eamxx/cime_config/testdefs/testmods_dirs/eamxx/output/prod/yaml_outs/eamxx_output.decadal.3hourlyINST_coarse.yaml' -> './eamxx_output.decadal.3hourlyINST_coarse.yaml'
+'/pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_PerlmutterCPU_Cime/ACME/cime/../components/eamxx/cime_config/testdefs/testmods_dirs/eamxx/output/prod/yaml_outs/eamxx_output.decadal.1hourlyINST_latlon.yaml' -> './eamxx_output.decadal.1hourlyINST_latlon.yaml'
+'/pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_PerlmutterCPU_Cime/ACME/cime/../components/eamxx/cime_config/testdefs/testmods_dirs/eamxx/output/prod/yaml_outs/eamxx_output.decadal.4hourlyINST_native.yaml' -> './eamxx_output.decadal.4hourlyINST_native.yaml'
+WARNING: Requested walltime '02:00:00' could not be matched by any None queue
+  Using walltime '00:30:00' instead
+Deprecated "arg" node detected in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-prod.C.JMasterEamxx_v1_medres20261202_214055/env_batch.xml, check files /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_PerlmutterCPU_Cime/ACME/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-prod.C.JMasterEamxx_v1_medres20261202_214055/env_batch.xml, check files /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_PerlmutterCPU_Cime/ACME/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-prod.C.JMasterEamxx_v1_medres20261202_214055/env_batch.xml, check files /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_PerlmutterCPU_Cime/ACME/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-prod.C.JMasterEamxx_v1_medres20261202_214055/env_batch.xml, check files /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_PerlmutterCPU_Cime/ACME/cime_config/machines/config_batch.xml
+
+ ---------------------------------------------------
+2026-12-02 21:41:25: SETUP PASSED for test 'ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-prod'.
+Command: ./case.setup
+Output: WARNING: Found difference in test STOP_N: case: 11 original value 5
+Setting resource.RLIMIT_STACK to -1 from (8388608, -1)
+job is case.test USER_REQUESTED_WALLTIME 00:55:32 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+Creating batch scripts
+Writing case.build script from input template /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_PerlmutterCPU_Cime/ACME/cime_config/machines/template.case.build
+Creating file .case.build
+Writing case.test script from input template /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_PerlmutterCPU_Cime/ACME/cime_config/machines/template.case.test
+Creating file .case.test
+Writing case.post_run_io script from input template /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_PerlmutterCPU_Cime/ACME/cime_config/machines/template.post_run_io
+Creating file .case.post_run_io
+Writing case.st_archive script from input template /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_PerlmutterCPU_Cime/ACME/cime_config/machines/template.st_archive
+Creating file case.st_archive
+Creating user_nl_xxx files for components and cpl
+If an old case build already exists, might want to run 'case.build --clean' before building
+Generating component namelists as part of setup
+  2026-12-02 21:41:23 atm 
+Create namelist for component scream
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_PerlmutterCPU_Cime/ACME/components/eamxx//cime_config/buildnml
+Regenerating /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-prod.C.JMasterEamxx_v1_medres20261202_214055/namelist_scream.xml. Manual edits will be lost.
+ERS/ERP test with INSTANT output detected. Adjusting output control specs:
+
+  - setting skip_t0_output=true
+
+  - setting freq and freq_units to HIST_N and HIST_OPTION respectively
+
+ERS/ERP test with INSTANT output detected. Adjusting output control specs:
+
+  - setting skip_t0_output=true
+
+  - setting freq and freq_units to HIST_N and HIST_OPTION respectively
+
+ERS/ERP test with INSTANT output detected. Adjusting output control specs:
+
+  - setting skip_t0_output=true
+
+  - setting freq and freq_units to HIST_N and HIST_OPTION respectively
+
+ERS/ERP test with INSTANT output detected. Adjusting output control specs:
+
+  - setting skip_t0_output=true
+
+  - setting freq and freq_units to HIST_N and HIST_OPTION respectively
+
+ERS/ERP test with INSTANT output detected. Adjusting output control specs:
+
+  - setting skip_t0_output=true
+
+  - setting freq and freq_units to HIST_N and HIST_OPTION respectively
+
+ERS/ERP test with INSTANT output detected. Adjusting output control specs:
+
+  - setting skip_t0_output=true
+
+  - setting freq and freq_units to HIST_N and HIST_OPTION respectively
+
+  2026-12-02 21:41:23 lnd 
+Create namelist for component elm
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_PerlmutterCPU_Cime/ACME/components/elm/cime_config/buildnml
+  2026-12-02 21:41:24 ice 
+Create namelist for component cice
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_PerlmutterCPU_Cime/ACME/components/cice/cime_config/buildnml
+  2026-12-02 21:41:24 ocn 
+Create namelist for component docn
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_PerlmutterCPU_Cime/ACME/components/data_comps/docn/cime_config/buildnml
+  2026-12-02 21:41:24 rof 
+Create namelist for component srof
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_PerlmutterCPU_Cime/ACME/components/stub_comps/srof/cime_config/buildnml
+  2026-12-02 21:41:24 glc 
+Create namelist for component sglc
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_PerlmutterCPU_Cime/ACME/components/stub_comps/sglc/cime_config/buildnml
+  2026-12-02 21:41:24 wav 
+Create namelist for component swav
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_PerlmutterCPU_Cime/ACME/components/stub_comps/swav/cime_config/buildnml
+  2026-12-02 21:41:24 iac 
+Create namelist for component siac
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_PerlmutterCPU_Cime/ACME/components/stub_comps/siac/cime_config/buildnml
+  2026-12-02 21:41:24 esp 
+Create namelist for component sesp
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_PerlmutterCPU_Cime/ACME/components/stub_comps/sesp/cime_config/buildnml
+  2026-12-02 21:41:24 cpl 
+Create namelist for component drv
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/SCREAM_NightlyTests_PerlmutterCPU_Cime/ACME/driver-moab/cime_config/buildnml
+You can now run './preview_run' to get more info on how your case will be run
+Setting up test for ERS in directory /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-prod.C.JMasterEamxx_v1_medres20261202_214055
+   NOTE: ignoring setting of lnd2ocn_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of lnd2ocn_smapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_smapname=idmap in seq_maps.rc
+
+ ---------------------------------------------------
+2026-12-02 21:41:25: NLCOMP
+
+ ---------------------------------------------------
+2026-12-03 02:07:53: ERROR: Batched build failed (BUILD_COMPLETE=False, BUILD_STATUS=0).
+ ---------------------------------------------------
+2026-12-03 02:07:53: MODEL_BUILD FAILED for test 'ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-prod'.
+Command: ./case.build --batch-build
+Output: WARNING: Found difference in test STOP_N: case: 11 original value 5
+BATCHED_BUILD is TRUE: submitting build as batch job (args: --ninja)
+Submitting job script sbatch --time 00:30:00 -q shared --account e3sm /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-prod.C.JMasterEamxx_v1_medres20261202_214055/.case.build 
+Submitted job id is 62475918
+Build submitted as batch job 62475918. Polling for completion...
+Build job 62475918 no longer in queue. Build has finished.
+Building test for ERS in directory /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-prod.C.JMasterEamxx_v1_medres20261202_214055
+Submit job case.build
+ERROR: Batched build failed (BUILD_COMPLETE=False, BUILD_STATUS=0).
+
+ ---------------------------------------------------
