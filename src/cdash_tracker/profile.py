@@ -39,6 +39,7 @@ DEFAULTS = {
         "compiler_match": 0.5,
         "name_overlap": 2.0,
         "log_file": 3.0,
+        "label_scope": 1.5,
         "label_component": 1.0,
         "branch_component": 0.5,
         "high": 5.0,
@@ -318,8 +319,12 @@ class Profile:
             s += float(r["delta"])
             why.append(r.get("reason", "label match"))
             declared = declared or float(r["delta"]) > 0
+        scope = {self._label_comp[l] for l in labels if l in self._label_comp}
+        if scope and not hit and not (scope & tcomps) and s > 0:
+            s -= w["label_scope"]
+            why.append(f"its labels concern {', '.join(sorted(scope))} only")
         if not hit:
-            lab = sorted({self._label_comp[l] for l in labels if l in self._label_comp} & tcomps)
+            lab = sorted(scope & tcomps)
             if lab:
                 s += w["label_component"]
                 why.append(f"label matches {', '.join(lab)}")

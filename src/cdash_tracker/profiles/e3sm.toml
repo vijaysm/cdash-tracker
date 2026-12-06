@@ -150,6 +150,17 @@ unless_matched = true
 pattern = '^[XAS]'
 components = ["driver"]
 
+# Coupled compsets that swap in EAMxx or Omega (e.g. WCYCLXX1850NS-OMEGA)
+[[test_rules]]
+field = "compset"
+pattern = 'OMEGA'
+components = ["omega"]
+
+[[test_rules]]
+field = "compset"
+pattern = 'WCYCLXX'
+components = ["eamxx"]
+
 # Test types and testmods add components
 [[test_rules]]
 field = "type"
@@ -351,6 +362,10 @@ reason = "declared NML and the test shows a namelist diff"
 "river" = "mosart"
 "mosart" = "mosart"
 "land ice" = "mpas-albany-landice"
+"mpas-albany-landice" = "mpas-albany-landice"
+"mpas-seaice" = "mpas-seaice"
+"mam4xx" = "eamxx"
+"homme standalone" = "homme"
 "homme" = "homme"
 "omega" = "omega"
 
