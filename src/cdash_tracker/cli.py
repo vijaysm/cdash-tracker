@@ -73,8 +73,8 @@ def build_parser():
                     help="have Claude review each cause group's cause and attribution (auto: when ANTHROPIC_API_KEY "
                          "is set; default)")
     ap.add_argument("--review-model", default="claude-sonnet-5-5", help="model for --review (default: claude-sonnet-5-5)")
-    ap.add_argument("--review-max", type=int, default=60,
-                    help="review at most this many cause groups, largest and newest first (default: 60)")
+    ap.add_argument("--review-max", type=int, default=80,
+                    help="review at most this many cause groups, largest and newest first (default: 80)")
     ap.add_argument("--rerun-url", default="",
                     help="page that starts a new analysis (e.g. the GitHub workflow page); the site shows a "
                          "'Re-run analysis' button linking to it and the status of its latest run")

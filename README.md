@@ -184,7 +184,7 @@ start runs themselves: that would need a GitHub token stored in the browser.
 With the repository secret `ANTHROPIC_API_KEY` set (Settings > Secrets and
 variables > Actions), each run asks Claude (`claude-sonnet-5-5` by default) for
 a second opinion on every cause group, largest and newest first (up to
-`--review-max`, default 60).  Claude is shown what the tracker saw: up to three
+`--review-max`, default 80).  Claude is shown what the tracker saw: up to three
 representative failures with their log digests, pass/fail timelines and onset
 ranges, the tracker's cause and responsible change with its evidence for and
 against, the candidate changes with their descriptions and the parts of their

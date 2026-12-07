@@ -50,7 +50,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy2.outputs.page_url }}
     env:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       # optional: with this secret set, Claude reviews each cause group (see review.py)
@@ -131,6 +131,17 @@ jobs:
         with:
           path: data
 
+      # GitHub's Pages service now and then fails with "Fetching artifact metadata failed";
+      # the reports are already saved on the data branch, so try the deploy once more.
       - id: deploy
         if: ${{ !inputs.probe }}
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - name: Wait before retrying the Pages deploy
+        if: ${{ !inputs.probe && steps.deploy.outcome == 'failure' }}
+        run: sleep 90
+
+      - id: deploy2
+        if: ${{ !inputs.probe && steps.deploy.outcome == 'failure' }}
         uses: actions/deploy-pages@v4
