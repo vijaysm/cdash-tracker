@@ -1,0 +1,36 @@
+name: Probe test output
+
+# Samples what CDash reports for baseline DIFFs and namelist failures on one day
+# and pushes the findings to the throwaway branch "probe-data".
+
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "CDash testing day (YYYY-MM-DD)"
+        required: true
+      cdash:
+        description: "CDash server"
+        default: "https://my.cdash.org"
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Probe
+        run: python tools/probe_tests.py --cdash "${{ inputs.cdash }}" --date "${{ inputs.date }}" --out pub 2>&1 | tee pub.log
+      - name: Push findings to the probe-data branch
+        run: |
+          cp pub.log pub/ && cd pub
+          git init -q -b probe-data
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -q -m "Probe of CDash test output"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" probe-data
