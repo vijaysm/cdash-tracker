@@ -23,9 +23,10 @@ def run_cli(mock_url, tmp_path):
     from cdash_tracker.cli import build_parser, load_profile
     from cdash_tracker.core import run
 
-    def _run(*extra, profile="e3sm"):
+    def _run(*extra, profile="e3sm", clone=False):
         argv = ["--profile", profile, "--date", "2026-12-03", "--ref", "2026-12-02", "--cdash-url", mock_url,
-                "--no-cache", "--no-clone", "--out", str(tmp_path / "out"), *extra]
+                "--no-cache", "--out", str(tmp_path / "out"), "--cache-dir", str(tmp_path / "cache"),
+                *([] if clone else ["--no-clone"]), *extra]
         args = build_parser().parse_args(argv)
         prof = load_profile(args)
         prof.github_api = mock_url

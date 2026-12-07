@@ -164,6 +164,37 @@ class CDash:
                 }
         return out
 
+    def day_namelists(self, date: str, cache=False) -> dict:
+        """Tests that ran but whose namelists differ from the baseline (CDash counts them as passed, details
+        'NLFAIL'). -> {build id: {test name: test}}; {} when the server cannot answer."""
+        url = self.url("queryTests.php", project=self.project, date=date, filtercount=1, showfilters=1,
+                       field1="details", compare1=63, value1="NLFAIL", limit=200000)
+        try:
+            data = self.http.get_json(url, cache=cache)
+        except Exception:  # noqa: BLE001 - optional information
+            return {}
+        out = {}
+        for t in data.get("builds", []):
+            mb = re.search(r"(\d+)", str(t.get("buildSummaryLink", "")))
+            if not mb or "nlfail" not in str(t.get("details", "")).lower():
+                continue
+            link = str(t.get("testDetailsLink") or "")
+            mt = re.search(r"tests?/(\d+)", link)
+            out.setdefault(int(mb.group(1)), {})[t.get("testname", "")] = {
+                "status": t.get("status") or "", "url": f"{self.base}/{link.lstrip('/')}" if link else "",
+                "btid": int(mt.group(1)) if mt else 0}
+        return out
+
+    def revision_from_tests(self, build) -> str | None:
+        """The source revision CIME prints in every test's output, read from one of the build's tests."""
+        from . import baseline
+        for t in list((build.get("tests") or {}).values())[:2] + list((build.get("nl_tests") or {}).values())[:1]:
+            if t.get("btid"):
+                rv = baseline.model_version(self.test_output(t["btid"]))
+                if rv:
+                    return rv
+        return None
+
     def build_files(self, build_id: int) -> list:
         """Files uploaded with a build: [{id, name, size, sha1sum}] (CDash 5 GraphQL), or []."""
         d = self.gql('{ build(id: "%d") { files(first: 50) { edges { node { id name size sha1sum } } } } }' % build_id)

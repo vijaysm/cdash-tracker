@@ -18,6 +18,20 @@ def _md_review(v) -> str:
     return f"{t}: {v['cause']}{', ' + v['culprit'] if v.get('culprit') else ''} ({v['confidence']}). {v.get('summary', '')}"
 
 
+def _md_namelists(res: dict) -> list[str]:
+    nl = res.get("namelists") or {}
+    if not nl.get("groups"):
+        return []
+    L = ["", f"## Namelist changes ({nl['tests']} tests, {nl['new']} new)", "",
+         "| Build | File | Variables | Tests | Since | Candidate changes |", "|---|---|---|---|---|---|"]
+    for g in nl["groups"][:40]:
+        vs = ", ".join(f"`{v['var']}` ({v['how']})" for v in g["variables"][:6]) + (" ..." if len(g["variables"]) > 6 else "")
+        cand = "; ".join(f"{c['id']} ({', '.join(c['why'])})" for c in g["candidates"]) or "-"
+        L.append(f"| {g['site']} / {g['buildname']} | `{g['file']}` | {vs or '-'} | {g['n_tests']} | "
+                 f"{g['since'] if g['known'] else 'before the window'} | {cand} |")
+    return L
+
+
 def to_markdown(res: dict, max_list: int = 60) -> str:
     m, ch, c = res["meta"], res["changes"], res["meta"]["counts"]
     L = [f"# {m['project']} CDash failures: {m['date']} vs {m['ref']}", ""]
@@ -47,6 +61,7 @@ def to_markdown(res: dict, max_list: int = 60) -> str:
                      f"{cell(_md_review(g.get('review')))} |")
         if len(gs) > 30:
             L.append(f"\n{len(gs) - 30} more cause groups are in the HTML and JSON reports.")
+    L += _md_namelists(res)
     if res["rollup"]:
         L += ["", "## Changes named or listed as candidates", "", "| Change | Author | Branch | Named for / candidate in | Sites |", "|---|---|---|---|---|"]
         for r in res["rollup"][:15]:

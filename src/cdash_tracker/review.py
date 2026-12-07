@@ -33,7 +33,7 @@ from pathlib import Path
 
 from .patterns import signature
 
-PROMPT_VERSION = 1
+PROMPT_VERSION = 2
 DEFAULT_MODEL = "claude-sonnet-5-5"
 VERDICTS = ("agree", "partly", "disagree", "uncertain")
 CAUSES = ("code", "expected", "suspected", "machine", "input", "intermittent", "resource", "preexisting",
@@ -171,6 +171,9 @@ def build_case(res: dict, g: dict, patches: dict) -> tuple[str, dict, list[str]]
               "Tracker's suspects: " + ("; ".join(f"{s['id']} score {s['score']:.1f} ({', '.join(s.get('why') or [])}"
                                                    f"{'; against: ' + ', '.join(s['against']) if s.get('against') else ''})"
                                                    for s in (f.get("suspects") or [])[:3]) or "none"),
+              *(["Baseline facts from CDash: " + "; ".join(f["baseline_notes"])] if f.get("baseline_notes") else []),
+              *(["The range starts at the commit where the baselines were last regenerated, not at a passing build."]
+                if on.get("from_bless") else []),
               "Log digest:", "```", _clip(f.get("digest") or (f.get("error") or {}).get("line") or
                                           "(no log digest; logs not available)", 2600), "```", ""]
     rng_ids = list(dict.fromkeys(c for f in members for c in (ranges.get(f.get("range") or "") or {}).get("changes", [])))

@@ -14,7 +14,7 @@ from . import __version__
 from .cdash import CDash
 from .github import GitHub, github_token
 from .http import Http
-from . import attribution, digest
+from . import attribution, baseline, digest
 import json
 import threading
 from .gitlocal import LocalGit
@@ -55,8 +55,10 @@ def collect_day(cdash: CDash, date: dt.date, today: dt.date, opts, only_keys=Non
             keep[key] = b
 
     day = cdash.day_failures(date.isoformat(), opts.include_notrun, cache)
+    nl = cdash.day_namelists(date.isoformat(), cache) if getattr(opts, "namelists", True) else {}
 
     def fill(b):
+        b["nl_tests"] = nl.get(b["id"], {})
         got = (day or {}).get(b["id"], {})
         notrun = {n for n, t in got.items() if re.sub(r"[\s_]", "", str(t["status"]).lower()) == "notrun"}
         tests = {n: t for n, t in got.items() if n not in notrun or opts.include_notrun}
@@ -312,6 +314,7 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
                   key=lambda f: (order[f["category"]], not (f["onset"] or {}).get("known")))
     want = want[: max(0, opts.max_logs)]
     got_output, saved, per_slot = [0], [0], Counter()
+    hint_rev = {}  # build index -> revision printed in a test's output
     info_of = {id(f): info for f, info in zip(failures, infos)}
 
     def read_log(f):
@@ -326,6 +329,11 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
             (d / (re.sub(r"[^\w.\-]+", "_", f"{f['site']}__{f['test']}")[:150] + ".txt")).write_text(out)
         f["error"] = profile.error_signature(out)
         f["log_path"], f["missing"] = attribution.log_path(out), attribution.missing_files(out)
+        bl = baseline.parse(out)
+        if bl["model_version"] and not hint_rev.get(f["build"]):
+            hint_rev[f["build"]] = bl["model_version"]
+        f["baseline"] = {k: v for k, v in bl.items() if v and k != "model_version"}
+        f["baseline_notes"] = baseline.describe(bl)
         e = f["error"]
         if e:
             info_of[id(f)]["log_files"] = e.pop("tokens", set())
@@ -354,7 +362,11 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
         notes.append("No repository configured, so failures are diffed but not attributed.")
 
     # ---- onset build pairs: each current failure's, and every onset of the same test on other builds
+    pair_override = {}  # id(failure) -> (pseudo build at the bless commit, first failing build that contains it)
+
     def pair_of(f):
+        if id(f) in pair_override:
+            return pair_override[id(f)]
         o = f["onset"]
         if not o or not o["known"]:
             return None
@@ -386,6 +398,44 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
         pr = pair_of(f)
         if pr:
             main_pairs[(pr[0]["id"], pr[1]["id"])] = pr
+
+    # ---- namelist differences (NLFAIL: the test passes, so it is not among the failures)
+    nl_items = []
+    for key, c in cur.items():
+        for name, t in c.get("nl_tests", {}).items():
+            tl = ""
+            for d in days:
+                b = build_on(d, key, ident(c))
+                tl += "." if not b else "L" if name in b.get("nl_tests", {}) else "F" if name in b["tests"] else \
+                    "N" if name in b["notrun_tests"] else "P"
+            i = len(tl) - 1
+            while i > 0 and tl[i - 1] in "LFN.":  # the current run of differing (or unknown) reports
+                i -= 1
+            first = next((k for k in range(i, len(tl)) if tl[k] == "L"), len(tl) - 1)
+            good = next((k for k in range(first - 1, -1, -1) if tl[k] == "P"), None)
+            pair = None
+            if good is not None:
+                pair = (build_on(days[good], key, ident(c)), build_on(days[first], key, ident(c)))
+                main_pairs.setdefault((pair[0]["id"], pair[1]["id"]), pair)
+            nl_items.append({"key": key, "test": name, "site": c["site"], "buildname": c["buildname"], "url": t["url"],
+                             "btid": t["btid"], "timeline": tl, "since": days[first].isoformat(),
+                             "known": good is not None, "new": first == len(tl) - 1 and good is not None,
+                             "streak": sum(1 for ch in tl[first:] if ch == "L"), "pair": pair, "files": {}})
+    o_nl = {(k, n) for k, b in old.items() for n in b.get("nl_tests", {})}
+    c_nl = {(k, n) for k, b in cur.items() for n in b.get("nl_tests", {})}
+    nl_gone = sorted(f"{k.split(' | ', 1)[1]} :: {n}" for k, n in o_nl - c_nl if k in cur)
+
+    def read_nl(it):
+        if it["btid"]:
+            bl = baseline.parse(cdash.test_output(it["btid"]))
+            it["files"], it["bless"] = bl["namelists"], (bl["bless_sha"], bl["bless_date"])
+            c = cur[it["key"]]
+            if bl["model_version"] and not c.get("revision"):
+                c["revision"], c["revision_from"] = bl["model_version"], "test output"
+
+    if nl_items:
+        with ThreadPoolExecutor(max_workers=opts.jobs) as ex:
+            list(ex.map(read_nl, nl_items[: max(0, getattr(opts, "max_nl_logs", 120))]))
     for lst in peer_onsets.values():
         for p in lst:
             k = (p["pair"][0]["id"], p["pair"][1]["id"])
@@ -406,7 +456,20 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
             if x.get("revision") and abs((x.get("start") or 0) - (b.get("start") or 0)) <= 6 * 3600:
                 b["revision"], b["revision_from"] = x["revision"], x["id"]
                 break
-    # still none: read it from the start of the build's uploaded log archive (CIME logs record model_version)
+    # still none: the revision CIME prints in every test's output (one small request per build)
+    for bi, rv in hint_rev.items():
+        c = cur.get(builds[bi]["key"])
+        if c is not None and not c.get("revision"):
+            c["revision"], c["revision_from"] = rv, "test output"
+    lacking = [b for b in need.values() if not b.get("revision") and (b.get("tests") or b.get("nl_tests"))]
+    if lacking:
+        with ThreadPoolExecutor(max_workers=opts.jobs) as ex:
+            revs = list(ex.map(cdash.revision_from_tests, lacking))
+        for b, rv in zip(lacking, revs):
+            if rv:
+                b["revision"], b["revision_from"] = rv, "test output"
+        print(f"revisions from test output: {sum(1 for r in revs if r)} of {len(lacking)}", file=sys.stderr)
+    # then the start of the build's uploaded log archive (CIME logs record model_version)
     lacking = [b for b in need.values() if not b.get("revision")][: max(0, opts.max_archive_revisions)]
     if lacking and not opts.no_digest:
         with ThreadPoolExecutor(max_workers=min(4, opts.jobs)) as ex:
@@ -430,6 +493,48 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
             lg = None
             notes.append("Could not fetch the commit graph locally; ranges come from the GitHub API and the "
                          "'passes on another machine' check is skipped.")
+
+    # ---- baselines regenerated after the last passing build bound the changes that can explain a DIFF:
+    #      everything up to the bless commit is already in the baselines.
+    n_bless = 0
+    if lg:
+        def rev_of(b):
+            if "start_iso" not in b:
+                cdash.build_info(b)
+            if not b.get("revision"):
+                b["revision"] = cdash.revision_from_tests(b)
+            return b.get("revision")
+
+        for f in failures:
+            bl = f.get("baseline") or {}
+            S = bl.get("bless_sha")
+            if f["category"] == "fixed" or f["kind"] != "diff" or not S or not lg.has(S):
+                continue
+            o, key = f["onset"], builds[f["build"]]["key"]
+            pr = pair_of(f)
+            if pr and pr[0].get("revision") and lg.is_ancestor(S, pr[0]["revision"]):
+                continue  # blessed before the last passing build: the usual range already starts later
+            start = dt.date.fromisoformat(o["day"]) if o["known"] else days[0]
+            head = None
+            for d in days:
+                b = build_on(d, key, f["ident"]) if d >= start else None
+                if b and f["test"] in b["tests"] and rev_of(b) and lg.is_ancestor(S, b["revision"]):
+                    head = b
+                    break
+            if not head:
+                continue
+            between = lg.commits_between(S, head["revision"])
+            if between is None or len(between) > 400:
+                continue  # blessed long ago: too many changes to examine one by one
+            pseudo = {"id": f"bless-{S[:10]}", "revision": S, "builddate": bl.get("bless_date", ""), "start": None,
+                      "buildname": head["buildname"], "site": head["site"], "group": head["group"], "start_iso": ""}
+            pair_override[id(f)] = (pseudo, head)
+            main_pairs[(pseudo["id"], head["id"])] = (pseudo, head)
+            f["onset"] = {**o, "known": True, "day": head["day"].isoformat(), "good_day": bl.get("bless_date", ""),
+                          "from_bless": True, "bless_sha": S, "was_known": o["known"]}
+            n_bless += 1
+        if n_bless:
+            print(f"DIFF ranges bounded by the last bless: {n_bless}", file=sys.stderr)
 
     ranges, raw = {}, {}
 
@@ -521,6 +626,51 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
     for r in ranges.values():
         r["changes"] = list(dict.fromkeys(alias.get(k, k) for k in r["changes"]))
     used = {k for k in alias.values()}
+
+    # ---- namelist differences: group by build, file and variables; candidates are the changes in the onset
+    #      range whose diff mentions a variable, or that declare a namelist change
+    for f in failures:  # failing tests whose output also shows a namelist difference
+        nlf = (f.get("baseline") or {}).get("namelists")
+        if nlf and f["category"] != "fixed":
+            pr = pair_of(f)
+            nl_items.append({"key": builds[f["build"]]["key"], "test": f["test"], "site": f["site"],
+                             "buildname": f["buildname"], "url": f["url"], "timeline": f["timeline"],
+                             "since": f["onset"]["day"], "known": f["onset"]["known"], "new": f["category"] == "new",
+                             "streak": 0, "pair": pr, "files": nlf, "failing": True})
+    nl_groups = {}
+    for it in nl_items:
+        rk = main_rk.get((it["pair"][0]["id"], it["pair"][1]["id"])) if it.get("pair") else None
+        rng = ranges.get(rk or "") or {}
+        for fname, vs in (it["files"] or {"(not read)": []}).items():
+            names = tuple(sorted(v["var"] for v in vs))
+            g = nl_groups.setdefault((it["site"], it["buildname"], fname, names), {
+                "site": it["site"], "buildname": it["buildname"], "file": fname, "variables": vs, "tests": [],
+                "since": it["since"], "known": it["known"], "new": 0, "failing": 0, "range": rk, "candidates": []})
+            g["tests"].append({"test": it["test"], "url": it["url"], "timeline": it["timeline"], "since": it["since"]})
+            g["new"] += bool(it["new"])
+            g["failing"] += bool(it.get("failing"))
+            if it["since"] < g["since"] or not g["range"]:
+                g["since"], g["known"], g["range"] = min(it["since"], g["since"]), it["known"], g["range"] or rk
+            if rng and not g["candidates"]:
+                cands = []
+                for cid in rng.get("changes", []):
+                    chg = changes.get(alias.get(cid, cid))
+                    if not chg:
+                        continue
+                    text = "\n".join((chg.get("patches") or {}).values())
+                    hit = [n for n in names if re.search(r"\b" + re.escape(n) + r"\b", text)]
+                    lab = " ".join(chg.get("labels") or []).lower()
+                    why = ([f"its diff mentions {', '.join(hit[:3])}"] if hit else []) + \
+                        (["declares a namelist change"] if re.search(r"\bnml\b|namelist|\bnl\b", lab) else [])
+                    if why:
+                        cands.append({"id": chg["id"], "why": why, "score": 3 * bool(hit) + 1 * (len(why) > bool(hit))})
+                g["candidates"] = sorted(cands, key=lambda c: -c["score"])[:4]
+    namelists = {"groups": sorted(nl_groups.values(), key=lambda g: (-g["new"], g["site"], g["buildname"], g["file"])),
+                 "tests": len({(i["key"], i["test"]) for i in nl_items}), "new": sum(1 for i in nl_items if i["new"]),
+                 "gone": nl_gone}
+    for g in namelists["groups"]:
+        g["n_tests"] = len(g["tests"])
+        used.update(c["id"] for c in g["candidates"])
 
     # ---- score every change in each failure's onset range
     scored = {}
@@ -651,6 +801,7 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
                        "missing_today": sum(b["status"] == "missing-today" for b in builds)},
         },
         "builds": builds, "ranges": ranges, "changes": changes, "failures": failures, "rollup": [],
+        "namelists": namelists,
     }
     analyze_causes(res, profile)
     mode = getattr(opts, "review", "off")
@@ -742,6 +893,10 @@ def analyze_causes(res: dict, profile: Profile) -> None:
         quote = f" Test output: \"{err['line']}\"" if err.get("line") else ""
         logp = f" The full error is in {f['log_path']} on {f['site']}." if f.get("log_path") else ""
         since = f"Failing since {o['day']} (last passed {o['good_day']})" if o["known"] else ""
+        if o.get("from_bless"):  # the range starts at the bless commit, not at a passing build
+            since = (f"Differs since {o['day']} from the baselines regenerated on {o['good_day']} (at "
+                     f"{o['bless_sha'][:10]}), so only changes merged after that commit can explain it")
+        bnotes = [n for n in f.get("baseline_notes") or [] if not n.startswith("baselines last blessed")]
         ctype, group, why, action = "unknown", f"{f['site']}: {err.get('line') or f['kind']}", "", hints.get("cause_unknown", "")
         key = (f["build"], o["day"])
         n_start = start.get(key, 0)
@@ -866,6 +1021,8 @@ def analyze_causes(res: dict, profile: Profile) -> None:
         if elsewhere_old and ctype in ("code", "expected", "suspected", "unknown"):
             why += (f" The same test was already failing before the window on {', '.join(elsewhere_old[:4])}, "
                     "possibly for another reason.")
+        if bnotes and f["kind"] in ("diff", "nml"):
+            why += " CDash output: " + "; ".join(bnotes[:2]) + "."
         why = (why + quote + logp).strip()
         if ctype == "code":
             action = (f["hint"] or hints.get("unknown", "")) + (

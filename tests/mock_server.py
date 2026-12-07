@@ -28,6 +28,16 @@ TESTS={101:[T("SMS_P4.ne4pg2_oQU480.F2010.chrysalis_intel")],102:[T("ERP_Ld3.ne4
  302:[T("ERP_Ld3.ne4pg2_oQU480.WCYCL1850.pm-cpu_gnu"),T("SMS.ne30_ne30.F2010.pm-cpu_gnu")],303:[T("shoc_tests_ut_np1","Failed","shoc_tests: Assertion `npbl > 0' failed")],
  306:[T("SMS.ne4pg2_oQU480.F2010.bebop_gnu","Failed during RUN",NODE),T("ERS.f09_g16.I1850ELM.bebop_gnu","Failed during RUN",NODE),T("SMS.T62_oQU120.CMPASO-NYF.bebop_gnu","Failed during RUN",NODE),
       T("ERP.ne4pg2_oQU480.F2010.bebop_gnu"),T("SMS.r05_r05.RMOSGPCC.bebop_gnu"),T("ERS.ne11_oQU240.WCYCL1850.bebop_gnu")],305:[T("SMS.ne4pg2_oQU480.F2010-SCREAMv1.frontier_craygnu-hipgpu")]}
+NLOUT=("2026-12-03 01:00:00: CREATE_NEWCASE PASSED for test 'X'.\ne3sm model version found: bbbbbbbbbb\n ---------------------------------------------------\n"
+       "2026-12-03 01:02:18: NLCOMP\nComparison failed between '/scratch/X/CaseDocs/mpaso_in' with '/baselines/master/X/CaseDocs/mpaso_in'\n"
+       "  missing variable: 'config_old_knob'\n  BASE: config_gm = 0\n  COMP: config_gm = 1\n\n ---------------------------------------------------\n"
+       "2026-12-03 01:05:59: SHAREDLIB_BUILD PASSED for test 'X'.\n  Most recent bless: sha:%s date:2026-11-20_10:14:46\n" % ("9"*40))
+def NL(n,out=NLOUT):
+    i=5000+len(OUTPUT); OUTPUT[i]=out
+    return {"name":n,"id":i}
+# namelist differences (CDash: Passed, details "Completed (NLFAIL)"): one new on chrysalis, one long-standing on pm-cpu
+NLTESTS={301:[NL("SMS.T62_oQU240.GMPAS-NYF.chrysalis_intel"),NL("ERS.T62_oQU240.GMPAS-NYF.chrysalis_intel")],
+         102:[NL("SMS.ne30_oECv3.A_WCYCL1850.pm-cpu_gnu")],202:[NL("SMS.ne30_oECv3.A_WCYCL1850.pm-cpu_gnu")],302:[NL("SMS.ne30_oECv3.A_WCYCL1850.pm-cpu_gnu")]}
 REV={101:D_,102:C,103:D_,201:A,301:B,202:C,302:C,203:A,303:B,204:A,305:B,206:A,306:B}
 def commit(sha,msg,login,merge=True):
     return {"sha":sha,"parents":[{}]*(2 if merge else 1),"author":{"login":login},"commit":{"message":msg,"author":{"name":login},"committer":{"date":"2026-12-02T20:00:00Z"}}}
@@ -134,7 +144,10 @@ class H(BaseHTTPRequestHandler):
         elif re.search(r"/builds/301/files/9$",p):
             self.send_response(200); self.send_header("Content-Type","application/gzip"); self.end_headers(); self.wfile.write(ARCHIVE); return
         elif p.endswith("/api/v1/queryTests.php"):
-            if not LEGACY_ONLY[0] and q.get("value1",["Failed"])[0]!="Failed": out={"builds":[]}
+            if not LEGACY_ONLY[0] and q.get("field1",[""])[0]=="details":
+                out={"builds":[{"testname":t["name"],"site":b["site"],"group":group_of(b),"buildName":b["buildname"],"details":"Completed (NLFAIL)\n",
+                     "buildSummaryLink":"builds/%d"%b["id"],"testDetailsLink":"tests/%d"%t["id"],"status":"Passed"} for b in DAYS.get(q["date"][0],[]) for t in NLTESTS.get(b["id"],[])]}
+            elif not LEGACY_ONLY[0] and q.get("value1",["Failed"])[0]!="Failed": out={"builds":[]}
             elif not LEGACY_ONLY[0]:
                 out={"builds":[{"testname":t["name"],"site":b["site"],"group":group_of(b),"buildName":b["buildname"],"details":t["details"]+"\n",
                      "buildSummaryLink":"builds/%d"%b["id"],"testDetailsLink":"tests/%d"%test_id(t),"status":"Failed"} for b in DAYS.get(q["date"][0],[]) for t in TESTS.get(b["id"],[])]}
