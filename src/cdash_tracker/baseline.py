@@ -86,6 +86,18 @@ def parse(text: str) -> dict:
     }
 
 
+def bless_epoch(b: dict):
+    """The bless time as an epoch, reading the printed local time as if it were UTC; None when absent."""
+    import datetime as dt
+    if not b.get("bless_date"):
+        return None
+    try:
+        t = dt.datetime.fromisoformat(f"{b['bless_date']}T{b.get('bless_time') or '00:00:00'}")
+    except ValueError:
+        return None
+    return t.replace(tzinfo=dt.timezone.utc).timestamp()
+
+
 def _num(s: str) -> bool:
     try:
         float(s)

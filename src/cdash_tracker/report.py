@@ -30,6 +30,8 @@ def _md_health(res: dict) -> list[str]:
     if h["no_merge_diffs"]:
         L.append("- New DIFFs with no merged change (flaky, or a machine that reported late): "
                  + ", ".join(f"{x['site']} / {x['buildname']} ({x['n']})" for x in h["no_merge_diffs"]))
+    if h.get("bless"):
+        L.append("- Bless status of today's DIFFs: " + ", ".join(f"{n} {k}" for k, n in h["bless"].items()))
     if h["resolved_diffs"]:
         L.append("- DIFFs that are gone: " + ", ".join(f"{n} {k}" for k, n in h["resolved_diffs"].items()))
     if h["stale"]:

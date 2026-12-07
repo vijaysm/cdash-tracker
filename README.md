@@ -197,6 +197,63 @@ start runs themselves: that would need a GitHub token stored in the browser.
   when nothing in this site's own onset range is a candidate; otherwise it is
   attributed normally and the older failures are mentioned.
 
+## Baselines, namelists and blessing
+
+CIME prints in every test's CDash output when its baselines were last
+regenerated (`Most recent bless: sha:... date:...`), which namelist files and
+variables differ from the baseline, and cprnc's per-field results.  The tracker
+reads these (`baseline.py`) and uses them four ways:
+
+* **Bless-bounded ranges.**  Baselines regenerated at commit S already contain
+  everything up to S.  When a DIFF is seen by a build that started after the
+  bless, the range of changes that can explain it starts at S, not at the last
+  passing build; earlier changes are no longer suspects.
+* **Bless status** of every current DIFF: blessed since the last run (it should
+  pass next time), still differing after a bless, not blessed yet, or overdue
+  (two days or more).  No ticket system is needed for this.
+* **Namelist changes.**  A test whose namelists differ still passes on CDash
+  ("NLFAIL"), so it is not among the failures.  The *Namelist changes* tab lists
+  them per build and namelist file, with the variables, since when, and the
+  changes in the onset range whose diff mentions a variable or that declare a
+  namelist change.
+* **What differs.**  The number of differing fields and the largest normalized
+  RMS, or that only the list of output fields changed, are shown on the failure
+  and given to the model review.
+
+## Release view
+
+With a `[release]` table in the profile (E3SM: `next` to `master`), the report
+has a tab listing every change merged into the integration branch in the last
+week: when it went in, whether and when it reached the release branch, the
+impact its merge message states, and the gate.  Changes outside the fast-track
+paths must be tested on the integration branch on each required site first;
+"tested" means a build there whose revision contains the change and that
+started before the change reached the release branch.  Each row also shows the
+failures the tracker named the change for.
+
+## Dashboard health
+
+The Summary tab opens with the state of the dashboard itself: (test, build)
+pairs persisting / new / resolved by BUILD, FAIL and DIFF; the bless status of
+today's DIFFs; how DIFFs that are gone went away (blessed, reverted, or
+neither); new DIFFs with no merged change; builds that stopped reporting; tests
+not completed; coverage against the profile's target.  Every failure carries its
+streak of consecutive failing reports and how often it failed in the last seven.
+
+## Scoped profiles
+
+A profile can extend another and state only what differs:
+
+    extends = "e3sm"
+    [scope]
+    title = "EAMxx"
+    rules = [{ group = '^E3SM_EAMXX$' }, { group = '^E3SM_MustPass', test = '(?i)eamxx' }]
+    [coverage]
+    target = 90
+
+`cdash-tracker --profile e3sm-eamxx` reports only those builds and tests;
+`--test REGEX` narrows any run by test name.
+
 ## Model review (optional)
 
 With a model configured, each run asks it for a second opinion on every cause
@@ -247,6 +304,14 @@ GitHub Actions is one way to run it.  On any machine with Python 3.11 and git:
 `public_html` folder served by the machine's web server.  The cache
 (`~/.cache/cdash-tracker`: CDash answers of past days, log digests, the commit
 graph, model reviews) makes later runs short.
+
+The digest also adopts the triage rules of E3SM-Project/automation's EAMxx
+report: the message the aborting rank printed just before `MPI_Abort`, floods
+of one repeated warning, how far the atmosphere got, jobs killed after the model
+had finished, what a failed `COMPARE_*` phase means for each test type (ERS:
+the restart does not match; PEM: results change with the task count; ...) with
+the number of differing fields, and disk-full, file-system, module and MPI
+network errors as machine problems.
 
 Besides build and run logs, the digest reads what CIME reports only in
 `TestStatus.log`: the exception at the end of a Python traceback (with the frame

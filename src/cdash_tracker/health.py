@@ -39,6 +39,29 @@ def build_health(res_builds, failures, ranges, days, by_ident, ident_of, cur, ol
         if f["category"] != "fixed":
             f.update(streak_of(f["timeline"]))
 
+    # Bless status of every current baseline DIFF, from the bless date CIME prints (no ticket system needed):
+    #   blessed      baselines regenerated after this build started: it should pass on its next run
+    #   still-diffs  regenerated since the difference appeared, and builds started after that still differ
+    #   not-blessed  not regenerated since the difference appeared (overdue after two days)
+    bless = Counter()
+    for f in failures:
+        bl = f.get("baseline") or {}
+        if f["category"] == "fixed" or f["kind"] not in ("diff", "nml"):
+            continue
+        b = cur.get(res_builds[f["build"]]["key"]) or {}
+        be, o = baseline.bless_epoch(bl), f.get("onset") or {}
+        age = (date - dt.date.fromisoformat(o["day"])).days if o.get("day") else None
+        if be and b.get("start") and be > b["start"]:
+            state = "blessed"
+        elif o.get("from_bless") or (be and o.get("known") and not o.get("from_bless") and bl["bless_date"] > o["day"]):
+            state = "still-diffs"
+        elif not bl.get("bless_date") and not bl:
+            state = "unknown"
+        else:
+            state = "overdue" if (age or 0) >= 2 or not o.get("known") else "not-blessed"
+        f["bless_state"] = {"state": state, "date": bl.get("bless_date", ""), "age": age}
+        bless[state] += 1
+
     today = {ident_of(b) for b in cur.values()}
     last_seen = {}
     for d in days[:-1]:
@@ -96,7 +119,7 @@ def build_health(res_builds, failures, ranges, days, by_ident, ident_of, cur, ol
     unexplained = Counter((f["site"], f["buildname"]) for f in gone if (f.get("resolution") or {}).get("how") == "unexplained")
     return {
         "matrix": matrix, "stale": stale[:40], "not_completed": not_completed[:40], "no_merge_diffs": suspicious,
-        "resolved_diffs": dict(how),
+        "resolved_diffs": dict(how), "bless": dict(bless),
         "unexplained": [{"site": s, "buildname": b, "n": n,
                          "tests": sorted(f["test"] for f in gone if (f["site"], f["buildname"]) == (s, b)
                                          and (f.get("resolution") or {}).get("how") == "unexplained")[:6]}

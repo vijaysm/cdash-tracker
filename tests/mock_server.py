@@ -9,7 +9,9 @@ from http.server import BaseHTTPRequestHandler, HTTPServer
 from urllib.parse import urlparse, parse_qs
 A,B,C="a"*40,"b"*40,"c"*40
 def build(i,site,name,fail,group="E3SM_Baselines"):
-    return {"id":i,"site":site,"buildname":name,"builddate":"2026-12-0%d"%(i//100),"test":{"fail":fail,"notrun":0,"pass":50},"compilation":{"error":0}}
+    import calendar
+    return {"id":i,"site":site,"buildname":name,"builddate":"2026-12-0%d"%(i//100),"test":{"fail":fail,"notrun":0,"pass":50},"compilation":{"error":0},
+            "builddatefull":calendar.timegm((2026,12,i//100,6,0,0))}  # every build starts at 06:00 UTC
 D_="d"*40
 DAYS={"2026-12-01":[build(101,"chrysalis","e3sm_integration_next_intel",1),build(102,"pm-cpu","e3sm_developer_master_gnu",1),build(103,"mappy","scream_unified_next",0,"E3SM_SCREAM")],
       "2026-12-02":[build(201,"chrysalis","e3sm_integration_next_intel",2),build(202,"pm-cpu","e3sm_developer_master_gnu",1),build(203,"mappy","scream_unified_next",0,"E3SM_SCREAM"),build(204,"anvil","e3sm_integration_next_gnu",1),build(206,"bebop","e3sm_integration_next_gnu",0)],

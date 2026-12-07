@@ -73,7 +73,7 @@ def test_bless_commit_bounds_the_range_of_a_diff(run_cli, monkeypatch):
     monkeypatch.setattr(core, "LocalGit", FakeGit)
     tid = next(i for i, o in mock_server.OUTPUT.items() if "BASELINE master FAILED for test 'ERS_Ld5'" in o)
     monkeypatch.setitem(mock_server.OUTPUT, tid, mock_server.OUTPUT[tid] +
-                        f"\n  Most recent bless: sha:{S} date:2026-12-02_22:00:00\n")
+                        f"\n  Most recent bless: sha:{S} date:2026-12-02_18:00:00\n")
     res, _, _ = run_cli(clone=True)
     f = next(f for f in res["failures"] if f["test"].startswith("ERS_Ld5.T62_oQU240.GMPAS-IAF"))
     assert f["onset"]["from_bless"] and f["onset"]["good_day"] == "2026-12-02"
@@ -81,3 +81,37 @@ def test_bless_commit_bounds_the_range_of_a_diff(run_cli, monkeypatch):
     assert r["base"] == S and "#7001" not in r["changes"]
     assert all(s["id"] != "#7001" for s in f["suspects"])
     assert "baselines regenerated on 2026-12-02" in f["cause"]["why"]
+
+
+def test_a_build_that_started_before_the_bless_is_not_its_first_failure(run_cli, monkeypatch):
+    """Blessed from the failing night's own commit, in the afternoon after it: that build ran against the old baselines."""
+    import cdash_tracker.core as core
+    B = mock_server.B
+
+    class FakeGit:
+        def __init__(self, *a, **k):
+            self.ok = True
+
+        def fetch(self, branches, since):
+            return True
+
+        def has(self, sha):
+            return True
+
+        def is_ancestor(self, a, b):
+            order = [mock_server.D_, mock_server.A, B]
+            return a in order and b in order and order.index(a) <= order.index(b)
+
+        def commits_between(self, base, head):
+            return mock_server.COMMITS
+
+        head = first_parent = lambda self, *a: None
+
+    monkeypatch.setattr(core, "LocalGit", FakeGit)
+    tid = next(i for i, o in mock_server.OUTPUT.items() if "BASELINE master FAILED for test 'ERS_Ld5'" in o)
+    monkeypatch.setitem(mock_server.OUTPUT, tid, mock_server.OUTPUT[tid] +
+                        f"\n  Most recent bless: sha:{B} date:2026-12-03_15:00:00\n")
+    res, _, _ = run_cli(clone=True)
+    f = next(f for f in res["failures"] if f["test"].startswith("ERS_Ld5.T62_oQU240.GMPAS-IAF"))
+    assert not f["onset"].get("from_bless") and f["cause"]["type"] == "expected"   # the usual range and verdict stand
+    assert f["baseline"]["bless_date"] == "2026-12-03"

@@ -526,10 +526,19 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
             if pr and pr[0].get("revision") and lg.is_ancestor(S, pr[0]["revision"]):
                 continue  # blessed before the last passing build: the usual range already starts later
             start = dt.date.fromisoformat(o["day"]) if o["known"] else days[0]
+            # Baselines are usually regenerated after the nightly run that showed the difference, from the same
+            # commit.  Only a build that started after the bless compares with the new baselines.  The bless time
+            # is the machine's local time with no zone: allow 9 hours, so that a build is never taken for later
+            # than the bless when it was not (a later head only widens the range, which stays correct).
+            blessed_at = baseline.bless_epoch(bl)
             head = None
             for d in days:
                 b = build_on(d, key, f["ident"]) if d >= start else None
-                if b and f["test"] in b["tests"] and rev_of(b) and lg.is_ancestor(S, b["revision"]):
+                if not (b and f["test"] in b["tests"]):
+                    continue
+                if blessed_at is None or not b.get("start") or b["start"] < blessed_at + 9 * 3600:
+                    continue
+                if rev_of(b) and lg.is_ancestor(S, b["revision"]):
                     head = b
                     break
             if not head:
@@ -653,15 +662,18 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
         rk = main_rk.get((it["pair"][0]["id"], it["pair"][1]["id"])) if it.get("pair") else None
         rng = ranges.get(rk or "") or {}
         for fname, vs in (it["files"] or {"(not read)": []}).items():
-            names = tuple(sorted(v["var"] for v in vs))
-            g = nl_groups.setdefault((it["site"], it["buildname"], fname, names), {
-                "site": it["site"], "buildname": it["buildname"], "file": fname, "variables": vs, "tests": [],
+            g = nl_groups.setdefault((it["site"], it["buildname"], fname), {
+                "site": it["site"], "buildname": it["buildname"], "file": fname, "variables": [], "tests": [],
                 "since": it["since"], "known": it["known"], "new": 0, "failing": 0, "range": rk, "candidates": []})
-            g["tests"].append({"test": it["test"], "url": it["url"], "timeline": it["timeline"], "since": it["since"]})
+            g["variables"] += [v for v in vs if v["var"] not in {x["var"] for x in g["variables"]}]
+            names = tuple(v["var"] for v in g["variables"])
+            g["tests"].append({"test": it["test"], "url": it["url"], "timeline": it["timeline"], "since": it["since"],
+                               "known": it["known"]})
             g["new"] += bool(it["new"])
             g["failing"] += bool(it.get("failing"))
-            if it["since"] < g["since"] or not g["range"]:
-                g["since"], g["known"], g["range"] = min(it["since"], g["since"]), it["known"], g["range"] or rk
+            if (it["known"], it["since"]) < (g["known"], g["since"]):  # the earliest start; unknown is earlier still
+                g["since"], g["known"] = it["since"], it["known"]
+            g["range"] = g["range"] or rk
             if rng and not g["candidates"]:
                 cands = []
                 for cid in rng.get("changes", []):
