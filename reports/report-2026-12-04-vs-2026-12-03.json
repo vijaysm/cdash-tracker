@@ -7,8 +7,8 @@
   "cdash_url": "https://my.cdash.org",
   "cdash_project": "E3SM",
   "profile": "builtin:e3sm",
-  "generated": "2026-12-06T18:22:02+00:00",
-  "version": "0.10.0",
+  "generated": "2026-12-07T04:31:55+00:00",
+  "version": "0.12.0",
   "notes": [],
   "api_calls": 697,
   "days": [
@@ -37,9 +37,9 @@
    "input": 2,
    "suspected": 51,
    "expected": 116,
-   "machine": 16,
+   "machine": 17,
    "intermittent": 2,
-   "preexisting": 66,
+   "preexisting": 65,
    "code": 9,
    "resource": 13,
    "unknown": 1
@@ -3066,8 +3066,8 @@
    "n_files": 1,
    "areas": [
     "eamxx",
-    "eam",
-    "homme"
+    "homme",
+    "eam"
    ],
    "sample_files": [
     "components/homme/CMakeLists.txt"
@@ -3480,8 +3480,8 @@
    "n_files": 1,
    "areas": [
     "eamxx",
-    "eam",
-    "homme"
+    "homme",
+    "eam"
    ],
    "sample_files": [
     "components/homme/src/share/cxx/utilities/Hash.cpp"
@@ -3608,8 +3608,8 @@
    "n_files": 1,
    "areas": [
     "eamxx",
-    "eam",
-    "homme"
+    "homme",
+    "eam"
    ],
    "sample_files": [
     "components/homme/cmake/machineFiles/chrysalis.cmake"
@@ -3661,8 +3661,8 @@
    "n_files": 8,
    "areas": [
     "eamxx",
-    "eam",
-    "homme"
+    "homme",
+    "eam"
    ],
    "sample_files": [
     "components/homme/src/preqx/share/prim_state_mod.F90",
@@ -3696,8 +3696,8 @@
    "n_files": 7,
    "areas": [
     "eamxx",
-    "eam",
-    "homme"
+    "homme",
+    "eam"
    ],
    "sample_files": [
     "components/homme/src/share/compose/cedr_local.cpp",
@@ -3730,8 +3730,8 @@
    "n_files": 16,
    "areas": [
     "eamxx",
-    "eam",
     "homme",
+    "eam",
     "shared infrastructure"
    ],
    "sample_files": [
@@ -3810,8 +3810,8 @@
    "n_files": 6,
    "areas": [
     "eamxx",
-    "eam",
-    "homme"
+    "homme",
+    "eam"
    ],
    "sample_files": [
     "components/homme/cmake/machineFiles/cech-bfb.cmake",
@@ -3844,8 +3844,8 @@
    "n_files": 5,
    "areas": [
     "eamxx",
-    "eam",
-    "homme"
+    "homme",
+    "eam"
    ],
    "sample_files": [
     "components/homme/cmake/HommeMacros.cmake",
@@ -4169,7 +4169,7 @@
    "error": {
     "class": "timeout",
     "line": "slurmstepd: error: *** STEP 1340686.0 ON chr-0512 CANCELLED AT 2026-12-04T09:47:28 DUE TO TIME LIMIT *** | srun: got SIGCONT",
-    "phase": "RUN (no final status: the job was probably killed)",
+    "phase": "RUN",
     "others": {
      "run": "2026-12-04 09:47:29: ERROR: RUN FAIL: Command 'srun --mpi=pmi2 -l -n 64 -N 1 --kill-on-bad-exit --cpu_bind=cores -c 2 -m plane=64 /lcrc/group/e3sm/e3smtest/scratch/chrys/SMS_D_Ld40.ne4pg2_oQU480.F2010-EAMxx-MAM4xx-MPASSI.chrysalis_intel.eamxx-L72.JMasterEamxx_"
     },
@@ -4195,7 +4195,7 @@
    },
    "log_path": "/lcrc/group/e3sm/e3smtest/scratch/chrys/SMS_D_Ld40.ne4pg2_oQU480.F2010-EAMxx-MAM4xx-MPASSI.chrysalis_intel.eamxx-L72.JMasterEamxx_mam4xx_long_runtime20261204_075804/run/e3sm.log.1340686.261204-080910",
    "missing": [],
-   "digest": "failed phase: RUN (no final status: the job was probably killed); class: time-limit\n[e3sm.log.1340686.261204-080910:561] slurmstepd: error: *** STEP 1340686.0 ON chr-0512 CANCELLED AT 2026-12-04T09:47:28 DUE TO TIME LIMIT *** | srun: got SIGCONT\n[e3sm.log.1340686.261204-080910:800] (x7) [chr-0512:1602502:0:1602502] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x8b) | double free or corruption (!prev)\n[e3sm.log.1340686.261204-080910:1774] (x3) forrtl: severe (174): SIGSEGV, segmentation fault occurred | Image PC Routine Line Source\n  traceback (same on 2 ranks):\n    Image PC Routine Line Source\n    libpthread-2.28.s 000015554D718990 Unknown Unknown Unknown\n    mca_pml_ucx.so 0000155540DB4350 mca_pml_ucx_recv Unknown Unknown\n    libmpi.so.40.30.8 0000155547417803 MPI_Recv Unknown Unknown\n    e3sm.exe 00000000055D5743 Unknown Unknown Unknown\n    e3sm.exe 00000000054FF625 Unknown Unknown Unknown\n    e3sm.exe 0000000000817A1D seq_map_map 698 seq_map_mod.F90\n    e3sm.exe 00000000005E73E0 prep_ocn_calc_a2x 2113 prep_ocn_mod.F90\n    e3sm.exe 0000000000478825 cime_run 3116 cime_comp_mod.F90\n    e3sm.exe 00000000004A1CD7 cime_driver 153 cime_driver.F90\n    e3sm.exe 0000000000441EFD Unknown Unknown Unknown\n    libc-2.28.so 0000155546DCA865 __libc_start_main Unknown Unknown\n    e3sm.exe 0000000000441E1E Unknown Unknown Unknown\n  (65 follow-on abort/kill lines from other ranks omitted)\nlast model date in cpl.log: 00010121",
+   "digest": "failed phase: RUN; class: time-limit\n[TestStatus.log] ERROR: RUN FAIL: command 'srun ...' failed\n[e3sm.log.1340686.261204-080910:561] slurmstepd: error: *** STEP 1340686.0 ON chr-0512 CANCELLED AT 2026-12-04T09:47:28 DUE TO TIME LIMIT *** | srun: got SIGCONT\n[e3sm.log.1340686.261204-080910:800] (x7) [chr-0512:1602502:0:1602502] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x8b) | double free or corruption (!prev)\n[e3sm.log.1340686.261204-080910:1774] (x3) forrtl: severe (174): SIGSEGV, segmentation fault occurred | Image PC Routine Line Source\n  traceback (same on 2 ranks):\n    Image PC Routine Line Source\n    libpthread-2.28.s 000015554D718990 Unknown Unknown Unknown\n    mca_pml_ucx.so 0000155540DB4350 mca_pml_ucx_recv Unknown Unknown\n    libmpi.so.40.30.8 0000155547417803 MPI_Recv Unknown Unknown\n    e3sm.exe 00000000055D5743 Unknown Unknown Unknown\n    e3sm.exe 00000000054FF625 Unknown Unknown Unknown\n    e3sm.exe 0000000000817A1D seq_map_map 698 seq_map_mod.F90\n    e3sm.exe 00000000005E73E0 prep_ocn_calc_a2x 2113 prep_ocn_mod.F90\n    e3sm.exe 0000000000478825 cime_run 3116 cime_comp_mod.F90\n    e3sm.exe 00000000004A1CD7 cime_driver 153 cime_driver.F90\n    e3sm.exe 0000000000441EFD Unknown Unknown Unknown\n    libc-2.28.so 0000155546DCA865 __libc_start_main Unknown Unknown\n    e3sm.exe 0000000000441E1E Unknown Unknown Unknown\n  (65 follow-on abort/kill lines from other ranks omitted)\nlast model date in cpl.log: 00010121",
    "digest_class": "time-limit",
    "diff_models": [],
    "peers": [],
@@ -17075,7 +17075,7 @@
    "error": {
     "class": "timeout",
     "line": "[2026-12-04T20:38:49.664] error: *** STEP 62584301.0 ON nid001301 CANCELLED AT 2026-12-04T20:38:49 DUE TO TIME LIMIT *** | srun: Job step aborted: Waiting up to 32 seconds for job step to finish.",
-    "phase": "RUN (no final status: the job was probably killed)",
+    "phase": "RUN",
     "others": {
      "run": "2026-12-04 12:38:50: ERROR: RUN FAIL: Command 'srun --label -n 128 -N 32 --kill-on-bad-exit -c 32 --cpu-bind=cores -m plane=4 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-gpu/SMS.ne256pg2_ne256pg2.F2010-SCREAMv1.pm-gpu_gnugpu.C.JMasterEamxx_large20261203_210041/bld"
     },
@@ -17104,7 +17104,7 @@
    },
    "log_path": "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-gpu/SMS.ne256pg2_ne256pg2.F2010-SCREAMv1.pm-gpu_gnugpu.C.JMasterEamxx_large20261203_210041/run/e3sm.log.62584301.261204-113540",
    "missing": [],
-   "digest": "failed phase: RUN (no final status: the job was probably killed); class: time-limit\n[e3sm.log.62584301.261204-113540:530] [2026-12-04T20:38:49.664] error: *** STEP 62584301.0 ON nid001301 CANCELLED AT 2026-12-04T20:38:49 DUE TO TIME LIMIT *** | srun: Job step aborted: Waiting up to 32 seconds for job step to finish.\n  (1 follow-on abort/kill lines from other ranks omitted)\nlast model date in cpl.log: 00010102",
+   "digest": "failed phase: RUN; class: time-limit\n[TestStatus.log] ERROR: RUN FAIL: command 'srun ...' failed\n[e3sm.log.62584301.261204-113540:530] [2026-12-04T20:38:49.664] error: *** STEP 62584301.0 ON nid001301 CANCELLED AT 2026-12-04T20:38:49 DUE TO TIME LIMIT *** | srun: Job step aborted: Waiting up to 32 seconds for job step to finish.\n  (1 follow-on abort/kill lines from other ranks omitted)\nlast model date in cpl.log: 00010102",
    "digest_class": "time-limit",
    "diff_models": [],
    "peers": [],
@@ -17386,7 +17386,13 @@
    "hint": "If the top suspect declares itself non-BFB, the DIFF is expected: bless baselines for this machine and compiler. Otherwise rerun the test at the reference revision to confirm, then bisect the merges in the range.",
    "norm": "RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.eamxx-perturb",
    "btid": 626400909,
-   "error": null,
+   "error": {
+    "class": "run",
+    "line": "FileNotFoundError: Missing scream output in ...ugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336/run or ...4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb (raised in run_stats_comparison at rcs_stats.py:784)",
+    "phase": "TEST SCRIPT",
+    "others": {},
+    "from": "log archive"
+   },
    "timeline": "FFFFPPFF",
    "onset": {
     "known": true,
@@ -17406,15 +17412,15 @@
    },
    "log_path": "",
    "missing": [],
-   "digest": "failed phase: unknown; class: unknown",
-   "digest_class": "unknown",
+   "digest": "failed phase: TEST SCRIPT; class: python-error\n[TestStatus.log] FileNotFoundError: Missing scream output in ...ugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336/run or ...4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb (raised in run_stats_comparison at rcs_stats.py:784)",
+   "digest_class": "python-error",
    "diff_models": [],
    "peers": [],
    "cause": {
     "type": "expected",
     "label": "Expected change (declared by its author)",
     "group": "#9177 tcclevenger: Update EKAT, changes from Legacy to MDSpan view impl in EAMxx",
-    "why": "Failing since 2026-12-03 (last passed 2026-12-02). #9177 by tcclevenger (tcclevenger:tcclevenger/update_ekat_mdspan_view_compatible) is the only change in the onset range that the evidence singles out (medium confidence): touches eamxx (12 files); changes shared infrastructure; edits machine configuration; declared non-BFB and the test shows a baseline DIFF. Also declared answer-changing for this component in the range: #9100 by bartgol (E3SM-Project:bartgol/eamxx/merge-vertical-interp-diags) (not separable).",
+    "why": "Failing since 2026-12-03 (last passed 2026-12-02). #9177 by tcclevenger (tcclevenger:tcclevenger/update_ekat_mdspan_view_compatible) is the only change in the onset range that the evidence singles out (medium confidence): touches eamxx (12 files); changes shared infrastructure; edits machine configuration; declared non-BFB and the test shows a baseline DIFF. Also declared answer-changing for this component in the range: #9100 by bartgol (E3SM-Project:bartgol/eamxx/merge-vertical-interp-diags) (not separable). Test output: \"FileNotFoundError: Missing scream output in ...ugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336/run or ...4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb (raised in run_stats_comparison at rcs_stats.py:784)\"",
     "action": "The change declares that answers or namelists change. Bless the baselines for this machine and compiler once the change is confirmed as intended."
    }
   },
@@ -23264,7 +23270,7 @@
    "error": {
     "class": "run",
     "line": "ENDRUN: | ERROR in BalanceCheckMod.F90 at line 794",
-    "phase": "RUN (no final status: the job was probably killed)",
+    "phase": "RUN",
     "others": {},
     "from": "log archive"
    },
@@ -23280,7 +23286,7 @@
    "attribution": null,
    "log_path": "/lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.aurora_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.JNextIntegration20261127_084911/run/e3sm.log.9134011.261127-090507",
    "missing": [],
-   "digest": "failed phase: RUN (no final status: the job was probably killed); class: model-abort\n[e3sm.log.9134011.261127-090507:1981] ENDRUN: | ERROR in BalanceCheckMod.F90 at line 794\n[e3sm.log.9134011.261127-090507:1989] ERROR: Unknown error submitted to shr_abort_abort. | Image PC Routine Line Source\n  traceback (same on 2 ranks):\n    Image PC Routine Line Source\n    e3sm.exe 0000000004217BD5 shr_abort_backtra 114 shr_abort_mod.F90\n    e3sm.exe 0000000004217A8D shr_abort_abort 61 shr_abort_mod.F90\n    e3sm.exe 00000000008E4083 endrun_globalinde 77 abortutils.F90\n    e3sm.exe 00000000015BCDAA colwaterbalancech 794 BalanceCheckMod.F90\n    e3sm.exe 0000000000925560 elm_drv 1241 elm_driver.F90\n    e3sm.exe 0000000000885BD4 lnd_run_mct 634 lnd_comp_mct.F90\n    e3sm.exe 000000000049A838 component_run 832 component_mod.F90\n    e3sm.exe 000000000045F369 cime_run 3248 cime_comp_mod.F90\n    e3sm.exe 0000000000486617 cime_driver 153 cime_driver.F90\n    e3sm.exe 000000000042683D Unknown Unknown Unknown\n    libc.so.6 000014BFFEFDDEEC Unknown Unknown Unknown\n    libc.so.6 000014BFFEFDDFB5 __libc_start_main Unknown Unknown\n    e3sm.exe 0000000000426741 Unknown Unknown Unknown\n  (104 follow-on abort/kill lines from other ranks omitted)\nlast model date in cpl.log: 00010101",
+   "digest": "failed phase: RUN; class: model-abort\n[TestStatus.log] ERROR: RUN FAIL: command 'mpiexec ...' failed\n[e3sm.log.9134011.261127-090507:1981] ENDRUN: | ERROR in BalanceCheckMod.F90 at line 794\n[e3sm.log.9134011.261127-090507:1989] ERROR: Unknown error submitted to shr_abort_abort. | Image PC Routine Line Source\n  traceback (same on 2 ranks):\n    Image PC Routine Line Source\n    e3sm.exe 0000000004217BD5 shr_abort_backtra 114 shr_abort_mod.F90\n    e3sm.exe 0000000004217A8D shr_abort_abort 61 shr_abort_mod.F90\n    e3sm.exe 00000000008E4083 endrun_globalinde 77 abortutils.F90\n    e3sm.exe 00000000015BCDAA colwaterbalancech 794 BalanceCheckMod.F90\n    e3sm.exe 0000000000925560 elm_drv 1241 elm_driver.F90\n    e3sm.exe 0000000000885BD4 lnd_run_mct 634 lnd_comp_mct.F90\n    e3sm.exe 000000000049A838 component_run 832 component_mod.F90\n    e3sm.exe 000000000045F369 cime_run 3248 cime_comp_mod.F90\n    e3sm.exe 0000000000486617 cime_driver 153 cime_driver.F90\n    e3sm.exe 000000000042683D Unknown Unknown Unknown\n    libc.so.6 000014BFFEFDDEEC Unknown Unknown Unknown\n    libc.so.6 000014BFFEFDDFB5 __libc_start_main Unknown Unknown\n    e3sm.exe 0000000000426741 Unknown Unknown Unknown\n  (104 follow-on abort/kill lines from other ranks omitted)\nlast model date in cpl.log: 00010101",
    "digest_class": "model-abort",
    "diff_models": [],
    "cause": {
@@ -23317,7 +23323,7 @@
    "error": {
     "class": "run",
     "line": "ENDRUN: | ERROR in BalanceCheckMod.F90 at line 794",
-    "phase": "RUN (no final status: the job was probably killed)",
+    "phase": "RUN",
     "others": {},
     "from": "log archive"
    },
@@ -23333,7 +23339,7 @@
    "attribution": null,
    "log_path": "/lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.aurora_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.JNextIntegration20261127_084911/run/e3sm.log.9134002.261127-085736",
    "missing": [],
-   "digest": "failed phase: RUN (no final status: the job was probably killed); class: model-abort\n[e3sm.log.9134002.261127-085736:2003] ENDRUN: | ERROR in BalanceCheckMod.F90 at line 794\n[e3sm.log.9134002.261127-085736:2011] ERROR: Unknown error submitted to shr_abort_abort. | WARNING: BalanceCheck: soil balance error (W/m2)\n  traceback (same on 2 ranks):\n    Image PC Routine Line Source\n    e3sm.exe 0000000004217BD5 shr_abort_backtra 114 shr_abort_mod.F90\n    e3sm.exe 0000000004217A8D shr_abort_abort 61 shr_abort_mod.F90\n    e3sm.exe 00000000008E4083 endrun_globalinde 77 abortutils.F90\n    e3sm.exe 00000000015BCDAA colwaterbalancech 794 BalanceCheckMod.F90\n    e3sm.exe 0000000000925560 elm_drv 1241 elm_driver.F90\n    e3sm.exe 0000000000885BD4 lnd_run_mct 634 lnd_comp_mct.F90\n    e3sm.exe 000000000049A838 component_run 832 component_mod.F90\n    e3sm.exe 000000000045F369 cime_run 3248 cime_comp_mod.F90\n    e3sm.exe 0000000000486617 cime_driver 153 cime_driver.F90\n    e3sm.exe 000000000042683D Unknown Unknown Unknown\n    libc.so.6 00001534D8A0AEEC Unknown Unknown Unknown\n    libc.so.6 00001534D8A0AFB5 __libc_start_main Unknown Unknown\n    e3sm.exe 0000000000426741 Unknown Unknown Unknown\n  (104 follow-on abort/kill lines from other ranks omitted)\nlast model date in cpl.log: 00010101",
+   "digest": "failed phase: RUN; class: model-abort\n[TestStatus.log] ERROR: RUN FAIL: command 'mpiexec ...' failed\n[e3sm.log.9134002.261127-085736:2003] ENDRUN: | ERROR in BalanceCheckMod.F90 at line 794\n[e3sm.log.9134002.261127-085736:2011] ERROR: Unknown error submitted to shr_abort_abort. | WARNING: BalanceCheck: soil balance error (W/m2)\n  traceback (same on 2 ranks):\n    Image PC Routine Line Source\n    e3sm.exe 0000000004217BD5 shr_abort_backtra 114 shr_abort_mod.F90\n    e3sm.exe 0000000004217A8D shr_abort_abort 61 shr_abort_mod.F90\n    e3sm.exe 00000000008E4083 endrun_globalinde 77 abortutils.F90\n    e3sm.exe 00000000015BCDAA colwaterbalancech 794 BalanceCheckMod.F90\n    e3sm.exe 0000000000925560 elm_drv 1241 elm_driver.F90\n    e3sm.exe 0000000000885BD4 lnd_run_mct 634 lnd_comp_mct.F90\n    e3sm.exe 000000000049A838 component_run 832 component_mod.F90\n    e3sm.exe 000000000045F369 cime_run 3248 cime_comp_mod.F90\n    e3sm.exe 0000000000486617 cime_driver 153 cime_driver.F90\n    e3sm.exe 000000000042683D Unknown Unknown Unknown\n    libc.so.6 00001534D8A0AEEC Unknown Unknown Unknown\n    libc.so.6 00001534D8A0AFB5 __libc_start_main Unknown Unknown\n    e3sm.exe 0000000000426741 Unknown Unknown Unknown\n  (104 follow-on abort/kill lines from other ranks omitted)\nlast model date in cpl.log: 00010101",
    "digest_class": "model-abort",
    "diff_models": [],
    "cause": {
@@ -23404,7 +23410,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/622236637",
-   "kind": "unknown",
+   "kind": "build",
    "kind0": "unknown",
    "build": 32,
    "group": "E3SM_Machine_Coverage",
@@ -23421,7 +23427,13 @@
    "hint": "",
    "norm": "ERP_Ld3.ne4pg2_oQU480.F2010.eam-condidiag_dcape",
    "btid": 622236637,
-   "error": null,
+   "error": {
+    "class": "build",
+    "line": "Could not locate testmod 'condidiag_dcape'",
+    "phase": "CREATE_NEWCASE",
+    "others": {},
+    "from": "log archive"
+   },
    "timeline": "FFFFFFFF",
    "onset": {
     "known": false,
@@ -23434,14 +23446,14 @@
    "attribution": null,
    "log_path": "",
    "missing": [],
-   "digest": "failed phase: unknown; class: unknown",
-   "digest_class": "unknown",
+   "digest": "failed phase: CREATE_NEWCASE; class: test-config\n[TestStatus.log] Could not locate testmod 'condidiag_dcape'",
+   "digest_class": "test-config",
    "diff_models": [],
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "improv / e3sm_extra_coverage_next_gnu",
-    "why": "Failing on every report of this build since 2026-11-27 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+    "why": "Failing on every report of this build since 2026-11-27 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"Could not locate testmod 'condidiag_dcape'\"",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -23451,7 +23463,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/622236638",
-   "kind": "unknown",
+   "kind": "build",
    "kind0": "unknown",
    "build": 32,
    "group": "E3SM_Machine_Coverage",
@@ -23468,7 +23480,13 @@
    "hint": "",
    "norm": "ERP_Ld3.ne4pg2_oQU480.F2010.eam-condidiag_rhi",
    "btid": 622236638,
-   "error": null,
+   "error": {
+    "class": "build",
+    "line": "Could not locate testmod 'condidiag_rhi'",
+    "phase": "CREATE_NEWCASE",
+    "others": {},
+    "from": "log archive"
+   },
    "timeline": "FFFFFFFF",
    "onset": {
     "known": false,
@@ -23481,14 +23499,14 @@
    "attribution": null,
    "log_path": "",
    "missing": [],
-   "digest": "failed phase: unknown; class: unknown",
-   "digest_class": "unknown",
+   "digest": "failed phase: CREATE_NEWCASE; class: test-config\n[TestStatus.log] Could not locate testmod 'condidiag_rhi'",
+   "digest_class": "test-config",
    "diff_models": [],
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "improv / e3sm_extra_coverage_next_gnu",
-    "why": "Failing on every report of this build since 2026-11-27 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+    "why": "Failing on every report of this build since 2026-11-27 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"Could not locate testmod 'condidiag_rhi'\"",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -23516,10 +23534,13 @@
    "norm": "SMS_Vmct_D_Ln3.TL319_IcoswISC30E3r5_wQU225Icos30E3r5.GMPAS-JRA1p5-WW3.ww3-jra_1958",
    "btid": 622236667,
    "error": {
-    "class": "run",
-    "line": "2026-12-01 18:42:47: ERROR: RUN FAIL: Command 'mpirun --tag-output -n 128 --map-by ppr:1:core:PE=1 --bind-to core --oversubscribe /lcrc/group/e3sm/e3smtest/scratch/improv/SMS_Vmct_D_Ln3.TL319_IcoswISC30E3r5_wQU225Icos30E3r5.GMPAS-JRA1p5-WW3.improv_gnu.ww3-jra_",
+    "class": "memory",
+    "line": "mpirun noticed that process rank 0 with PID 0 on node i001 exited on signal 9 (Killed). | --------------------------------------------------------------------------",
     "phase": "RUN",
-    "others": {}
+    "others": {
+     "run": "2026-12-01 18:42:47: ERROR: RUN FAIL: Command 'mpirun --tag-output -n 128 --map-by ppr:1:core:PE=1 --bind-to core --oversubscribe /lcrc/group/e3sm/e3smtest/scratch/improv/SMS_Vmct_D_Ln3.TL319_IcoswISC30E3r5_wQU225Icos30E3r5.GMPAS-JRA1p5-WW3.improv_gnu.ww3-jra_"
+    },
+    "from": "log archive"
    },
    "timeline": "FFFFFFFF",
    "onset": {
@@ -23533,15 +23554,15 @@
    "attribution": null,
    "log_path": "/lcrc/group/e3sm/e3smtest/scratch/improv/SMS_Vmct_D_Ln3.TL319_IcoswISC30E3r5_wQU225Icos30E3r5.GMPAS-JRA1p5-WW3.improv_gnu.ww3-jra_1958.JNextExtra_coverage20261201_183257/run/e3sm.log.7888292.261201-184138",
    "missing": [],
-   "digest": "failed phase: unknown; class: unknown",
-   "digest_class": "unknown",
+   "digest": "failed phase: RUN; class: process-killed\n[TestStatus.log] ERROR: RUN FAIL: command 'mpirun ...' failed\n[e3sm.log.7888292.261201-184138:112] mpirun noticed that process rank 0 with PID 0 on node i001 exited on signal 9 (Killed). | --------------------------------------------------------------------------\nstopped while the coupler was initializing: ice",
+   "digest_class": "process-killed",
    "diff_models": [],
    "cause": {
-    "type": "preexisting",
-    "label": "Started before the history window",
-    "group": "improv / e3sm_extra_coverage_next_gnu",
-    "why": "Failing on every report of this build since 2026-11-27 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"2026-12-01 18:42:47: ERROR: RUN FAIL: Command 'mpirun --tag-output -n 128 --map-by ppr:1:core:PE=1 --bind-to core --oversubscribe /lcrc/group/e3sm/e3smtest/scratch/improv/SMS_Vmct_D_Ln3.TL319_IcoswISC30E3r5_wQU225Icos30E3r5.GMPAS-JRA1p5-WW3.improv_gnu.ww3-jra_\" The full error is in /lcrc/group/e3sm/e3smtest/scratch/improv/SMS_Vmct_D_Ln3.TL319_IcoswISC30E3r5_wQU225Icos30E3r5.GMPAS-JRA1p5-WW3.improv_gnu.ww3-jra_1958.JNextExtra_coverage20261201_183257/run/e3sm.log.7888292.261201-184138 on improv.",
-    "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
+    "type": "machine",
+    "label": "Machine or environment",
+    "group": "improv",
+    "why": "The test output shows a system error. Test output: \"mpirun noticed that process rank 0 with PID 0 on node i001 exited on signal 9 (Killed). | --------------------------------------------------------------------------\" The full error is in /lcrc/group/e3sm/e3smtest/scratch/improv/SMS_Vmct_D_Ln3.TL319_IcoswISC30E3r5_wQU225Icos30E3r5.GMPAS-JRA1p5-WW3.improv_gnu.ww3-jra_1958.JNextExtra_coverage20261201_183257/run/e3sm.log.7888292.261201-184138 on improv.",
+    "action": "Check the machine: module or system updates, file system and queue status, and whether other builds on the same site fail the same way. Rerun before blaming a change."
    }
   },
   {
@@ -23622,9 +23643,10 @@
    "btid": 621131820,
    "error": {
     "class": "run",
-    "line": "Traceback (most recent call last):",
+    "line": "KeyError: 'METIS_ROOT' (raised in buildlib at buildlib_cmake:25)",
     "phase": "MODEL_BUILD",
-    "others": {}
+    "others": {},
+    "from": "log archive"
    },
    "timeline": "FFFFFFFF",
    "onset": {
@@ -23638,14 +23660,14 @@
    "attribution": null,
    "log_path": "",
    "missing": [],
-   "digest": "failed phase: MODEL_BUILD; class: unknown\n[TestStatus.log] Traceback (most recent call last): | File \"/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS.T62_oQU240.COMEGA-IAF.pm-cpu_nvidia.JNextDeveloper20261130_085227/./case.build\", line 323, in <module>\nnote: the failing build log was not uploaded with this build",
-   "digest_class": "unknown",
+   "digest": "failed phase: MODEL_BUILD; class: python-error\n[TestStatus.log] KeyError: 'METIS_ROOT' (raised in buildlib at buildlib_cmake:25)",
+   "digest_class": "python-error",
    "diff_models": [],
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_developer_next_nvidia",
-    "why": "Failing on every report of this build since 2026-11-27 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"Traceback (most recent call last):\"",
+    "why": "Failing on every report of this build since 2026-11-27 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"KeyError: 'METIS_ROOT' (raised in buildlib at buildlib_cmake:25)\"",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -23790,9 +23812,10 @@
    "btid": 621131857,
    "error": {
     "class": "run",
-    "line": "Traceback (most recent call last):",
+    "line": "KeyError: 'METIS_ROOT' (raised in buildlib at buildlib_cmake:25)",
     "phase": "MODEL_BUILD",
-    "others": {}
+    "others": {},
+    "from": "log archive"
    },
    "timeline": "FFFFFFFF",
    "onset": {
@@ -23806,14 +23829,14 @@
    "attribution": null,
    "log_path": "",
    "missing": [],
-   "digest": "failed phase: MODEL_BUILD; class: unknown\n[TestStatus.log] Traceback (most recent call last): | File \"/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.pm-cpu_nvidia.JNextDeveloper20261130_085227/./case.build\", line 323, in <module>\nnote: the failing build log was not uploaded with this build",
-   "digest_class": "unknown",
+   "digest": "failed phase: MODEL_BUILD; class: python-error\n[TestStatus.log] KeyError: 'METIS_ROOT' (raised in buildlib at buildlib_cmake:25)",
+   "digest_class": "python-error",
    "diff_models": [],
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_developer_next_nvidia",
-    "why": "Failing on every report of this build since 2026-11-27 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"Traceback (most recent call last):\"",
+    "why": "Failing on every report of this build since 2026-11-27 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"KeyError: 'METIS_ROOT' (raised in buildlib at buildlib_cmake:25)\"",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -23896,9 +23919,10 @@
    "btid": 621131867,
    "error": {
     "class": "run",
-    "line": "Traceback (most recent call last):",
+    "line": "KeyError: 'METIS_ROOT' (raised in buildlib at buildlib_cmake:25)",
     "phase": "MODEL_BUILD",
-    "others": {}
+    "others": {},
+    "from": "log archive"
    },
    "timeline": "FFFFFFFF",
    "onset": {
@@ -23912,14 +23936,14 @@
    "attribution": null,
    "log_path": "",
    "missing": [],
-   "digest": "failed phase: MODEL_BUILD; class: unknown\n[TestStatus.log] Traceback (most recent call last): | File \"/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS_Ln9.TL319_EC30to60E2r2.GOMEGA-JRA1p5.pm-cpu_nvidia.omega-jra_1958.JNextDeveloper20261130_085227/./case.build\", line 323, in <module>\nnote: the failing build log was not uploaded with this build",
-   "digest_class": "unknown",
+   "digest": "failed phase: MODEL_BUILD; class: python-error\n[TestStatus.log] KeyError: 'METIS_ROOT' (raised in buildlib at buildlib_cmake:25)",
+   "digest_class": "python-error",
    "diff_models": [],
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_developer_next_nvidia",
-    "why": "Failing on every report of this build since 2026-11-27 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"Traceback (most recent call last):\"",
+    "why": "Failing on every report of this build since 2026-11-27 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"KeyError: 'METIS_ROOT' (raised in buildlib at buildlib_cmake:25)\"",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -24006,9 +24030,10 @@
    "btid": 621131877,
    "error": {
     "class": "run",
-    "line": "Traceback (most recent call last):",
+    "line": "KeyError: 'METIS_ROOT' (raised in buildlib at buildlib_cmake:25)",
     "phase": "MODEL_BUILD",
-    "others": {}
+    "others": {},
+    "from": "log archive"
    },
    "timeline": "FFFFFFFF",
    "onset": {
@@ -24022,14 +24047,14 @@
    "attribution": null,
    "log_path": "",
    "missing": [],
-   "digest": "failed phase: MODEL_BUILD; class: unknown\n[TestStatus.log] Traceback (most recent call last): | File \"/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/PEM.T62_oQU240.COMEGA-IAF.pm-cpu_nvidia.JNextDeveloper20261130_085227/./case.build\", line 323, in <module>\nnote: the failing build log was not uploaded with this build",
-   "digest_class": "unknown",
+   "digest": "failed phase: MODEL_BUILD; class: python-error\n[TestStatus.log] KeyError: 'METIS_ROOT' (raised in buildlib at buildlib_cmake:25)",
+   "digest_class": "python-error",
    "diff_models": [],
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_developer_next_nvidia",
-    "why": "Failing on every report of this build since 2026-11-27 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"Traceback (most recent call last):\"",
+    "why": "Failing on every report of this build since 2026-11-27 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"KeyError: 'METIS_ROOT' (raised in buildlib at buildlib_cmake:25)\"",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -24057,9 +24082,10 @@
    "btid": 621131878,
    "error": {
     "class": "run",
-    "line": "Traceback (most recent call last):",
+    "line": "KeyError: 'METIS_ROOT' (raised in buildlib at buildlib_cmake:25)",
     "phase": "MODEL_BUILD",
-    "others": {}
+    "others": {},
+    "from": "log archive"
    },
    "timeline": "FFFFFFFF",
    "onset": {
@@ -24073,14 +24099,14 @@
    "attribution": null,
    "log_path": "",
    "missing": [],
-   "digest": "failed phase: MODEL_BUILD; class: unknown\n[TestStatus.log] Traceback (most recent call last): | File \"/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/PEM.T62_oQU240.GOMEGA-IAF.pm-cpu_nvidia.JNextDeveloper20261130_085227/./case.build\", line 323, in <module>\nnote: the failing build log was not uploaded with this build",
-   "digest_class": "unknown",
+   "digest": "failed phase: MODEL_BUILD; class: python-error\n[TestStatus.log] KeyError: 'METIS_ROOT' (raised in buildlib at buildlib_cmake:25)",
+   "digest_class": "python-error",
    "diff_models": [],
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_developer_next_nvidia",
-    "why": "Failing on every report of this build since 2026-11-27 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"Traceback (most recent call last):\"",
+    "why": "Failing on every report of this build since 2026-11-27 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"KeyError: 'METIS_ROOT' (raised in buildlib at buildlib_cmake:25)\"",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -24115,9 +24141,10 @@
    "btid": 621131879,
    "error": {
     "class": "run",
-    "line": "Traceback (most recent call last):",
+    "line": "KeyError: 'METIS_ROOT' (raised in buildlib at buildlib_cmake:25)",
     "phase": "MODEL_BUILD",
-    "others": {}
+    "others": {},
+    "from": "log archive"
    },
    "timeline": "FFFFFFFF",
    "onset": {
@@ -24131,14 +24158,14 @@
    "attribution": null,
    "log_path": "",
    "missing": [],
-   "digest": "failed phase: MODEL_BUILD; class: unknown\n[TestStatus.log] Traceback (most recent call last): | File \"/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.pm-cpu_nvidia.JNextDeveloper20261130_085227/./case.build\", line 323, in <module>\nnote: the failing build log was not uploaded with this build",
-   "digest_class": "unknown",
+   "digest": "failed phase: MODEL_BUILD; class: python-error\n[TestStatus.log] KeyError: 'METIS_ROOT' (raised in buildlib at buildlib_cmake:25)",
+   "digest_class": "python-error",
    "diff_models": [],
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_developer_next_nvidia",
-    "why": "Failing on every report of this build since 2026-11-27 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"Traceback (most recent call last):\"",
+    "why": "Failing on every report of this build since 2026-11-27 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"KeyError: 'METIS_ROOT' (raised in buildlib at buildlib_cmake:25)\"",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -24166,9 +24193,10 @@
    "btid": 621131884,
    "error": {
     "class": "run",
-    "line": "Traceback (most recent call last):",
+    "line": "KeyError: 'METIS_ROOT' (raised in buildlib at buildlib_cmake:25)",
     "phase": "MODEL_BUILD",
-    "others": {}
+    "others": {},
+    "from": "log archive"
    },
    "timeline": "FFFFFFFF",
    "onset": {
@@ -24182,14 +24210,14 @@
    "attribution": null,
    "log_path": "",
    "missing": [],
-   "digest": "failed phase: MODEL_BUILD; class: unknown\n[TestStatus.log] Traceback (most recent call last): | File \"/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/PEM_Ln9.TL319_EC30to60E2r2.COMEGA-JRA1p5.pm-cpu_nvidia.omega-jra_1958.JNextDeveloper20261130_085227/./case.build\", line 323, in <module>\nnote: the failing build log was not uploaded with this build",
-   "digest_class": "unknown",
+   "digest": "failed phase: MODEL_BUILD; class: python-error\n[TestStatus.log] KeyError: 'METIS_ROOT' (raised in buildlib at buildlib_cmake:25)",
+   "digest_class": "python-error",
    "diff_models": [],
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_developer_next_nvidia",
-    "why": "Failing on every report of this build since 2026-11-27 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"Traceback (most recent call last):\"",
+    "why": "Failing on every report of this build since 2026-11-27 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"KeyError: 'METIS_ROOT' (raised in buildlib at buildlib_cmake:25)\"",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -24217,9 +24245,10 @@
    "btid": 621131896,
    "error": {
     "class": "run",
-    "line": "Traceback (most recent call last):",
+    "line": "KeyError: 'METIS_ROOT' (raised in buildlib at buildlib_cmake:25)",
     "phase": "MODEL_BUILD",
-    "others": {}
+    "others": {},
+    "from": "log archive"
    },
    "timeline": "FFFFFFFF",
    "onset": {
@@ -24233,14 +24262,14 @@
    "attribution": null,
    "log_path": "",
    "missing": [],
-   "digest": "failed phase: MODEL_BUILD; class: unknown\n[TestStatus.log] Traceback (most recent call last): | File \"/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/SMS_D_Ld1.T62_oQU240.COMEGA-IAF.pm-cpu_nvidia.JNextDeveloper20261130_085227/./case.build\", line 323, in <module>\nnote: the failing build log was not uploaded with this build",
-   "digest_class": "unknown",
+   "digest": "failed phase: MODEL_BUILD; class: python-error\n[TestStatus.log] KeyError: 'METIS_ROOT' (raised in buildlib at buildlib_cmake:25)",
+   "digest_class": "python-error",
    "diff_models": [],
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_developer_next_nvidia",
-    "why": "Failing on every report of this build since 2026-11-27 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"Traceback (most recent call last):\"",
+    "why": "Failing on every report of this build since 2026-11-27 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"KeyError: 'METIS_ROOT' (raised in buildlib at buildlib_cmake:25)\"",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -24268,9 +24297,10 @@
    "btid": 621131897,
    "error": {
     "class": "run",
-    "line": "Traceback (most recent call last):",
+    "line": "KeyError: 'METIS_ROOT' (raised in buildlib at buildlib_cmake:25)",
     "phase": "MODEL_BUILD",
-    "others": {}
+    "others": {},
+    "from": "log archive"
    },
    "timeline": "FFFFFFFF",
    "onset": {
@@ -24284,14 +24314,14 @@
    "attribution": null,
    "log_path": "",
    "missing": [],
-   "digest": "failed phase: MODEL_BUILD; class: unknown\n[TestStatus.log] Traceback (most recent call last): | File \"/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/SMS_D_Ld1.T62_oQU240.GOMEGA-IAF.pm-cpu_nvidia.JNextDeveloper20261130_085227/./case.build\", line 323, in <module>\nnote: the failing build log was not uploaded with this build",
-   "digest_class": "unknown",
+   "digest": "failed phase: MODEL_BUILD; class: python-error\n[TestStatus.log] KeyError: 'METIS_ROOT' (raised in buildlib at buildlib_cmake:25)",
+   "digest_class": "python-error",
    "diff_models": [],
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_developer_next_nvidia",
-    "why": "Failing on every report of this build since 2026-11-27 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"Traceback (most recent call last):\"",
+    "why": "Failing on every report of this build since 2026-11-27 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"KeyError: 'METIS_ROOT' (raised in buildlib at buildlib_cmake:25)\"",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -24326,9 +24356,10 @@
    "btid": 621131901,
    "error": {
     "class": "run",
-    "line": "Traceback (most recent call last):",
+    "line": "KeyError: 'METIS_ROOT' (raised in buildlib at buildlib_cmake:25)",
     "phase": "MODEL_BUILD",
-    "others": {}
+    "others": {},
+    "from": "log archive"
    },
    "timeline": "FFFFFFFF",
    "onset": {
@@ -24342,14 +24373,14 @@
    "attribution": null,
    "log_path": "",
    "missing": [],
-   "digest": "failed phase: MODEL_BUILD; class: unknown\n[TestStatus.log] Traceback (most recent call last): | File \"/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/SMS_D_Ld1.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.pm-cpu_nvidia.JNextDeveloper20261130_085227/./case.build\", line 323, in <module>\nnote: the failing build log was not uploaded with this build",
-   "digest_class": "unknown",
+   "digest": "failed phase: MODEL_BUILD; class: python-error\n[TestStatus.log] KeyError: 'METIS_ROOT' (raised in buildlib at buildlib_cmake:25)",
+   "digest_class": "python-error",
    "diff_models": [],
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_developer_next_nvidia",
-    "why": "Failing on every report of this build since 2026-11-27 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"Traceback (most recent call last):\"",
+    "why": "Failing on every report of this build since 2026-11-27 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"KeyError: 'METIS_ROOT' (raised in buildlib at buildlib_cmake:25)\"",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -24729,7 +24760,7 @@
    "error": {
     "class": "run",
     "line": "ENDRUN:ERROR in /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/elm/src/biogeophys/BalanceCheckMod.F90 at line 794 | ERROR: Unknown error submitted to shr_abort_abort.",
-    "phase": "RUN (no final status: the job was probably killed)",
+    "phase": "RUN",
     "others": {},
     "from": "log archive"
    },
@@ -24745,7 +24776,7 @@
    "attribution": null,
    "log_path": "/eagle/E3SMinput/azamat/scratch/polaris/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.polaris_gnu.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.JNextIntegration20261127_070745/run/e3sm.log.7892341.261127-075132",
    "missing": [],
-   "digest": "failed phase: RUN (no final status: the job was probably killed); class: model-abort\n[e3sm.log.7892341.261127-075132:1296] ENDRUN:ERROR in /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/elm/src/biogeophys/BalanceCheckMod.F90 at line 794 | ERROR: Unknown error submitted to shr_abort_abort.\n[e3sm.log.7892341.261127-075132:1297] ERROR: Unknown error submitted to shr_abort_abort. | #0 0x148df4ae725e in ???\n  traceback (same on 2 ranks):\n    #0 0x148df4ae725e in ???\n    #1 0x247095d in __shr_abort_mod_MOD_shr_abort_backtrace\n    at /lus/eagle/projects/E3SMinput/gitlabci/E3SM/share/util/shr_abort_mod.F90:104\n    #2 0x2470aa6 in __shr_abort_mod_MOD_shr_abort_abort\n    at /lus/eagle/projects/E3SMinput/gitlabci/E3SM/share/util/shr_abort_mod.F90:61\n    #3 0x68ea43 in __abortutils_MOD_endrun_globalindex\n    at /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/elm/src/main/abortutils.F90:77\n    #4 0xe5e04d in __balancecheckmod_MOD_colwaterbalancecheck\n    at /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/elm/src/biogeophys/BalanceCheckMod.F90:794\n    #5 0x6b6cd2 in __elm_driver_MOD_elm_drv\n    at /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/elm/src/main/elm_driver.F90:1297\n    #6 0x678904 in __lnd_comp_mct_MOD_lnd_run_mct\n    at /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/elm/src/cpl/lnd_comp_mct.F90:634\n    #7 0x49cbdb in __component_mod_MOD_component_run\n  (2 follow-on abort/kill lines from other ranks omitted)",
+   "digest": "failed phase: RUN; class: model-abort\n[TestStatus.log] ERROR: RUN FAIL: command 'mpiexec ...' failed\n[e3sm.log.7892341.261127-075132:1296] ENDRUN:ERROR in /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/elm/src/biogeophys/BalanceCheckMod.F90 at line 794 | ERROR: Unknown error submitted to shr_abort_abort.\n[e3sm.log.7892341.261127-075132:1297] ERROR: Unknown error submitted to shr_abort_abort. | #0 0x148df4ae725e in ???\n  traceback (same on 2 ranks):\n    #0 0x148df4ae725e in ???\n    #1 0x247095d in __shr_abort_mod_MOD_shr_abort_backtrace\n    at /lus/eagle/projects/E3SMinput/gitlabci/E3SM/share/util/shr_abort_mod.F90:104\n    #2 0x2470aa6 in __shr_abort_mod_MOD_shr_abort_abort\n    at /lus/eagle/projects/E3SMinput/gitlabci/E3SM/share/util/shr_abort_mod.F90:61\n    #3 0x68ea43 in __abortutils_MOD_endrun_globalindex\n    at /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/elm/src/main/abortutils.F90:77\n    #4 0xe5e04d in __balancecheckmod_MOD_colwaterbalancecheck\n    at /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/elm/src/biogeophys/BalanceCheckMod.F90:794\n    #5 0x6b6cd2 in __elm_driver_MOD_elm_drv\n    at /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/elm/src/main/elm_driver.F90:1297\n    #6 0x678904 in __lnd_comp_mct_MOD_lnd_run_mct\n    at /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/elm/src/cpl/lnd_comp_mct.F90:634\n    #7 0x49cbdb in __component_mod_MOD_component_run\n  (2 follow-on abort/kill lines from other ranks omitted)\nstopped while the coupler was initializing: esp",
    "digest_class": "model-abort",
    "diff_models": [],
    "cause": {
@@ -24782,7 +24813,7 @@
    "error": {
     "class": "run",
     "line": "ENDRUN:ERROR in /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/elm/src/biogeophys/BalanceCheckMod.F90 at line 794 | ERROR: Unknown error submitted to shr_abort_abort.",
-    "phase": "RUN (no final status: the job was probably killed)",
+    "phase": "RUN",
     "others": {},
     "from": "log archive"
    },
@@ -24798,7 +24829,7 @@
    "attribution": null,
    "log_path": "/eagle/E3SMinput/azamat/scratch/polaris/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.polaris_gnu.elm-elm_wc_I1850WCCNPPHSWFMCROP.JNextIntegration20261127_070745/run/e3sm.log.7892340.261127-072834",
    "missing": [],
-   "digest": "failed phase: RUN (no final status: the job was probably killed); class: model-abort\n[e3sm.log.7892340.261127-072834:1315] ENDRUN:ERROR in /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/elm/src/biogeophys/BalanceCheckMod.F90 at line 794 | ERROR: Unknown error submitted to shr_abort_abort.\n[e3sm.log.7892340.261127-072834:1316] ERROR: Unknown error submitted to shr_abort_abort. | #0 0x1478b865425e in ???\n  traceback (same on 2 ranks):\n    #0 0x1478b865425e in ???\n    #1 0x247095d in __shr_abort_mod_MOD_shr_abort_backtrace\n    at /lus/eagle/projects/E3SMinput/gitlabci/E3SM/share/util/shr_abort_mod.F90:104\n    #2 0x2470aa6 in __shr_abort_mod_MOD_shr_abort_abort\n    at /lus/eagle/projects/E3SMinput/gitlabci/E3SM/share/util/shr_abort_mod.F90:61\n    #3 0x68ea43 in __abortutils_MOD_endrun_globalindex\n    at /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/elm/src/main/abortutils.F90:77\n    #4 0xe5e04d in __balancecheckmod_MOD_colwaterbalancecheck\n    at /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/elm/src/biogeophys/BalanceCheckMod.F90:794\n    #5 0x6b6cd2 in __elm_driver_MOD_elm_drv\n    at /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/elm/src/main/elm_driver.F90:1297\n    #6 0x678904 in __lnd_comp_mct_MOD_lnd_run_mct\n    at /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/elm/src/cpl/lnd_comp_mct.F90:634\n    #7 0x49cbdb in __component_mod_MOD_component_run\n  (2 follow-on abort/kill lines from other ranks omitted)",
+   "digest": "failed phase: RUN; class: model-abort\n[TestStatus.log] ERROR: RUN FAIL: command 'mpiexec ...' failed\n[e3sm.log.7892340.261127-072834:1315] ENDRUN:ERROR in /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/elm/src/biogeophys/BalanceCheckMod.F90 at line 794 | ERROR: Unknown error submitted to shr_abort_abort.\n[e3sm.log.7892340.261127-072834:1316] ERROR: Unknown error submitted to shr_abort_abort. | #0 0x1478b865425e in ???\n  traceback (same on 2 ranks):\n    #0 0x1478b865425e in ???\n    #1 0x247095d in __shr_abort_mod_MOD_shr_abort_backtrace\n    at /lus/eagle/projects/E3SMinput/gitlabci/E3SM/share/util/shr_abort_mod.F90:104\n    #2 0x2470aa6 in __shr_abort_mod_MOD_shr_abort_abort\n    at /lus/eagle/projects/E3SMinput/gitlabci/E3SM/share/util/shr_abort_mod.F90:61\n    #3 0x68ea43 in __abortutils_MOD_endrun_globalindex\n    at /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/elm/src/main/abortutils.F90:77\n    #4 0xe5e04d in __balancecheckmod_MOD_colwaterbalancecheck\n    at /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/elm/src/biogeophys/BalanceCheckMod.F90:794\n    #5 0x6b6cd2 in __elm_driver_MOD_elm_drv\n    at /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/elm/src/main/elm_driver.F90:1297\n    #6 0x678904 in __lnd_comp_mct_MOD_lnd_run_mct\n    at /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/elm/src/cpl/lnd_comp_mct.F90:634\n    #7 0x49cbdb in __component_mod_MOD_component_run\n  (2 follow-on abort/kill lines from other ranks omitted)\nstopped while the coupler was initializing: esp",
    "digest_class": "model-abort",
    "diff_models": [],
    "cause": {
@@ -24962,9 +24993,10 @@
    "btid": 628026441,
    "error": {
     "class": "run",
-    "line": "2026-12-04 07:46:05: ERROR: RUN FAIL: Command 'mpiexec --label -np 24 -ppn 12 -d 1 --cpu-bind list:1-8:9-16:17-24:25-32:33-40:41-48:53-60:61-68:69-76:77-84:85-92:93-100 --gpu-bind list:0.0:0.1:1.0:1.1:2.0:2.1:3.0:3.1:4.0:4.1:5.0:5.1 --mem-bind list:0:0:0:0:0:0",
+    "line": "ERROR: RUN FAIL: command 'mpiexec ...' failed",
     "phase": "RUN",
-    "others": {}
+    "others": {},
+    "from": "log archive"
    },
    "timeline": "PPPPPPPF",
    "onset": {
@@ -24989,15 +25021,15 @@
    },
    "log_path": "/lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/run/e3sm.log.9159652.261204-074114",
    "missing": [],
-   "digest": "failed phase: unknown; class: unknown\nlast model date in cpl.log: 00010112",
-   "digest_class": "unknown",
+   "digest": "failed phase: RUN; class: model-abort\n[TestStatus.log] ERROR: RUN FAIL: command 'mpiexec ...' failed\nlast model date in cpl.log: 00010112",
+   "digest_class": "model-abort",
    "diff_models": [],
    "peers": [],
    "cause": {
     "type": "suspected",
     "label": "Probably a code change (not pinned to one change)",
     "group": "one of #9230 bartgol, #9270 tcclevenger, #9271 bartgol, #9262 bartgol, #9106 brhillman",
-    "why": "Failing since 2026-12-04 (last passed 2026-12-03). Candidates in the onset range: #9230 by bartgol (E3SM-Project:bartgol/eamxx/dexpr-free-functions) [touches eamxx (4 files), changes shared infrastructure]; #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration]; #9271 by bartgol (E3SM-Project:bartgol/homme-no-ekat-compiler-flags) [touches eamxx (1 files)]; #9262 by bartgol (E3SM-Project:bartgol/homme/fix-ps-v-hash-cuda) [touches eamxx (1 files)]; #9106 by brhillman (E3SM-Project:brhillman/eamxx/rrtmgp-asym-vis-nir-split) [touches eamxx (5 files)]. Not named because its score (4.57) is below the naming threshold (5.0); 6 other change(s) score within 1.5 of it; for a crash or build failure, touching the component alone is not enough, and there is no log, diff or cross-site evidence. Test output: \"2026-12-04 07:46:05: ERROR: RUN FAIL: Command 'mpiexec --label -np 24 -ppn 12 -d 1 --cpu-bind list:1-8:9-16:17-24:25-32:33-40:41-48:53-60:61-68:69-76:77-84:85-92:93-100 --gpu-bind list:0.0:0.1:1.0:1.1:2.0:2.1:3.0:3.1:4.0:4.1:5.0:5.1 --mem-bind list:0:0:0:0:0:0\" The full error is in /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/run/e3sm.log.9159652.261204-074114 on aurora.",
+    "why": "Failing since 2026-12-04 (last passed 2026-12-03). Candidates in the onset range: #9230 by bartgol (E3SM-Project:bartgol/eamxx/dexpr-free-functions) [touches eamxx (4 files), changes shared infrastructure]; #9270 by tcclevenger (tcclevenger:tcclevenger/eamxx/change_ci_build_options) [touches eamxx (1 files), edits machine configuration]; #9271 by bartgol (E3SM-Project:bartgol/homme-no-ekat-compiler-flags) [touches eamxx (1 files)]; #9262 by bartgol (E3SM-Project:bartgol/homme/fix-ps-v-hash-cuda) [touches eamxx (1 files)]; #9106 by brhillman (E3SM-Project:brhillman/eamxx/rrtmgp-asym-vis-nir-split) [touches eamxx (5 files)]. Not named because its score (4.57) is below the naming threshold (5.0); 6 other change(s) score within 1.5 of it; for a crash or build failure, touching the component alone is not enough, and there is no log, diff or cross-site evidence. Test output: \"ERROR: RUN FAIL: command 'mpiexec ...' failed\" The full error is in /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/run/e3sm.log.9159652.261204-074114 on aurora.",
     "action": "Bisect the onset range fb1596f32c70..87a98836ef6c (11 changes) starting with the candidates, or rerun with each candidate reverted. Read /lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261204_071034/run/e3sm.log.9159652.261204-074114 on aurora first: the error message usually settles it."
    }
   },
@@ -25031,7 +25063,7 @@
    "error": {
     "class": "timeout",
     "line": "[2026-12-01T08:09:44.092] error: *** STEP 62309453.1 ON nid004701 CANCELLED AT 2026-12-01T08:09:44 DUE TO TIME LIMIT *** | srun: Job step aborted: Waiting up to 32 seconds for job step to finish.",
-    "phase": "RUN (no final status: the job was probably killed)",
+    "phase": "RUN",
     "others": {
      "run": "2026-12-01 00:09:44: ERROR: RUN FAIL: Command 'srun --label -n 512 -N 4 --kill-on-bad-exit -c 2 --cpu-bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PEM_Ld3_D.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.pemod-omp1.JNextSuperbfb202611"
     },
@@ -25049,7 +25081,7 @@
    "attribution": null,
    "log_path": "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PEM_Ld3_D.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.pemod-omp1.JNextSuperbfb20261130_090010/run/case2run/e3sm.log.62309453.261130-233903",
    "missing": [],
-   "digest": "failed phase: RUN (no final status: the job was probably killed); class: time-limit\n[e3sm.log.62309453.261130-233903:653] [2026-12-01T08:09:44.092] error: *** STEP 62309453.1 ON nid004701 CANCELLED AT 2026-12-01T08:09:44 DUE TO TIME LIMIT *** | srun: Job step aborted: Waiting up to 32 seconds for job step to finish.\n[e3sm.log.62309453.261130-233903:674] (x2) No errorforrtl: severe (174): SIGSEGV, segmentation fault occurred | Image PC Routine Line Source\n[e3sm.log.62309453.261130-233903:679] (x701) forrtl: severe (174): SIGSEGV, segmentation fault occurred | Image PC Routine Line Source\n  traceback (same on 2 ranks):\n    Image PC Routine Line Source\n    libc.so.6 000014C80221F920 Unknown Unknown Unknown\n  (513 follow-on abort/kill lines from other ranks omitted)\n[atm.log.62309453.261130-233903:3101] chemini: f107,f107a = NaN NaN | (GETFIL): attempting to find local file temp_prs_GT200nm_JPL10_c130206.nc\nlast model date in cpl.log: 00010102",
+   "digest": "failed phase: RUN; class: time-limit\n[TestStatus.log] ERROR: RUN FAIL: command 'srun ...' failed\n[e3sm.log.62309453.261130-233903:653] [2026-12-01T08:09:44.092] error: *** STEP 62309453.1 ON nid004701 CANCELLED AT 2026-12-01T08:09:44 DUE TO TIME LIMIT *** | srun: Job step aborted: Waiting up to 32 seconds for job step to finish.\n[e3sm.log.62309453.261130-233903:674] (x2) No errorforrtl: severe (174): SIGSEGV, segmentation fault occurred | Image PC Routine Line Source\n[e3sm.log.62309453.261130-233903:679] (x701) forrtl: severe (174): SIGSEGV, segmentation fault occurred | Image PC Routine Line Source\n  traceback (same on 2 ranks):\n    Image PC Routine Line Source\n    libc.so.6 000014C80221F920 Unknown Unknown Unknown\n  (513 follow-on abort/kill lines from other ranks omitted)\n[atm.log.62309453.261130-233903:3101] chemini: f107,f107a = NaN NaN | (GETFIL): attempting to find local file temp_prs_GT200nm_JPL10_c130206.nc\nlast model date in cpl.log: 00010102",
    "digest_class": "time-limit",
    "diff_models": [],
    "cause": {
@@ -25086,7 +25118,7 @@
    "error": {
     "class": "run",
     "line": "ERROR: get_proc_bounds ERROR: Calling from inside a threaded region | Image PC Routine Line Source",
-    "phase": "RUN (no final status: the job was probably killed)",
+    "phase": "RUN",
     "others": {},
     "from": "log archive"
    },
@@ -25102,7 +25134,7 @@
    "attribution": null,
    "log_path": "/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.chrysalis_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.C.JMasterIntegration20261204_035630/run/e3sm.log.1340477.261204-070302",
    "missing": [],
-   "digest": "failed phase: RUN (no final status: the job was probably killed); class: model-abort\n[e3sm.log.1340477.261204-070302:2395] ERROR: get_proc_bounds ERROR: Calling from inside a threaded region | Image PC Routine Line Source\n[e3sm.log.1340477.261204-070302:2417] NOTE: invoking MPI_ABORT causes Open MPI to kill all MPI processes. | You may or may not see output from other processes, depending on\n  traceback:\n    Image PC Routine Line Source\n    e3sm.exe 00000000041F88C5 shr_abort_backtra 114 shr_abort_mod.F90\n    e3sm.exe 00000000041F877E shr_abort_abort 61 shr_abort_mod.F90\n    e3sm.exe 00000000008DE14A get_proc_bounds_n 402 decompMod.F90\n    e3sm.exe 00000000035779DF getglobalindex 44 GetGlobalValuesMod.F90\n    e3sm.exe 000000000357A8A6 getglobalwrite 185 GetGlobalValuesMod.F90\n  (3 follow-on abort/kill lines from other ranks omitted)\nlast model date in cpl.log: 00010101",
+   "digest": "failed phase: RUN; class: model-abort\n[TestStatus.log] ERROR: RUN FAIL: command 'srun ...' failed\n[e3sm.log.1340477.261204-070302:2395] ERROR: get_proc_bounds ERROR: Calling from inside a threaded region | Image PC Routine Line Source\n[e3sm.log.1340477.261204-070302:2417] NOTE: invoking MPI_ABORT causes Open MPI to kill all MPI processes. | You may or may not see output from other processes, depending on\n  traceback:\n    Image PC Routine Line Source\n    e3sm.exe 00000000041F88C5 shr_abort_backtra 114 shr_abort_mod.F90\n    e3sm.exe 00000000041F877E shr_abort_abort 61 shr_abort_mod.F90\n    e3sm.exe 00000000008DE14A get_proc_bounds_n 402 decompMod.F90\n    e3sm.exe 00000000035779DF getglobalindex 44 GetGlobalValuesMod.F90\n    e3sm.exe 000000000357A8A6 getglobalwrite 185 GetGlobalValuesMod.F90\n  (3 follow-on abort/kill lines from other ranks omitted)\nlast model date in cpl.log: 00010101",
    "digest_class": "model-abort",
    "diff_models": [],
    "cause": {
@@ -25139,7 +25171,7 @@
    "error": {
     "class": "run",
     "line": "ERROR: get_proc_bounds ERROR: Calling from inside a threaded region | Image PC Routine Line Source",
-    "phase": "RUN (no final status: the job was probably killed)",
+    "phase": "RUN",
     "others": {},
     "from": "log archive"
    },
@@ -25155,7 +25187,7 @@
    "attribution": null,
    "log_path": "/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.chrysalis_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JMasterIntegration20261204_035630/run/e3sm.log.1340478.261204-070346",
    "missing": [],
-   "digest": "failed phase: RUN (no final status: the job was probably killed); class: model-abort\n[e3sm.log.1340478.261204-070346:2417] ERROR: get_proc_bounds ERROR: Calling from inside a threaded region | Image PC Routine Line Source\n[e3sm.log.1340478.261204-070346:2437] NOTE: invoking MPI_ABORT causes Open MPI to kill all MPI processes. | You may or may not see output from other processes, depending on\n  traceback:\n    Image PC Routine Line Source\n    e3sm.exe 00000000041F88C5 shr_abort_backtra 114 shr_abort_mod.F90\n    e3sm.exe 00000000041F877E shr_abort_abort 61 shr_abort_mod.F90\n    e3sm.exe 00000000008DE14A get_proc_bounds_n 402 decompMod.F90\n    e3sm.exe 00000000035779DF getglobalindex 44 GetGlobalValuesMod.F90\n    e3sm.exe 000000000357A8A6 getglobalwrite 185 GetGlobalValuesMod.F90\n    e3sm.exe 00000000008C7056 endrun_globalinde 69 abortutils.F90\n    e3sm.exe 00000000015A416E colwaterbalancech 794 BalanceCheckMod.F90\n    e3sm.exe 00000000009178E0 elm_driver_mp_elm 1241 elm_driver.F90\n    libiomp5.so 000015554973E603 __kmp_invoke_micr Unknown Unknown\n    libiomp5.so 00001555496BEFB3 Unknown Unknown Unknown\n    libiomp5.so 00001555496BDCAE Unknown Unknown Unknown\n    libiomp5.so 000015554973FB22 Unknown Unknown Unknown\n    libpthread-2.28.s 000015554D70E1CA Unknown Unknown Unknown\n  (3 follow-on abort/kill lines from other ranks omitted)\nlast model date in cpl.log: 00010101",
+   "digest": "failed phase: RUN; class: model-abort\n[TestStatus.log] ERROR: RUN FAIL: command 'srun ...' failed\n[e3sm.log.1340478.261204-070346:2417] ERROR: get_proc_bounds ERROR: Calling from inside a threaded region | Image PC Routine Line Source\n[e3sm.log.1340478.261204-070346:2437] NOTE: invoking MPI_ABORT causes Open MPI to kill all MPI processes. | You may or may not see output from other processes, depending on\n  traceback:\n    Image PC Routine Line Source\n    e3sm.exe 00000000041F88C5 shr_abort_backtra 114 shr_abort_mod.F90\n    e3sm.exe 00000000041F877E shr_abort_abort 61 shr_abort_mod.F90\n    e3sm.exe 00000000008DE14A get_proc_bounds_n 402 decompMod.F90\n    e3sm.exe 00000000035779DF getglobalindex 44 GetGlobalValuesMod.F90\n    e3sm.exe 000000000357A8A6 getglobalwrite 185 GetGlobalValuesMod.F90\n    e3sm.exe 00000000008C7056 endrun_globalinde 69 abortutils.F90\n    e3sm.exe 00000000015A416E colwaterbalancech 794 BalanceCheckMod.F90\n    e3sm.exe 00000000009178E0 elm_driver_mp_elm 1241 elm_driver.F90\n    libiomp5.so 000015554973E603 __kmp_invoke_micr Unknown Unknown\n    libiomp5.so 00001555496BEFB3 Unknown Unknown Unknown\n    libiomp5.so 00001555496BDCAE Unknown Unknown Unknown\n    libiomp5.so 000015554973FB22 Unknown Unknown Unknown\n    libpthread-2.28.s 000015554D70E1CA Unknown Unknown Unknown\n  (3 follow-on abort/kill lines from other ranks omitted)\nlast model date in cpl.log: 00010101",
    "digest_class": "model-abort",
    "diff_models": [],
    "cause": {
@@ -26377,7 +26409,7 @@
    "error": {
     "class": "run",
     "line": "ERROR: get_proc_bounds ERROR: Calling from inside a threaded region | Image PC Routine Line Source",
-    "phase": "RUN (no final status: the job was probably killed)",
+    "phase": "RUN",
     "others": {},
     "from": "log archive"
    },
@@ -26393,7 +26425,7 @@
    "attribution": null,
    "log_path": "/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.chrysalis_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.C.JNextIntegration20261203_233659/run/e3sm.log.1340210.261204-015830",
    "missing": [],
-   "digest": "failed phase: RUN (no final status: the job was probably killed); class: model-abort\n[e3sm.log.1340210.261204-015830:2395] ERROR: get_proc_bounds ERROR: Calling from inside a threaded region | Image PC Routine Line Source\n[e3sm.log.1340210.261204-015830:2415] NOTE: invoking MPI_ABORT causes Open MPI to kill all MPI processes. | You may or may not see output from other processes, depending on\n  traceback:\n    Image PC Routine Line Source\n    e3sm.exe 00000000041F88C5 shr_abort_backtra 114 shr_abort_mod.F90\n    e3sm.exe 00000000041F877E shr_abort_abort 61 shr_abort_mod.F90\n    e3sm.exe 00000000008DE14A get_proc_bounds_n 402 decompMod.F90\n    e3sm.exe 00000000035779DF getglobalindex 44 GetGlobalValuesMod.F90\n    e3sm.exe 000000000357A8A6 getglobalwrite 185 GetGlobalValuesMod.F90\n    e3sm.exe 00000000008C7056 endrun_globalinde 69 abortutils.F90\n    e3sm.exe 00000000015A416E colwaterbalancech 794 BalanceCheckMod.F90\n    e3sm.exe 00000000009178E0 elm_driver_mp_elm 1241 elm_driver.F90\n    libiomp5.so 000015554973E603 __kmp_invoke_micr Unknown Unknown\n    libiomp5.so 00001555496BEFB3 Unknown Unknown Unknown\n    libiomp5.so 00001555496BDCAE Unknown Unknown Unknown\n    libiomp5.so 000015554973FB22 Unknown Unknown Unknown\n    libpthread-2.28.s 000015554D70E1CA Unknown Unknown Unknown\n  (3 follow-on abort/kill lines from other ranks omitted)\nlast model date in cpl.log: 00010101",
+   "digest": "failed phase: RUN; class: model-abort\n[TestStatus.log] ERROR: RUN FAIL: command 'srun ...' failed\n[e3sm.log.1340210.261204-015830:2395] ERROR: get_proc_bounds ERROR: Calling from inside a threaded region | Image PC Routine Line Source\n[e3sm.log.1340210.261204-015830:2415] NOTE: invoking MPI_ABORT causes Open MPI to kill all MPI processes. | You may or may not see output from other processes, depending on\n  traceback:\n    Image PC Routine Line Source\n    e3sm.exe 00000000041F88C5 shr_abort_backtra 114 shr_abort_mod.F90\n    e3sm.exe 00000000041F877E shr_abort_abort 61 shr_abort_mod.F90\n    e3sm.exe 00000000008DE14A get_proc_bounds_n 402 decompMod.F90\n    e3sm.exe 00000000035779DF getglobalindex 44 GetGlobalValuesMod.F90\n    e3sm.exe 000000000357A8A6 getglobalwrite 185 GetGlobalValuesMod.F90\n    e3sm.exe 00000000008C7056 endrun_globalinde 69 abortutils.F90\n    e3sm.exe 00000000015A416E colwaterbalancech 794 BalanceCheckMod.F90\n    e3sm.exe 00000000009178E0 elm_driver_mp_elm 1241 elm_driver.F90\n    libiomp5.so 000015554973E603 __kmp_invoke_micr Unknown Unknown\n    libiomp5.so 00001555496BEFB3 Unknown Unknown Unknown\n    libiomp5.so 00001555496BDCAE Unknown Unknown Unknown\n    libiomp5.so 000015554973FB22 Unknown Unknown Unknown\n    libpthread-2.28.s 000015554D70E1CA Unknown Unknown Unknown\n  (3 follow-on abort/kill lines from other ranks omitted)\nlast model date in cpl.log: 00010101",
    "digest_class": "model-abort",
    "diff_models": [],
    "cause": {
@@ -26430,7 +26462,7 @@
    "error": {
     "class": "run",
     "line": "ERROR: get_proc_bounds ERROR: Calling from inside a threaded region | WARNING: BalanceCheck: soil balance error (W/m2)",
-    "phase": "RUN (no final status: the job was probably killed)",
+    "phase": "RUN",
     "others": {},
     "from": "log archive"
    },
@@ -26446,7 +26478,7 @@
    "attribution": null,
    "log_path": "/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.chrysalis_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JNextIntegration20261203_233659/run/e3sm.log.1340207.261204-015437",
    "missing": [],
-   "digest": "failed phase: RUN (no final status: the job was probably killed); class: model-abort\n[e3sm.log.1340207.261204-015437:2417] ERROR: get_proc_bounds ERROR: Calling from inside a threaded region | WARNING: BalanceCheck: soil balance error (W/m2)\n[e3sm.log.1340207.261204-015437:2441] NOTE: invoking MPI_ABORT causes Open MPI to kill all MPI processes. | You may or may not see output from other processes, depending on\n  traceback:\n    Image PC Routine Line Source\n    e3sm.exe 00000000041F88C5 shr_abort_backtra 114 shr_abort_mod.F90\n    e3sm.exe 00000000041F877E shr_abort_abort 61 shr_abort_mod.F90\n    e3sm.exe 00000000008DE14A get_proc_bounds_n 402 decompMod.F90\n    e3sm.exe 00000000035779DF getglobalindex 44 GetGlobalValuesMod.F90\n    e3sm.exe 000000000357A8A6 getglobalwrite 185 GetGlobalValuesMod.F90\n    e3sm.exe 00000000008C7056 endrun_globalinde 69 abortutils.F90\n    e3sm.exe 00000000015A416E colwaterbalancech 794 BalanceCheckMod.F90\n    e3sm.exe 00000000009178E0 elm_driver_mp_elm 1241 elm_driver.F90\n    libiomp5.so 000015554973E603 __kmp_invoke_micr Unknown Unknown\n    libiomp5.so 00001555496BEFB3 Unknown Unknown Unknown\n    libiomp5.so 00001555496BDCAE Unknown Unknown Unknown\n    libiomp5.so 000015554973FB22 Unknown Unknown Unknown\n    libpthread-2.28.s 000015554D70E1CA Unknown Unknown Unknown\n  (3 follow-on abort/kill lines from other ranks omitted)\nlast model date in cpl.log: 00010101",
+   "digest": "failed phase: RUN; class: model-abort\n[TestStatus.log] ERROR: RUN FAIL: command 'srun ...' failed\n[e3sm.log.1340207.261204-015437:2417] ERROR: get_proc_bounds ERROR: Calling from inside a threaded region | WARNING: BalanceCheck: soil balance error (W/m2)\n[e3sm.log.1340207.261204-015437:2441] NOTE: invoking MPI_ABORT causes Open MPI to kill all MPI processes. | You may or may not see output from other processes, depending on\n  traceback:\n    Image PC Routine Line Source\n    e3sm.exe 00000000041F88C5 shr_abort_backtra 114 shr_abort_mod.F90\n    e3sm.exe 00000000041F877E shr_abort_abort 61 shr_abort_mod.F90\n    e3sm.exe 00000000008DE14A get_proc_bounds_n 402 decompMod.F90\n    e3sm.exe 00000000035779DF getglobalindex 44 GetGlobalValuesMod.F90\n    e3sm.exe 000000000357A8A6 getglobalwrite 185 GetGlobalValuesMod.F90\n    e3sm.exe 00000000008C7056 endrun_globalinde 69 abortutils.F90\n    e3sm.exe 00000000015A416E colwaterbalancech 794 BalanceCheckMod.F90\n    e3sm.exe 00000000009178E0 elm_driver_mp_elm 1241 elm_driver.F90\n    libiomp5.so 000015554973E603 __kmp_invoke_micr Unknown Unknown\n    libiomp5.so 00001555496BEFB3 Unknown Unknown Unknown\n    libiomp5.so 00001555496BDCAE Unknown Unknown Unknown\n    libiomp5.so 000015554973FB22 Unknown Unknown Unknown\n    libpthread-2.28.s 000015554D70E1CA Unknown Unknown Unknown\n  (3 follow-on abort/kill lines from other ranks omitted)\nlast model date in cpl.log: 00010101",
    "digest_class": "model-abort",
    "diff_models": [],
    "cause": {
@@ -28425,14 +28457,14 @@
    ],
    "peers": [
     {
-     "site": "pm-cpu",
-     "day": "2026-12-03",
-     "range": "013cccb20653..f203348d4571"
-    },
-    {
      "site": "chrysalis",
      "day": "2026-12-04",
      "range": "fb1596f32c70..87a98836ef6c"
+    },
+    {
+     "site": "pm-cpu",
+     "day": "2026-12-03",
+     "range": "013cccb20653..f203348d4571"
     }
    ],
    "cause": {
@@ -28879,14 +28911,14 @@
    ],
    "peers": [
     {
-     "site": "mappy",
-     "day": "2026-12-03",
-     "range": "f2708b1eead2..b6f26158f809"
-    },
-    {
      "site": "chrysalis",
      "day": "2026-12-04",
      "range": "fb1596f32c70..87a98836ef6c"
+    },
+    {
+     "site": "mappy",
+     "day": "2026-12-03",
+     "range": "f2708b1eead2..b6f26158f809"
     }
    ],
    "cause": {
@@ -30184,7 +30216,7 @@
    "error": {
     "class": "timeout",
     "line": "slurmstepd: error: *** STEP 2872494.1 ON localhost CANCELLED AT 2026-12-03T23:16:52 DUE TO TIME LIMIT *** | srun: got SIGCONT",
-    "phase": "RUN (no final status: the job was probably killed)",
+    "phase": "RUN",
     "others": {
      "run": "2026-12-03 23:16:53: ERROR: RUN FAIL: Command 'srun --cpu_bind=threads /home/e3sm-jenkins/acme/scratch/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JMasterDeveloper20261203_210938/bld/e3sm.exe >> e3sm.log.$LID 2>&1 ' failed"
     },
@@ -30202,7 +30234,7 @@
    "attribution": null,
    "log_path": "/home/e3sm-jenkins/acme/scratch/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JMasterDeveloper20261203_210938/run/case2run/e3sm.log.2872494.261203-231510",
    "missing": [],
-   "digest": "failed phase: RUN (no final status: the job was probably killed); class: time-limit\n[e3sm.log.2872494.261203-231510:1865] slurmstepd: error: *** STEP 2872494.1 ON localhost CANCELLED AT 2026-12-03T23:16:52 DUE TO TIME LIMIT *** | srun: got SIGCONT\n  (4 follow-on abort/kill lines from other ranks omitted)",
+   "digest": "failed phase: RUN; class: time-limit\n[TestStatus.log] ERROR: RUN FAIL: command 'srun ...' failed\n[e3sm.log.2872494.261203-231510:1865] slurmstepd: error: *** STEP 2872494.1 ON localhost CANCELLED AT 2026-12-03T23:16:52 DUE TO TIME LIMIT *** | srun: got SIGCONT\n  (4 follow-on abort/kill lines from other ranks omitted)\nstopped while the coupler was initializing: esp",
    "digest_class": "time-limit",
    "diff_models": [],
    "cause": {
@@ -31400,7 +31432,7 @@
    "error": {
     "class": "timeout",
     "line": "slurmstepd: error: *** STEP 2872609.1 ON localhost CANCELLED AT 2026-12-04T04:36:23 DUE TO TIME LIMIT *** | srun: got SIGCONT",
-    "phase": "RUN (no final status: the job was probably killed)",
+    "phase": "RUN",
     "others": {
      "run": "2026-12-04 04:36:23: ERROR: RUN FAIL: Command 'srun --cpu_bind=threads /home/e3sm-jenkins/acme/scratch/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261204_023046/bld/e3sm.exe >> e3sm.log.$LID 2>&1 ' failed"
     },
@@ -31418,7 +31450,7 @@
    "attribution": null,
    "log_path": "/home/e3sm-jenkins/acme/scratch/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261204_023046/run/case2run/e3sm.log.2872609.261204-041916",
    "missing": [],
-   "digest": "failed phase: RUN (no final status: the job was probably killed); class: time-limit\n[e3sm.log.2872609.261204-041916:1948] slurmstepd: error: *** STEP 2872609.1 ON localhost CANCELLED AT 2026-12-04T04:36:23 DUE TO TIME LIMIT *** | srun: got SIGCONT\n  (3 follow-on abort/kill lines from other ranks omitted)\nlast model date in cpl.log: 00010102",
+   "digest": "failed phase: RUN; class: time-limit\n[TestStatus.log] ERROR: RUN FAIL: command 'srun ...' failed\n[e3sm.log.2872609.261204-041916:1948] slurmstepd: error: *** STEP 2872609.1 ON localhost CANCELLED AT 2026-12-04T04:36:23 DUE TO TIME LIMIT *** | srun: got SIGCONT\n  (3 follow-on abort/kill lines from other ranks omitted)\nlast model date in cpl.log: 00010102",
    "digest_class": "time-limit",
    "diff_models": [],
    "cause": {
@@ -34212,12 +34244,12 @@
    ],
    "peers": [
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -34694,14 +34726,14 @@
      "range": "29181720712f..f2708b1eead2"
     },
     {
-     "site": "pm-cpu",
-     "day": "2026-12-03",
-     "range": "013cccb20653..f203348d4571"
-    },
-    {
      "site": "chrysalis",
      "day": "2026-12-04",
      "range": "fb1596f32c70..87a98836ef6c"
+    },
+    {
+     "site": "pm-cpu",
+     "day": "2026-12-03",
+     "range": "013cccb20653..f203348d4571"
     }
    ],
    "cause": {
@@ -35037,14 +35069,14 @@
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "mappy",
-     "day": "2026-12-03",
-     "range": "f2708b1eead2..b6f26158f809"
-    },
-    {
      "site": "chrysalis",
      "day": "2026-12-04",
      "range": "fb1596f32c70..87a98836ef6c"
+    },
+    {
+     "site": "mappy",
+     "day": "2026-12-03",
+     "range": "f2708b1eead2..b6f26158f809"
     }
    ],
    "cause": {
@@ -35283,12 +35315,12 @@
    ],
    "peers": [
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -35405,7 +35437,7 @@
    "error": {
     "class": "run",
     "line": "ENDRUN: | ERROR in BalanceCheckMod.F90 at line 794",
-    "phase": "RUN (no final status: the job was probably killed)",
+    "phase": "RUN",
     "others": {},
     "from": "log archive"
    },
@@ -35426,7 +35458,7 @@
    },
    "log_path": "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.pm-cpu_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.C.JNextIntegration20261202_185427/run/e3sm.log.62470074.261203-033232",
    "missing": [],
-   "digest": "failed phase: RUN (no final status: the job was probably killed); class: floating-point\n[e3sm.log.62470074.261203-033232:16876] ENDRUN: | ERROR in BalanceCheckMod.F90 at line 794\n[e3sm.log.62470074.261203-033232:16884] ERROR: Unknown error submitted to shr_abort_abort. | Image PC Routine Line Source\n[e3sm.log.62470074.261203-033232:16903] (x236) MPICH ERROR [Rank 532] [job id 62470074.0] [Thu Dec 3 03:35:08 2026] [nid005420] - Abort(874656143) (rank 532 in comm 0): Fatal error in internal_Recv: Other MPI error, error stack: | internal_Recv(127)............: MPI_Recv(buf=0xdab79d0, count=532, MPI_UNSIGNED_CHAR, 21, 19, comm=0xc400000b, status=0x7ffcb936e924) failed\n[e3sm.log.62470074.261203-033232:17581] (x92) MPICH ERROR [Rank 143] [job id 62470074.0] [Thu Dec 3 03:35:08 2026] [nid004989] - Abort(1): Internal error | \n  traceback (same on 2 ranks):\n    Image PC Routine Line Source\n    e3sm.exe 00000000042842C5 shr_abort_backtra 114 shr_abort_mod.F90\n    e3sm.exe 000000000428417D shr_abort_abort 61 shr_abort_mod.F90\n    e3sm.exe 0000000000914DB3 endrun_globalinde 77 abortutils.F90\n    e3sm.exe 00000000015F3012 colwaterbalancech 794 BalanceCheckMod.F90\n    e3sm.exe 00000000009562D8 elm_drv 1241 elm_driver.F90\n    e3sm.exe 00000000008B5CA0 lnd_run_mct 634 lnd_comp_mct.F90\n    e3sm.exe 00000000004C64B7 component_run 832 component_mod.F90\n    e3sm.exe 000000000048AB27 cime_run 3248 cime_comp_mod.F90\n    e3sm.exe 00000000004B21CD cime_driver 153 cime_driver.F90\n    e3sm.exe 00000000004521CD Unknown Unknown Unknown\n    libc.so.6 00001507537D4EEC Unknown Unknown Unknown\n    libc.so.6 00001507537D4FB5 __libc_start_main Unknown Unknown\n    e3sm.exe 00000000004520D1 Unknown Unknown Unknown\n  (698 follow-on abort/kill lines from other ranks omitted)\n[atm.log.62470074.261203-033232:232] (datm_comp_run) max values = 312.175061501446 NaN | -10000000000.0000\nlast model date in cpl.log: 00010101",
+   "digest": "failed phase: RUN; class: floating-point\n[TestStatus.log] ERROR: RUN FAIL: command 'srun ...' failed\n[e3sm.log.62470074.261203-033232:16876] ENDRUN: | ERROR in BalanceCheckMod.F90 at line 794\n[e3sm.log.62470074.261203-033232:16884] ERROR: Unknown error submitted to shr_abort_abort. | Image PC Routine Line Source\n[e3sm.log.62470074.261203-033232:16903] (x236) MPICH ERROR [Rank 532] [job id 62470074.0] [Thu Dec 3 03:35:08 2026] [nid005420] - Abort(874656143) (rank 532 in comm 0): Fatal error in internal_Recv: Other MPI error, error stack: | internal_Recv(127)............: MPI_Recv(buf=0xdab79d0, count=532, MPI_UNSIGNED_CHAR, 21, 19, comm=0xc400000b, status=0x7ffcb936e924) failed\n[e3sm.log.62470074.261203-033232:17581] (x92) MPICH ERROR [Rank 143] [job id 62470074.0] [Thu Dec 3 03:35:08 2026] [nid004989] - Abort(1): Internal error | \n  traceback (same on 2 ranks):\n    Image PC Routine Line Source\n    e3sm.exe 00000000042842C5 shr_abort_backtra 114 shr_abort_mod.F90\n    e3sm.exe 000000000428417D shr_abort_abort 61 shr_abort_mod.F90\n    e3sm.exe 0000000000914DB3 endrun_globalinde 77 abortutils.F90\n    e3sm.exe 00000000015F3012 colwaterbalancech 794 BalanceCheckMod.F90\n    e3sm.exe 00000000009562D8 elm_drv 1241 elm_driver.F90\n    e3sm.exe 00000000008B5CA0 lnd_run_mct 634 lnd_comp_mct.F90\n    e3sm.exe 00000000004C64B7 component_run 832 component_mod.F90\n    e3sm.exe 000000000048AB27 cime_run 3248 cime_comp_mod.F90\n    e3sm.exe 00000000004B21CD cime_driver 153 cime_driver.F90\n    e3sm.exe 00000000004521CD Unknown Unknown Unknown\n    libc.so.6 00001507537D4EEC Unknown Unknown Unknown\n    libc.so.6 00001507537D4FB5 __libc_start_main Unknown Unknown\n    e3sm.exe 00000000004520D1 Unknown Unknown Unknown\n  (698 follow-on abort/kill lines from other ranks omitted)\n[atm.log.62470074.261203-033232:232] (datm_comp_run) max values = 312.175061501446 NaN | -10000000000.0000\nlast model date in cpl.log: 00010101",
    "digest_class": "floating-point",
    "diff_models": [],
    "peers": [],
@@ -35464,7 +35496,7 @@
    "error": {
     "class": "run",
     "line": "ENDRUN: | ERROR in BalanceCheckMod.F90 at line 794",
-    "phase": "RUN (no final status: the job was probably killed)",
+    "phase": "RUN",
     "others": {},
     "from": "log archive"
    },
@@ -35485,7 +35517,7 @@
    },
    "log_path": "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JNextIntegration20261202_185427/run/e3sm.log.62470143.261203-033827",
    "missing": [],
-   "digest": "failed phase: RUN (no final status: the job was probably killed); class: model-abort\n[e3sm.log.62470143.261203-033827:16902] ENDRUN: | ERROR in BalanceCheckMod.F90 at line 794\n[e3sm.log.62470143.261203-033827:16910] ERROR: Unknown error submitted to shr_abort_abort. | Image PC Routine Line Source\n[e3sm.log.62470143.261203-033827:16929] (x236) MPICH ERROR [Rank 458] [job id 62470143.0] [Thu Dec 3 03:40:38 2026] [nid005602] - Abort(270676367) (rank 458 in comm 0): Fatal error in internal_Recv: Other MPI error, error stack: | internal_Recv(127)............: MPI_Recv(buf=0x144f7bc0, count=268, MPI_UNSIGNED_CHAR, 13, 19, comm=0xc400000b, status=0x7fff8c7d8304) failed\n[e3sm.log.62470143.261203-033827:17327] (x118) MPICH ERROR [Rank 337] [job id 62470143.0] [Thu Dec 3 03:40:38 2026] [nid005577] - Abort(1): Internal error | \n  traceback (same on 2 ranks):\n    Image PC Routine Line Source\n    e3sm.exe 00000000042842C5 shr_abort_backtra 114 shr_abort_mod.F90\n    e3sm.exe 000000000428417D shr_abort_abort 61 shr_abort_mod.F90\n    e3sm.exe 0000000000914DB3 endrun_globalinde 77 abortutils.F90\n    e3sm.exe 00000000015F3012 colwaterbalancech 794 BalanceCheckMod.F90\n    e3sm.exe 00000000009562D8 elm_drv 1241 elm_driver.F90\n    e3sm.exe 00000000008B5CA0 lnd_run_mct 634 lnd_comp_mct.F90\n    e3sm.exe 00000000004C64B7 component_run 832 component_mod.F90\n    e3sm.exe 000000000048AB27 cime_run 3248 cime_comp_mod.F90\n    e3sm.exe 00000000004B21CD cime_driver 153 cime_driver.F90\n    e3sm.exe 00000000004521CD Unknown Unknown Unknown\n    libc.so.6 0000150F66CDBEEC Unknown Unknown Unknown\n    libc.so.6 0000150F66CDBFB5 __libc_start_main Unknown Unknown\n    e3sm.exe 00000000004520D1 Unknown Unknown Unknown\n  (672 follow-on abort/kill lines from other ranks omitted)\nlast model date in cpl.log: 00010101",
+   "digest": "failed phase: RUN; class: model-abort\n[TestStatus.log] ERROR: RUN FAIL: command 'srun ...' failed\n[e3sm.log.62470143.261203-033827:16902] ENDRUN: | ERROR in BalanceCheckMod.F90 at line 794\n[e3sm.log.62470143.261203-033827:16910] ERROR: Unknown error submitted to shr_abort_abort. | Image PC Routine Line Source\n[e3sm.log.62470143.261203-033827:16929] (x236) MPICH ERROR [Rank 458] [job id 62470143.0] [Thu Dec 3 03:40:38 2026] [nid005602] - Abort(270676367) (rank 458 in comm 0): Fatal error in internal_Recv: Other MPI error, error stack: | internal_Recv(127)............: MPI_Recv(buf=0x144f7bc0, count=268, MPI_UNSIGNED_CHAR, 13, 19, comm=0xc400000b, status=0x7fff8c7d8304) failed\n[e3sm.log.62470143.261203-033827:17327] (x118) MPICH ERROR [Rank 337] [job id 62470143.0] [Thu Dec 3 03:40:38 2026] [nid005577] - Abort(1): Internal error | \n  traceback (same on 2 ranks):\n    Image PC Routine Line Source\n    e3sm.exe 00000000042842C5 shr_abort_backtra 114 shr_abort_mod.F90\n    e3sm.exe 000000000428417D shr_abort_abort 61 shr_abort_mod.F90\n    e3sm.exe 0000000000914DB3 endrun_globalinde 77 abortutils.F90\n    e3sm.exe 00000000015F3012 colwaterbalancech 794 BalanceCheckMod.F90\n    e3sm.exe 00000000009562D8 elm_drv 1241 elm_driver.F90\n    e3sm.exe 00000000008B5CA0 lnd_run_mct 634 lnd_comp_mct.F90\n    e3sm.exe 00000000004C64B7 component_run 832 component_mod.F90\n    e3sm.exe 000000000048AB27 cime_run 3248 cime_comp_mod.F90\n    e3sm.exe 00000000004B21CD cime_driver 153 cime_driver.F90\n    e3sm.exe 00000000004521CD Unknown Unknown Unknown\n    libc.so.6 0000150F66CDBEEC Unknown Unknown Unknown\n    libc.so.6 0000150F66CDBFB5 __libc_start_main Unknown Unknown\n    e3sm.exe 00000000004520D1 Unknown Unknown Unknown\n  (672 follow-on abort/kill lines from other ranks omitted)\nlast model date in cpl.log: 00010101",
    "digest_class": "model-abort",
    "diff_models": [],
    "peers": [],
@@ -35933,13 +35965,13 @@
    "peers": [
     {
      "site": "chrysalis",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
+     "day": "2026-12-02",
+     "range": "29181720712f..f2708b1eead2"
     },
     {
      "site": "chrysalis",
-     "day": "2026-12-02",
-     "range": "29181720712f..f2708b1eead2"
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
     }
    ],
    "cause": {
@@ -36661,7 +36693,7 @@
    "error": {
     "class": "timeout",
     "line": "[2026-12-04T03:43:34.035] error: *** STEP 62552953.0 ON nid004804 CANCELLED AT 2026-12-04T03:43:34 DUE TO TIME LIMIT *** | forrtl: error (78): process killed (SIGTERM)",
-    "phase": "RUN (no final status: the job was probably killed)",
+    "phase": "RUN",
     "others": {
      "run": "2026-12-03 19:43:34: ERROR: RUN FAIL: Command 'srun --label -n 1024 -N 8 -c 2 --cpu_bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1_PS.northamericax4v1pg2_r025_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.allactive-wcprodrrm_1850.C.JMaint-"
     },
@@ -36684,7 +36716,7 @@
    },
    "log_path": "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1_PS.northamericax4v1pg2_r025_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.allactive-wcprodrrm_1850.C.JMaint-3_0Prod20261203_152329/run/e3sm.log.62552953.261203-190942",
    "missing": [],
-   "digest": "failed phase: RUN (no final status: the job was probably killed); class: time-limit\n[e3sm.log.62552953.261203-190942:506] [2026-12-04T03:43:34.035] error: *** STEP 62552953.0 ON nid004804 CANCELLED AT 2026-12-04T03:43:34 DUE TO TIME LIMIT *** | forrtl: error (78): process killed (SIGTERM)\n[e3sm.log.62552953.261203-190942:1810] (x836) forrtl: severe (174): SIGSEGV, segmentation fault occurred | Image PC Routine Line Source\n  traceback:\n    Image PC Routine Line Source\n  (701 follow-on abort/kill lines from other ranks omitted)",
+   "digest": "failed phase: RUN; class: time-limit\n[TestStatus.log] ERROR: RUN FAIL: command 'srun ...' failed\n[e3sm.log.62552953.261203-190942:506] [2026-12-04T03:43:34.035] error: *** STEP 62552953.0 ON nid004804 CANCELLED AT 2026-12-04T03:43:34 DUE TO TIME LIMIT *** | forrtl: error (78): process killed (SIGTERM)\n[e3sm.log.62552953.261203-190942:1810] (x836) forrtl: severe (174): SIGSEGV, segmentation fault occurred | Image PC Routine Line Source\n  traceback:\n    Image PC Routine Line Source\n  (701 follow-on abort/kill lines from other ranks omitted)\nstopped while the coupler was initializing: ocn",
    "digest_class": "time-limit",
    "diff_models": [],
    "cause": {
@@ -36922,7 +36954,7 @@
    "error": {
     "class": "timeout",
     "line": "[2026-12-04T06:03:58.591] error: *** STEP 62575166.0 ON nid004417 CANCELLED AT 2026-12-04T06:03:58 DUE TO TIME LIMIT *** | forrtl: error (78): process killed (SIGTERM)",
-    "phase": "RUN (no final status: the job was probably killed)",
+    "phase": "RUN",
     "others": {
      "run": "2026-12-03 22:03:59: ERROR: RUN FAIL: Command 'srun --label -n 1024 -N 8 --kill-on-bad-exit -c 2 --cpu-bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850.pm-cpu_intel.C.JNextProd20261203_194141/bld"
     },
@@ -36949,7 +36981,7 @@
    "missing": [
     "mpaso.IcoswISC30E3r5.rstFromG-chrysalis.20261118.nc"
    ],
-   "digest": "failed phase: RUN (no final status: the job was probably killed); class: time-limit\n[e3sm.log.62575166.261203-213401:588] [2026-12-04T06:03:58.591] error: *** STEP 62575166.0 ON nid004417 CANCELLED AT 2026-12-04T06:03:58 DUE TO TIME LIMIT *** | forrtl: error (78): process killed (SIGTERM)\n[e3sm.log.62575166.261203-213401:591] (x3) No errorforrtl: severe (174): SIGSEGV, segmentation fault occurred | Image PC Routine Line Source\n[e3sm.log.62575166.261203-213401:3832] (x347) forrtl: severe (174): SIGSEGV, segmentation fault occurred | Image PC Routine Line Source\n  traceback:\n    Image PC Routine Line Source\n  (586 follow-on abort/kill lines from other ranks omitted)\n[atm.log.62575166.261203-213401:3101] chemini: f107,f107a = NaN NaN | (GETFIL): attempting to find local file temp_prs_GT200nm_JPL10_c130206.nc",
+   "digest": "failed phase: RUN; class: time-limit\n[TestStatus.log] ERROR: RUN FAIL: command 'srun ...' failed\n[e3sm.log.62575166.261203-213401:588] [2026-12-04T06:03:58.591] error: *** STEP 62575166.0 ON nid004417 CANCELLED AT 2026-12-04T06:03:58 DUE TO TIME LIMIT *** | forrtl: error (78): process killed (SIGTERM)\n[e3sm.log.62575166.261203-213401:591] (x3) No errorforrtl: severe (174): SIGSEGV, segmentation fault occurred | Image PC Routine Line Source\n[e3sm.log.62575166.261203-213401:3832] (x347) forrtl: severe (174): SIGSEGV, segmentation fault occurred | Image PC Routine Line Source\n  traceback:\n    Image PC Routine Line Source\n  (586 follow-on abort/kill lines from other ranks omitted)\n[atm.log.62575166.261203-213401:3101] chemini: f107,f107a = NaN NaN | (GETFIL): attempting to find local file temp_prs_GT200nm_JPL10_c130206.nc\nstopped while the coupler was initializing: esp",
    "digest_class": "time-limit",
    "diff_models": [],
    "peers": [],
@@ -37292,7 +37324,7 @@
    "error": {
     "class": "timeout",
     "line": "[2026-12-04T11:39:47.801] error: *** STEP 62575310.0 ON nid004545 CANCELLED AT 2026-12-04T11:39:47 DUE TO TIME LIMIT *** | srun: Job step aborted: Waiting up to 32 seconds for job step to finish.",
-    "phase": "RUN (no final status: the job was probably killed)",
+    "phase": "RUN",
     "others": {
      "run": "2026-12-04 03:39:48: ERROR: RUN FAIL: Command 'srun --label -n 1024 -N 8 --kill-on-bad-exit -c 2 --cpu-bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-4xCO2.pm-cpu_intel.allactive-wcprod_1850_4xC"
     },
@@ -37318,7 +37350,7 @@
    },
    "log_path": "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-4xCO2.pm-cpu_intel.allactive-wcprod_1850_4xCO2.C.JNextProd20261203_194141/run/e3sm.log.62575310.261204-030753",
    "missing": [],
-   "digest": "failed phase: RUN (no final status: the job was probably killed); class: time-limit\n[e3sm.log.62575310.261204-030753:506] [2026-12-04T11:39:47.801] error: *** STEP 62575310.0 ON nid004545 CANCELLED AT 2026-12-04T11:39:47 DUE TO TIME LIMIT *** | srun: Job step aborted: Waiting up to 32 seconds for job step to finish.\n[e3sm.log.62575310.261204-030753:586] (x97) No errorforrtl: severe (174): SIGSEGV, segmentation fault occurred | Image PC Routine Line Source\n[e3sm.log.62575310.261204-030753:1007] (x642) forrtl: severe (174): SIGSEGV, segmentation fault occurred | Image PC Routine Line Source\n[e3sm.log.62575310.261204-030753:28670] (x75) MPICH ERROR [Rank 259] [job id 62575310.0] [Fri Dec 4 03:39:48 2026] [nid005261] - Abort(476665743) (rank 259 in comm 0): Fatal error in internal_Comm_dup: Other MPI error, error stack: | internal_Comm_dup(85).......................: MPI_Comm_dup(comm=0xc4000081, newcomm=0x2839ecb0) failed\n  traceback:\n    Image PC Routine Line Source\n    libc.so.6 0000145A1E61F920 Unknown Unknown Unknown\n  (385 follow-on abort/kill lines from other ranks omitted)",
+   "digest": "failed phase: RUN; class: time-limit\n[TestStatus.log] ERROR: RUN FAIL: command 'srun ...' failed\n[e3sm.log.62575310.261204-030753:506] [2026-12-04T11:39:47.801] error: *** STEP 62575310.0 ON nid004545 CANCELLED AT 2026-12-04T11:39:47 DUE TO TIME LIMIT *** | srun: Job step aborted: Waiting up to 32 seconds for job step to finish.\n[e3sm.log.62575310.261204-030753:586] (x97) No errorforrtl: severe (174): SIGSEGV, segmentation fault occurred | Image PC Routine Line Source\n[e3sm.log.62575310.261204-030753:1007] (x642) forrtl: severe (174): SIGSEGV, segmentation fault occurred | Image PC Routine Line Source\n[e3sm.log.62575310.261204-030753:28670] (x75) MPICH ERROR [Rank 259] [job id 62575310.0] [Fri Dec 4 03:39:48 2026] [nid005261] - Abort(476665743) (rank 259 in comm 0): Fatal error in internal_Comm_dup: Other MPI error, error stack: | internal_Comm_dup(85).......................: MPI_Comm_dup(comm=0xc4000081, newcomm=0x2839ecb0) failed\n  traceback:\n    Image PC Routine Line Source\n    libc.so.6 0000145A1E61F920 Unknown Unknown Unknown\n  (385 follow-on abort/kill lines from other ranks omitted)\nstopped while the coupler was initializing: esp",
    "digest_class": "time-limit",
    "diff_models": [],
    "peers": [],
@@ -40309,7 +40341,7 @@
    "type": "expected",
    "label": "Expected change (declared by its author)",
    "group": "#9177 tcclevenger: Update EKAT, changes from Legacy to MDSpan view impl in EAMxx",
-   "why": "Failing since 2026-12-03 (last passed 2026-12-02). #9177 by tcclevenger (tcclevenger:tcclevenger/update_ekat_mdspan_view_compatible) is the only change in the onset range that the evidence singles out (medium confidence): touches eamxx (12 files); changes shared infrastructure; edits machine configuration; declared non-BFB and the test shows a baseline DIFF. Also declared answer-changing for this component in the range: #9100 by bartgol (E3SM-Project:bartgol/eamxx/merge-vertical-interp-diags) (not separable).",
+   "why": "Failing since 2026-12-03 (last passed 2026-12-02). #9177 by tcclevenger (tcclevenger:tcclevenger/update_ekat_mdspan_view_compatible) is the only change in the onset range that the evidence singles out (medium confidence): touches eamxx (12 files); changes shared infrastructure; edits machine configuration; declared non-BFB and the test shows a baseline DIFF. Also declared answer-changing for this component in the range: #9100 by bartgol (E3SM-Project:bartgol/eamxx/merge-vertical-interp-diags) (not separable). Test output: \"FileNotFoundError: Missing scream output in ...ugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261203_054336/run or ...4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb (raised in run_stats_comparison at rcs_stats.py:784)\"",
    "action": "The change declares that answers or namelists change. Bless the baselines for this machine and compiler once the change is confirmed as intended.",
    "members": [
     103,
@@ -40465,6 +40497,38 @@
    "against": [],
    "log_paths": [
     "/lcrc/group/e3sm/e3smtest/scratch/chrys/SMS_D_Ld40.ne4pg2_oQU480.F2010-EAMxx-MAM4xx-MPASSI.chrysalis_intel.eamxx-L72.JMasterEamxx_mam4xx_long_runtime20261204_075804/run/e3sm.log.1340686.261204-080910"
+   ],
+   "n": 1
+  },
+  {
+   "type": "machine",
+   "label": "Machine or environment",
+   "group": "improv",
+   "why": "The test output shows a system error. Test output: \"mpirun noticed that process rank 0 with PID 0 on node i001 exited on signal 9 (Killed). | --------------------------------------------------------------------------\" The full error is in /lcrc/group/e3sm/e3smtest/scratch/improv/SMS_Vmct_D_Ln3.TL319_IcoswISC30E3r5_wQU225Icos30E3r5.GMPAS-JRA1p5-WW3.improv_gnu.ww3-jra_1958.JNextExtra_coverage20261201_183257/run/e3sm.log.7888292.261201-184138 on improv.",
+   "action": "Check the machine: module or system updates, file system and queue status, and whether other builds on the same site fail the same way. Rerun before blaming a change.",
+   "members": [
+    147
+   ],
+   "sites": [
+    "improv"
+   ],
+   "new": 0,
+   "key": "machine|improv",
+   "n_tests": 1,
+   "builds": [
+    "improv / e3sm_extra_coverage_next_gnu"
+   ],
+   "kinds": {
+    "run": 1
+   },
+   "first_onset": "",
+   "last_onset": "",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [
+    "/lcrc/group/e3sm/e3smtest/scratch/improv/SMS_Vmct_D_Ln3.TL319_IcoswISC30E3r5_wQU225Icos30E3r5.GMPAS-JRA1p5-WW3.improv_gnu.ww3-jra_1958.JNextExtra_coverage20261201_183257/run/e3sm.log.7888292.261201-184138"
    ],
    "n": 1
   },
@@ -40938,41 +41002,6 @@
   {
    "type": "preexisting",
    "label": "Started before the history window",
-   "group": "improv / e3sm_extra_coverage_next_gnu",
-   "why": "Failing on every report of this build since 2026-11-27 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
-   "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then.",
-   "members": [
-    145,
-    146,
-    147
-   ],
-   "sites": [
-    "improv"
-   ],
-   "new": 0,
-   "key": "preexisting|improv / e3sm_extra_coverage_next_gnu",
-   "n_tests": 3,
-   "builds": [
-    "improv / e3sm_extra_coverage_next_gnu"
-   ],
-   "kinds": {
-    "unknown": 2,
-    "run": 1
-   },
-   "first_onset": "",
-   "last_onset": "",
-   "ids": [],
-   "confidence": "",
-   "evidence": [],
-   "against": [],
-   "log_paths": [
-    "/lcrc/group/e3sm/e3smtest/scratch/improv/SMS_Vmct_D_Ln3.TL319_IcoswISC30E3r5_wQU225Icos30E3r5.GMPAS-JRA1p5-WW3.improv_gnu.ww3-jra_1958.JNextExtra_coverage20261201_183257/run/e3sm.log.7888292.261201-184138"
-   ],
-   "n": 3
-  },
-  {
-   "type": "preexisting",
-   "label": "Started before the history window",
    "group": "mappy / e3sm_developer_next_gnu",
    "why": "Failing on every report of this build since 2026-11-27 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
    "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then.",
@@ -41068,6 +41097,37 @@
    "against": [],
    "log_paths": [],
    "n": 3
+  },
+  {
+   "type": "preexisting",
+   "label": "Started before the history window",
+   "group": "improv / e3sm_extra_coverage_next_gnu",
+   "why": "Failing on every report of this build since 2026-11-27 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"Could not locate testmod 'condidiag_dcape'\"",
+   "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then.",
+   "members": [
+    145,
+    146
+   ],
+   "sites": [
+    "improv"
+   ],
+   "new": 0,
+   "key": "preexisting|improv / e3sm_extra_coverage_next_gnu",
+   "n_tests": 2,
+   "builds": [
+    "improv / e3sm_extra_coverage_next_gnu"
+   ],
+   "kinds": {
+    "build": 2
+   },
+   "first_onset": "",
+   "last_onset": "",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [],
+   "n": 2
   },
   {
    "type": "preexisting",
