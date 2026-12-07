@@ -7,7 +7,7 @@
   "cdash_url": "https://my.cdash.org",
   "cdash_project": "E3SM",
   "profile": "builtin:e3sm",
-  "generated": "2026-12-07T21:09:06+00:00",
+  "generated": "2026-12-07T21:12:10+00:00",
   "version": "0.15.0",
   "notes": [],
   "api_calls": 955,
@@ -49,15 +49,15 @@
   "review": {
    "model": "claude-sonnet-5-5",
    "groups": 50,
-   "reviewed": 2,
-   "cached": 48,
+   "reviewed": 0,
+   "cached": 50,
    "failed": 0,
    "skipped": 0,
-   "input_tokens": 13299,
-   "output_tokens": 859,
+   "input_tokens": 0,
+   "output_tokens": 0,
    "efforts": {
-    "low": 1,
-    "medium": 1
+    "low": 0,
+    "medium": 0
    }
   },
   "rerun_url": "https://github.com/vijaysm/cdash-tracker/actions/workflows/daily.yml"
@@ -1323,7 +1323,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": null,
-    "builddate": "17 hours ago",
+    "builddate": "18 hours ago",
     "start": 1796612963
    },
    "ref": {
@@ -1729,7 +1729,7 @@
     "notrun": 0,
     "pass": 45,
     "revision": "11f0a8b83585cf87f0d655229a3075d9d6c6d7c1",
-    "builddate": "18 minutes ago",
+    "builddate": "22 minutes ago",
     "start": 1796676436
    },
    "ref": {
@@ -2030,7 +2030,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "13 hours ago",
+    "builddate": "14 hours ago",
     "start": 1796627382
    },
    "ref": null,
@@ -2110,7 +2110,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "8 hours ago",
+    "builddate": "9 hours ago",
     "start": 1796645229
    },
    "ref": null,
@@ -2297,7 +2297,7 @@
     "notrun": 0,
     "pass": 48,
     "revision": null,
-    "builddate": "13 hours ago",
+    "builddate": "14 hours ago",
     "start": 1796627172
    },
    "ref": {
@@ -2326,7 +2326,7 @@
     "notrun": 0,
     "pass": 42,
     "revision": null,
-    "builddate": "13 hours ago",
+    "builddate": "14 hours ago",
     "start": 1796627172
    },
    "ref": {
@@ -2413,7 +2413,7 @@
     "notrun": 0,
     "pass": 48,
     "revision": null,
-    "builddate": "13 hours ago",
+    "builddate": "14 hours ago",
     "start": 1796627173
    },
    "ref": {
@@ -2442,7 +2442,7 @@
     "notrun": 0,
     "pass": 42,
     "revision": null,
-    "builddate": "13 hours ago",
+    "builddate": "14 hours ago",
     "start": 1796627352
    },
    "ref": {
@@ -2471,7 +2471,7 @@
     "notrun": 0,
     "pass": 86,
     "revision": null,
-    "builddate": "13 hours ago",
+    "builddate": "14 hours ago",
     "start": 1796627172
    },
    "ref": {
@@ -2500,7 +2500,7 @@
     "notrun": 0,
     "pass": 74,
     "revision": null,
-    "builddate": "13 hours ago",
+    "builddate": "14 hours ago",
     "start": 1796627281
    },
    "ref": {
@@ -3888,9 +3888,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9271",
    "n_files": 1,
    "areas": [
+    "eam",
     "eamxx",
-    "homme",
-    "eam"
+    "homme"
    ],
    "sample_files": [
     "components/homme/CMakeLists.txt"
@@ -4275,9 +4275,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9262",
    "n_files": 1,
    "areas": [
+    "eam",
     "eamxx",
-    "homme",
-    "eam"
+    "homme"
    ],
    "sample_files": [
     "components/homme/src/share/cxx/utilities/Hash.cpp"
@@ -4508,8 +4508,8 @@
    "n_files": 12,
    "areas": [
     "eamxx",
-    "homme",
-    "eam"
+    "eam",
+    "homme"
    ],
    "sample_files": [
     "components/eamxx/cime_config/eamxx_buildnml.py",
@@ -4634,9 +4634,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9258",
    "n_files": 1,
    "areas": [
+    "eam",
     "eamxx",
-    "homme",
-    "eam"
+    "homme"
    ],
    "sample_files": [
     "components/homme/cmake/machineFiles/chrysalis.cmake"
@@ -4687,9 +4687,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9154",
    "n_files": 8,
    "areas": [
+    "eam",
     "eamxx",
-    "homme",
-    "eam"
+    "homme"
    ],
    "sample_files": [
     "components/homme/src/preqx/share/prim_state_mod.F90",
@@ -4722,9 +4722,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9227",
    "n_files": 7,
    "areas": [
+    "eam",
     "eamxx",
-    "homme",
-    "eam"
+    "homme"
    ],
    "sample_files": [
     "components/homme/src/share/compose/cedr_local.cpp",
@@ -4759,9 +4759,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9269",
    "n_files": 6,
    "areas": [
+    "eam",
     "eamxx",
-    "homme",
-    "eam"
+    "homme"
    ],
    "sample_files": [
     "components/homme/cmake/machineFiles/cech-bfb.cmake",
@@ -4793,9 +4793,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9267",
    "n_files": 5,
    "areas": [
+    "eam",
     "eamxx",
-    "homme",
-    "eam"
+    "homme"
    ],
    "sample_files": [
     "components/homme/cmake/HommeMacros.cmake",
@@ -4826,8 +4826,8 @@
    "n_files": 16,
    "areas": [
     "eamxx",
-    "homme",
     "eam",
+    "homme",
     "shared infrastructure"
    ],
    "sample_files": [
@@ -44483,14 +44483,14 @@
    ],
    "peers": [
     {
-     "site": "chrysalis",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
-    },
-    {
      "site": "pm-cpu",
      "day": "2026-12-03",
      "range": "013cccb20653..f203348d4571"
+    },
+    {
+     "site": "chrysalis",
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
     },
     {
      "site": "chrysalis",
@@ -50701,13 +50701,13 @@
    "peers": [
     {
      "site": "chrysalis",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
+     "day": "2026-12-01",
+     "range": "36e461d67c1d..29181720712f"
     },
     {
      "site": "chrysalis",
-     "day": "2026-12-01",
-     "range": "36e461d67c1d..29181720712f"
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
     }
    ],
    "cause": {
@@ -54884,7 +54884,7 @@
      "input_tokens": 5986,
      "output_tokens": 431
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -54940,7 +54940,7 @@
      "input_tokens": 7313,
      "output_tokens": 428
     },
-    "cached": false
+    "cached": true
    }
   },
   {
