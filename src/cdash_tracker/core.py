@@ -812,6 +812,12 @@ def analyze_causes(res: dict, profile: Profile) -> None:
             ctype, group = "preexisting", f"known failure: {f['norm']}"
             why = (f"{since}, but the same test was already failing on {len(elsewhere)} other sites "
                    f"({', '.join(elsewhere[:4])}) before the window, so its cause is older than these changes.")
+        elif err.get("class") == "resource":
+            ctype, group = "resource", f"compiler killed: {', '.join(sorted(info_files(f))[:2]) or f['site']}"
+            why = (f"{since}. The compiler was killed while building" + (f" {', '.join(sorted(info_files(f))[:3])}"
+                   if info_files(f) else "") + ", usually because the build node ran out of memory.")
+            if att["ids"]:  # a change that edits the file being compiled can make it heavier, but did not break it
+                why += " Changes in the onset range that could have made it heavier: " + ", ".join(who(i) for i in att["ids"]) + "."
         elif named:
             cid = att["ids"][0]
             ctype = "expected" if declared else "code"
@@ -824,12 +830,6 @@ def analyze_causes(res: dict, profile: Profile) -> None:
             if declared and also:
                 why += (" Also declared answer-changing for this component in the range: "
                         + "; ".join(f"{who(x['id'])} ({'; '.join(x['against']) or 'not separable'})" for x in also[:3]) + ".")
-        elif err.get("class") == "resource":
-            ctype, group = "resource", f"compiler killed: {', '.join(sorted(info_files(f))[:2]) or f['site']}"
-            why = (f"{since}. The compiler was killed while building" + (f" {', '.join(sorted(info_files(f))[:3])}"
-                   if info_files(f) else "") + ", usually because the build node ran out of memory.")
-            if att["status"] == "candidates":
-                why += " Changes in the onset range that could have made it heavier: " + ", ".join(who(i) for i in att["ids"]) + "."
         elif alone and n_diff.get(key, 0) >= 0.8 * n_start:
             models = ", ".join(m for m, _ in diff_models[key].most_common(4)) or "several components"
             ids = [i for i, _ in decl[key].most_common(3)]

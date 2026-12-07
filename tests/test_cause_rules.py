@@ -89,3 +89,11 @@ def test_failing_elsewhere_before_the_window_does_not_hide_a_new_onset_here():
     new2 = fail("PEM", site="aurora")
     c = {f["site"]: f["cause"] for f in (lambda r: (analyze_causes(r, PROFILE), r)[1])(report(copy.deepcopy(old) + [new2]))["failures"]}
     assert c["aurora"]["type"] == "preexisting"
+
+
+def test_a_killed_compiler_is_a_resource_problem_even_when_a_change_edits_the_file():
+    assert classify(["nvcc error : '\"$CICC_PATH/cicc\"' died due to signal 9 (Kill signal)"], build=True) == "compiler-killed"
+    err = {"class": "resource", "line": "gfortran-14: fatal error: Killed signal terminated program f951", "others": {}}
+    att = {"status": "named", "ids": ["#1"], "confidence": "high", "reason": ""}
+    c = causes(report([fail("OCN", kind="build", error=err, suspects=[{"id": "#1", "tags": {"log"}}], att=att)]))
+    assert c["OCN"]["type"] == "resource" and "could have made it heavier: #1" in c["OCN"]["why"]

@@ -136,7 +136,7 @@ def signature(row: dict) -> str:
         t = m[2] if m else t
         lib = re.search(r"CMakeFiles/([\w.+-]+)\.dir/", t)
         target = re.sub(r"\.o$", "", t.rsplit("/", 1)[-1])
-    killed = re.search(r"Killed signal|terminated by kill signal|TERMINATED by signal 9|signal 9", dg)
+    killed = re.search(r"Killed signal|terminated by kill signal|TERMINATED by signal 9|signal 9|died due to signal 9", dg)
     if cls == "compiler-killed" or (build and killed):
         what = f"library {lib[1]}" if lib else target  # one row per library, not per object file
         return normalize(f"compiler killed building {what}" if what else "compiler killed")
