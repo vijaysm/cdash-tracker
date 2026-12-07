@@ -89,12 +89,24 @@ def _archive():
 
 
 ARCHIVE = _archive()
+REVIEWS = []  # requests received by the mock Claude API
 
 
 class H(BaseHTTPRequestHandler):
     def log_message(self,*a): pass
     def do_POST(self):
         body=json.loads(self.rfile.read(int(self.headers.get("Content-Length","0"))) or b"{}"); q=body.get("query",""); data=None
+        if self.path == "/v1/messages":  # a stand-in for the Claude Messages API
+            REVIEWS.append({"body": body, "key": self.headers.get("x-api-key"), "version": self.headers.get("anthropic-version")})
+            ids = re.findall(r"^### (#\d+)", body["messages"][0]["content"], re.M)
+            ans = {"verdict": "partly", "cause": "code", "culprit": ids[0] if ids else None, "confidence": "medium",
+                   "summary": "The failure starts with this change.", "reasoning": "The diff edits the failing component.",
+                   "fix": "Revert or fix the change.", "check": "Rerun the test on the last good build."}
+            out = json.dumps({"content": [{"type": "thinking", "thinking": "..."},
+                                          {"type": "text", "text": "```json\n" + json.dumps(ans) + "\n```"}],
+                              "usage": {"input_tokens": 1000, "output_tokens": 200}}).encode()
+            self.send_response(200); self.send_header("Content-Type", "application/json"); self.end_headers()
+            self.wfile.write(out); return
         if self.path.endswith("/graphql") and not LEGACY_ONLY[0]:
             if m:=re.search(r'test\(id: "(\d+)"\)',q): data={"test":{"output":OUTPUT.get(int(m[1]),"")}}
             elif m:=re.search(r'build\(id: "(\d+)"\)',q):

@@ -179,6 +179,28 @@ its data is and, from GitHub's public API, whether a run is queued or running,
 and offers a reload once a newer analysis has been published.  The pages do not
 start runs themselves: that would need a GitHub token stored in the browser.
 
+## Claude review (optional)
+
+With the repository secret `ANTHROPIC_API_KEY` set (Settings > Secrets and
+variables > Actions), each run asks Claude (`claude-sonnet-5-5` by default) for
+a second opinion on every cause group, largest and newest first (up to
+`--review-max`, default 60).  Claude is shown what the tracker saw: up to three
+representative failures with their log digests, pass/fail timelines and onset
+ranges, the tracker's cause and responsible change with its evidence for and
+against, the candidate changes with their descriptions and the parts of their
+diffs most related to the failure, and the other changes in the range.  It
+answers agree / partly / disagree / unsure, with the cause and change it thinks
+are responsible, its reasoning, a fix and what to check.  The answer appears
+beside the tracker's verdict (Causes and Summary tabs, the 7-day summary and
+the Markdown report); it never replaces it.
+
+Effort is `low` for plain cases (a declared or direct single suspect, missing
+input, a killed compiler, a time limit) and `medium` when there is something to
+weigh (several candidates, crashes, counter-evidence, no suspect).  Answers are
+cached by the case's tests, error signatures and candidate commits, so a
+failure that persists for days is reviewed once; "Recompute from scratch"
+reviews again.  Without the key the step is skipped (`--review on|off|auto`).
+
 Besides build and run logs, the digest reads what CIME reports only in
 `TestStatus.log`: the exception at the end of a Python traceback (with the frame
 that raised it), ensemble statistical tests (RCS/MVK/PGN-style

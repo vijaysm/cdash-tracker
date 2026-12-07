@@ -36,6 +36,8 @@ jobs:
     runs-on: ubuntu-latest
     env:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      # optional: with this secret set, Claude reviews each cause group (see review.py)
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       DATES: ${{ inputs.dates }}
       CDASH_ADDRESS: ${{ inputs.cdash || vars.CDASH_ADDRESS }}
       SOURCE_REPO: ${{ inputs.source || vars.SOURCE_REPO }}

@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import datetime as dt
+import os
 import re
 import sys
 import urllib.error
@@ -626,6 +627,7 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
                          for s in ranked if s["score"] > 0][: opts.top]
         f["hint"] = profile.hints.get(f["kind"], profile.hints.get("unknown", ""))
 
+    patches = {cid: ch.get("patches") or {} for cid, ch in changes.items()}  # kept for the Claude review
     for ch in changes.values():  # slim down for output
         files, fs = ch.pop("files"), ch.pop("fsum")
         ch.pop("patches", None)
@@ -651,6 +653,10 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
         "builds": builds, "ranges": ranges, "changes": changes, "failures": failures, "rollup": [],
     }
     analyze_causes(res, profile)
+    mode = getattr(opts, "review", "off")
+    if mode == "on" or (mode == "auto" and os.environ.get("ANTHROPIC_API_KEY")):
+        from .review import review_causes
+        review_causes(res, patches, opts)
     return res
 
 

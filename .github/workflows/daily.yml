@@ -53,6 +53,8 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     env:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      # optional: with this secret set, Claude reviews each cause group (see review.py)
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       DATE: ${{ inputs.date || 'today' }}
       REF: ${{ inputs.ref || '-1' }}
       CDASH_ADDRESS: ${{ inputs.cdash || vars.CDASH_ADDRESS }}
