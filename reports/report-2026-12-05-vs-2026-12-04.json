@@ -7,10 +7,10 @@
   "cdash_url": "https://my.cdash.org",
   "cdash_project": "E3SM",
   "profile": "builtin:e3sm",
-  "generated": "2026-12-07T04:33:53+00:00",
+  "generated": "2026-12-07T04:46:19+00:00",
   "version": "0.12.0",
   "notes": [],
-  "api_calls": 872,
+  "api_calls": 874,
   "days": [
    "2026-11-28",
    "2026-11-29",
@@ -3710,8 +3710,8 @@
    "n_files": 12,
    "areas": [
     "eamxx",
-    "eam",
-    "homme"
+    "homme",
+    "eam"
    ],
    "sample_files": [
     "components/eamxx/cime_config/eamxx_buildnml.py",
@@ -3856,9 +3856,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9269",
    "n_files": 6,
    "areas": [
+    "homme",
     "eamxx",
-    "eam",
-    "homme"
+    "eam"
    ],
    "sample_files": [
     "components/homme/cmake/machineFiles/cech-bfb.cmake",
@@ -3887,9 +3887,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9262",
    "n_files": 1,
    "areas": [
+    "homme",
     "eamxx",
-    "eam",
-    "homme"
+    "eam"
    ],
    "sample_files": [
     "components/homme/src/share/cxx/utilities/Hash.cpp"
@@ -3916,9 +3916,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9267",
    "n_files": 5,
    "areas": [
+    "homme",
     "eamxx",
-    "eam",
-    "homme"
+    "eam"
    ],
    "sample_files": [
     "components/homme/cmake/HommeMacros.cmake",
@@ -4084,8 +4084,8 @@
    "n_files": 41,
    "areas": [
     "mpas-ocean",
-    "mpas-seaice",
-    "mpas-albany-landice"
+    "mpas-albany-landice",
+    "mpas-seaice"
    ],
    "sample_files": [
     "components/mpas-framework/src/framework/Makefile",
@@ -4181,9 +4181,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9271",
    "n_files": 1,
    "areas": [
+    "homme",
     "eamxx",
-    "eam",
-    "homme"
+    "eam"
    ],
    "sample_files": [
     "components/homme/CMakeLists.txt"
@@ -4591,9 +4591,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9258",
    "n_files": 1,
    "areas": [
+    "homme",
     "eamxx",
-    "eam",
-    "homme"
+    "eam"
    ],
    "sample_files": [
     "components/homme/cmake/machineFiles/chrysalis.cmake"
@@ -4644,9 +4644,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9154",
    "n_files": 8,
    "areas": [
+    "homme",
     "eamxx",
-    "eam",
-    "homme"
+    "eam"
    ],
    "sample_files": [
     "components/homme/src/preqx/share/prim_state_mod.F90",
@@ -4679,9 +4679,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9227",
    "n_files": 7,
    "areas": [
+    "homme",
     "eamxx",
-    "eam",
-    "homme"
+    "eam"
    ],
    "sample_files": [
     "components/homme/src/share/compose/cedr_local.cpp",
@@ -4714,8 +4714,8 @@
    "n_files": 16,
    "areas": [
     "eamxx",
-    "eam",
     "homme",
+    "eam",
     "shared infrastructure"
    ],
    "sample_files": [
@@ -39427,7 +39427,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/626993936",
-   "kind": "unknown",
+   "kind": "timeout",
    "kind0": "unknown",
    "build": 34,
    "group": "E3SM_Machine_Coverage",
@@ -39460,66 +39460,78 @@
     },
     {
      "id": "#9271",
-     "score": 4.0,
+     "score": 2.0,
      "why": [
       "touches homme (1 files)"
      ],
-     "against": [],
+     "against": [
+      "the same test passes on chrysalis with this change included"
+     ],
      "tags": [
       "component"
      ],
      "declared": false,
      "contradicted": false,
-     "confidence": "medium"
+     "confidence": "low"
     },
     {
      "id": "#9258",
-     "score": 4.0,
+     "score": 2.0,
      "why": [
       "touches homme (1 files)"
      ],
-     "against": [],
+     "against": [
+      "the same test passes on chrysalis with this change included"
+     ],
      "tags": [
       "component"
      ],
      "declared": false,
      "contradicted": false,
-     "confidence": "medium"
+     "confidence": "low"
     },
     {
      "id": "#9227",
-     "score": 4.0,
+     "score": 2.0,
      "why": [
       "touches homme (7 files)"
      ],
-     "against": [],
+     "against": [
+      "the same test passes on chrysalis with this change included"
+     ],
      "tags": [
       "component"
      ],
      "declared": false,
      "contradicted": false,
-     "confidence": "medium"
+     "confidence": "low"
     },
     {
-     "id": "#9177",
-     "score": 3.5,
+     "id": "#9210",
+     "score": 1.5,
      "why": [
-      "changes shared infrastructure",
-      "edits machine configuration",
-      "mentions compiler gnu",
-      "label matches homme"
+      "edits machine files for pm-cpu",
+      "its labels concern mpas-albany-landice only"
      ],
      "against": [],
-     "tags": [],
+     "tags": [
+      "machine"
+     ],
      "declared": false,
      "contradicted": false,
-     "confidence": "medium"
+     "confidence": "low"
     }
    ],
-   "hint": "Open the test on CDash and read the last phase in TestStatus.",
+   "hint": "Compare wallclock with the reference day. Look for changes to test length, PE layout or queue settings, or a machine slowdown.",
    "norm": "HOMMEBFB.f19_g16_rx1.A",
    "btid": 626993936,
-   "error": null,
+   "error": {
+    "class": "timeout",
+    "line": "job killed by SIGTERM (signal 15), usually the batch system's time limit",
+    "phase": "RUN",
+    "others": {},
+    "from": "log archive"
+   },
    "timeline": "FFFPPFFF",
    "onset": {
     "known": true,
@@ -39539,16 +39551,16 @@
    },
    "log_path": "",
    "missing": [],
-   "digest": "failed phase: unknown; class: unknown",
-   "digest_class": "unknown",
+   "digest": "failed phase: RUN; class: time-limit\n[TestStatus.log] job killed by SIGTERM (signal 15), usually the batch system's time limit\nwhen the log ends: 147 of 179 ctest tests finished",
+   "digest_class": "time-limit",
    "diff_models": [],
    "peers": [],
    "cause": {
     "type": "code",
     "label": "Code change",
     "group": "#9077 ndkeen: Add build option HOMMEXX_ENABLE_CAAR_OPT for HOMMEXX theta-l CAAR kern",
-    "why": "Failing since 2026-12-03 (last passed 2026-12-02). #9077 by ndkeen (E3SM-Project:ndk/homme/CAAR-opt-build-option-clean) is the only change in the onset range that the evidence singles out (high confidence): touches homme (14 files); changes shared infrastructure; edits the pm-cpu settings of a component this test builds (pm-cpu-bfb.cmake).",
-    "action": "Open the test on CDash and read the last phase in TestStatus. To confirm, revert #9077 on a test branch and rerun this test."
+    "why": "Failing since 2026-12-03 (last passed 2026-12-02). #9077 by ndkeen (E3SM-Project:ndk/homme/CAAR-opt-build-option-clean) is the only change in the onset range that the evidence singles out (high confidence): touches homme (14 files); changes shared infrastructure; edits the pm-cpu settings of a component this test builds (pm-cpu-bfb.cmake). Test output: \"job killed by SIGTERM (signal 15), usually the batch system's time limit\"",
+    "action": "Compare wallclock with the reference day. Look for changes to test length, PE layout or queue settings, or a machine slowdown. To confirm, revert #9077 on a test branch and rerun this test."
    }
   },
   {
@@ -42123,12 +42135,12 @@
    ],
    "peers": [
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -43979,13 +43991,13 @@
    "peers": [
     {
      "site": "chrysalis",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
+     "day": "2026-12-02",
+     "range": "29181720712f..f2708b1eead2"
     },
     {
      "site": "chrysalis",
-     "day": "2026-12-02",
-     "range": "29181720712f..f2708b1eead2"
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
     }
    ],
    "cause": {
@@ -44153,6 +44165,11 @@
    ],
    "peers": [
     {
+     "site": "chrysalis",
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
+    },
+    {
      "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
@@ -44161,11 +44178,6 @@
      "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
-    },
-    {
-     "site": "chrysalis",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
     }
    ],
    "cause": {
@@ -45215,12 +45227,12 @@
    ],
    "peers": [
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -46086,12 +46098,12 @@
    ],
    "peers": [
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -46936,17 +46948,17 @@
    ],
    "peers": [
     {
+     "site": "chrysalis",
+     "day": "2026-12-03",
+     "range": "f2708b1eead2..b6f26158f809"
+    },
+    {
      "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
      "site": "pm-cpu",
-     "day": "2026-12-03",
-     "range": "f2708b1eead2..b6f26158f809"
-    },
-    {
-     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -48364,17 +48376,17 @@
    ],
    "peers": [
     {
+     "site": "mappy",
+     "day": "2026-12-03",
+     "range": "f2708b1eead2..b6f26158f809"
+    },
+    {
      "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
      "site": "pm-cpu",
-     "day": "2026-12-03",
-     "range": "f2708b1eead2..b6f26158f809"
-    },
-    {
-     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -54121,12 +54133,12 @@
    ],
    "peers": [
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -54864,12 +54876,12 @@
    ],
    "peers": [
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -55558,17 +55570,17 @@
    ],
    "peers": [
     {
+     "site": "chrysalis",
+     "day": "2026-12-03",
+     "range": "f2708b1eead2..b6f26158f809"
+    },
+    {
      "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
      "site": "pm-cpu",
-     "day": "2026-12-03",
-     "range": "f2708b1eead2..b6f26158f809"
-    },
-    {
-     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -56823,17 +56835,17 @@
    ],
    "peers": [
     {
+     "site": "mappy",
+     "day": "2026-12-03",
+     "range": "f2708b1eead2..b6f26158f809"
+    },
+    {
      "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
      "site": "pm-cpu",
-     "day": "2026-12-03",
-     "range": "f2708b1eead2..b6f26158f809"
-    },
-    {
-     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -58228,8 +58240,8 @@
    "type": "code",
    "label": "Code change",
    "group": "#9077 ndkeen: Add build option HOMMEXX_ENABLE_CAAR_OPT for HOMMEXX theta-l CAAR kern",
-   "why": "Failing since 2026-12-03 (last passed 2026-12-02). #9077 by ndkeen (E3SM-Project:ndk/homme/CAAR-opt-build-option-clean) is the only change in the onset range that the evidence singles out (high confidence): touches homme (14 files); changes shared infrastructure; edits the pm-cpu settings of a component this test builds (pm-cpu-bfb.cmake).",
-   "action": "Open the test on CDash and read the last phase in TestStatus. To confirm, revert #9077 on a test branch and rerun this test.",
+   "why": "Failing since 2026-12-03 (last passed 2026-12-02). #9077 by ndkeen (E3SM-Project:ndk/homme/CAAR-opt-build-option-clean) is the only change in the onset range that the evidence singles out (high confidence): touches homme (14 files); changes shared infrastructure; edits the pm-cpu settings of a component this test builds (pm-cpu-bfb.cmake). Test output: \"job killed by SIGTERM (signal 15), usually the batch system's time limit\"",
+   "action": "Compare wallclock with the reference day. Look for changes to test length, PE layout or queue settings, or a machine slowdown. To confirm, revert #9077 on a test branch and rerun this test.",
    "members": [
     272
    ],
@@ -58243,7 +58255,7 @@
     "pm-cpu / homme_integration_next_gnu"
    ],
    "kinds": {
-    "unknown": 1
+    "timeout": 1
    },
    "first_onset": "2026-12-03",
    "last_onset": "2026-12-03",

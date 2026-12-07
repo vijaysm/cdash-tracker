@@ -7,10 +7,10 @@
   "cdash_url": "https://my.cdash.org",
   "cdash_project": "E3SM",
   "profile": "builtin:e3sm",
-  "generated": "2026-12-07T04:31:55+00:00",
+  "generated": "2026-12-07T04:44:15+00:00",
   "version": "0.12.0",
   "notes": [],
-  "api_calls": 697,
+  "api_calls": 699,
   "days": [
    "2026-11-27",
    "2026-11-28",
@@ -2940,8 +2940,8 @@
    "n_files": 41,
    "areas": [
     "mpas-ocean",
-    "mpas-albany-landice",
-    "mpas-seaice"
+    "mpas-seaice",
+    "mpas-albany-landice"
    ],
    "sample_files": [
     "components/mpas-framework/src/framework/Makefile",
@@ -3065,9 +3065,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9271",
    "n_files": 1,
    "areas": [
-    "eamxx",
+    "eam",
     "homme",
-    "eam"
+    "eamxx"
    ],
    "sample_files": [
     "components/homme/CMakeLists.txt"
@@ -3479,9 +3479,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9262",
    "n_files": 1,
    "areas": [
-    "eamxx",
+    "eam",
     "homme",
-    "eam"
+    "eamxx"
    ],
    "sample_files": [
     "components/homme/src/share/cxx/utilities/Hash.cpp"
@@ -3607,9 +3607,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9258",
    "n_files": 1,
    "areas": [
-    "eamxx",
+    "eam",
     "homme",
-    "eam"
+    "eamxx"
    ],
    "sample_files": [
     "components/homme/cmake/machineFiles/chrysalis.cmake"
@@ -3660,9 +3660,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9154",
    "n_files": 8,
    "areas": [
-    "eamxx",
+    "eam",
     "homme",
-    "eam"
+    "eamxx"
    ],
    "sample_files": [
     "components/homme/src/preqx/share/prim_state_mod.F90",
@@ -3695,9 +3695,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9227",
    "n_files": 7,
    "areas": [
-    "eamxx",
+    "eam",
     "homme",
-    "eam"
+    "eamxx"
    ],
    "sample_files": [
     "components/homme/src/share/compose/cedr_local.cpp",
@@ -3730,8 +3730,8 @@
    "n_files": 16,
    "areas": [
     "eamxx",
-    "homme",
     "eam",
+    "homme",
     "shared infrastructure"
    ],
    "sample_files": [
@@ -3809,9 +3809,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9269",
    "n_files": 6,
    "areas": [
-    "eamxx",
+    "eam",
     "homme",
-    "eam"
+    "eamxx"
    ],
    "sample_files": [
     "components/homme/cmake/machineFiles/cech-bfb.cmake",
@@ -3843,9 +3843,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9267",
    "n_files": 5,
    "areas": [
-    "eamxx",
+    "eam",
     "homme",
-    "eam"
+    "eamxx"
    ],
    "sample_files": [
     "components/homme/cmake/HommeMacros.cmake",
@@ -24610,7 +24610,7 @@
    "status": "Failed",
    "details": "Completed (FAIL)",
    "url": "https://my.cdash.org/tests/626993936",
-   "kind": "unknown",
+   "kind": "timeout",
    "kind0": "unknown",
    "build": 34,
    "group": "E3SM_Machine_Coverage",
@@ -24643,66 +24643,78 @@
     },
     {
      "id": "#9271",
-     "score": 4.0,
+     "score": 2.0,
      "why": [
       "touches homme (1 files)"
      ],
-     "against": [],
+     "against": [
+      "the same test passes on chrysalis with this change included"
+     ],
      "tags": [
       "component"
      ],
      "declared": false,
      "contradicted": false,
-     "confidence": "medium"
+     "confidence": "low"
     },
     {
      "id": "#9258",
-     "score": 4.0,
+     "score": 2.0,
      "why": [
       "touches homme (1 files)"
      ],
-     "against": [],
+     "against": [
+      "the same test passes on chrysalis with this change included"
+     ],
      "tags": [
       "component"
      ],
      "declared": false,
      "contradicted": false,
-     "confidence": "medium"
+     "confidence": "low"
     },
     {
      "id": "#9227",
-     "score": 4.0,
+     "score": 2.0,
      "why": [
       "touches homme (7 files)"
      ],
-     "against": [],
+     "against": [
+      "the same test passes on chrysalis with this change included"
+     ],
      "tags": [
       "component"
      ],
      "declared": false,
      "contradicted": false,
-     "confidence": "medium"
+     "confidence": "low"
     },
     {
-     "id": "#9177",
-     "score": 3.5,
+     "id": "#9210",
+     "score": 1.5,
      "why": [
-      "changes shared infrastructure",
-      "edits machine configuration",
-      "mentions compiler gnu",
-      "label matches homme"
+      "edits machine files for pm-cpu",
+      "its labels concern mpas-albany-landice only"
      ],
      "against": [],
-     "tags": [],
+     "tags": [
+      "machine"
+     ],
      "declared": false,
      "contradicted": false,
-     "confidence": "medium"
+     "confidence": "low"
     }
    ],
-   "hint": "Open the test on CDash and read the last phase in TestStatus.",
+   "hint": "Compare wallclock with the reference day. Look for changes to test length, PE layout or queue settings, or a machine slowdown.",
    "norm": "HOMMEBFB.f19_g16_rx1.A",
    "btid": 626993936,
-   "error": null,
+   "error": {
+    "class": "timeout",
+    "line": "job killed by SIGTERM (signal 15), usually the batch system's time limit",
+    "phase": "RUN",
+    "others": {},
+    "from": "log archive"
+   },
    "timeline": "FFFFPPFF",
    "onset": {
     "known": true,
@@ -24722,16 +24734,16 @@
    },
    "log_path": "",
    "missing": [],
-   "digest": "failed phase: unknown; class: unknown",
-   "digest_class": "unknown",
+   "digest": "failed phase: RUN; class: time-limit\n[TestStatus.log] job killed by SIGTERM (signal 15), usually the batch system's time limit\nwhen the log ends: 147 of 179 ctest tests finished",
+   "digest_class": "time-limit",
    "diff_models": [],
    "peers": [],
    "cause": {
     "type": "code",
     "label": "Code change",
     "group": "#9077 ndkeen: Add build option HOMMEXX_ENABLE_CAAR_OPT for HOMMEXX theta-l CAAR kern",
-    "why": "Failing since 2026-12-03 (last passed 2026-12-02). #9077 by ndkeen (E3SM-Project:ndk/homme/CAAR-opt-build-option-clean) is the only change in the onset range that the evidence singles out (high confidence): touches homme (14 files); changes shared infrastructure; edits the pm-cpu settings of a component this test builds (pm-cpu-bfb.cmake).",
-    "action": "Open the test on CDash and read the last phase in TestStatus. To confirm, revert #9077 on a test branch and rerun this test."
+    "why": "Failing since 2026-12-03 (last passed 2026-12-02). #9077 by ndkeen (E3SM-Project:ndk/homme/CAAR-opt-build-option-clean) is the only change in the onset range that the evidence singles out (high confidence): touches homme (14 files); changes shared infrastructure; edits the pm-cpu settings of a component this test builds (pm-cpu-bfb.cmake). Test output: \"job killed by SIGTERM (signal 15), usually the batch system's time limit\"",
+    "action": "Compare wallclock with the reference day. Look for changes to test length, PE layout or queue settings, or a machine slowdown. To confirm, revert #9077 on a test branch and rerun this test."
    }
   },
   {
@@ -25520,14 +25532,14 @@
    ],
    "peers": [
     {
-     "site": "chrysalis",
-     "day": "2026-12-03",
-     "range": "f2708b1eead2..b6f26158f809"
-    },
-    {
      "site": "pm-cpu",
      "day": "2026-12-03",
      "range": "013cccb20653..f203348d4571"
+    },
+    {
+     "site": "chrysalis",
+     "day": "2026-12-03",
+     "range": "f2708b1eead2..b6f26158f809"
     }
    ],
    "cause": {
@@ -25697,14 +25709,14 @@
    ],
    "peers": [
     {
-     "site": "pm-cpu",
-     "day": "2026-12-03",
-     "range": "013cccb20653..f203348d4571"
-    },
-    {
      "site": "chrysalis",
      "day": "2026-12-02",
      "range": "29181720712f..f2708b1eead2"
+    },
+    {
+     "site": "pm-cpu",
+     "day": "2026-12-03",
+     "range": "013cccb20653..f203348d4571"
     }
    ],
    "cause": {
@@ -26224,12 +26236,12 @@
    ],
    "peers": [
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -26980,14 +26992,14 @@
    ],
    "peers": [
     {
-     "site": "chrysalis",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
-    },
-    {
      "site": "pm-cpu",
      "day": "2026-12-03",
      "range": "013cccb20653..f203348d4571"
+    },
+    {
+     "site": "chrysalis",
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
     }
    ],
    "cause": {
@@ -27652,14 +27664,14 @@
    ],
    "peers": [
     {
-     "site": "pm-cpu",
-     "day": "2026-12-03",
-     "range": "013cccb20653..f203348d4571"
-    },
-    {
      "site": "chrysalis",
      "day": "2026-12-04",
      "range": "fb1596f32c70..87a98836ef6c"
+    },
+    {
+     "site": "pm-cpu",
+     "day": "2026-12-03",
+     "range": "013cccb20653..f203348d4571"
     }
    ],
    "cause": {
@@ -28911,14 +28923,14 @@
    ],
    "peers": [
     {
-     "site": "chrysalis",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
-    },
-    {
      "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
+    },
+    {
+     "site": "chrysalis",
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
     }
    ],
    "cause": {
@@ -32314,13 +32326,13 @@
    "peers": [
     {
      "site": "chrysalis",
-     "day": "2026-12-03",
-     "range": "f2708b1eead2..b6f26158f809"
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
     },
     {
      "site": "chrysalis",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
+     "day": "2026-12-03",
+     "range": "f2708b1eead2..b6f26158f809"
     }
    ],
    "cause": {
@@ -32489,13 +32501,13 @@
    "peers": [
     {
      "site": "chrysalis",
-     "day": "2026-12-03",
-     "range": "f2708b1eead2..b6f26158f809"
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
     },
     {
      "site": "chrysalis",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
+     "day": "2026-12-03",
+     "range": "f2708b1eead2..b6f26158f809"
     }
    ],
    "cause": {
@@ -32734,7 +32746,13 @@
    "hint": "",
    "norm": "ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA",
    "btid": 625917813,
-   "error": null,
+   "error": {
+    "class": "diff",
+    "line": "baseline files are missing for: cpl (the test now writes history files its baseline does not have)",
+    "phase": "BASELINE",
+    "others": {},
+    "from": "log archive"
+   },
    "timeline": "FFFFFFFF",
    "onset": {
     "known": false,
@@ -32747,14 +32765,14 @@
    "attribution": null,
    "log_path": "",
    "missing": [],
-   "digest": "failed phase: unknown; class: unknown",
-   "digest_class": "unknown",
+   "digest": "failed phase: BASELINE; class: no-baseline\n[TestStatus.log] baseline files are missing for: cpl (the test now writes history files its baseline does not have)",
+   "digest_class": "no-baseline",
    "diff_models": [],
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_developer_next_gnu",
-    "why": "Failing on every report of this build since 2026-11-27 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+    "why": "Failing on every report of this build since 2026-11-27 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"baseline files are missing for: cpl (the test now writes history files its baseline does not have)\"",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -33808,7 +33826,13 @@
    "hint": "",
    "norm": "PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA",
    "btid": 625917836,
-   "error": null,
+   "error": {
+    "class": "diff",
+    "line": "baseline files are missing for: cpl (the test now writes history files its baseline does not have)",
+    "phase": "BASELINE",
+    "others": {},
+    "from": "log archive"
+   },
    "timeline": "FFFFFFFF",
    "onset": {
     "known": false,
@@ -33821,14 +33845,14 @@
    "attribution": null,
    "log_path": "",
    "missing": [],
-   "digest": "failed phase: unknown; class: unknown",
-   "digest_class": "unknown",
+   "digest": "failed phase: BASELINE; class: no-baseline\n[TestStatus.log] baseline files are missing for: cpl (the test now writes history files its baseline does not have)",
+   "digest_class": "no-baseline",
    "diff_models": [],
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_developer_next_gnu",
-    "why": "Failing on every report of this build since 2026-11-27 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+    "why": "Failing on every report of this build since 2026-11-27 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"baseline files are missing for: cpl (the test now writes history files its baseline does not have)\"",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -34244,12 +34268,12 @@
    ],
    "peers": [
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -34693,7 +34717,13 @@
    "hint": "If the top suspect declares itself non-BFB, the DIFF is expected: bless baselines for this machine and compiler. Otherwise rerun the test at the reference revision to confirm, then bisect the merges in the range.",
    "norm": "SMS_D_Ld1.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA",
    "btid": 625917856,
-   "error": null,
+   "error": {
+    "class": "diff",
+    "line": "baseline files are missing for: cpl (the test now writes history files its baseline does not have)",
+    "phase": "BASELINE",
+    "others": {},
+    "from": "log archive"
+   },
    "timeline": "FFFFFPFF",
    "onset": {
     "known": true,
@@ -34716,19 +34746,19 @@
    },
    "log_path": "",
    "missing": [],
-   "digest": "failed phase: unknown; class: unknown",
-   "digest_class": "unknown",
+   "digest": "failed phase: BASELINE; class: no-baseline\n[TestStatus.log] baseline files are missing for: cpl (the test now writes history files its baseline does not have)",
+   "digest_class": "no-baseline",
    "diff_models": [],
    "peers": [
     {
      "site": "chrysalis",
-     "day": "2026-12-02",
-     "range": "29181720712f..f2708b1eead2"
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
     },
     {
      "site": "chrysalis",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
+     "day": "2026-12-02",
+     "range": "29181720712f..f2708b1eead2"
     },
     {
      "site": "pm-cpu",
@@ -34740,7 +34770,7 @@
     "type": "expected",
     "label": "Expected change (declared by its author)",
     "group": "one of #9208 xylar, #9106 brhillman, #8870 whannah1, #8799 odiazib",
-    "why": "Failing since 2026-12-03 (last passed 2026-12-02). Candidates in the onset range: #9208 by xylar (xylar:mpaso/use-pcd-constants) [touches mpas-ocean, mpas-seaice (46 files), declared non-BFB and the test shows a baseline DIFF, its diff mentions oQU240; against: the same test started failing on chrysalis (2026-12-02), pm-cpu (2026-12-03) without this change (it was not in that build's onset range)]; #9106 by brhillman (E3SM-Project:brhillman/eamxx/rrtmgp-asym-vis-nir-split) [touches eamxx (5 files), declared non-BFB and the test shows a baseline DIFF; against: the same test started failing on chrysalis (2026-12-02) without this change (it was not in that build's onset range)]; #8870 by whannah1 (E3SM-Project:whannah/eamxx/enable-rain-frac-default) [touches eamxx (1 files), declared non-BFB and the test shows a baseline DIFF; against: the same test started failing on chrysalis (2026-12-02) without this change (it was not in that build's onset range)]; #8799 by odiazib (E3SM-Project:odiazib/eamxx/issue_8798) [touches eamxx (2 files), declared non-BFB and the test shows a baseline DIFF; against: the same test started failing on chrysalis (2026-12-02) without this change (it was not in that build's onset range)]. Not named because its score (4.0) is below the naming threshold (5.0); 3 other change(s) score within 1.5 of it; other builds contradict it.",
+    "why": "Failing since 2026-12-03 (last passed 2026-12-02). Candidates in the onset range: #9208 by xylar (xylar:mpaso/use-pcd-constants) [touches mpas-ocean, mpas-seaice (46 files), declared non-BFB and the test shows a baseline DIFF, its diff mentions oQU240; against: the same test started failing on chrysalis (2026-12-02), pm-cpu (2026-12-03) without this change (it was not in that build's onset range)]; #9106 by brhillman (E3SM-Project:brhillman/eamxx/rrtmgp-asym-vis-nir-split) [touches eamxx (5 files), declared non-BFB and the test shows a baseline DIFF; against: the same test started failing on chrysalis (2026-12-02) without this change (it was not in that build's onset range)]; #8870 by whannah1 (E3SM-Project:whannah/eamxx/enable-rain-frac-default) [touches eamxx (1 files), declared non-BFB and the test shows a baseline DIFF; against: the same test started failing on chrysalis (2026-12-02) without this change (it was not in that build's onset range)]; #8799 by odiazib (E3SM-Project:odiazib/eamxx/issue_8798) [touches eamxx (2 files), declared non-BFB and the test shows a baseline DIFF; against: the same test started failing on chrysalis (2026-12-02) without this change (it was not in that build's onset range)]. Not named because its score (4.0) is below the naming threshold (5.0); 3 other change(s) score within 1.5 of it; other builds contradict it. Test output: \"baseline files are missing for: cpl (the test now writes history files its baseline does not have)\"",
     "action": "The change declares that answers or namelists change. Bless the baselines for this machine and compiler once the change is confirmed as intended."
    }
   },
@@ -34902,13 +34932,13 @@
    "peers": [
     {
      "site": "chrysalis",
-     "day": "2026-12-03",
-     "range": "f2708b1eead2..b6f26158f809"
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
     },
     {
      "site": "chrysalis",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
+     "day": "2026-12-03",
+     "range": "f2708b1eead2..b6f26158f809"
     },
     {
      "site": "mappy",
@@ -35037,7 +35067,13 @@
    "hint": "If the top suspect declares itself non-BFB, the DIFF is expected: bless baselines for this machine and compiler. Otherwise rerun the test at the reference revision to confirm, then bisect the merges in the range.",
    "norm": "SMS_Lh4.ne4pg2_ne4pg2.F2010-SCREAMv1.eamxx-output-preset-1--eamxx-output-prod",
    "btid": 625917864,
-   "error": null,
+   "error": {
+    "class": "diff",
+    "line": "baseline files are missing for: scream, elm, cpl (the test now writes history files its baseline does not have)",
+    "phase": "BASELINE",
+    "others": {},
+    "from": "log archive"
+   },
    "timeline": "FFFFFPFF",
    "onset": {
     "known": true,
@@ -35059,12 +35095,12 @@
    },
    "log_path": "",
    "missing": [],
-   "digest": "failed phase: unknown; class: unknown",
-   "digest_class": "unknown",
+   "digest": "failed phase: BASELINE; class: no-baseline\n[TestStatus.log] baseline files are missing for: scream, elm, cpl (the test now writes history files its baseline does not have)",
+   "digest_class": "no-baseline",
    "diff_models": [],
    "peers": [
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
@@ -35074,7 +35110,7 @@
      "range": "fb1596f32c70..87a98836ef6c"
     },
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -35083,7 +35119,7 @@
     "type": "expected",
     "label": "Expected change (declared by its author)",
     "group": "one of #9106 brhillman, #8870 whannah1, #8799 odiazib",
-    "why": "Failing since 2026-12-03 (last passed 2026-12-02). Candidates in the onset range: #9106 by brhillman (E3SM-Project:brhillman/eamxx/rrtmgp-asym-vis-nir-split) [touches eamxx (5 files), declared non-BFB and the test shows a baseline DIFF, also merged just before the same test started failing on chrysalis (2026-12-03), chrysalis (2026-12-04), mappy (2026-12-03)]; #8870 by whannah1 (E3SM-Project:whannah/eamxx/enable-rain-frac-default) [touches eamxx (1 files), declared non-BFB and the test shows a baseline DIFF, also merged just before the same test started failing on chrysalis (2026-12-03), chrysalis (2026-12-04), mappy (2026-12-03)]; #8799 by odiazib (E3SM-Project:odiazib/eamxx/issue_8798) [touches eamxx (2 files), declared non-BFB and the test shows a baseline DIFF, also merged just before the same test started failing on chrysalis (2026-12-03), chrysalis (2026-12-04), mappy (2026-12-03)]. Not named because 2 other change(s) score within 1.5 of it.",
+    "why": "Failing since 2026-12-03 (last passed 2026-12-02). Candidates in the onset range: #9106 by brhillman (E3SM-Project:brhillman/eamxx/rrtmgp-asym-vis-nir-split) [touches eamxx (5 files), declared non-BFB and the test shows a baseline DIFF, also merged just before the same test started failing on chrysalis (2026-12-03), chrysalis (2026-12-04), mappy (2026-12-03)]; #8870 by whannah1 (E3SM-Project:whannah/eamxx/enable-rain-frac-default) [touches eamxx (1 files), declared non-BFB and the test shows a baseline DIFF, also merged just before the same test started failing on chrysalis (2026-12-03), chrysalis (2026-12-04), mappy (2026-12-03)]; #8799 by odiazib (E3SM-Project:odiazib/eamxx/issue_8798) [touches eamxx (2 files), declared non-BFB and the test shows a baseline DIFF, also merged just before the same test started failing on chrysalis (2026-12-03), chrysalis (2026-12-04), mappy (2026-12-03)]. Not named because 2 other change(s) score within 1.5 of it. Test output: \"baseline files are missing for: scream, elm, cpl (the test now writes history files its baseline does not have)\"",
     "action": "The change declares that answers or namelists change. Bless the baselines for this machine and compiler once the change is confirmed as intended."
    }
   },
@@ -35315,12 +35351,12 @@
    ],
    "peers": [
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -35558,7 +35594,13 @@
    "hint": "",
    "norm": "ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA",
    "btid": 626153917,
-   "error": null,
+   "error": {
+    "class": "diff",
+    "line": "baseline files are missing for: cpl (the test now writes history files its baseline does not have)",
+    "phase": "BASELINE",
+    "others": {},
+    "from": "log archive"
+   },
    "timeline": "FFFFFFFF",
    "onset": {
     "known": false,
@@ -35571,14 +35613,14 @@
    "attribution": null,
    "log_path": "",
    "missing": [],
-   "digest": "failed phase: unknown; class: unknown",
-   "digest_class": "unknown",
+   "digest": "failed phase: BASELINE; class: no-baseline\n[TestStatus.log] baseline files are missing for: cpl (the test now writes history files its baseline does not have)",
+   "digest_class": "no-baseline",
    "diff_models": [],
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_integration_next_intel",
-    "why": "Failing on every report of this build since 2026-11-27 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+    "why": "Failing on every report of this build since 2026-11-27 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"baseline files are missing for: cpl (the test now writes history files its baseline does not have)\"",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -35937,7 +35979,13 @@
    "hint": "If the top suspect declares itself non-BFB, the DIFF is expected: bless baselines for this machine and compiler. Otherwise rerun the test at the reference revision to confirm, then bisect the merges in the range.",
    "norm": "PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA",
    "btid": 626153949,
-   "error": null,
+   "error": {
+    "class": "diff",
+    "line": "baseline files are missing for: cpl (the test now writes history files its baseline does not have)",
+    "phase": "BASELINE",
+    "others": {},
+    "from": "log archive"
+   },
    "timeline": "FFFFFPFF",
    "onset": {
     "known": true,
@@ -35959,26 +36007,26 @@
    },
    "log_path": "",
    "missing": [],
-   "digest": "failed phase: unknown; class: unknown",
-   "digest_class": "unknown",
+   "digest": "failed phase: BASELINE; class: no-baseline\n[TestStatus.log] baseline files are missing for: cpl (the test now writes history files its baseline does not have)",
+   "digest_class": "no-baseline",
    "diff_models": [],
    "peers": [
     {
      "site": "chrysalis",
-     "day": "2026-12-02",
-     "range": "29181720712f..f2708b1eead2"
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
     },
     {
      "site": "chrysalis",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
+     "day": "2026-12-02",
+     "range": "29181720712f..f2708b1eead2"
     }
    ],
    "cause": {
     "type": "expected",
     "label": "Expected change (declared by its author)",
     "group": "one of #9106 brhillman, #8870 whannah1, #8799 odiazib",
-    "why": "Failing since 2026-12-03 (last passed 2026-12-02). Candidates in the onset range: #9106 by brhillman (E3SM-Project:brhillman/eamxx/rrtmgp-asym-vis-nir-split) [touches eamxx (5 files), declared non-BFB and the test shows a baseline DIFF; against: the same test started failing on chrysalis (2026-12-02) without this change (it was not in that build's onset range)]; #8870 by whannah1 (E3SM-Project:whannah/eamxx/enable-rain-frac-default) [touches eamxx (1 files), declared non-BFB and the test shows a baseline DIFF; against: the same test started failing on chrysalis (2026-12-02) without this change (it was not in that build's onset range)]; #8799 by odiazib (E3SM-Project:odiazib/eamxx/issue_8798) [touches eamxx (2 files), declared non-BFB and the test shows a baseline DIFF; against: the same test started failing on chrysalis (2026-12-02) without this change (it was not in that build's onset range)]. Not named because its score (3.0) is below the naming threshold (5.0); 2 other change(s) score within 1.5 of it; other builds contradict it.",
+    "why": "Failing since 2026-12-03 (last passed 2026-12-02). Candidates in the onset range: #9106 by brhillman (E3SM-Project:brhillman/eamxx/rrtmgp-asym-vis-nir-split) [touches eamxx (5 files), declared non-BFB and the test shows a baseline DIFF; against: the same test started failing on chrysalis (2026-12-02) without this change (it was not in that build's onset range)]; #8870 by whannah1 (E3SM-Project:whannah/eamxx/enable-rain-frac-default) [touches eamxx (1 files), declared non-BFB and the test shows a baseline DIFF; against: the same test started failing on chrysalis (2026-12-02) without this change (it was not in that build's onset range)]; #8799 by odiazib (E3SM-Project:odiazib/eamxx/issue_8798) [touches eamxx (2 files), declared non-BFB and the test shows a baseline DIFF; against: the same test started failing on chrysalis (2026-12-02) without this change (it was not in that build's onset range)]. Not named because its score (3.0) is below the naming threshold (5.0); 2 other change(s) score within 1.5 of it; other builds contradict it. Test output: \"baseline files are missing for: cpl (the test now writes history files its baseline does not have)\"",
     "action": "The change declares that answers or namelists change. Bless the baselines for this machine and compiler once the change is confirmed as intended."
    }
   },
@@ -36123,13 +36171,13 @@
    "peers": [
     {
      "site": "chrysalis",
-     "day": "2026-12-02",
-     "range": "29181720712f..f2708b1eead2"
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
     },
     {
      "site": "chrysalis",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
+     "day": "2026-12-02",
+     "range": "29181720712f..f2708b1eead2"
     }
    ],
    "cause": {
@@ -36219,7 +36267,13 @@
    "hint": "",
    "norm": "SMS_Lh4.ne4pg2_ne4pg2.F2010-SCREAMv1.eamxx-output-preset-1--eamxx-output-prod",
    "btid": 626154011,
-   "error": null,
+   "error": {
+    "class": "diff",
+    "line": "baseline files are missing for: scream, elm, cpl (the test now writes history files its baseline does not have)",
+    "phase": "BASELINE",
+    "others": {},
+    "from": "log archive"
+   },
    "timeline": "FFFFFFFF",
    "onset": {
     "known": false,
@@ -36232,14 +36286,14 @@
    "attribution": null,
    "log_path": "",
    "missing": [],
-   "digest": "failed phase: unknown; class: unknown",
-   "digest_class": "unknown",
+   "digest": "failed phase: BASELINE; class: no-baseline\n[TestStatus.log] baseline files are missing for: scream, elm, cpl (the test now writes history files its baseline does not have)",
+   "digest_class": "no-baseline",
    "diff_models": [],
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_integration_next_intel",
-    "why": "Failing on every report of this build since 2026-11-27 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+    "why": "Failing on every report of this build since 2026-11-27 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"baseline files are missing for: scream, elm, cpl (the test now writes history files its baseline does not have)\"",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -40262,8 +40316,8 @@
    "type": "code",
    "label": "Code change",
    "group": "#9077 ndkeen: Add build option HOMMEXX_ENABLE_CAAR_OPT for HOMMEXX theta-l CAAR kern",
-   "why": "Failing since 2026-12-03 (last passed 2026-12-02). #9077 by ndkeen (E3SM-Project:ndk/homme/CAAR-opt-build-option-clean) is the only change in the onset range that the evidence singles out (high confidence): touches homme (14 files); changes shared infrastructure; edits the pm-cpu settings of a component this test builds (pm-cpu-bfb.cmake).",
-   "action": "Open the test on CDash and read the last phase in TestStatus. To confirm, revert #9077 on a test branch and rerun this test.",
+   "why": "Failing since 2026-12-03 (last passed 2026-12-02). #9077 by ndkeen (E3SM-Project:ndk/homme/CAAR-opt-build-option-clean) is the only change in the onset range that the evidence singles out (high confidence): touches homme (14 files); changes shared infrastructure; edits the pm-cpu settings of a component this test builds (pm-cpu-bfb.cmake). Test output: \"job killed by SIGTERM (signal 15), usually the batch system's time limit\"",
+   "action": "Compare wallclock with the reference day. Look for changes to test length, PE layout or queue settings, or a machine slowdown. To confirm, revert #9077 on a test branch and rerun this test.",
    "members": [
     167
    ],
@@ -40277,7 +40331,7 @@
     "pm-cpu / homme_integration_next_gnu"
    ],
    "kinds": {
-    "unknown": 1
+    "timeout": 1
    },
    "first_onset": "2026-12-03",
    "last_onset": "2026-12-03",
@@ -40424,7 +40478,7 @@
    "type": "expected",
    "label": "Expected change (declared by its author)",
    "group": "one of #9208 xylar, #9106 brhillman, #8870 whannah1, #8799 odiazib",
-   "why": "Failing since 2026-12-03 (last passed 2026-12-02). Candidates in the onset range: #9208 by xylar (xylar:mpaso/use-pcd-constants) [touches mpas-ocean, mpas-seaice (46 files), declared non-BFB and the test shows a baseline DIFF, its diff mentions oQU240; against: the same test started failing on chrysalis (2026-12-02), pm-cpu (2026-12-03) without this change (it was not in that build's onset range)]; #9106 by brhillman (E3SM-Project:brhillman/eamxx/rrtmgp-asym-vis-nir-split) [touches eamxx (5 files), declared non-BFB and the test shows a baseline DIFF; against: the same test started failing on chrysalis (2026-12-02) without this change (it was not in that build's onset range)]; #8870 by whannah1 (E3SM-Project:whannah/eamxx/enable-rain-frac-default) [touches eamxx (1 files), declared non-BFB and the test shows a baseline DIFF; against: the same test started failing on chrysalis (2026-12-02) without this change (it was not in that build's onset range)]; #8799 by odiazib (E3SM-Project:odiazib/eamxx/issue_8798) [touches eamxx (2 files), declared non-BFB and the test shows a baseline DIFF; against: the same test started failing on chrysalis (2026-12-02) without this change (it was not in that build's onset range)]. Not named because its score (4.0) is below the naming threshold (5.0); 3 other change(s) score within 1.5 of it; other builds contradict it.",
+   "why": "Failing since 2026-12-03 (last passed 2026-12-02). Candidates in the onset range: #9208 by xylar (xylar:mpaso/use-pcd-constants) [touches mpas-ocean, mpas-seaice (46 files), declared non-BFB and the test shows a baseline DIFF, its diff mentions oQU240; against: the same test started failing on chrysalis (2026-12-02), pm-cpu (2026-12-03) without this change (it was not in that build's onset range)]; #9106 by brhillman (E3SM-Project:brhillman/eamxx/rrtmgp-asym-vis-nir-split) [touches eamxx (5 files), declared non-BFB and the test shows a baseline DIFF; against: the same test started failing on chrysalis (2026-12-02) without this change (it was not in that build's onset range)]; #8870 by whannah1 (E3SM-Project:whannah/eamxx/enable-rain-frac-default) [touches eamxx (1 files), declared non-BFB and the test shows a baseline DIFF; against: the same test started failing on chrysalis (2026-12-02) without this change (it was not in that build's onset range)]; #8799 by odiazib (E3SM-Project:odiazib/eamxx/issue_8798) [touches eamxx (2 files), declared non-BFB and the test shows a baseline DIFF; against: the same test started failing on chrysalis (2026-12-02) without this change (it was not in that build's onset range)]. Not named because its score (4.0) is below the naming threshold (5.0); 3 other change(s) score within 1.5 of it; other builds contradict it. Test output: \"baseline files are missing for: cpl (the test now writes history files its baseline does not have)\"",
    "action": "The change declares that answers or namelists change. Bless the baselines for this machine and compiler once the change is confirmed as intended.",
    "members": [
     292
@@ -41038,7 +41092,7 @@
    "type": "preexisting",
    "label": "Started before the history window",
    "group": "pm-cpu / e3sm_developer_next_gnu",
-   "why": "Failing on every report of this build since 2026-11-27 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+   "why": "Failing on every report of this build since 2026-11-27 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"baseline files are missing for: cpl (the test now writes history files its baseline does not have)\"",
    "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then.",
    "members": [
     272,
@@ -41070,7 +41124,7 @@
    "type": "preexisting",
    "label": "Started before the history window",
    "group": "pm-cpu / e3sm_integration_next_intel",
-   "why": "Failing on every report of this build since 2026-11-27 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined.",
+   "why": "Failing on every report of this build since 2026-11-27 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"baseline files are missing for: cpl (the test now writes history files its baseline does not have)\"",
    "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then.",
    "members": [
     300,

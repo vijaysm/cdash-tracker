@@ -3425,11 +3425,11 @@
    "example_of": "2026-12-06 pm-cpu :: SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.allactive-wcprod"
   },
   {
-   "class": "unknown",
-   "signature": "no error found in the logs (unknown phase)",
+   "class": "time-limit",
+   "signature": "job killed by SIGTERM (likely the time limit) during a ctest suite",
    "per_day": {
-    "2026-12-03": 17,
-    "2026-12-04": 9,
+    "2026-12-03": 1,
+    "2026-12-04": 1,
     "2026-12-05": 1,
     "2026-12-06": 0,
     "2026-12-07": 0
@@ -3439,85 +3439,54 @@
    "last_seen": "2026-12-05",
    "in_latest": false,
    "new": false,
-   "occurrences": 27,
-   "n_tests": 18,
-   "n_builds": 5,
+   "occurrences": 3,
+   "n_tests": 1,
+   "n_builds": 1,
    "sites": {
-    "pm-cpu": 17,
-    "mappy": 9,
-    "chrysalis": 1
+    "pm-cpu": 3
    },
    "tests": [
     {
-     "site": "chrysalis",
-     "build": "e3sm_prod_bench_next_intel",
-     "test": "PFS.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.bench-noio",
-     "last": "2026-12-04",
-     "url": "https://my.cdash.org/tests/627658207"
-    },
-    {
-     "site": "mappy",
-     "build": "e3sm_developer_next_gnu",
-     "test": "ERS.T62_oQU240.COMEGA-IAF.mappy_gnu",
-     "last": "2026-12-03",
-     "url": "https://my.cdash.org/tests/625825527"
-    },
-    {
-     "site": "mappy",
-     "build": "e3sm_developer_next_gnu",
-     "test": "ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu",
-     "last": "2026-12-03",
-     "url": "https://my.cdash.org/tests/625825560"
-    },
-    {
-     "site": "mappy",
-     "build": "e3sm_developer_next_gnu",
-     "test": "ERS_Ln9.TL319_EC30to60E2r2.GOMEGA-JRA1p5.mappy_gnu.omega-jra_1958",
-     "last": "2026-12-03",
-     "url": "https://my.cdash.org/tests/625825569"
-    },
-    {
-     "site": "mappy",
-     "build": "e3sm_developer_next_gnu",
-     "test": "PEM.T62_oQU240.COMEGA-IAF.mappy_gnu",
-     "last": "2026-12-03",
-     "url": "https://my.cdash.org/tests/625825578"
-    },
-    {
-     "site": "mappy",
-     "build": "e3sm_developer_next_gnu",
-     "test": "PEM.T62_oQU240.GOMEGA-IAF.mappy_gnu",
-     "last": "2026-12-03",
-     "url": "https://my.cdash.org/tests/625825579"
-    },
-    {
-     "site": "mappy",
-     "build": "e3sm_developer_next_gnu",
-     "test": "PEM_Ln9.TL319_EC30to60E2r2.COMEGA-JRA1p5.mappy_gnu.omega-jra_1958",
-     "last": "2026-12-03",
-     "url": "https://my.cdash.org/tests/625825584"
-    },
-    {
-     "site": "mappy",
-     "build": "e3sm_developer_next_gnu",
-     "test": "SMS_D_Ld1.T62_oQU240.COMEGA-IAF.mappy_gnu",
-     "last": "2026-12-03",
-     "url": "https://my.cdash.org/tests/625825595"
-    },
-    {
-     "site": "mappy",
-     "build": "e3sm_developer_next_gnu",
-     "test": "SMS_D_Ld1.T62_oQU240.GOMEGA-IAF.mappy_gnu",
-     "last": "2026-12-03",
-     "url": "https://my.cdash.org/tests/625825596"
-    },
-    {
-     "site": "mappy",
-     "build": "e3sm_developer_next_gnu",
-     "test": "SMS_D_Ld1.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu",
-     "last": "2026-12-03",
-     "url": "https://my.cdash.org/tests/625825599"
-    },
+     "site": "pm-cpu",
+     "build": "homme_integration_next_gnu",
+     "test": "HOMMEBFB.f19_g16_rx1.A.pm-cpu_gnu",
+     "last": "2026-12-05",
+     "url": "https://my.cdash.org/tests/626993936"
+    }
+   ],
+   "causes": {
+    "code": 3
+   },
+   "named": {
+    "#9077": 3
+   },
+   "candidates": {},
+   "labelled": 3,
+   "example": "failed phase: RUN; class: time-limit\n[TestStatus.log] job killed by SIGTERM (signal 15), usually the batch system's time limit\nwhen the log ends: 147 of 179 ctest tests finished",
+   "example_of": "2026-12-05 pm-cpu :: HOMMEBFB.f19_g16_rx1.A.pm-cpu_gnu"
+  },
+  {
+   "class": "no-baseline",
+   "signature": "baseline files missing for cpl",
+   "per_day": {
+    "2026-12-03": 5,
+    "2026-12-04": 5,
+    "2026-12-05": 0,
+    "2026-12-06": 0,
+    "2026-12-07": 0
+   },
+   "days_seen": 2,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
+   "in_latest": false,
+   "new": false,
+   "occurrences": 10,
+   "n_tests": 5,
+   "n_builds": 2,
+   "sites": {
+    "pm-cpu": 10
+   },
+   "tests": [
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
@@ -3541,13 +3510,6 @@
     },
     {
      "site": "pm-cpu",
-     "build": "e3sm_developer_next_gnu",
-     "test": "SMS_Lh4.ne4pg2_ne4pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-preset-1--eamxx-output-prod",
-     "last": "2026-12-04",
-     "url": "https://my.cdash.org/tests/625917864"
-    },
-    {
-     "site": "pm-cpu",
      "build": "e3sm_integration_next_intel",
      "test": "ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.pm-cpu_intel",
      "last": "2026-12-04",
@@ -3559,41 +3521,25 @@
      "test": "PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.pm-cpu_intel",
      "last": "2026-12-04",
      "url": "https://my.cdash.org/tests/626153949"
-    },
-    {
-     "site": "pm-cpu",
-     "build": "e3sm_integration_next_intel",
-     "test": "SMS_Lh4.ne4pg2_ne4pg2.F2010-SCREAMv1.pm-cpu_intel.eamxx-output-preset-1--eamxx-output-prod",
-     "last": "2026-12-04",
-     "url": "https://my.cdash.org/tests/626154011"
-    },
-    {
-     "site": "pm-cpu",
-     "build": "homme_integration_next_gnu",
-     "test": "HOMMEBFB.f19_g16_rx1.A.pm-cpu_gnu",
-     "last": "2026-12-05",
-     "url": "https://my.cdash.org/tests/626993936"
     }
    ],
    "causes": {
-    "preexisting": 17,
-    "expected": 6,
-    "code": 4
+    "preexisting": 6,
+    "expected": 3,
+    "code": 1
    },
    "named": {
-    "#9077": 3,
-    "#9143": 1,
-    "#8047": 1
+    "#9143": 1
    },
    "candidates": {
-    "#9106": 5,
-    "#8870": 5,
-    "#8799": 3,
-    "#9208": 2
+    "#9106": 3,
+    "#8870": 3,
+    "#9208": 2,
+    "#8799": 1
    },
-   "labelled": 5,
-   "example": "failed phase: unknown; class: unknown",
-   "example_of": "2026-12-05 pm-cpu :: HOMMEBFB.f19_g16_rx1.A.pm-cpu_gnu"
+   "labelled": 1,
+   "example": "failed phase: BASELINE; class: no-baseline\n[TestStatus.log] baseline files are missing for: cpl (the test now writes history files its baseline does not have)",
+   "example_of": "2026-12-04 pm-cpu :: PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.pm-cpu_intel"
   },
   {
    "class": "compiler-killed",
@@ -3696,6 +3642,57 @@
    "labelled": 0,
    "example": "failed phase: MODEL_BUILD; class: compile-error\n[TestStatus.log] ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_R_Ld5.ne4_ne4.FSCM-ARM97.pm-cpu_nvidia.eam-scm.JNextDeveloper20261130_085227/bld/e3sm.bldlog.261130-121212\n[e3sm.bldlog.261130-121212] FAILED [code=2] cmake/atm/CMakeFiles/atm.dir/__/__/homme/src/share/sort_mod.F90.o cmake/atm/sort_mod.mod\n    NVFORTRAN-S-1009-Interface mismatch between actual argument cmp_ints and dummy argument cmp (/pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_nvidia/E3SM/components/homme/src/share/sort_mod.F90: 50)\n    0 inform, 0 warnings, 1 severes, 0 fatal for sortints_impl",
    "example_of": "2026-12-04 pm-cpu :: SMS_R_Ld5.ne4_ne4.FSCM-ARM97.pm-cpu_nvidia.eam-scm"
+  },
+  {
+   "class": "no-baseline",
+   "signature": "baseline files missing for cpl, elm, scream",
+   "per_day": {
+    "2026-12-03": 2,
+    "2026-12-04": 2,
+    "2026-12-05": 0,
+    "2026-12-06": 0,
+    "2026-12-07": 0
+   },
+   "days_seen": 2,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
+   "in_latest": false,
+   "new": false,
+   "occurrences": 4,
+   "n_tests": 2,
+   "n_builds": 2,
+   "sites": {
+    "pm-cpu": 4
+   },
+   "tests": [
+    {
+     "site": "pm-cpu",
+     "build": "e3sm_developer_next_gnu",
+     "test": "SMS_Lh4.ne4pg2_ne4pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-preset-1--eamxx-output-prod",
+     "last": "2026-12-04",
+     "url": "https://my.cdash.org/tests/625917864"
+    },
+    {
+     "site": "pm-cpu",
+     "build": "e3sm_integration_next_intel",
+     "test": "SMS_Lh4.ne4pg2_ne4pg2.F2010-SCREAMv1.pm-cpu_intel.eamxx-output-preset-1--eamxx-output-prod",
+     "last": "2026-12-04",
+     "url": "https://my.cdash.org/tests/626154011"
+    }
+   ],
+   "causes": {
+    "expected": 2,
+    "preexisting": 2
+   },
+   "named": {},
+   "candidates": {
+    "#9106": 2,
+    "#8870": 2,
+    "#8799": 2
+   },
+   "labelled": 0,
+   "example": "failed phase: BASELINE; class: no-baseline\n[TestStatus.log] baseline files are missing for: scream, elm, cpl (the test now writes history files its baseline does not have)",
+   "example_of": "2026-12-04 pm-cpu :: SMS_Lh4.ne4pg2_ne4pg2.F2010-SCREAMv1.pm-cpu_intel.eamxx-output-preset-1--eamxx-output-prod"
   },
   {
    "class": "compile-error",
@@ -3880,6 +3877,101 @@
    "example_of": "2026-12-03 mappy :: SMS_D_Ld1.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu"
   },
   {
+   "class": "no-baseline",
+   "signature": "no baseline for this test",
+   "per_day": {
+    "2026-12-03": 9,
+    "2026-12-04": 0,
+    "2026-12-05": 0,
+    "2026-12-06": 0,
+    "2026-12-07": 0
+   },
+   "days_seen": 1,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "in_latest": false,
+   "new": false,
+   "occurrences": 9,
+   "n_tests": 9,
+   "n_builds": 1,
+   "sites": {
+    "mappy": 9
+   },
+   "tests": [
+    {
+     "site": "mappy",
+     "build": "e3sm_developer_next_gnu",
+     "test": "ERS.T62_oQU240.COMEGA-IAF.mappy_gnu",
+     "last": "2026-12-03",
+     "url": "https://my.cdash.org/tests/625825527"
+    },
+    {
+     "site": "mappy",
+     "build": "e3sm_developer_next_gnu",
+     "test": "ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu",
+     "last": "2026-12-03",
+     "url": "https://my.cdash.org/tests/625825560"
+    },
+    {
+     "site": "mappy",
+     "build": "e3sm_developer_next_gnu",
+     "test": "ERS_Ln9.TL319_EC30to60E2r2.GOMEGA-JRA1p5.mappy_gnu.omega-jra_1958",
+     "last": "2026-12-03",
+     "url": "https://my.cdash.org/tests/625825569"
+    },
+    {
+     "site": "mappy",
+     "build": "e3sm_developer_next_gnu",
+     "test": "PEM.T62_oQU240.COMEGA-IAF.mappy_gnu",
+     "last": "2026-12-03",
+     "url": "https://my.cdash.org/tests/625825578"
+    },
+    {
+     "site": "mappy",
+     "build": "e3sm_developer_next_gnu",
+     "test": "PEM.T62_oQU240.GOMEGA-IAF.mappy_gnu",
+     "last": "2026-12-03",
+     "url": "https://my.cdash.org/tests/625825579"
+    },
+    {
+     "site": "mappy",
+     "build": "e3sm_developer_next_gnu",
+     "test": "PEM_Ln9.TL319_EC30to60E2r2.COMEGA-JRA1p5.mappy_gnu.omega-jra_1958",
+     "last": "2026-12-03",
+     "url": "https://my.cdash.org/tests/625825584"
+    },
+    {
+     "site": "mappy",
+     "build": "e3sm_developer_next_gnu",
+     "test": "SMS_D_Ld1.T62_oQU240.COMEGA-IAF.mappy_gnu",
+     "last": "2026-12-03",
+     "url": "https://my.cdash.org/tests/625825595"
+    },
+    {
+     "site": "mappy",
+     "build": "e3sm_developer_next_gnu",
+     "test": "SMS_D_Ld1.T62_oQU240.GOMEGA-IAF.mappy_gnu",
+     "last": "2026-12-03",
+     "url": "https://my.cdash.org/tests/625825596"
+    },
+    {
+     "site": "mappy",
+     "build": "e3sm_developer_next_gnu",
+     "test": "SMS_D_Ld1.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu",
+     "last": "2026-12-03",
+     "url": "https://my.cdash.org/tests/625825599"
+    }
+   ],
+   "causes": {
+    "preexisting": 9
+   },
+   "named": {},
+   "candidates": {},
+   "labelled": 0,
+   "example": "failed phase: BASELINE; class: no-baseline\n[TestStatus.log] no baseline for this test: its baseline directory does not exist (a new test, or baselines not generated)",
+   "example_of": "2026-12-03 mappy :: SMS_D_Ld1.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu"
+  },
+  {
    "class": "silent-failure",
    "signature": "ranks stopped without an error message; the others were killed",
    "per_day": {
@@ -3933,8 +4025,8 @@
    "example_of": "2026-12-05 pm-cpu :: ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.MPAS_LISIO_JRA1p5.pm-cpu_gnu.mpaso-ocn_glcshelf"
   },
   {
-   "class": "baseline-diff",
-   "signature": "baseline mismatch in eam, elm",
+   "class": "time-limit",
+   "signature": "job killed by SIGTERM (likely the time limit)",
    "per_day": {
     "2026-12-03": 1,
     "2026-12-04": 0,
@@ -3963,15 +4055,56 @@
     }
    ],
    "causes": {
-    "expected": 1
+    "code": 1
    },
    "named": {
     "#9208": 1
    },
    "candidates": {},
    "labelled": 1,
-   "example": "failed phase: BASELINE COMPARE; class: baseline-diff\nbaseline mismatch in: eam, elm",
+   "example": "failed phase: RUN; class: time-limit\n[TestStatus.log] job killed by SIGTERM (signal 15), usually the batch system's time limit\nbaseline mismatch in: eam, elm",
    "example_of": "2026-12-03 chrysalis :: SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.chrysalis_intel.allactive-wcprodssp"
+  },
+  {
+   "class": "unknown",
+   "signature": "no error found in the logs (unknown phase)",
+   "per_day": {
+    "2026-12-03": 0,
+    "2026-12-04": 1,
+    "2026-12-05": 0,
+    "2026-12-06": 0,
+    "2026-12-07": 0
+   },
+   "days_seen": 1,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "in_latest": false,
+   "new": false,
+   "occurrences": 1,
+   "n_tests": 1,
+   "n_builds": 1,
+   "sites": {
+    "chrysalis": 1
+   },
+   "tests": [
+    {
+     "site": "chrysalis",
+     "build": "e3sm_prod_bench_next_intel",
+     "test": "PFS.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.bench-noio",
+     "last": "2026-12-04",
+     "url": "https://my.cdash.org/tests/627658207"
+    }
+   ],
+   "causes": {
+    "expected": 1
+   },
+   "named": {
+    "#8047": 1
+   },
+   "candidates": {},
+   "labelled": 1,
+   "example": "failed phase: unknown; class: unknown",
+   "example_of": "2026-12-04 chrysalis :: PFS.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.bench-noio"
   }
  ],
  "n_rows": 1136,
@@ -4065,5 +4198,5 @@
    "author": "whannah1"
   }
  },
- "generated": "2026-12-07T04:38:07+00:00"
+ "generated": "2026-12-07T04:50:29+00:00"
 }

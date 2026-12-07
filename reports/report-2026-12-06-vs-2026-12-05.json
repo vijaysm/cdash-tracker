@@ -7,7 +7,7 @@
   "cdash_url": "https://my.cdash.org",
   "cdash_project": "E3SM",
   "profile": "builtin:e3sm",
-  "generated": "2026-12-07T04:36:07+00:00",
+  "generated": "2026-12-07T04:48:23+00:00",
   "version": "0.12.0",
   "notes": [],
   "api_calls": 885,
@@ -179,7 +179,7 @@
     "notrun": 0,
     "pass": 15,
     "revision": null,
-    "builddate": "16 hours ago",
+    "builddate": "17 hours ago",
     "start": 1796557376
    },
    "ref": {
@@ -382,7 +382,7 @@
     "notrun": 0,
     "pass": 265,
     "revision": null,
-    "builddate": "20 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796543016
    },
    "ref": {
@@ -411,7 +411,7 @@
     "notrun": 0,
     "pass": 398,
     "revision": null,
-    "builddate": "20 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796542918
    },
    "ref": {
@@ -469,7 +469,7 @@
     "notrun": 0,
     "pass": 393,
     "revision": null,
-    "builddate": "20 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796543034
    },
    "ref": {
@@ -788,7 +788,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "19 hours ago",
+    "builddate": "20 hours ago",
     "start": 1796546464
    },
    "ref": {
@@ -846,7 +846,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "5 hours ago",
+    "builddate": "6 hours ago",
     "start": 1796596543
    },
    "ref": {
@@ -1078,7 +1078,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": null,
-    "builddate": "20 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796542768
    },
    "ref": {
@@ -1107,7 +1107,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": null,
-    "builddate": "20 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796542533
    },
    "ref": {
@@ -1368,7 +1368,7 @@
     "notrun": 0,
     "pass": 162,
     "revision": null,
-    "builddate": "14 hours ago",
+    "builddate": "15 hours ago",
     "start": 1796564200
    },
    "ref": {
@@ -1455,7 +1455,7 @@
     "notrun": 0,
     "pass": 4,
     "revision": null,
-    "builddate": "18 hours ago",
+    "builddate": "19 hours ago",
     "start": 1796549993
    },
    "ref": {
@@ -1542,7 +1542,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": null,
-    "builddate": "21 hours ago",
+    "builddate": "22 hours ago",
     "start": 1796539123
    },
    "ref": {
@@ -1861,7 +1861,7 @@
     "notrun": 0,
     "pass": 11,
     "revision": null,
-    "builddate": "5 hours ago",
+    "builddate": "6 hours ago",
     "start": 1796597020
    },
    "ref": {
@@ -2055,7 +2055,7 @@
     "notrun": 0,
     "pass": 257,
     "revision": null,
-    "builddate": "20 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796542718
    },
    "ref": {
@@ -3543,8 +3543,8 @@
    "n_files": 41,
    "areas": [
     "mpas-ocean",
-    "mpas-albany-landice",
-    "mpas-seaice"
+    "mpas-seaice",
+    "mpas-albany-landice"
    ],
    "sample_files": [
     "components/mpas-framework/src/framework/Makefile",
@@ -3668,9 +3668,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9271",
    "n_files": 1,
    "areas": [
+    "eamxx",
     "eam",
-    "homme",
-    "eamxx"
+    "homme"
    ],
    "sample_files": [
     "components/homme/CMakeLists.txt"
@@ -4055,9 +4055,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9262",
    "n_files": 1,
    "areas": [
+    "eamxx",
     "eam",
-    "homme",
-    "eamxx"
+    "homme"
    ],
    "sample_files": [
     "components/homme/src/share/cxx/utilities/Hash.cpp"
@@ -4414,9 +4414,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9258",
    "n_files": 1,
    "areas": [
+    "eamxx",
     "eam",
-    "homme",
-    "eamxx"
+    "homme"
    ],
    "sample_files": [
     "components/homme/cmake/machineFiles/chrysalis.cmake"
@@ -4467,9 +4467,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9154",
    "n_files": 8,
    "areas": [
+    "eamxx",
     "eam",
-    "homme",
-    "eamxx"
+    "homme"
    ],
    "sample_files": [
     "components/homme/src/preqx/share/prim_state_mod.F90",
@@ -4502,9 +4502,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9227",
    "n_files": 7,
    "areas": [
+    "eamxx",
     "eam",
-    "homme",
-    "eamxx"
+    "homme"
    ],
    "sample_files": [
     "components/homme/src/share/compose/cedr_local.cpp",
@@ -4539,9 +4539,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9269",
    "n_files": 6,
    "areas": [
+    "eamxx",
     "eam",
-    "homme",
-    "eamxx"
+    "homme"
    ],
    "sample_files": [
     "components/homme/cmake/machineFiles/cech-bfb.cmake",
@@ -4573,9 +4573,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9267",
    "n_files": 5,
    "areas": [
+    "eamxx",
     "eam",
-    "homme",
-    "eamxx"
+    "homme"
    ],
    "sample_files": [
     "components/homme/cmake/HommeMacros.cmake",
@@ -42829,12 +42829,12 @@
    ],
    "peers": [
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -42987,14 +42987,14 @@
    ],
    "peers": [
     {
-     "site": "pm-cpu",
-     "day": "2026-12-03",
-     "range": "013cccb20653..f203348d4571"
-    },
-    {
      "site": "chrysalis",
      "day": "2026-12-02",
      "range": "29181720712f..f2708b1eead2"
+    },
+    {
+     "site": "pm-cpu",
+     "day": "2026-12-03",
+     "range": "013cccb20653..f203348d4571"
     },
     {
      "site": "chrysalis",
@@ -43348,16 +43348,16 @@
    "peers": [
     {
      "site": "chrysalis",
-     "day": "2026-12-03",
-     "range": "f2708b1eead2..b6f26158f809"
-    },
-    {
-     "site": "chrysalis",
      "day": "2026-12-04",
      "range": "fb1596f32c70..87a98836ef6c"
     },
     {
      "site": "mappy",
+     "day": "2026-12-03",
+     "range": "f2708b1eead2..b6f26158f809"
+    },
+    {
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -45217,13 +45217,13 @@
    "peers": [
     {
      "site": "chrysalis",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
+     "day": "2026-12-03",
+     "range": "f2708b1eead2..b6f26158f809"
     },
     {
      "site": "chrysalis",
-     "day": "2026-12-03",
-     "range": "f2708b1eead2..b6f26158f809"
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
     }
    ],
    "cause": {
@@ -47776,11 +47776,6 @@
    ],
    "peers": [
     {
-     "site": "pm-cpu",
-     "day": "2026-12-03",
-     "range": "f2708b1eead2..b6f26158f809"
-    },
-    {
      "site": "chrysalis",
      "day": "2026-12-02",
      "range": "29181720712f..f2708b1eead2"
@@ -47789,6 +47784,11 @@
      "site": "chrysalis",
      "day": "2026-12-04",
      "range": "fb1596f32c70..87a98836ef6c"
+    },
+    {
+     "site": "pm-cpu",
+     "day": "2026-12-03",
+     "range": "f2708b1eead2..b6f26158f809"
     }
    ],
    "cause": {
