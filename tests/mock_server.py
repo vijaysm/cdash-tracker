@@ -101,6 +101,7 @@ def _archive():
 ARCHIVE = _archive()
 REVIEWS = []  # requests received by the mock Claude API
 CHATS = []  # requests received by the mock OpenAI-compatible API
+PASSED_IDS = {}  # (build id, test name) -> output id of a test that passes there
 
 
 class H(BaseHTTPRequestHandler):
@@ -139,7 +140,7 @@ class H(BaseHTTPRequestHandler):
                 elif "name:" in q:
                     nm=re.search(r'name: "([^"]+)"',q)[1]
                     st="FAILED" if any(t["name"]==nm for t in TESTS.get(bid,[])) else "PASSED"
-                    data={"build":{"tests":{"edges":[{"node":{"status":st}}]}}}
+                    data={"build":{"tests":{"edges":[{"node":{"status":st,"id":str(PASSED_IDS.get((bid,nm),0))}}]}}}
                 elif "tests(" in q:
                     data={"build":{"tests":{"pageInfo":{"hasNextPage":False,"endCursor":""},"edges":[{"node":{"id":str(test_id(t)),"name":t["name"],"status":"FAILED","details":t["details"]}} for t in TESTS.get(bid,[])]}}}
                 else:

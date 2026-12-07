@@ -231,6 +231,17 @@ class CDash:
         edges = (((d or {}).get("build") or {}).get("tests") or {}).get("edges") or []
         return edges[0]["node"]["status"] if edges else None
 
+    def test_id(self, build_id: int, name: str):
+        """The id of one test of one build (to read its output), or None."""
+        q = name.replace("\\", "\\\\").replace('"', '\\"')
+        d = self.gql('{ build(id: "%d") { tests(first: 1, filters: {eq: {name: "%s"}}) '
+                     '{ edges { node { id } } } } }' % (build_id, q))
+        edges = (((d or {}).get("build") or {}).get("tests") or {}).get("edges") or []
+        try:
+            return int(edges[0]["node"]["id"]) if edges else None
+        except (KeyError, TypeError, ValueError):
+            return None
+
     def build_failures(self, build, include_notrun=False, cache=False):
         """Failed tests of one build: GraphQL, else the old viewTest page."""
         tests, ok = {}, True

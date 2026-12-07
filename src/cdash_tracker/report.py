@@ -18,6 +18,27 @@ def _md_review(v) -> str:
     return f"{t}: {v['cause']}{', ' + v['culprit'] if v.get('culprit') else ''} ({v['confidence']}). {v.get('summary', '')}"
 
 
+def _md_health(res: dict) -> list[str]:
+    h = res.get("health")
+    if not h:
+        return []
+    m = h["matrix"]
+    L = ["", "## Dashboard health", "", "| | BUILD | FAIL | DIFF |", "|---|---|---|---|"]
+    for k, label in (("persist", "Persisting"), ("new", "New"), ("fixed", "Resolved")):
+        L.append(f"| {label} | {m['BUILD'][k]} | {m['FAIL'][k]} | {m['DIFF'][k]} |")
+    L.append("")
+    if h["no_merge_diffs"]:
+        L.append("- New DIFFs with no merged change (flaky, or a machine that reported late): "
+                 + ", ".join(f"{x['site']} / {x['buildname']} ({x['n']})" for x in h["no_merge_diffs"]))
+    if h["resolved_diffs"]:
+        L.append("- DIFFs that are gone: " + ", ".join(f"{n} {k}" for k, n in h["resolved_diffs"].items()))
+    if h["stale"]:
+        L.append("- Stale builds: " + ", ".join(f"{x['site']} / {x['buildname']} (last {x['last']})" for x in h["stale"][:12]))
+    if h["not_completed"]:
+        L.append("- Tests not completed: " + ", ".join(f"{x['site']} / {x['buildname']} {x['n']}" for x in h["not_completed"][:10]))
+    return L
+
+
 def _md_release(res: dict) -> list[str]:
     rel = res.get("release")
     if not rel or not rel["rows"]:
@@ -80,6 +101,7 @@ def to_markdown(res: dict, max_list: int = 60) -> str:
                      f"{cell(_md_review(g.get('review')))} |")
         if len(gs) > 30:
             L.append(f"\n{len(gs) - 30} more cause groups are in the HTML and JSON reports.")
+    L += _md_health(res)
     L += _md_namelists(res)
     L += _md_release(res)
     if res["rollup"]:
@@ -176,7 +198,7 @@ function render(){const q=$('q').value.trim().toLowerCase();
  const rows=S.rows.map(r=>{const per=S.days.map(d=>(r.members[d]||[]).filter(m=>!q||(m+' '+r.text).toLowerCase().includes(q)));const seen=S.days.map(d=>r.builds.some(b=>(S.reported[d]||[]).includes(b)&&(!q||(b+' '+r.text).toLowerCase().includes(q))));return {r,per,seen,tot:per.reduce((a,b)=>a+b.length,0)}}).filter(x=>x.tot)
   .sort((a,b)=>(a.r.status.startsWith('still')?0:1)-(b.r.status.startsWith('still')?0:1)||ORDER.indexOf(a.r.type)-ORDER.indexOf(b.r.type)||b.tot-a.tot);
  if(!rows.length){$('view').innerHTML='<p style="padding:14px" class="why">Nothing matches.</p>';return}
- $('view').innerHTML=`<table><tr><th>Cause</th><th>Responsible</th><th>Confidence</th><th>Started</th><th>Where</th>${S.days.map(d=>`<th>${esc(d.slice(5))}</th>`).join('')}<th>Status</th><th>Evidence</th><th>Next step</th>${S.rows.some(r=>r.review)?'<th>${esc(rname(S.rows.map(r=>r.review).find(Boolean)))} review</th>':''}</tr>`+rows.map(({r,per,seen})=>{
+ $('view').innerHTML=`<table><tr><th>Cause</th><th>Responsible</th><th>Confidence</th><th>Started</th><th>Where</th>${S.days.map(d=>`<th>${esc(d.slice(5))}</th>`).join('')}<th>Status</th><th>Evidence</th><th>Next step</th>${S.rows.some(r=>r.review)?`<th>${esc(rname(S.rows.map(r=>r.review).find(Boolean)))} review</th>`:''}</tr>`+rows.map(({r,per,seen})=>{
   const builds=[...new Set(per.flat().map(m=>m.split(' :: ')[0]))];
   return `<tr><td><span class="chip ${CT[r.type]}">${esc(r.label)}</span></td><td>${r.ids.length?(r.ids.length>1&&r.type!=='input'?'one of ':'')+r.ids.map(who).join(', '):'<span class="why">none</span>'}</td><td>${esc(r.confidence)}</td><td>${r.first_onset?esc(r.first_onset):'<span class="why">before window</span>'}</td><td>${builds.slice(0,4).map(esc).join('<br>')}${builds.length>4?`<br><span class="why">+${builds.length-4} more</span>`:''}${tests(per)}</td>${per.map((x,k)=>`<td class="n${x.length?'':' z'}" title="${seen[k]?'':'no report from these builds'}">${x.length||(seen[k]?'0':'.')}</td>`).join('')}<td><span class="chip ${r.status.startsWith('still')?'new':r.status.startsWith('cleared by')?'ok':''}">${esc(r.status)}</span></td><td>${r.evidence.map(esc).join('; ')||'<span class="why">'+esc(r.why.slice(0,200))+'</span>'}</td><td>${esc(r.action)}</td>${S.rows.some(r=>r.review)?`<td style="min-width:260px">${review(r.review,whoId,false)||'<span class="why">not reviewed</span>'}</td>`:''}</tr>`}).join('')+'</table>'}
 $('q').addEventListener('input',render);render();

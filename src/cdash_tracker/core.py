@@ -806,6 +806,8 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
         "builds": builds, "ranges": ranges, "changes": changes, "failures": failures, "rollup": [],
         "namelists": namelists,
     }
+    from .health import build_health
+    res["health"] = build_health(builds, failures, ranges, days, by_ident, ident, cur, old, cdash, changes, opts)
     analyze_causes(res, profile)
     if getattr(opts, "release", True):
         from .release import build_release
