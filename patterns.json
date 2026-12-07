@@ -458,15 +458,15 @@
     }
    ],
    "causes": {
-    "expected": 365,
-    "machine": 36,
+    "expected": 369,
+    "suspected": 25,
     "preexisting": 19,
-    "code": 3,
-    "suspected": 1
+    "machine": 8,
+    "code": 3
    },
    "named": {
-    "#9208": 95,
-    "#8814": 24,
+    "#9208": 101,
+    "#8814": 25,
     "#9177": 5,
     "#9143": 3,
     "#8047": 2
@@ -475,10 +475,10 @@
     "#8870": 170,
     "#9106": 169,
     "#8799": 152,
-    "#9208": 39,
-    "#9177": 36
+    "#9177": 36,
+    "#9208": 35
    },
-   "labelled": 129,
+   "labelled": 136,
    "example": "failed phase: BASELINE COMPARE; class: baseline-diff\nbaseline mismatch in: cpl",
    "example_of": "2026-12-07 pm-cpu :: SMS_Ld1.ne30pg2_r05_EC30to60E2r2.WCYCLXX1850NS-OMEGA.pm-cpu_intel"
   },
@@ -818,7 +818,7 @@
    ],
    "causes": {
     "expected": 124,
-    "machine": 13,
+    "suspected": 13,
     "preexisting": 11
    },
    "named": {
@@ -827,7 +827,8 @@
    "candidates": {
     "#9106": 121,
     "#8870": 121,
-    "#8799": 121
+    "#8799": 121,
+    "#8814": 13
    },
    "labelled": 3,
    "example": "failed phase: BASELINE COMPARE; class: baseline-diff\nbaseline mismatch in: scream, cpl",
@@ -2389,7 +2390,7 @@
    ],
    "causes": {
     "expected": 8,
-    "machine": 1
+    "suspected": 1
    },
    "named": {
     "#9177": 1
@@ -2397,7 +2398,8 @@
    "candidates": {
     "#9106": 7,
     "#8870": 7,
-    "#8799": 7
+    "#8799": 7,
+    "#8814": 1
    },
    "labelled": 1,
    "example": "failed phase: BASELINE COMPARE; class: baseline-diff\nbaseline mismatch in: scream, elm, cpl",
@@ -4931,5 +4933,5 @@
    "author": "mperego"
   }
  },
- "generated": "2026-12-07T23:23:30+00:00"
+ "generated": "2026-12-07T23:30:55+00:00"
 }
