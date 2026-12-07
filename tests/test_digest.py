@@ -119,3 +119,17 @@ def test_mpirun_signal_9_and_init_stage():
     assert classify([t for e in r["errors"] for t in e["text"]]) == "process-killed"
     assert last_init("(component_init_cc:mct) : Initialize component ocn\n(component_init_cc:mct) : Initialize component ice\n") == "ice"
     assert last_init("tStamp_write: model date =   00010102\n") == ""
+
+
+def test_missing_baselines_and_killed_jobs():
+    nodir = "master: ERROR BFAIL baseline directory '/b/master/ERS.T62' does not exist\n"
+    assert status_findings(nodir)[0::2] == ("BASELINE", "no-baseline")
+    files = ("  comparing model 'elm'\n    no hist files found for model elm\n  comparing model 'cpl'\n"
+             "    File 'x.cpl.hi.nc' had no compare counterpart in '/b'\nmaster: ERROR BFAIL some baseline files were missing\n")
+    ph, lines, cls = status_findings(files)
+    assert cls == "no-baseline" and lines[0].startswith("baseline files are missing for: cpl ")
+    ph, lines, cls = status_findings("2026-12-03 15:45:09: ERROR: Job killed due to receiving signal 15 (SIGTERM)\n")
+    assert (ph, cls) == ("RUN", "time-limit") and "SIGTERM" in lines[0]
+    r = run_errors("145/179 Test #145: theta-f1 ....   Passed   22.58 sec\n"
+                   "146/179 Test #146: theta-f2 ....***Failed   78.76 sec\n")
+    assert r["errors"] and "***Failed" in r["errors"][0]["text"][0]

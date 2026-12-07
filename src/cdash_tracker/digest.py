@@ -28,7 +28,7 @@ import tarfile
 from collections import Counter, OrderedDict
 
 # Bump when what a digest contains changes, so cached digests of older archives are redone.
-DIGEST_VERSION = 2
+DIGEST_VERSION = 3
 MAX_LINE = 300
 MAX_CASE_BYTES = 4000
 
@@ -44,7 +44,8 @@ RUN_ERR = re.compile(
     r"Assertion .* failed|terminate called|Kokkos::abort|MPICH ERROR|MPI_ABORT was invoked|"
     r"DUE TO TIME LIMIT|NODE_FAIL|OUT_OF_MEMORY|oom-kill|Out Of Memory|Bus error|"
     r"missing file|Could not find all inputdata|NaN|nan detected|ABORT|FATAL|Traceback \(most recent call last\)|"
-    r"did NOT match|RUN FAIL|BUILD FAIL|SUBMIT FAIL|exited on signal \d+|killed by signal \d+|no rank reported an error")
+    r"did NOT match|RUN FAIL|BUILD FAIL|SUBMIT FAIL|exited on signal \d+|killed by signal \d+|no rank reported an error"
+    r"|\*\*\*Failed|\*\*\*Exception|\*\*\*Timeout")  # the last three: ctest results (HOMME suites)
 NOISE = re.compile(r"MPICH_\w+\s*=|_ERRORS?\s*=|ABORT_ON_ERROR|No error$|^\s*\d+[KMG] [. ]+\s+\d+%")
 FRAME = re.compile(r"^\s*#\d+\s+0x|^\S+\s+[0-9A-Fa-f]{8,}\s+\S+\s+(\d+|Unknown)\s+\S+|^\s+at \S+:\d+|^Image\s+PC\s+Routine")
 SECONDARY = re.compile(r"process killed \(SIGTERM\)|Terminated|Job step aborted|MPI_ABORT was invoked|"
@@ -53,6 +54,7 @@ SECONDARY = re.compile(r"process killed \(SIGTERM\)|Terminated|Job step aborted|
 CLASSES = [  # first match wins, checked over the kept error lines
     ("time-limit", r"DUE TO TIME LIMIT|TIMEOUT"),
     ("statistical-diff", r"ensemble statistical test .* failed"),
+    ("no-baseline", r"no baseline for this test|baseline files are missing"),
     ("memory-leak", r"memory leak detected"),
     ("test-config", r"Could not locate testmod|No such testmod|Unknown test|test .* not found in"),
     ("baseline-diff", r"did NOT match|DIFF|BFBFLAG"),
@@ -271,6 +273,24 @@ def status_findings(text: str):
     if m:
         lines.append(f"memory leak detected: highwater went from {float(m[1]):.0f} to {float(m[2]):.0f} MB in {m[3].strip()}")
         phase, cls = phase or "MEMLEAK", cls or "memory-leak"
+    if re.search(r"BFAIL baseline directory .* does not exist", text):
+        lines.append("no baseline for this test: its baseline directory does not exist (a new test, or baselines not generated)")
+        phase, cls = phase or "BASELINE", cls or "no-baseline"
+    elif re.search(r"BFAIL some baseline files were missing", text):
+        models = []
+        cur = ""
+        for l in text.splitlines():
+            mm = re.match(r"\s*comparing model '(\w+)'", l)
+            cur = mm.group(1) if mm else cur
+            if cur and "had no compare counterpart" in l and cur not in models:
+                models.append(cur)
+        lines.append("baseline files are missing" + (f" for: {', '.join(models)}" if models else "")
+                     + " (the test now writes history files its baseline does not have)")
+        phase, cls = phase or "BASELINE", cls or "no-baseline"
+    m = re.search(r"Job killed due to receiving signal (\d+) \((\w+)\)", text)
+    if m:
+        lines.append(f"job killed by {m[2]} (signal {m[1]}), usually the batch system's time limit")
+        phase, cls = phase or "RUN", cls or ("time-limit" if m[1] == "15" else "")
     m = re.search(r"Could not locate testmod '?([^'\s]+)'?", text)
     if m:
         lines.append(f"Could not locate testmod '{m[1]}'")
@@ -390,7 +410,7 @@ def digest_tarball(fileobj, wanted=None, max_member_mb: float = 60) -> dict:
                 continue
             plain = not base.endswith(".gz")
             interesting = (kind == "EXEROOT" and ".bldlog." in base and plain) or \
-                          (kind == "RUNDIR" and re.match(r"(e3sm|cpl|atm|lnd|ocn|ice|rof|glc|wav|esp|iac|homme_atm)\.log\.", base) and plain)
+                          (kind == "RUNDIR" and re.match(r"(e3sm|cpl|atm|lnd|ocn|ice|rof|glc|wav|esp|iac|homme_atm|homme)\.log\.", base) and plain)
             if not interesting or m.size > max_member_mb * 1e6:
                 continue
             logs.setdefault(test, []).append((base, _read(tf, m)))
@@ -425,6 +445,9 @@ def digest_tarball(fileobj, wanted=None, max_member_mb: float = 60) -> dict:
                 if r["errors"]:
                     d["run"][base] = r
                     d["files"].append(base)
+                ct = re.findall(r"^\s*(\d+)/(\d+) Test +#\d+:", text, re.M)
+                if ct:  # a ctest suite (HOMME): how far it got before the log ends
+                    d["ctest"] = f"{ct[-1][0]} of {ct[-1][1]} ctest tests finished"
                 if base.startswith("cpl.log"):
                     d["last_model_date"] = last_model_date(text)
                     d["last_init"] = last_init(text)
@@ -483,6 +506,8 @@ def render(d: dict, limit: int = MAX_CASE_BYTES) -> str:
         L.append("baseline mismatch in: " + ", ".join(d["diff_models"]))
     if d.get("note"):
         L.append(f"note: {d['note']}")
+    if d.get("ctest"):
+        L.append(f"when the log ends: {d['ctest']}")
     if d.get("last_init"):
         L.append(f"stopped while the coupler was initializing: {d['last_init']}")
     if d["last_model_date"]:

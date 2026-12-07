@@ -103,6 +103,10 @@ def signature(row: dict) -> str:
     if cls == "statistical-diff":
         m = re.search(r"ensemble statistical test \(([^)]+)\)", dg)
         return f"ensemble statistical test ({m[1] if m else '?'}) failed: distributions differ from the baseline"
+    if cls == "no-baseline":
+        m = re.search(r"baseline files are missing(?: for: ([\w, ]+))?", dg)
+        models = sorted(x.strip() for x in (m[1] or "").split(",") if x.strip()) if m else []
+        return f"baseline files missing for {', '.join(models)}" if models else "no baseline for this test"
     if cls == "memory-leak":
         return "memory leak detected (highwater memory grew during the run)"
     if cls == "silent-failure":
@@ -137,6 +141,9 @@ def signature(row: dict) -> str:
     if cls == "time-limit":
         extra = [w for w, p in (("segfault", r"SIGSEGV|Segmentation"), ("floating-point exception", r"SIGFPE|floating"),
                                 ("out of memory", r"oom|out of memory")) if re.search(p, dg, re.I)]
+        if "job killed by SIGTERM" in dg:
+            ct = re.search(r"when the log ends: \d+ of (\d+) ctest", dg)
+            return "job killed by SIGTERM (likely the time limit)" + (" during a ctest suite" if ct else "")
         return "job hit its time limit" + (" after " + " and ".join(extra) if extra else "")
     if build:  # compile and link errors: the first indented compiler message under the failed target
         rest = dg.split(build[0], 1)[1].split("\n")
