@@ -8,6 +8,8 @@ from collections import defaultdict
 from importlib import resources
 from pathlib import Path
 
+from .rerun import inject
+
 
 def to_markdown(res: dict, max_list: int = 60) -> str:
     m, ch, c = res["meta"], res["changes"], res["meta"]["counts"]
@@ -79,7 +81,7 @@ def to_html(res: dict) -> str:
     tpl = resources.files("cdash_tracker").joinpath("template.html").read_text()
     blob = json.dumps(res, separators=(",", ":")).replace("</", "<\\/")
     title = f"{res['meta']['project']} CDash: {res['meta']['date']} vs {res['meta']['ref']}"
-    return tpl.replace("__TITLE__", html.escape(title)).replace("__DATA__", blob)
+    return inject(tpl).replace("__TITLE__", html.escape(title)).replace("__DATA__", blob)
 
 
 SUMMARY_DAYS = 7
@@ -98,9 +100,9 @@ table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:7px 8px;
 th{font-size:12px;color:var(--mut);font-weight:500;white-space:nowrap}td.n{text-align:center;font-variant-numeric:tabular-nums}
 .chip{font-size:11.5px;border-radius:99px;padding:1px 8px;white-space:nowrap;background:var(--accbg);color:var(--acc)}
 .new{background:var(--newbg);color:var(--new)}.ok{background:var(--okbg);color:var(--ok)}.warn{background:var(--warnbg);color:var(--warn)}
-.z{color:var(--mut)}ul.tl{margin:4px 0 0;padding-left:16px;font-size:12px;min-width:280px}ul.tl li{margin:2px 0;word-break:break-all}
+.z{color:var(--mut)}/*__RERUN_CSS__*/ul.tl{margin:4px 0 0;padding-left:16px;font-size:12px;min-width:280px}ul.tl li{margin:2px 0;word-break:break-all}
 </style></head><body><main>
-<h1 id="h"></h1><div class="sub" id="sub"></div>
+<h1 id="h"></h1><div id="rerun"></div><div class="sub" id="sub"></div>
 <input id="q" type="search" placeholder="Filter by build, machine, test or change (e.g. integration)">
 <div class="scroll" id="view"></div>
 <p class="why" id="foot"></p>
@@ -126,11 +128,13 @@ function render(){const q=$('q').value.trim().toLowerCase();
   const builds=[...new Set(per.flat().map(m=>m.split(' :: ')[0]))];
   return `<tr><td><span class="chip ${CT[r.type]}">${esc(r.label)}</span></td><td>${r.ids.length?(r.ids.length>1&&r.type!=='input'?'one of ':'')+r.ids.map(who).join(', '):'<span class="why">none</span>'}</td><td>${esc(r.confidence)}</td><td>${r.first_onset?esc(r.first_onset):'<span class="why">before window</span>'}</td><td>${builds.slice(0,4).map(esc).join('<br>')}${builds.length>4?`<br><span class="why">+${builds.length-4} more</span>`:''}${tests(per)}</td>${per.map((x,k)=>`<td class="n${x.length?'':' z'}" title="${seen[k]?'':'no report from these builds'}">${x.length||(seen[k]?'0':'.')}</td>`).join('')}<td><span class="chip ${r.status.startsWith('still')?'new':r.status.startsWith('cleared by')?'ok':''}">${esc(r.status)}</span></td><td>${r.evidence.map(esc).join('; ')||'<span class="why">'+esc(r.why.slice(0,200))+'</span>'}</td><td>${esc(r.action)}</td></tr>`}).join('')+'</table>'}
 $('q').addEventListener('input',render);render();
+/*__RERUN_JS__*/
+rerunWidget($('rerun'),S.rerun_url,S.generated);
 </script></body></html>
 """
 
 
-def write_summary(site: Path, reports_dir: Path, days: int = SUMMARY_DAYS) -> Path | None:
+def write_summary(site: Path, reports_dir: Path, days: int = SUMMARY_DAYS, rerun_url: str = "") -> Path | None:
     """Consolidate the cause groups of the last `days` daily reports into one table (summary.html).
 
     Rows are keyed by cause type and responsible change(s), so the same problem
@@ -198,15 +202,15 @@ def write_summary(site: Path, reports_dir: Path, days: int = SUMMARY_DAYS) -> Pa
         out.append(row)
     import datetime as _dt
     used = {m for row in out for v in row["members"].values() for m in v}
-    data = {"project": project, "days": dates, "rows": out, "reported": reported, "urls": {m: urls[m] for m in used},
+    data = {"project": project, "days": dates, "rows": out, "reported": reported, "rerun_url": rerun_url, "urls": {m: urls[m] for m in used},
             "generated": _dt.datetime.now(_dt.timezone.utc).isoformat(timespec="seconds")}
-    page = SUMMARY_PAGE.replace("__TITLE__", html.escape(f"{project} CDash: {len(dates)}-day summary")).replace(
+    page = inject(SUMMARY_PAGE).replace("__TITLE__", html.escape(f"{project} CDash: {len(dates)}-day summary")).replace(
         "__DATA__", json.dumps(data, separators=(",", ":")).replace("</", "<\\/"))
     (site / "summary.html").write_text(page)
     return site / "summary.html"
 
 
-def write_site(site: Path, latest_html: Path, reports_dir: Path) -> None:
+def write_site(site: Path, latest_html: Path, reports_dir: Path, rerun_url: str = "") -> None:
     """Make `site` browsable: index.html is the latest report, archive.html lists every report."""
     site.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(latest_html, site / "index.html")
@@ -222,9 +226,9 @@ def write_site(site: Path, latest_html: Path, reports_dir: Path) -> None:
         c = m["counts"]
         rows.append(f"<tr><td><a href=\"{html.escape(str(rel))}\">{m['date']} vs {m['ref']}</a></td>"
                     f"<td>{c['new']}</td><td>{c['persist']}</td><td>{c['fixed']}</td></tr>")
-    write_summary(site, reports_dir)
+    write_summary(site, reports_dir, rerun_url=rerun_url)
     from .patterns import write_patterns
-    write_patterns(site, reports_dir)
+    write_patterns(site, reports_dir, rerun_url=rerun_url)
     name = "CDash tracker"
     (site / "archive.html").write_text(
         "<!DOCTYPE html><html lang=\"en\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">"

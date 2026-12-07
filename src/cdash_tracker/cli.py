@@ -69,6 +69,9 @@ def build_parser():
     ap.add_argument("--max-status-checks", type=int, default=80,
                     help="at most this many CDash lookups for the 'passes on another machine' check (default: 80)")
     ap.add_argument("--site-dir", help="also write index.html (latest) and archive.html here; --out must be inside it")
+    ap.add_argument("--rerun-url", default="",
+                    help="page that starts a new analysis (e.g. the GitHub workflow page); the site shows a "
+                         "'Re-run analysis' button linking to it and the status of its latest run")
     ap.add_argument("--summary", help="append the Markdown report to this file (e.g. $GITHUB_STEP_SUMMARY)")
     ap.add_argument("--cache-dir", default="~/.cache/cdash-tracker")
     ap.add_argument("--no-cache", action="store_true")
@@ -182,6 +185,7 @@ def main(argv=None) -> int:
     if args.probe:
         return probe(profile, args)
     res = run(profile, args)
+    res["meta"]["rerun_url"] = args.rerun_url
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
     stem = f"report-{res['meta']['date']}-vs-{res['meta']['ref']}"
@@ -201,7 +205,7 @@ def main(argv=None) -> int:
     if args.site_dir:
         if not {"html", "json"} <= set(formats):
             raise SystemExit("--site-dir needs both html and json in --format")
-        write_site(Path(args.site_dir), out / f"{stem}.html", out)
+        write_site(Path(args.site_dir), out / f"{stem}.html", out, rerun_url=args.rerun_url)
     if args.summary:
         with open(args.summary, "a") as fh:
             fh.write(to_markdown(res, max_list=25) + "\n")

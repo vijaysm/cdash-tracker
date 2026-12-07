@@ -47,11 +47,13 @@ th{font-size:12px;color:var(--mut);font-weight:500;white-space:nowrap}
 code{font-family:var(--mono);font-size:12px}
 .empty{color:var(--mut);padding:30px 0;text-align:center}
 footer{color:var(--mut);font-size:12px;margin-top:30px}
+/*__RERUN_CSS__*/
 </style>
 </head>
 <body>
 <main>
 <h1 id="h"></h1>
+<div id="rerun"></div>
 <div class="sub" id="sub"></div>
 <div id="notes"></div>
 <div class="stats" id="stats"></div>
@@ -72,6 +74,8 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const link=(u,t)=>u&&/^https?:/.test(u)?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`:esc(t);
 let tab=(D.causes||[]).length?'summary':'new';
+/*__RERUN_JS__*/
+rerunWidget($('rerun'),M.rerun_url,M.generated);
 $('h').textContent=`${M.project} CDash failures: ${M.date} vs ${M.ref}`;
 $('sub').innerHTML=`${M.builds.today} builds today, ${M.builds.ref} on the reference day`+(M.builds.missing_today?`, ${M.builds.missing_today} did not report today`:'')+` &middot; ${link(M.cdash_url+'/index.php?project='+encodeURIComponent(M.cdash_project)+'&date='+M.date,'open CDash')} &middot; <a href="${SITE}summary.html">7-day summary</a> &middot; <a href="${SITE}patterns.html">error patterns</a> &middot; <a href="${SITE}archive.html">archive</a>`;
 $('notes').innerHTML=M.notes.map(n=>`<div class="note">${esc(n)}</div>`).join('');

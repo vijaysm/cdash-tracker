@@ -16,6 +16,8 @@ import json
 import re
 from pathlib import Path
 
+from .rerun import inject
+
 PATTERN_DAYS = 14
 MAX_SIG = 150
 
@@ -252,9 +254,9 @@ th{font-size:12px;color:var(--mut);font-weight:500;white-space:nowrap}td.n{text-
 .new{background:var(--newbg);color:var(--new)}.ok{background:var(--okbg);color:var(--ok)}.warn{background:var(--warnbg);color:var(--warn)}
 .nw{white-space:nowrap}.sig{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;word-break:break-word}
 pre{font-size:11.5px;white-space:pre-wrap;word-break:break-word;background:var(--bg);padding:8px;border-radius:6px;margin:6px 0 0;max-height:360px;overflow:auto}
-details>summary{cursor:pointer}details.tests{margin-top:4px}ul.tl{margin:4px 0 0;padding-left:18px;font-size:12.5px}ul.tl li{margin:2px 0;word-break:break-all}ul.tl a{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+details>summary{cursor:pointer}/*__RERUN_CSS__*/details.tests{margin-top:4px}ul.tl{margin:4px 0 0;padding-left:18px;font-size:12.5px}ul.tl li{margin:2px 0;word-break:break-all}ul.tl a{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
 </style></head><body><main>
-<h1 id="h"></h1><div class="sub" id="sub"></div>
+<h1 id="h"></h1><div id="rerun"></div><div class="sub" id="sub"></div>
 <h2>Failing tests by error class</h2>
 <div class="scroll" id="classes"></div>
 <h2>Error patterns</h2>
@@ -287,11 +289,13 @@ function render(){for(const b of $('chips').children)b.classList.toggle('on',b.d
  if(!ps.length){$('view').innerHTML='<p style="padding:14px" class="why">Nothing matches.</p>';return}
  $('view').innerHTML=`<table><tr><th>Error</th><th>Class</th><th>Machines</th>${days.map(d=>`<th>${esc(d.slice(5))}</th>`).join('')}<th>Tests</th><th>Seen</th><th>Causes</th><th>Attributed to</th></tr>`+ps.map(p=>`<tr><td><details><summary class="sig">${esc(p.signature)}</summary><div class="why" style="margin-top:6px">Example: ${esc(p.example_of)}</div><pre>${esc(p.example)}</pre></details><details class="tests"><summary class="why">${p.n_tests} test${p.n_tests>1?'s':''} on CDash</summary>${tlist(p)}</details></td><td><span class="chip">${esc(p.class)}</span></td><td>${Object.entries(p.sites).map(([s,n])=>`<span class="nw">${esc(s)} <span class="why">${n}</span></span>`).join('<br>')}</td>${days.map(d=>`<td class="n${p.per_day[d]?'':' z'}">${p.per_day[d]||'&middot;'}</td>`).join('')}<td class="n">${p.n_tests}</td><td>${p.new?'<span class="chip new">new today</span>':p.in_latest?`<span class="chip warn">${p.days_seen} day${p.days_seen>1?'s':''}</span>`:'<span class="chip ok">not today</span>'}<div class="why nw">since ${esc(p.first_seen.slice(5))}</div></td><td>${Object.entries(p.causes).map(([c,n])=>`<span class="nw">${esc(c)} <span class="why">${n}</span></span>`).join('<br>')}</td><td>${Object.keys(p.named).length?ids(p.named)+` <span class="why">(${p.labelled} labelled)</span>`:Object.keys(p.candidates).length?'<span class="why">candidates: </span>'+ids(p.candidates):'<span class="why">none</span>'}</td></tr>`).join('')+'</table>'}
 $('q').addEventListener('input',render);render();
+/*__RERUN_JS__*/
+rerunWidget($('rerun'),S.rerun_url,S.generated);
 </script></body></html>
 """
 
 
-def write_patterns(site: Path, reports_dir: Path, days: int = PATTERN_DAYS) -> Path | None:
+def write_patterns(site: Path, reports_dir: Path, days: int = PATTERN_DAYS, rerun_url: str = "") -> Path | None:
     dates, rows = load_rows(reports_dir, days)
     if not rows:
         return None
@@ -307,11 +311,11 @@ def write_patterns(site: Path, reports_dir: Path, days: int = PATTERN_DAYS) -> P
         for i, c in (r.get("changes") or {}).items():
             changes[i] = {"url": c.get("url", ""), "author": c.get("author", "")}
     used = {i for p in patterns for i in list(p["named"]) + list(p["candidates"])}
-    data = {"project": project, "cdash": cdash, "cdash_project": cproject or project, "days": dates, "patterns": patterns, "n_rows": len(rows),
+    data = {"project": project, "rerun_url": rerun_url, "cdash": cdash, "cdash_project": cproject or project, "days": dates, "patterns": patterns, "n_rows": len(rows),
             "changes": {i: c for i, c in changes.items() if i in used},
             "generated": _dt.datetime.now(_dt.timezone.utc).isoformat(timespec="seconds")}
     (site / "patterns.json").write_text(json.dumps(data, indent=1))
-    page = PAGE.replace("__TITLE__", html.escape(f"{project} CDash: error patterns")).replace(
+    page = inject(PAGE).replace("__TITLE__", html.escape(f"{project} CDash: error patterns")).replace(
         "__DATA__", json.dumps(data, separators=(",", ":")).replace("</", "<\\/"))
     (site / "patterns.html").write_text(page)
     return site / "patterns.html"

@@ -84,6 +84,7 @@ jobs:
               echo "== report $d"
               cdash-tracker "${args[@]}" "${extra[@]}" --date "$d" --ref -1 \
                 --out data/reports --site-dir data \
+                --rerun-url "${{ github.server_url }}/${{ github.repository }}/actions/workflows/daily.yml" \
                 || echo "REPORT FAILED for $d ($?)"
             done
           } 2>&1 | tee "$log"

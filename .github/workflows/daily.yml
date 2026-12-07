@@ -27,6 +27,10 @@ on:
       profile:
         description: "Profile name or .toml path (blank: variable PROFILE, else chosen from the addresses)"
         default: ""
+      fresh:
+        description: "Recompute from scratch: ignore cached CDash answers and log digests"
+        type: boolean
+        default: false
       probe:
         description: "Only print the structure of the CDash responses (first-run check)"
         type: boolean
@@ -54,6 +58,8 @@ jobs:
       CDASH_ADDRESS: ${{ inputs.cdash || vars.CDASH_ADDRESS }}
       SOURCE_REPO: ${{ inputs.source || vars.SOURCE_REPO }}
       PROFILE: ${{ inputs.profile || vars.PROFILE }}
+      # the pages' "Re-run analysis" button opens this workflow's "Run workflow" form
+      RERUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/workflows/daily.yml
     steps:
       - uses: actions/checkout@v4
 
@@ -76,6 +82,8 @@ jobs:
           [ -n "$CDASH_ADDRESS" ] && args+=("$CDASH_ADDRESS")
           [ -n "$SOURCE_REPO" ] && args+=(--repo "$SOURCE_REPO")
           [ -n "$PROFILE" ] && args+=(--profile "$PROFILE")
+          [ "${{ inputs.fresh }}" = "true" ] && args+=(--no-cache)
+          args+=(--rerun-url "$RERUN_URL")
           printf '%s\n' "${args[@]}" > "$RUNNER_TEMP/args"
 
       - name: Probe CDash

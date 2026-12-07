@@ -128,7 +128,8 @@ def test_cli_writes_site(mock_url, tmp_path):
     site = tmp_path / "site"
     rc = main(["--date", "2026-12-03", "--ref", "2026-12-02", "--cdash-url", mock_url, "--github-api", mock_url,
                "--no-cache", "--no-clone", "--out", str(site / "reports"), "--site-dir", str(site),
-               "--summary", str(tmp_path / "summary.md")])
+               "--summary", str(tmp_path / "summary.md"),
+               "--rerun-url", "https://github.com/o/r/actions/workflows/daily.yml"])
     assert rc == 0
     assert (site / "index.html").exists()
     assert "report-2026-12-03-vs-2026-12-02.html" in (site / "archive.html").read_text()
@@ -144,3 +145,7 @@ def test_cli_writes_site(mock_url, tmp_path):
     assert all(json.loads(r)["url"].startswith(mock_url) for r in rows)
     assert all(t["url"] for p in pats["patterns"] for t in p["tests"])
     assert 'target="_blank"' in (site / "patterns.html").read_text() and "S.urls" in summary
+    for page in ("index.html", "summary.html", "patterns.html"):
+        text = (site / page).read_text()
+        assert "rerunWidget(" in text and "https://github.com/o/r/actions/workflows/daily.yml" in text
+        assert "__RERUN" not in text

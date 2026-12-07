@@ -170,6 +170,15 @@ stack frame that is not abort machinery, so one error on several machines,
 compilers or days is one row, with the causes and changes it was attributed to.
 Every page links each test name to its CDash page (opening in a new tab).
 
+Each page also has a **Re-run analysis** button (when the tracker is run with
+`--rerun-url`, as both workflows do).  It opens the daily workflow's "Run
+workflow" form on GitHub, so anyone with write access to the repository can
+refresh the analysis when new build results arrive; tick "Recompute from
+scratch" there to ignore every cache.  Next to the button the page shows how old
+its data is and, from GitHub's public API, whether a run is queued or running,
+and offers a reload once a newer analysis has been published.  The pages do not
+start runs themselves: that would need a GitHub token stored in the browser.
+
 Besides build and run logs, the digest reads what CIME reports only in
 `TestStatus.log`: the exception at the end of a Python traceback (with the frame
 that raised it), ensemble statistical tests (RCS/MVK/PGN-style
