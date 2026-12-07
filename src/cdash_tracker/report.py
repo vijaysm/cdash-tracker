@@ -18,6 +18,24 @@ def _md_review(v) -> str:
     return f"{t}: {v['cause']}{', ' + v['culprit'] if v.get('culprit') else ''} ({v['confidence']}). {v.get('summary', '')}"
 
 
+def _md_release(res: dict) -> list[str]:
+    rel = res.get("release")
+    if not rel or not rel["rows"]:
+        return []
+    c = rel["counts"]
+    L = ["", f"## {rel['from']} to {rel['to']} (last {rel['days']} days)", "",
+         f"{c['landed']} graduated, {c['early']} graduated before testing, {c['ready']} ready, {c['waiting']} waiting, "
+         f"{c['reverted']} reverted. {rel['rule']}", "",
+         f"| Change | Into {rel['from']} | On {rel['to']} | Gate | Stated impact | Failures here |", "|---|---|---|---|---|---|"]
+    for r in rel["rows"][:60]:
+        fails = ", ".join(x for x in (f"{r['named']} named" if r["named"] else "",
+                                      f"{r['candidate']} candidate" if r["candidate"] else "") if x) or "-"
+        L.append(f"| [{r['id']}]({r['url']}) {r['title'][:60]} | {r['into_src'][5:16].replace('T', ' ')} | "
+                 f"{r['into_dst'][5:16].replace('T', ' ') or ('yes' if r['on_dst'] else 'not yet')} | {r['gate']} | "
+                 f"{', '.join(r['impact']) or '-'} | {fails} |")
+    return L
+
+
 def _md_namelists(res: dict) -> list[str]:
     nl = res.get("namelists") or {}
     if not nl.get("groups"):
@@ -63,6 +81,7 @@ def to_markdown(res: dict, max_list: int = 60) -> str:
         if len(gs) > 30:
             L.append(f"\n{len(gs) - 30} more cause groups are in the HTML and JSON reports.")
     L += _md_namelists(res)
+    L += _md_release(res)
     if res["rollup"]:
         L += ["", "## Changes named or listed as candidates", "", "| Change | Author | Branch | Named for / candidate in | Sites |", "|---|---|---|---|---|"]
         for r in res["rollup"][:15]:

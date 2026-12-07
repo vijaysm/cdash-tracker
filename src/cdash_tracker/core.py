@@ -779,7 +779,8 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
                          for s in ranked if s["score"] > 0][: opts.top]
         f["hint"] = profile.hints.get(f["kind"], profile.hints.get("unknown", ""))
 
-    patches = {cid: ch.get("patches") or {} for cid, ch in changes.items()}  # kept for the Claude review
+    patches = {cid: ch.get("patches") or {} for cid, ch in changes.items()}  # kept for the model review
+    files_all = {cid: list(ch.get("files") or []) for cid, ch in changes.items()}  # kept for the release view
     for ch in changes.values():  # slim down for output
         files, fs = ch.pop("files"), ch.pop("fsum")
         ch.pop("patches", None)
@@ -806,6 +807,16 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
         "namelists": namelists,
     }
     analyze_causes(res, profile)
+    if getattr(opts, "release", True):
+        from .release import build_release
+        try:
+            res["release"] = build_release(
+                profile, lg, gh, days, data, lambda d: list(data[d].values()),
+                {r["id"]: {"named": r["top"], "candidate": r["any"] - r["top"]} for r in res["rollup"]},
+                {cid: {**ch, "files_all": files_all.get(cid)} for cid, ch in changes.items()}, cdash)
+        except Exception as e:  # noqa: BLE001 - an extra view must never cost the report
+            res["release"] = None
+            res["meta"]["notes"].append(f"The release view could not be built: {e}")
     mode = getattr(opts, "review", "off")
     if mode == "on" or (mode == "auto" and any(os.environ.get(k) for k in ("LLM_KEY", "LLM_ENDPOINT", "ANTHROPIC_API_KEY"))):
         from .review import review_causes

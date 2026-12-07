@@ -30,6 +30,16 @@ integration_branches = ["master", "next"]
 # Tags such as [BFB], [non-BFB], [NML] in the merge message count as labels.
 message_tags = true
 
+# Changes go to next first and graduate to master.  Outside the fast-track paths they need overnight
+# testing on next, on each required site, before they reach master.
+[release]
+from = "next"
+to = "master"
+days = 7
+fast_track = ['^components/eamxx/', '^share/dexpr', '^\.github/workflows/[^/]*eamxx']
+required_sites = ["chrysalis", "pm-cpu"]
+rule = "Changes touching only components/eamxx, share/dexpr or EAMxx GitHub workflows may go to next and master the same day; all others must first get overnight next testing on chrysalis and pm-cpu."
+
 # CIME case names: TYPE.GRID.COMPSET.MACHINE_COMPILER[.TESTMODS]
 [test_name]
 pattern = '^(?P<type>[^.]+)\.(?P<grid>[^.]+)\.(?P<compset>[^.]+)\.(?P<machine>[^.]+)_(?P<compiler>[^_.]+)(?:\.(?P<mods>.+))?$'

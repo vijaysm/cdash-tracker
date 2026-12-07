@@ -51,6 +51,19 @@ class LocalGit:
             return None
         return self._git("merge-base", "--is-ancestor", a, b).returncode == 0
 
+    def head(self, branch: str):
+        """The commit a fetched branch points to, or None."""
+        r = self._git("rev-parse", "--verify", "-q", f"refs/heads/{branch}") if self.ok else None
+        return r.stdout.strip() or None if r and r.returncode == 0 else None
+
+    def first_parent(self, branch: str, since: str):
+        """The commits made directly on a branch since a date (its merges, newest first); None if unknown."""
+        if not self.head(branch):
+            return None
+        r = self._git("log", "--first-parent", f"--since={since}", "--format=%H%x1f%P%x1f%an%x1f%cI%x1f%B%x1e",
+                      f"refs/heads/{branch}")
+        return None if r.returncode else self._parse(r.stdout)
+
     def commits_between(self, base: str, head: str):
         """Commits in head that are not in base, shaped like GitHub's commit objects; None if unknown."""
         if not (self.has(base) and self.has(head)):
@@ -58,8 +71,12 @@ class LocalGit:
         r = self._git("log", "--format=%H%x1f%P%x1f%an%x1f%cI%x1f%B%x1e", f"{base}..{head}")
         if r.returncode:
             return None
+        return self._parse(r.stdout)
+
+    @staticmethod
+    def _parse(stdout: str):
         out = []
-        for rec in r.stdout.split("\x1e"):
+        for rec in stdout.split("\x1e"):
             rec = rec.strip("\n")
             if not rec:
                 continue
