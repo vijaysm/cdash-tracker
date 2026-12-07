@@ -23,7 +23,8 @@ MAX_SIG = 150
 GENERIC = re.compile(
     r"shr_abort|MPI_ABORT|^ENDRUN:?\s*$|Image\s+PC\s+Routine|^srun:|BUILD FAIL: build \w+ failed|Batched build failed"
     r"|Could not find all inputdata|^Traceback \(most recent|MPICH ERROR|^ERROR: Unknown error|^Loading input file"
-    r"|You may or may not see output|forrtl: error \(78\)|process killed \(SIGTERM\)|^\s*$", re.I)
+    r"|You may or may not see output|forrtl: error \(78\)|process killed \(SIGTERM\)|^\s*$"
+    r"|ERROR: \w+ FAIL: command|^-+$|See log file for details", re.I)
 TRACE_SKIP = re.compile(r"shr_abort|endrun|abort|backtra|^unknown$|libc|^_+libc|^mpi|^pmpi|signal|^\?+$|^main$|traceback", re.I)
 INTEL_FRAME = re.compile(r"^\s*\S+\s+[0-9A-Fa-f]{12,16}\s+(\S+)\s+(\S+)\s+(\S+)\s*$")
 GDB_FRAME = re.compile(r"#\d+\s+0x[0-9a-f]+\s+in\s+(\S+?)(?:\s*\(.*?\))?(?:\s+at\s+(\S+?):(\d+))?\s*$")
@@ -99,6 +100,24 @@ def signature(row: dict) -> str:
     if cls == "baseline-diff":
         m = re.search(r"baseline mismatch in: (.+)", dg)
         return "baseline mismatch in " + (", ".join(sorted(c.strip() for c in m[1].split(","))) if m else "?")
+    if cls == "statistical-diff":
+        m = re.search(r"ensemble statistical test \(([^)]+)\)", dg)
+        return f"ensemble statistical test ({m[1] if m else '?'}) failed: distributions differ from the baseline"
+    if cls == "memory-leak":
+        return "memory leak detected (highwater memory grew during the run)"
+    if cls == "silent-failure":
+        m = re.search(r"killed \(SIGTERM\) while in ([^;\n]+)", dg)
+        return normalize("ranks stopped without an error message; the others were killed"
+                         + (f" while in {m[1]}" if m else ""))
+    if cls == "process-killed":
+        m = re.search(r"stopped while the coupler was initializing: (\w+)", dg)
+        return "a process was killed (signal 9)" + (f" while initializing {m[1]}" if m else "")
+    if cls == "python-error":
+        m = re.search(r"\] (\w+(?:Error|Exception)\w*): ?(.*?)(?: \(raised in (.+?)\))?$", dg, re.M)
+        if m:  # exception type, message without paths, and the frame that raised it
+            msg = re.sub(r"\s*\S*(?:\.\.\.|/)\S*", "", m[2]).strip(" :")
+            msg = re.sub(r"(?:\s+(?:in|or|at|from|and|to))+$", "", msg)
+            return normalize(f"{m[1]}: {msg}" + (f" (raised in {m[3]})" if m[3] else ""))
     if cls == "missing-input":
         files = sorted({f.rsplit("/", 1)[-1] for f in re.findall(r"missing file \w+ = '([^']+)'", dg)})
         if files:  # the file names themselves identify the problem, dates included
@@ -165,7 +184,7 @@ def build_patterns(dates: list[str], rows: list[dict]) -> list[dict]:
         sig = r.get("signature") or signature(r)
         cls = r.get("class") or "unknown"
         g = groups.setdefault(sig, {"classes": collections.Counter(), "signature": sig, "per_day": collections.Counter(),
-                                           "sites": collections.Counter(), "builds": set(), "tests": set(),
+                                           "sites": collections.Counter(), "builds": set(), "tests": {},
                                            "causes": collections.Counter(), "named": collections.Counter(),
                                            "candidates": collections.Counter(), "labelled": 0, "example": "",
                                            "example_of": ""})
@@ -173,7 +192,7 @@ def build_patterns(dates: list[str], rows: list[dict]) -> list[dict]:
         g["per_day"][r["date"]] += 1
         g["sites"][r.get("site", "")] += 1
         g["builds"].add(f"{r.get('site')} / {r.get('build')}")
-        g["tests"].add(r.get("test", ""))
+        g["tests"][(r.get("site", ""), r.get("build", ""), r.get("test", ""))] = (r["date"], r.get("url", ""))
         g["causes"][r.get("cause") or "unknown"] += 1
         a = r.get("attribution") or {}
         if a.get("status") == "named":
@@ -195,7 +214,9 @@ def build_patterns(dates: list[str], rows: list[dict]) -> list[dict]:
             "days_seen": len(seen_days), "first_seen": seen_days[0], "last_seen": seen_days[-1],
             "in_latest": latest in g["per_day"], "new": seen_days[0] == latest and len(dates) > 1,
             "occurrences": sum(g["per_day"].values()), "n_tests": len(g["tests"]), "n_builds": len(g["builds"]),
-            "sites": dict(g["sites"].most_common()), "tests": sorted(g["tests"])[:40],
+            "sites": dict(g["sites"].most_common()),
+            "tests": [{"site": s, "build": b, "test": t, "last": d, "url": u}
+                      for (s, b, t), (d, u) in sorted(g["tests"].items(), key=lambda x: (-int(x[1][0] == latest), x[0]))][:60],
             "causes": dict(g["causes"].most_common()), "named": dict(g["named"].most_common(5)),
             "candidates": dict(g["candidates"].most_common(5)), "labelled": g["labelled"],
             "example": g["example"], "example_of": g["example_of"],
@@ -224,7 +245,7 @@ th{font-size:12px;color:var(--mut);font-weight:500;white-space:nowrap}td.n{text-
 .new{background:var(--newbg);color:var(--new)}.ok{background:var(--okbg);color:var(--ok)}.warn{background:var(--warnbg);color:var(--warn)}
 .nw{white-space:nowrap}.sig{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;word-break:break-word}
 pre{font-size:11.5px;white-space:pre-wrap;word-break:break-word;background:var(--bg);padding:8px;border-radius:6px;margin:6px 0 0;max-height:360px;overflow:auto}
-details>summary{cursor:pointer}
+details>summary{cursor:pointer}details.tests{margin-top:4px}ul.tl{margin:4px 0 0;padding-left:18px;font-size:12.5px}ul.tl li{margin:2px 0;word-break:break-all}ul.tl a{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
 </style></head><body><main>
 <h1 id="h"></h1><div class="sub" id="sub"></div>
 <h2>Failing tests by error class</h2>
@@ -240,7 +261,7 @@ const S=JSON.parse(document.getElementById('data').textContent),$=id=>document.g
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const days=S.days;let show='all';
 $('h').textContent=`${S.project}: recurring error patterns, ${days[0]} to ${days[days.length-1]}`;
-$('sub').innerHTML=`Each pattern is one error, read from the build and run logs and normalized so the same error on different machines, compilers and days is one row. Day columns count failing tests with that error. <a href="index.html">Latest report</a> &middot; <a href="summary.html">cause summary</a> &middot; <a href="archive.html">archive</a> &middot; <a href="patterns.json">patterns.json</a>`;
+$('sub').innerHTML=`Each pattern is one error, read from the build and run logs and normalized so the same error on different machines, compilers and days is one row. Day columns count failing tests with that error. <a href="index.html">Latest report</a> &middot; <a href="summary.html">cause summary</a> &middot; <a href="archive.html">archive</a> &middot; <a href="patterns.json" target="_blank" rel="noopener">patterns.json</a>`;
 $('foot').textContent=`Generated ${S.generated} from ${S.n_rows} log digests. "Labelled" counts failures whose cause the tracker named with confidence; those are the examples to use for training and evaluation.`;
 const cls={};for(const p of S.patterns){const c=cls[p.class]??={per:Object.fromEntries(days.map(d=>[d,0])),n:0};for(const d of days)c.per[d]+=p.per_day[d];c.n++}
 $('classes').innerHTML=`<table><tr><th>Class</th><th>Patterns</th>${days.map(d=>`<th>${esc(d.slice(5))}</th>`).join('')}</tr>`+Object.entries(cls).sort((a,b)=>b[1].per[days[days.length-1]]-a[1].per[days[days.length-1]]||b[1].n-a[1].n).map(([k,c])=>`<tr><td><a href="#" data-c="${esc(k)}">${esc(k)}</a></td><td class="n">${c.n}</td>${days.map(d=>`<td class="n${c.per[d]?'':' z'}">${c.per[d]}</td>`).join('')}</tr>`).join('')+'</table>';
@@ -248,12 +269,16 @@ $('classes').addEventListener('click',e=>{const c=e.target.dataset.c;if(c){e.pre
 const F={all:['All',p=>1],latest:['In latest report',p=>p.in_latest],recurring:['Seen on 2+ days',p=>p.days_seen>1],new:['New today',p=>p.new],gone:['Not seen today',p=>!p.in_latest]};
 $('chips').innerHTML=Object.entries(F).map(([k,[l]])=>`<button data-f="${k}">${l}</button>`).join(' ');
 $('chips').addEventListener('click',e=>{if(e.target.dataset.f){show=e.target.dataset.f;render()}});
-const ids=o=>Object.entries(o).map(([i,n])=>S.changes[i]?`<a href="${esc(S.changes[i].url)}">${esc(i)}</a> <span class="why">${esc(S.changes[i].author)}</span>`:esc(i)).join(', ');
+const ext=(u,t)=>u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`:esc(t);
+// a test's CDash page, or a CDash search for that test on that day and machine when the page link was not recorded
+const turl=x=>x.url||(S.cdash?`${S.cdash}/queryTests.php?project=${encodeURIComponent(S.cdash_project)}&date=${x.last}&filtercount=2&showfilters=1&filtercombine=and&field1=testname&compare1=61&value1=${encodeURIComponent(x.test)}&field2=site&compare2=61&value2=${encodeURIComponent(x.site)}`:'');
+const tlist=p=>`<ul class="tl">${p.tests.map(x=>`<li>${ext(turl(x),x.test)} <span class="why">${esc(x.site)} / ${esc(x.build)} &middot; last ${esc(x.last.slice(5))}</span></li>`).join('')}</ul>${p.n_tests>p.tests.length?`<div class="why">+${p.n_tests-p.tests.length} more</div>`:''}`;
+const ids=o=>Object.entries(o).map(([i,n])=>S.changes[i]?`${ext(S.changes[i].url,i)} <span class="why">${esc(S.changes[i].author)}</span>`:esc(i)).join(', ');
 function render(){for(const b of $('chips').children)b.classList.toggle('on',b.dataset.f===show);
  const q=$('q').value.trim().toLowerCase();
- const ps=S.patterns.filter(F[show][1]).filter(p=>!q||[p.class,p.signature,Object.keys(p.sites).join(' '),p.tests.join(' '),Object.keys(p.named).join(' '),Object.keys(p.candidates).join(' ')].join(' ').toLowerCase().includes(q));
+ const ps=S.patterns.filter(F[show][1]).filter(p=>!q||[p.class,p.signature,Object.keys(p.sites).join(' '),p.tests.map(x=>x.test).join(' '),Object.keys(p.named).join(' '),Object.keys(p.candidates).join(' ')].join(' ').toLowerCase().includes(q));
  if(!ps.length){$('view').innerHTML='<p style="padding:14px" class="why">Nothing matches.</p>';return}
- $('view').innerHTML=`<table><tr><th>Error</th><th>Class</th><th>Machines</th>${days.map(d=>`<th>${esc(d.slice(5))}</th>`).join('')}<th>Tests</th><th>Seen</th><th>Causes</th><th>Attributed to</th></tr>`+ps.map(p=>`<tr><td><details><summary class="sig">${esc(p.signature)}</summary><div class="why" style="margin-top:6px">Example: ${esc(p.example_of)}</div><pre>${esc(p.example)}</pre><div class="why">Tests: ${p.tests.map(esc).join(', ')}${p.n_tests>p.tests.length?` +${p.n_tests-p.tests.length} more`:''}</div></details></td><td><span class="chip">${esc(p.class)}</span></td><td>${Object.entries(p.sites).map(([s,n])=>`<span class="nw">${esc(s)} <span class="why">${n}</span></span>`).join('<br>')}</td>${days.map(d=>`<td class="n${p.per_day[d]?'':' z'}">${p.per_day[d]||'&middot;'}</td>`).join('')}<td class="n">${p.n_tests}</td><td>${p.new?'<span class="chip new">new today</span>':p.in_latest?`<span class="chip warn">${p.days_seen} day${p.days_seen>1?'s':''}</span>`:'<span class="chip ok">not today</span>'}<div class="why nw">since ${esc(p.first_seen.slice(5))}</div></td><td>${Object.entries(p.causes).map(([c,n])=>`<span class="nw">${esc(c)} <span class="why">${n}</span></span>`).join('<br>')}</td><td>${Object.keys(p.named).length?ids(p.named)+` <span class="why">(${p.labelled} labelled)</span>`:Object.keys(p.candidates).length?'<span class="why">candidates: </span>'+ids(p.candidates):'<span class="why">none</span>'}</td></tr>`).join('')+'</table>'}
+ $('view').innerHTML=`<table><tr><th>Error</th><th>Class</th><th>Machines</th>${days.map(d=>`<th>${esc(d.slice(5))}</th>`).join('')}<th>Tests</th><th>Seen</th><th>Causes</th><th>Attributed to</th></tr>`+ps.map(p=>`<tr><td><details><summary class="sig">${esc(p.signature)}</summary><div class="why" style="margin-top:6px">Example: ${esc(p.example_of)}</div><pre>${esc(p.example)}</pre></details><details class="tests"><summary class="why">${p.n_tests} test${p.n_tests>1?'s':''} on CDash</summary>${tlist(p)}</details></td><td><span class="chip">${esc(p.class)}</span></td><td>${Object.entries(p.sites).map(([s,n])=>`<span class="nw">${esc(s)} <span class="why">${n}</span></span>`).join('<br>')}</td>${days.map(d=>`<td class="n${p.per_day[d]?'':' z'}">${p.per_day[d]||'&middot;'}</td>`).join('')}<td class="n">${p.n_tests}</td><td>${p.new?'<span class="chip new">new today</span>':p.in_latest?`<span class="chip warn">${p.days_seen} day${p.days_seen>1?'s':''}</span>`:'<span class="chip ok">not today</span>'}<div class="why nw">since ${esc(p.first_seen.slice(5))}</div></td><td>${Object.entries(p.causes).map(([c,n])=>`<span class="nw">${esc(c)} <span class="why">${n}</span></span>`).join('<br>')}</td><td>${Object.keys(p.named).length?ids(p.named)+` <span class="why">(${p.labelled} labelled)</span>`:Object.keys(p.candidates).length?'<span class="why">candidates: </span>'+ids(p.candidates):'<span class="why">none</span>'}</td></tr>`).join('')+'</table>'}
 $('q').addEventListener('input',render);render();
 </script></body></html>
 """
@@ -264,17 +289,18 @@ def write_patterns(site: Path, reports_dir: Path, days: int = PATTERN_DAYS) -> P
     if not rows:
         return None
     patterns = build_patterns(dates, rows)
-    project, changes = "", {}
+    project, changes, cdash, cproject = "", {}, "", ""
     for p in sorted(reports_dir.glob("report-*.json"))[-days:]:
         try:
             r = json.loads(p.read_text())
         except ValueError:
             continue
-        project = r.get("meta", {}).get("project", project)
+        meta = r.get("meta", {})
+        project, cdash, cproject = meta.get("project", project), meta.get("cdash_url", cdash), meta.get("cdash_project", cproject)
         for i, c in (r.get("changes") or {}).items():
             changes[i] = {"url": c.get("url", ""), "author": c.get("author", "")}
     used = {i for p in patterns for i in list(p["named"]) + list(p["candidates"])}
-    data = {"project": project, "days": dates, "patterns": patterns, "n_rows": len(rows),
+    data = {"project": project, "cdash": cdash, "cdash_project": cproject or project, "days": dates, "patterns": patterns, "n_rows": len(rows),
             "changes": {i: c for i, c in changes.items() if i in used},
             "generated": _dt.datetime.now(_dt.timezone.utc).isoformat(timespec="seconds")}
     (site / "patterns.json").write_text(json.dumps(data, indent=1))

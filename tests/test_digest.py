@@ -63,3 +63,59 @@ def test_model_version_read_from_first_component_log():
             ti.size = len(data)
             t.addfile(ti, io.BytesIO(data))
     assert find_model_version(io.BytesIO(buf.getvalue())) == "8bfbb6c6bb"
+
+
+# Failure forms found in the E3SM archives of Dec 4-6 2026 that earlier digests missed.
+from cdash_tracker.digest import python_exception, status_findings, run_errors, classify, last_init
+
+
+def test_python_traceback_reports_the_exception_and_raising_frame():
+    log = ('2026-12-03 21:25:01: MODEL_BUILD FAILED for test \'X\'.\nTraceback (most recent call last):\n'
+           '  File "/p/E3SM/cime/CIME/build.py", line 979, in _create_build_metadata_for_component\n'
+           '    cmake_args = buildlib.buildlib(bldroot, libroot, case)\n'
+           '  File "/p/E3SM/components/omega/cime_config/buildlib_cmake", line 25, in buildlib\n'
+           '    metis_root = os.environ["METIS_ROOT"]\n  File "<frozen os>", line 717, in __getitem__\n'
+           "KeyError: 'METIS_ROOT'\n")
+    assert python_exception(log) == "KeyError: 'METIS_ROOT' (raised in buildlib at buildlib_cmake:25)"
+    assert classify([python_exception(log)], build=True) == "python-error"
+
+
+def test_statistical_memleak_and_testmod_findings():
+    ks = ("Statistical Test: Kolmogorov-Smirnov\nMax Failed Variables: 0\nVariables to Test: 81\n"
+          "TEST RESULTS SUMMARY\nVariables Passed: 57 (77.0%)\nVariables Failed: 17 (23.0%)\nFAILED VARIABLES (detailed)\n\n"
+          "qc_vert_avg:\n  Result: p=8.2e-07 < alpha=0.01\n")
+    phase, lines, cls = status_findings(ks)
+    assert (phase, cls) == ("STATISTICAL COMPARE", "statistical-diff")
+    assert lines[0].startswith("ensemble statistical test (Kolmogorov-Smirnov) failed: 17 of 81 variables differ")
+    assert "qc_vert_avg" in lines[0]
+    assert status_findings(ks.replace("Variables Failed: 17", "Variables Failed: 0"))[2] == ""
+    leak = "2026-12-05 09:12:54: memleak detected, memory went from 497.780000 to 628.160000 in 4 years, 11 months, 29 days\n"
+    assert status_findings(leak)[0::2] == ("MEMLEAK", "memory-leak")
+    assert status_findings("2026-12-01 19:10:52: Could not locate testmod 'condidiag_dcape'\n")[0::2] == \
+        ("CREATE_NEWCASE", "test-config")
+    run = "2026-12-04 10:11:26: ERROR: RUN FAIL: Command 'mpiexec --label -np 51 /x/e3sm.exe >> e3sm.log 2>&1 ' failed\n"
+    assert status_findings(run) == ("RUN", ["ERROR: RUN FAIL: command 'mpiexec ...' failed"], "")
+
+
+def test_silent_failure_names_quiet_ranks_and_where_the_others_waited():
+    frames = ("Image              PC                Routine            Line        Source\n"
+              "libc.so.6          000014CF835C9A57  __sched_yield         Unknown  Unknown\n"
+              "e3sm.exe           00000000004F9FDE  component_exch_mo        1489  cplcomp_exchange_mod.F90\n"
+              "e3sm.exe           00000000004BAF7C  cime_run_atm_recv        4223  cime_comp_mod.F90\n")
+    log = "".join(f"host {r}: starting\n" for r in range(6)) + \
+          "".join(f"host {r}: forrtl: error (78): process killed (SIGTERM)\n" + frames for r in range(4, 8))
+    r = run_errors(log)
+    (e,) = r["errors"]
+    assert e["text"][0] == ("no rank reported an error: 4 ranks were killed (SIGTERM) while in component_exch_mo "
+                            "(cplcomp_exchange_mod.F90:1489) < cime_run_atm_recv (cime_comp_mod.F90:4223); "
+                            "ranks 0-3 stopped without a message")
+    assert classify(e["text"]) == "silent-failure"
+
+
+def test_mpirun_signal_9_and_init_stage():
+    log = ("Primary job  terminated normally, but 1 process returned\n"
+           "mpirun noticed that process rank 0 with PID 0 on node i001 exited on signal 9 (Killed).\n")
+    r = run_errors(log)
+    assert classify([t for e in r["errors"] for t in e["text"]]) == "process-killed"
+    assert last_init("(component_init_cc:mct) : Initialize component ocn\n(component_init_cc:mct) : Initialize component ice\n") == "ice"
+    assert last_init("tStamp_write: model date =   00010102\n") == ""

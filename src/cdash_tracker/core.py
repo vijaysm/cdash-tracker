@@ -98,6 +98,9 @@ DIGEST_CLASS = {  # digest class -> error class used by the cause rules
     "time-limit": "timeout", "compiler-killed": "resource", "out-of-memory": "memory", "node-failure": "machine",
     "missing-input": "input", "link-error": "build", "build-config": "build", "compile-error": "build",
     "segfault": "run", "floating-point": "run", "assertion": "run", "model-abort": "run", "baseline-diff": "diff",
+    "statistical-diff": "diff", "memory-leak": "perf", "silent-failure": "run", "python-error": "run",
+    "test-config": "build",  # a test that cannot be set up (e.g. a removed testmod) fails before it builds
+    "process-killed": "memory",  # signal 9 from the launcher: usually the node's out-of-memory killer
 }
 
 
@@ -128,7 +131,7 @@ def digest_logs(cdash, profile, failures, builds, opts, notes, info_of) -> None:
             if not arch:
                 stats["no archive"] += 1
                 return bid, None
-            cp = cache_dir / f"{arch.get('sha1sum') or bid}.json"
+            cp = cache_dir / f"v{digest.DIGEST_VERSION}-{arch.get('sha1sum') or bid}.json"
             if cp.exists() and not opts.no_cache:
                 cached = json.loads(cp.read_text())
                 if want[bid] <= set(cached):

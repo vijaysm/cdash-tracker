@@ -192,7 +192,7 @@ def main(argv=None) -> int:
         print(f"wrote {out / f'{stem}.{fmt}'}", file=sys.stderr)
     rows = [{"date": res["meta"]["date"], "site": f["site"], "build": f["buildname"], "test": f["test"],
              "kind": f["kind"], "class": f.get("digest_class", ""), "digest": f.get("digest", ""),
-             "cause": (f.get("cause") or {}).get("type"), "attribution": f.get("attribution")}
+             "cause": (f.get("cause") or {}).get("type"), "attribution": f.get("attribution"), "url": f.get("url", "")}
             for f in res["failures"] if f.get("digest")]
     for r in rows:
         r["signature"] = signature(r)

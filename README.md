@@ -167,7 +167,17 @@ of them, `summary.html` consolidates the causes of the last 7 reports, and
 patterns (also as `patterns.json`).  A pattern is the first real error of a
 digest with paths, addresses, ranks, job ids and times removed, plus the top
 stack frame that is not abort machinery, so one error on several machines,
-compilers or days is one row, with the causes and changes it was attributed to.  The Markdown summary also appears on the workflow run page.
+compilers or days is one row, with the causes and changes it was attributed to.
+Every page links each test name to its CDash page (opening in a new tab).
+
+Besides build and run logs, the digest reads what CIME reports only in
+`TestStatus.log`: the exception at the end of a Python traceback (with the frame
+that raised it), ensemble statistical tests (RCS/MVK/PGN-style
+Kolmogorov-Smirnov summaries), memory-leak checks and testmods that cannot be
+found.  A run where every rank that printed anything was killed by SIGTERM is
+reported as a silent failure: which ranks stopped without a message and where
+the killed ranks were waiting.  Cached digests are keyed by `DIGEST_VERSION`
+in `digest.py`; bump it when the digest format changes.  The Markdown summary also appears on the workflow run page.
 
 Setup:
 

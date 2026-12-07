@@ -141,3 +141,6 @@ def test_cli_writes_site(mock_url, tmp_path):
     pats = json.loads((site / "patterns.json").read_text())
     assert pats["patterns"] and "__DATA__" not in (site / "patterns.html").read_text()
     assert any("error #6404" in p["signature"] for p in pats["patterns"])
+    assert all(json.loads(r)["url"].startswith(mock_url) for r in rows)
+    assert all(t["url"] for p in pats["patterns"] for t in p["tests"])
+    assert 'target="_blank"' in (site / "patterns.html").read_text() and "S.urls" in summary

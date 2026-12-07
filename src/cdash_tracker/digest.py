@@ -27,6 +27,8 @@ import re
 import tarfile
 from collections import Counter, OrderedDict
 
+# Bump when what a digest contains changes, so cached digests of older archives are redone.
+DIGEST_VERSION = 2
 MAX_LINE = 300
 MAX_CASE_BYTES = 4000
 
@@ -42,7 +44,7 @@ RUN_ERR = re.compile(
     r"Assertion .* failed|terminate called|Kokkos::abort|MPICH ERROR|MPI_ABORT was invoked|"
     r"DUE TO TIME LIMIT|NODE_FAIL|OUT_OF_MEMORY|oom-kill|Out Of Memory|Bus error|"
     r"missing file|Could not find all inputdata|NaN|nan detected|ABORT|FATAL|Traceback \(most recent call last\)|"
-    r"did NOT match|RUN FAIL|BUILD FAIL|SUBMIT FAIL")
+    r"did NOT match|RUN FAIL|BUILD FAIL|SUBMIT FAIL|exited on signal \d+|killed by signal \d+|no rank reported an error")
 NOISE = re.compile(r"MPICH_\w+\s*=|_ERRORS?\s*=|ABORT_ON_ERROR|No error$|^\s*\d+[KMG] [. ]+\s+\d+%")
 FRAME = re.compile(r"^\s*#\d+\s+0x|^\S+\s+[0-9A-Fa-f]{8,}\s+\S+\s+(\d+|Unknown)\s+\S+|^\s+at \S+:\d+|^Image\s+PC\s+Routine")
 SECONDARY = re.compile(r"process killed \(SIGTERM\)|Terminated|Job step aborted|MPI_ABORT was invoked|"
@@ -50,6 +52,9 @@ SECONDARY = re.compile(r"process killed \(SIGTERM\)|Terminated|Job step aborted|
 
 CLASSES = [  # first match wins, checked over the kept error lines
     ("time-limit", r"DUE TO TIME LIMIT|TIMEOUT"),
+    ("statistical-diff", r"ensemble statistical test .* failed"),
+    ("memory-leak", r"memory leak detected"),
+    ("test-config", r"Could not locate testmod|No such testmod|Unknown test|test .* not found in"),
     ("baseline-diff", r"did NOT match|DIFF|BFBFLAG"),
     ("compiler-killed", r"TERMINATED by signal 9|internal compiler error|\bKilled\b.*(cc1|nvc|ifx|icpx|f951|nvcpfe)"),
     ("out-of-memory", r"OUT_OF_MEMORY|oom-kill|Out Of Memory|Cannot allocate memory|std::bad_alloc"),
@@ -61,6 +66,9 @@ CLASSES = [  # first match wins, checked over the kept error lines
     ("segfault", r"SIGSEGV|Segmentation fault|signal 11"),
     ("floating-point", r"Floating[- ]point|SIGFPE|floating divide|floating invalid|floating overflow|NaN|nan detected"),
     ("assertion", r"Assertion .* failed|Kokkos::abort|terminate called"),
+    ("process-killed", r"exited on signal 9|signal 9 \(Killed\)|killed by signal 9"),
+    ("silent-failure", r"no rank reported an error"),
+    ("python-error", r"^\w*(Error|Exception)\b.*\(raised in "),
     ("model-abort", r"ENDRUN|shr_sys_abort|shr_abort|ERROR:|ABORT|FATAL"),
 ]
 
@@ -131,13 +139,22 @@ def run_errors(text: str, limit: int = 4):
     seen = OrderedDict()
     secondary = Counter()
     trace, traces = [], Counter()
+    ranks, killed, kill_trace, first_kill = set(), set(), [], 0
     for i, l in enumerate(lines):
         if NOISE.search(l):
             continue
+        rk = RANKNUM.match(l)
+        if rk:
+            ranks.add(int(rk.group(1)))
         if FRAME.search(RANK.sub("", l)):
             continue
         if SECONDARY.search(l) and not re.search(r"DUE TO TIME LIMIT", l):
             secondary[_norm(l)] += 1
+            if rk:
+                killed.add(int(rk.group(1)))
+            if not kill_trace:
+                first_kill = i + 1
+                kill_trace = _frames(lines[i + 1: i + 80])
             continue
         if not RUN_ERR.search(l):
             continue
@@ -164,8 +181,119 @@ def run_errors(text: str, limit: int = 4):
         else:
             seen.setdefault("__more__", {"count": 0})["count"] += 1
     more = seen.pop("__more__", {"count": 0})["count"]
+    if not seen and secondary:  # every rank that spoke was killed: the one that failed said nothing
+        where = " < ".join(_routines(kill_trace)[:2])
+        quiet = sorted(set(range(max(ranks) + 1)) - killed) if ranks and killed else []
+        txt = (f"no rank reported an error: {len(killed) or sum(secondary.values())} ranks were killed (SIGTERM)"
+               + (f" while in {where}" if where else "")
+               + (f"; ranks {_ranges(quiet)} stopped without a message" if quiet else ""))
+        seen["__silent__"] = {"line_no": first_kill, "text": [txt], "count": 1}
+        trace = kill_trace[:14]
     return {"errors": list(seen.values()), "secondary": sum(secondary.values()),
             "traceback": trace, "identical_tracebacks": max(traces.values()) if traces else 0, "more": more}
+
+
+RANKNUM = re.compile(r"^\s*(?:[\w.\-]+\s+)?(\d+):\s")
+SKIP_ROUTINE = re.compile(r"^(unknown|\?+|_*libc.*|main|.*abort.*|.*signal.*|backtrace|mpi.*|pmpi.*|.*libfabric.*"
+                          r"|_*sched_yield|_*pthread.*|_*poll|_*nanosleep|_*usleep|.*futex.*|_*GI_.*|_*restore_rt)$", re.I)
+
+
+def _frames(lines):
+    fr = []
+    for x in lines:
+        y = RANK.sub("", x)
+        if FRAME.search(y):
+            fr.append(_clip(y))
+        elif fr:
+            break
+    return fr
+
+
+def _routines(frames):
+    """Names of the frames that are not abort, MPI or libc machinery, innermost first."""
+    out = []
+    for f in frames:
+        m = re.match(r"^\S+\s+[0-9A-Fa-f]{8,}\s+(\S+)\s+(\d+|Unknown)\s+(\S+)", f) or \
+            re.search(r"#\d+\s+0x[0-9a-f]+ in (\S+?)(?:\s*\(.*?\))?(?: at (\S+?):(\d+))?\s*$", f)
+        if not m or m.group(1) == "Routine" or SKIP_ROUTINE.match(m.group(1)):
+            continue
+        a, b = (m.group(2), m.group(3)) if f.lstrip()[:1] != "#" else (m.group(3), m.group(2))
+        out.append(f"{m.group(1)} ({b.rsplit('/', 1)[-1]}:{a})" if a and b and a != "Unknown" else m.group(1))
+    return out
+
+
+def _ranges(nums):
+    out, start = [], None
+    for k, n in enumerate(nums):
+        if start is None:
+            start = n
+        if k + 1 == len(nums) or nums[k + 1] != n + 1:
+            out.append(f"{start}" if start == n else f"{start}-{n}")
+            start = None
+    return ", ".join(out[:6]) + (" ..." if len(out) > 6 else "")
+
+
+def python_exception(text: str) -> str:
+    """The exception that ended the last Python traceback in `text`, with the frame that raised it."""
+    i = text.rfind("Traceback (most recent call last):")
+    if i < 0:
+        return ""
+    frame, exc = None, ""
+    for l in text[i:].splitlines()[1:]:
+        m = re.match(r'\s+File "([^"]+)", line (\d+), in (\S+)', l)
+        if m:
+            if not m.group(1).startswith("<"):
+                frame = (m.group(1).rsplit("/", 1)[-1], m.group(2), m.group(3))
+            continue
+        if l.strip() and not l[0].isspace():
+            exc = l.strip()
+            break
+    if not exc:
+        return ""
+    where = f" (raised in {frame[2]} at {frame[0]}:{frame[1]})" if frame else ""
+    exc = re.sub(r"(?<![\w.~-])(?:/[\w.+@~-]+){3,}", lambda m: "..." + m.group(0)[-60:], exc)  # long paths
+    return _clip(exc[: MAX_LINE - len(where) - 3] + where)
+
+
+def status_findings(text: str):
+    """Failures a CIME TestStatus.log reports without a 'PHASE FAILED' line. -> (phase, lines, class)."""
+    phase, lines, cls = "", [], ""
+    if "TEST RESULTS SUMMARY" in text:  # ensemble statistical tests (RCS, MVK, PGN, TSC-style)
+        g = lambda p: (re.search(p, text) or [None, "?"])[1].strip()
+        failed, allowed = g(r"Variables Failed:\s*(\d+)"), g(r"Max Failed Variables:\s*(\d+)")
+        if failed != "?" and (allowed == "?" or int(failed) > int(allowed)):
+            names = re.findall(r"^(\w+):\s*\n\s+Result: p=", text, re.M)[:5]
+            lines.append(f"ensemble statistical test ({g(r'Statistical Test:\s*(.+)')}) failed: {failed} of "
+                         f"{g(r'Variables to Test:\s*(\d+)')} variables differ (at most {allowed} allowed)"
+                         + (f"; e.g. {', '.join(names)}" if names else ""))
+            phase, cls = "STATISTICAL COMPARE", "statistical-diff"
+    m = re.search(r"memleak detected, memory went from ([\d.]+) to ([\d.]+) in (.+)", text)
+    if m:
+        lines.append(f"memory leak detected: highwater went from {float(m[1]):.0f} to {float(m[2]):.0f} MB in {m[3].strip()}")
+        phase, cls = phase or "MEMLEAK", cls or "memory-leak"
+    m = re.search(r"Could not locate testmod '?([^'\s]+)'?", text)
+    if m:
+        lines.append(f"Could not locate testmod '{m[1]}'")
+        phase, cls = phase or "CREATE_NEWCASE", cls or "test-config"
+    exc = python_exception(text)
+    if exc:
+        lines.append(exc)
+    m = re.search(r"ERROR: (\w+) FAIL: (.*)", text)
+    if m:
+        phase = phase or m[1]
+        if not lines:  # the launcher command line says nothing about the failure; keep its first word
+            lines.append(_clip(re.sub(r"Command '(\S+)[^']*'", r"command '\1 ...'", m.group(0))))
+    if exc and not phase:
+        phase = "TEST SCRIPT"
+    return phase, lines[:3], cls
+
+
+def last_init(text: str) -> str:
+    """The component a coupler log was initializing when it stopped, if it never reached a model date."""
+    if re.search(r"model date", text):
+        return ""
+    comps = re.findall(r"Initialize component (\w+)", text)
+    return comps[-1] if comps else ""
 
 
 def last_model_date(text: str) -> str:
@@ -224,6 +352,11 @@ def compare_block(text: str):
     return diff, models
 
 
+def st_has(d) -> bool:
+    """Whether the TestStatus.log errors already explain the failure (e.g. a Python exception)."""
+    return any("(raised in " in t for e in (d.get("status") or {}).get("errors", []) for t in e["text"])
+
+
 def match_case(case: str, wanted) -> str | None:
     """The CDash test name a case directory belongs to (PEM/ERP second cases end in .case2)."""
     if wanted is None:
@@ -268,11 +401,19 @@ def digest_tarball(fileobj, wanted=None, max_member_mb: float = 60) -> dict:
             continue
         d = {"phase": phase, "status": None, "build": [], "run": {}, "last_model_date": "", "class": "unknown",
              "files": [], "found": test in status or test in logs}
+        f_phase, f_lines, f_cls = status_findings(status.get(test, ""))
         if block:
             r = run_errors(block, limit=3)
             r["errors"] = r["errors"] or [{"line_no": 1, "text": [_clip(x) for x in block.splitlines()[:3] if x.strip()],
                                            "count": 1}]
+            exc = python_exception(block)
+            if exc:  # the last line of a Python traceback says what went wrong; its first lines never do
+                r["errors"] = [{"line_no": 1, "text": [exc], "count": 1}]
             d["status"] = r
+        elif f_lines:
+            d["phase"] = phase = f_phase
+            d["status"] = {"errors": [{"line_no": 1, "text": [x], "count": 1} for x in f_lines], "secondary": 0,
+                           "traceback": [], "identical_tracebacks": 0, "more": 0}
         for base, text in sorted(logs.get(test, []), key=lambda x: (not x[0].startswith("e3sm."), x[0])):
             if ".bldlog." in base:
                 errs = build_errors(text)
@@ -286,6 +427,7 @@ def digest_tarball(fileobj, wanted=None, max_member_mb: float = 60) -> dict:
                     d["files"].append(base)
                 if base.startswith("cpl.log"):
                     d["last_model_date"] = last_model_date(text)
+                    d["last_init"] = last_init(text)
         diff, models = compare_block(status.get(test, ""))
         d["diff_models"] = models
         if not phase and d["build"]:
@@ -294,13 +436,17 @@ def digest_tarball(fileobj, wanted=None, max_member_mb: float = 60) -> dict:
             d["phase"] = "BASELINE COMPARE"
         elif not phase and d["run"]:
             d["phase"] = "RUN (no final status: the job was probably killed)"
-        if d["phase"] == "MODEL_BUILD" and not d["build"]:
+        if d["phase"] == "MODEL_BUILD" and not d["build"] and not st_has(d):
             d["note"] = "the failing build log was not uploaded with this build"
+        elif not d["found"]:
+            d["note"] = "this test's case is not in the build's log archive"
         blines = [m for b in d["build"] for f in b["failures"] for m in f["messages"] + [f["target"]]]
         rlines = [t for r in d["run"].values() for e in r["errors"] for t in e["text"]]
         st = [t for e in (d["status"] or {}).get("errors", []) for t in e["text"]]
         if d["phase"] == "BASELINE COMPARE":
             d["class"] = "baseline-diff"
+        elif f_cls and not blines:
+            d["class"] = f_cls
         elif blines and classify(blines, True) != "unknown":
             d["class"] = classify(blines, True)
         elif rlines and classify(rlines) != "unknown":
@@ -337,6 +483,8 @@ def render(d: dict, limit: int = MAX_CASE_BYTES) -> str:
         L.append("baseline mismatch in: " + ", ".join(d["diff_models"]))
     if d.get("note"):
         L.append(f"note: {d['note']}")
+    if d.get("last_init"):
+        L.append(f"stopped while the coupler was initializing: {d['last_init']}")
     if d["last_model_date"]:
         L.append(f"last model date in cpl.log: {d['last_model_date']}")
     s = "\n".join(L)

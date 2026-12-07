@@ -98,7 +98,7 @@ table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:7px 8px;
 th{font-size:12px;color:var(--mut);font-weight:500;white-space:nowrap}td.n{text-align:center;font-variant-numeric:tabular-nums}
 .chip{font-size:11.5px;border-radius:99px;padding:1px 8px;white-space:nowrap;background:var(--accbg);color:var(--acc)}
 .new{background:var(--newbg);color:var(--new)}.ok{background:var(--okbg);color:var(--ok)}.warn{background:var(--warnbg);color:var(--warn)}
-.z{color:var(--mut)}
+.z{color:var(--mut)}ul.tl{margin:4px 0 0;padding-left:16px;font-size:12px;min-width:280px}ul.tl li{margin:2px 0;word-break:break-all}
 </style></head><body><main>
 <h1 id="h"></h1><div class="sub" id="sub"></div>
 <input id="q" type="search" placeholder="Filter by build, machine, test or change (e.g. integration)">
@@ -114,14 +114,17 @@ const ORDER=['code','expected','input','resource','machine','suspected','intermi
 $('h').textContent=`${S.project}: consolidated failure causes, ${S.days[0]} to ${S.days[S.days.length-1]}`;
 $('sub').innerHTML=`One row per cause, across the last ${S.days.length} daily reports. Day columns count failing tests with that cause; a dot means those builds did not report that day. Status follows each test to its build's latest report. <a href="index.html">Latest report</a> &middot; <a href="patterns.html">error patterns</a> &middot; <a href="archive.html">archive</a>`;
 $('foot').textContent=`Generated ${S.generated}. Causes are inferences from CDash history, test output and the merged changes; open a day's report for the evidence behind each row.`;
-function who(c){return c.url?`<a href="${esc(c.url)}">${esc(c.id)}</a> <span class="why">${esc(c.author)}</span>`:esc(c.id)}
+const ext=(u,t)=>u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`:esc(t);
+function who(c){return c.url?`${ext(c.url,c.id)} <span class="why">${esc(c.author)}</span>`:esc(c.id)}
+function tests(per){const last=new Map();per.forEach((x,k)=>x.forEach(m=>last.set(m,S.days[k])));const ms=[...last.keys()];
+ return `<details><summary class="why" style="cursor:pointer">${ms.length} test${ms.length>1?'s':''}</summary><ul class="tl">${ms.slice(0,80).map(m=>{const [b,t]=m.split(' :: ');return `<li>${ext(S.urls[m],t)} <span class="why">${esc(b)} &middot; ${esc(last.get(m).slice(5))}</span></li>`}).join('')}</ul>${ms.length>80?`<div class="why">+${ms.length-80} more</div>`:''}</details>`}
 function render(){const q=$('q').value.trim().toLowerCase();
  const rows=S.rows.map(r=>{const per=S.days.map(d=>(r.members[d]||[]).filter(m=>!q||(m+' '+r.text).toLowerCase().includes(q)));const seen=S.days.map(d=>r.builds.some(b=>(S.reported[d]||[]).includes(b)&&(!q||(b+' '+r.text).toLowerCase().includes(q))));return {r,per,seen,tot:per.reduce((a,b)=>a+b.length,0)}}).filter(x=>x.tot)
   .sort((a,b)=>(a.r.status.startsWith('still')?0:1)-(b.r.status.startsWith('still')?0:1)||ORDER.indexOf(a.r.type)-ORDER.indexOf(b.r.type)||b.tot-a.tot);
  if(!rows.length){$('view').innerHTML='<p style="padding:14px" class="why">Nothing matches.</p>';return}
  $('view').innerHTML=`<table><tr><th>Cause</th><th>Responsible</th><th>Confidence</th><th>Started</th><th>Where</th>${S.days.map(d=>`<th>${esc(d.slice(5))}</th>`).join('')}<th>Status</th><th>Evidence</th><th>Next step</th></tr>`+rows.map(({r,per,seen})=>{
   const builds=[...new Set(per.flat().map(m=>m.split(' :: ')[0]))];
-  return `<tr><td><span class="chip ${CT[r.type]}">${esc(r.label)}</span></td><td>${r.ids.length?(r.ids.length>1&&r.type!=='input'?'one of ':'')+r.ids.map(who).join(', '):'<span class="why">none</span>'}</td><td>${esc(r.confidence)}</td><td>${r.first_onset?esc(r.first_onset):'<span class="why">before window</span>'}</td><td>${builds.slice(0,4).map(esc).join('<br>')}${builds.length>4?`<br><span class="why">+${builds.length-4} more</span>`:''}</td>${per.map((x,k)=>`<td class="n${x.length?'':' z'}" title="${seen[k]?'':'no report from these builds'}">${x.length||(seen[k]?'0':'.')}</td>`).join('')}<td><span class="chip ${r.status.startsWith('still')?'new':r.status.startsWith('cleared by')?'ok':''}">${esc(r.status)}</span></td><td>${r.evidence.map(esc).join('; ')||'<span class="why">'+esc(r.why.slice(0,200))+'</span>'}</td><td>${esc(r.action)}</td></tr>`}).join('')+'</table>'}
+  return `<tr><td><span class="chip ${CT[r.type]}">${esc(r.label)}</span></td><td>${r.ids.length?(r.ids.length>1&&r.type!=='input'?'one of ':'')+r.ids.map(who).join(', '):'<span class="why">none</span>'}</td><td>${esc(r.confidence)}</td><td>${r.first_onset?esc(r.first_onset):'<span class="why">before window</span>'}</td><td>${builds.slice(0,4).map(esc).join('<br>')}${builds.length>4?`<br><span class="why">+${builds.length-4} more</span>`:''}${tests(per)}</td>${per.map((x,k)=>`<td class="n${x.length?'':' z'}" title="${seen[k]?'':'no report from these builds'}">${x.length||(seen[k]?'0':'.')}</td>`).join('')}<td><span class="chip ${r.status.startsWith('still')?'new':r.status.startsWith('cleared by')?'ok':''}">${esc(r.status)}</span></td><td>${r.evidence.map(esc).join('; ')||'<span class="why">'+esc(r.why.slice(0,200))+'</span>'}</td><td>${esc(r.action)}</td></tr>`}).join('')+'</table>'}
 $('q').addEventListener('input',render);render();
 </script></body></html>
 """
@@ -147,7 +150,7 @@ def write_summary(site: Path, reports_dir: Path, days: int = SUMMARY_DAYS) -> Pa
     if not latest:
         return None
     dates = sorted(latest)[-days:]
-    rows, project, ch_all = {}, "", {}
+    rows, project, ch_all, urls = {}, "", {}, {}
     for d in dates:
         r = latest[d]
         project = r["meta"]["project"]
@@ -159,6 +162,8 @@ def write_summary(site: Path, reports_dir: Path, days: int = SUMMARY_DAYS) -> Pa
                                         "text": "", "last": ""})
             row["members"][d] = [f"{r['failures'][i]['site']} / {r['failures'][i]['buildname']} :: "
                                  f"{r['failures'][i]['test']}" for i in g["members"]]
+            for i, m in zip(g["members"], row["members"][d]):
+                urls[m] = r["failures"][i].get("url", "")
             row.update(ids=g.get("ids", []), confidence=g.get("confidence", ""), evidence=g.get("evidence", []),
                        why=g["why"], action=g["action"], last=d, label=g["label"])
             fo = g.get("first_onset", "")
@@ -192,7 +197,8 @@ def write_summary(site: Path, reports_dir: Path, days: int = SUMMARY_DAYS) -> Pa
         row["text"] = " ".join([row["label"]] + [f"{c['id']} {c['author']}" for c in row["ids"]])
         out.append(row)
     import datetime as _dt
-    data = {"project": project, "days": dates, "rows": out, "reported": reported,
+    used = {m for row in out for v in row["members"].values() for m in v}
+    data = {"project": project, "days": dates, "rows": out, "reported": reported, "urls": {m: urls[m] for m in used},
             "generated": _dt.datetime.now(_dt.timezone.utc).isoformat(timespec="seconds")}
     page = SUMMARY_PAGE.replace("__TITLE__", html.escape(f"{project} CDash: {len(dates)}-day summary")).replace(
         "__DATA__", json.dumps(data, separators=(",", ":")).replace("</", "<\\/"))

@@ -72,3 +72,17 @@ def test_build_patterns_counts_days_and_labels():
     (p,) = build_patterns(["2026-12-04", "2026-12-05"], rows)
     assert p["days_seen"] == 2 and p["in_latest"] and not p["new"] and p["n_tests"] == 2
     assert p["labelled"] == 1 and p["named"] == {"#1": 1} and set(p["candidates"]) == {"#2", "#3"}
+
+
+def test_signatures_of_newer_classes():
+    py = "failed phase: TEST SCRIPT; class: python-error\n[TestStatus.log] FileNotFoundError: Missing scream output in ...045350/run or ...perturb (raised in run_stats_comparison at rcs_stats.py:784)"
+    assert signature(row(py, "python-error")) == \
+        "FileNotFoundError: Missing scream output (raised in run_stats_comparison at rcs_stats.py:784)"
+    silent = ("failed phase: RUN; class: silent-failure\n[TestStatus.log] ERROR: RUN FAIL: command 'mpiexec ...' failed\n"
+              "[e3sm.log.1:490] no rank reported an error: 39 ranks were killed (SIGTERM) while in component_exch_mo "
+              "(cplcomp_exchange_mod.F90:1489); ranks 0-11 stopped without a message")
+    assert signature(row(silent, "silent-failure")) == ("ranks stopped without an error message; the others were killed "
+                                                       "while in component_exch_mo (cplcomp_exchange_mod.F90:1489)")
+    killed = ("failed phase: RUN; class: process-killed\n[e3sm.log.1:112] mpirun noticed that process rank 0 exited on "
+              "signal 9 (Killed).\nstopped while the coupler was initializing: ice")
+    assert signature(row(killed, "process-killed")) == "a process was killed (signal 9) while initializing ice"
