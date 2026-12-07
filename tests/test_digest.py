@@ -133,3 +133,47 @@ def test_missing_baselines_and_killed_jobs():
     r = run_errors("145/179 Test #145: theta-f1 ....   Passed   22.58 sec\n"
                    "146/179 Test #146: theta-f2 ....***Failed   78.76 sec\n")
     assert r["errors"] and "***Failed" in r["errors"][0]["text"][0]
+
+
+# Triage rules learned from E3SM-Project/automation's EAMxx report.
+from cdash_tracker.digest import abort_reason, warning_flood, compare_failure, earlier_error, atm_progress
+
+
+def test_abort_reason_is_the_aborting_ranks_last_error_line():
+    log = ("3: step 10 ok\n5: Error! Negative layer thickness in column 12\n3: step 11 ok\n5: Backtrace:\n"
+           "5: application called MPI_Abort(MPI_COMM_WORLD, 1) - process 5\n3: forrtl: error (78): process killed (SIGTERM)\n")
+    r = run_errors(log)
+    assert r["errors"][0]["text"][0].startswith("Error! Negative layer thickness in column 12")
+    assert "aborting rank" in r["errors"][0]["text"][0]
+    assert abort_reason("0: fine\n0: application called MPI_Abort(c, 1) - process 0".splitlines()) is None
+
+
+def test_warning_flood_and_progress():
+    lines = [f"7: WARNING: negative qv at column {i}, clipping" for i in range(150)] + ["7: step done"]
+    n, example = warning_flood(lines)
+    assert n == 150 and example.startswith("WARNING: negative qv")
+    assert warning_flood(lines[:20]) is None
+    assert atm_progress("Atmosphere step = 3\n  model end-of-step timestamp: 0001-01-01 01:30:00\nAtmosphere step = 4\n") \
+        == "atmosphere step 4 (model time 0001-01-01 01:30:00)"
+
+
+def test_in_test_comparison_failures_say_what_they_mean():
+    text = "x\n          of which     12 had non-zero differences\n          of which      0 had non-zero differences\n"
+    assert compare_failure("ERS_Ld3.ne30.WCYCL1850.m_c", "COMPARE_base_rest", text) == \
+        "the restarted run does not match the continuous run (COMPARE_base_rest): 12 fields differ"
+    assert compare_failure("PEM_Ln5.T62.G.m_c", "COMPARE_base_modpes", "") == \
+        "results change with the MPI task count (COMPARE_base_modpes)"
+    assert classify(["results change with OpenMP threading (COMPARE_base_single_thread)"]) == "compare-fail"
+
+
+def test_machine_problem_classes_and_earlier_errors():
+    assert classify(["OSError: [Errno 122] Disk quota exceeded"]) == "disk-full"
+    assert classify(["cp: cannot stat x: Stale file handle"]) == "filesystem"
+    assert classify(["Lmod has detected the following error: These module(s) exist but cannot be loaded"]) == "module-error"
+    assert classify(["MPIDI_OFI_handle_cq_error(1067): OFI poll failed"]) == "mpi-network"
+    assert classify(["Model mpaso missing file mesh = '/d/ocean.nc'", "Disk quota exceeded"]) == "missing-input"
+    st = ("2026: ERROR: Could not download file ocean.nc from server\n2026: ERROR: Could not find all inputdata on any server\n"
+          "2026: ERROR: RUN FAIL: Command 'x' failed\n")
+    assert earlier_error(st) == "Could not download file ocean.nc from server"
+    assert status_findings("2026: SETUP failed in phase 'SETUP' with exception 'No such machine: foo'\n")[1][0] == \
+        "SETUP raised an exception: No such machine: foo"

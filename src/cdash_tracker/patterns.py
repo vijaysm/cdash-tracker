@@ -109,6 +109,14 @@ def signature(row: dict) -> str:
         m = re.search(r"baseline files are missing(?: for: ([\w, ]+))?", dg)
         models = sorted(x.strip() for x in (m[1] or "").split(",") if x.strip()) if m else []
         return f"baseline files missing for {', '.join(models)}" if models else "no baseline for this test"
+    if cls == "compare-fail":
+        m = re.search(r"\] (.+? \(COMPARE_\w+\))", dg)
+        return m[1] if m else "the test's own comparison failed"
+    if cls == "post-run-kill":
+        return "job killed after the model finished (CIME post-run steps)"
+    if cls in ("disk-full", "filesystem", "module-error", "mpi-network"):
+        prim = _primary(dg)
+        return normalize(f"{cls.replace('-', ' ')}: {prim}" if prim else cls.replace("-", " "))
     if cls == "memory-leak":
         return "memory leak detected (highwater memory grew during the run)"
     if cls == "silent-failure":
@@ -127,7 +135,8 @@ def signature(row: dict) -> str:
     if cls == "missing-input":
         files = sorted({f.rsplit("/", 1)[-1] for f in re.findall(r"missing file \w+ = '([^']+)'", dg)})
         if files:  # the file names themselves identify the problem, dates included
-            return ("missing input " + ", ".join(files[:3]) + (f" +{len(files) - 3}" if len(files) > 3 else ""))
+            why = " (download failed: disk quota exceeded)" if re.search(r"quota exceeded|No space left", dg, re.I) else ""
+            return ("missing input " + ", ".join(files[:3]) + (f" +{len(files) - 3}" if len(files) > 3 else "")) + why
     build = re.findall(r"FAILED (?:\[code=\d+\] )?(\S+)", dg)
     target = ""
     if build:

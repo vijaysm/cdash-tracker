@@ -28,7 +28,7 @@ import tarfile
 from collections import Counter, OrderedDict
 
 # Bump when what a digest contains changes, so cached digests of older archives are redone.
-DIGEST_VERSION = 5
+DIGEST_VERSION = 6
 MAX_LINE = 300
 MAX_CASE_BYTES = 4000
 
@@ -38,14 +38,16 @@ NUM = re.compile(r"0x[0-9a-f]+|\d+")
 BUILD_ERR = re.compile(
     r"(?i)\berror\b\s*[:(#]|\bundefined reference\b|\bcatastrophic\b|-Fatal-|-Severe-|-S-\d+|"
     r"internal compiler error|TERMINATED by signal|\bKilled\b|CMake Error|No rule to make target|"
-    r"cannot find -l|ld returned \d+ exit status|Segmentation fault")
+    r"cannot find -l|ld returned \d+ exit status|Segmentation fault|virtual memory exhausted|cannot allocate memory|"
+    r"No space left on device|Disk quota exceeded|Disk is full|Stale file handle|Transport endpoint is not connected|OFI poll failed|MPIDI_OFI_\\w+ error|PTLTE_NOT_FOUND|Transport retry count exceeded|Fatal error in PMPI|Lmod has detected the following error|Unable to locate a modulefile|module command .* failed")
 RUN_ERR = re.compile(
     r"ENDRUN|ERROR:|shr_sys_abort|shr_abort|forrtl: severe|forrtl: error \((?!78\))\d+\)|SIGSEGV|Segmentation fault|Floating[- ]point|"
     r"Assertion .* failed|terminate called|Kokkos::abort|MPICH ERROR|MPI_ABORT was invoked|"
     r"DUE TO TIME LIMIT|NODE_FAIL|OUT_OF_MEMORY|oom-kill|Out Of Memory|Bus error|"
     r"missing file|Could not find all inputdata|NaN|nan detected|ABORT|FATAL|Traceback \(most recent call last\)|"
     r"did NOT match|RUN FAIL|BUILD FAIL|SUBMIT FAIL|exited on signal \d+|killed by signal \d+|no rank reported an error"
-    r"|\*\*\*Failed|\*\*\*Exception|\*\*\*Timeout")  # the last three: ctest results (HOMME suites)
+    r"|\*\*\*Failed|\*\*\*Exception|\*\*\*Timeout"  # ctest results (HOMME suites)
+    r"|EKAT_REQUIRE|EKAT_ERROR|Fortran runtime error|No space left on device|Disk quota exceeded|Disk is full|Stale file handle|Transport endpoint is not connected|OFI poll failed|MPIDI_OFI_\\w+ error|PTLTE_NOT_FOUND|Transport retry count exceeded|Fatal error in PMPI|Lmod has detected the following error|Unable to locate a modulefile|module command .* failed")
 NOISE = re.compile(r"MPICH_\w+\s*=|_ERRORS?\s*=|ABORT_ON_ERROR|No error$|^\s*\d+[KMG] [. ]+\s+\d+%")
 FRAME = re.compile(r"^\s*#\d+\s+0x|^\S+\s+[0-9A-Fa-f]{8,}\s+\S+\s+(\d+|Unknown)\s+\S+|^\s+at \S+:\d+|^Image\s+PC\s+Routine")
 SECONDARY = re.compile(r"process killed \(SIGTERM\)|Terminated|Job step aborted|MPI_ABORT was invoked|"
@@ -58,14 +60,21 @@ CLASSES = [  # first match wins, checked over the kept error lines
     ("memory-leak", r"memory leak detected"),
     ("test-config", r"Could not locate testmod|No such testmod|Unknown test|test .* not found in"),
     ("baseline-diff", r"did NOT match|DIFF|BFBFLAG"),
+    ("post-run-kill", r"the model finished normally"),
+    ("compare-fail", r"\(COMPARE_\w+\)"),
     ("compiler-killed", r"TERMINATED by signal 9|internal compiler error|\bKilled\b.*(cc1|nvc|ifx|icpx|f951|nvcpfe)"
-                        r"|died due to signal 9|signal 9 \(Kill signal\)"),
+                        r"|died due to signal 9|signal 9 \(Kill signal\)|virtual memory exhausted|cannot allocate memory"),
     ("out-of-memory", r"OUT_OF_MEMORY|oom-kill|Out Of Memory|Cannot allocate memory|std::bad_alloc"),
-    ("node-failure", r"NODE_FAIL|node failure|Bus error|Input/output error|Stale file handle"),
+    ("node-failure", r"NODE_FAIL|NODE FAILURE|node failure|DUE TO PREEMPTION|Bus error"),
+    ("mpi-network", r"OFI poll failed|MPIDI_OFI_\w+ error|PTLTE_NOT_FOUND|Transport retry count exceeded|Fatal error in PMPI"),
     ("missing-dependency", r"(?:fatal error|error)\W.*\.(?:h|hh|hpp|hxx|inc|mod)\W*:? *(?:No such file or directory|file not found)"
                            r"|cannot find -l\w+|Could NOT find \w+|Could not find a package configuration file"
                            r"|Can't open module file|Cannot open module file|error #7002"),
-    ("missing-input", r"missing file|Could not find all inputdata|No such file or directory"),
+    ("missing-input", r"missing file \w+ ?=|Could not find all inputdata"),
+    ("disk-full", r"No space left on device|Disk quota exceeded|Disk is full"),
+    ("filesystem", r"Stale file handle|Transport endpoint is not connected|Errno 108|Input/output error"),
+    ("module-error", r"Lmod has detected the following error|Unable to locate a modulefile|module command .* failed"),
+    ("missing-input", r"missing file|No such file or directory"),
     ("link-error", r"undefined reference|ld returned|cannot find -l"),
     ("build-config", r"CMake Error|No rule to make target"),
     ("compile-error", r"(?i)\berror\b|-Fatal-|-Severe-|catastrophic"),
@@ -187,6 +196,12 @@ def run_errors(text: str, limit: int = 4):
         else:
             seen.setdefault("__more__", {"count": 0})["count"] += 1
     more = seen.pop("__more__", {"count": 0})["count"]
+    reason = abort_reason(lines)
+    if reason and not any(_norm(reason[1]) in _norm(" ".join(e["text"])) for e in seen.values()):
+        first = OrderedDict([("__reason__", {"line_no": reason[0] + 1, "count": 1, "text": [
+            _clip(reason[1]) + "  [printed by the aborting rank just before MPI_Abort]"]})])
+        first.update(seen)
+        seen = first
     if not seen and secondary:  # every rank that spoke was killed: the one that failed said nothing
         where = " < ".join(_routines(kill_trace)[:2])
         quiet = sorted(set(range(max(ranks) + 1)) - killed) if ranks and killed else []
@@ -195,8 +210,70 @@ def run_errors(text: str, limit: int = 4):
                + (f"; ranks {_ranges(quiet)} stopped without a message" if quiet else ""))
         seen["__silent__"] = {"line_no": first_kill, "text": [txt], "count": 1}
         trace = kill_trace[:14]
-    return {"errors": list(seen.values()), "secondary": sum(secondary.values()),
+    return {"errors": list(seen.values()), "secondary": sum(secondary.values()), "flood": warning_flood(lines),
             "traceback": trace, "identical_tracebacks": max(traces.values()) if traces else 0, "more": more}
+
+
+ABORT_SKIP = re.compile(
+    r"warn|^Exiting|MPICH|aborting job|Backtrace|^[-=*#\s]+$|Unknown\s+Unknown|^\S+\s+[0-9A-Fa-f]{12,}\s|^#\d+\s+0x|"
+    r"^Image\s+PC|^at \S+:\d+$|Unknown error submitted to shr_abort|MPI_ABORT was invoked|NOTE: invoking MPI_ABORT", re.I)
+ABORT_MSG = re.compile(r"error|abort|fail|\bnan\b|negative|exceed|not found|invalid|out of (range|bounds)|cannot|"
+                       r"could not|unable|illegal|inconsistent|mismatch|too (large|small)", re.I)
+
+
+def abort_reason(lines):
+    """When a rank calls MPI_Abort it usually prints why just before. -> (line index, message) or None."""
+    for i, line in enumerate(lines):
+        if not re.search(r"application called MPI_Abort", line):
+            continue
+        m = RANKNUM.match(line) or re.search(r"process (\d+)\b", line)
+        rank = m.group(1) if m else None
+        for j in range(i - 1, max(-1, i - 400), -1):
+            prev = lines[j]
+            pm = RANKNUM.match(prev)
+            if rank and pm and pm.group(1) != rank:
+                continue
+            body = RANK.sub("", prev).strip()
+            if len(body) < 8 or ABORT_SKIP.search(body):
+                continue
+            if ABORT_MSG.search(body):
+                return j, body
+        return None  # aborted without a message that can be trusted
+    return None
+
+
+def warning_flood(lines, threshold: int = 100):
+    """(count, example) of the most repeated warning of a log when it repeats suspiciously often, else None."""
+    c, example = Counter(), {}
+    for line in lines:
+        if ("arn" in line or "ARN" in line) and re.search(r"warn", line, re.I) and not re.search(r"PIO: WARNING|MPICH_", line):
+            clean = RANK.sub("", line).strip()
+            key = re.sub(r"(?<![A-Za-z_])[-+]?\d[\d.eE+-]*", "#", clean)
+            c[key] += 1
+            example.setdefault(key, clean)
+    if c:
+        key, n = c.most_common(1)[0]
+        if n >= threshold:
+            return n, _clip(example[key])[:160]
+    return None
+
+
+# What it means when a CIME test's own comparison (not the baseline one) fails, by test type.
+COMPARE_KINDS = {"ERS": "the restarted run does not match the continuous run",
+                 "ERR": "the restarted run does not match the continuous run",
+                 "ERI": "the branch/hybrid restart does not match",
+                 "ERP": "results change with the thread/PE layout across a restart",
+                 "PET": "results change with OpenMP threading",
+                 "PEM": "results change with the MPI task count",
+                 "REP": "two identical runs do not reproduce",
+                 "NCK": "results change with the number of instances",
+                 "RCS": "ensemble members do not reproduce"}
+
+
+def compare_failure(test: str, phase: str, text: str) -> str:
+    kind = COMPARE_KINDS.get(test.split(".")[0].split("_")[0], "the test's two runs do not match")
+    n = sum(int(x) for x in re.findall(r"of which\s+(\d+) had non-zero differences", text))
+    return f"{kind} ({phase})" + (f": {n} fields differ" if n else "")
 
 
 RANKNUM = re.compile(r"^\s*(?:[\w.\-]+\s+)?(\d+):\s")
@@ -299,6 +376,14 @@ def status_findings(text: str):
     if m:
         lines.append(f"Could not locate testmod '{m[1]}'")
         phase, cls = phase or "CREATE_NEWCASE", cls or "test-config"
+    m = re.search(r"failed in phase '(\w+)' with exception '([^'\n]*)'", text)
+    if m:
+        lines.append(_clip(f"{m[1]} raised an exception: {m[2]}"))
+        phase = phase or m[1]
+    m = re.search(r"module command (.*?) failed with message:\s*\n(.*)", text)
+    if m:
+        lines.append(_clip(f"module command failed during setup: {m[2].strip()}"))
+        phase, cls = phase or "SETUP", cls or "module-error"
     exc = python_exception(text)
     if exc:
         lines.append(exc)
@@ -310,6 +395,21 @@ def status_findings(text: str):
     if exc and not phase:
         phase = "TEST SCRIPT"
     return phase, lines[:3], cls
+
+
+def earlier_error(text: str) -> str:
+    """A specific ERROR logged before the one that ended the test: often the root cause."""
+    errs = [l.split("ERROR: ", 1)[-1].strip() for l in text.splitlines() if "ERROR: " in l]
+    for e in errs[:-1]:
+        if not re.match(r"Batched build failed|(RUN|BUILD|SUBMIT) FAIL|Job killed due to receiving signal|BFAIL", e):
+            return _clip(e)[:200]
+    return ""
+
+
+def atm_progress(text: str) -> str:
+    steps = re.findall(r"Atmosphere step = (\d+)", text)
+    stamps = re.findall(r"model end-of-step timestamp: (\S+ \S+)", text)
+    return (f"atmosphere step {steps[-1]}" + (f" (model time {stamps[-1]})" if stamps else "")) if steps else ""
 
 
 def last_init(text: str) -> str:
@@ -349,7 +449,7 @@ def case_of(path: str):
     return (m.group(1), m.group(2)) if m else (None, None)
 
 
-PHASE = re.compile(r"^\S+ \S+: (?P<phase>[A-Z_]+)(?: \S+)? (?P<st>PASSED|FAILED|DIFF|PEND)\b.* for test")
+PHASE = re.compile(r"^\S+ \S+: (?P<phase>[A-Za-z_0-9]+)(?: \S+)? (?P<st>PASSED|FAILED|DIFF|PEND)\b.* for test")
 
 
 def status_block(text: str):
@@ -399,7 +499,7 @@ def digest_tarball(fileobj, wanted=None, max_member_mb: float = 60) -> dict:
     stream in archive order and never written to disk; logs of other cases and
     gzipped (successful-step) logs are skipped without being decompressed.
     """
-    status, logs = {}, {}
+    status, logs, cpl_ok = {}, {}, Counter()
     with tarfile.open(fileobj=fileobj, mode="r|gz") as tf:
         for m in tf:
             if not m.isfile():
@@ -413,6 +513,12 @@ def digest_tarball(fileobj, wanted=None, max_member_mb: float = 60) -> dict:
                 status[test] = status.get(test, "") + "\n" + _read(tf, m)
                 continue
             plain = not base.endswith(".gz")
+            if kind == "RUNDIR" and base.startswith("cpl.log.") and m.size < 20e6:
+                text = _read(tf, m)  # small; says whether the model itself finished
+                cpl_ok[test] += "SUCCESSFUL TERMINATION" in text
+                if plain:
+                    logs.setdefault(test, []).append((base, text))
+                continue
             interesting = (kind == "EXEROOT" and ".bldlog." in base and plain) or \
                           (kind == "RUNDIR" and re.match(r"(e3sm|cpl|atm|lnd|ocn|ice|rof|glc|wav|esp|iac|homme_atm|homme)\.log\.", base) and plain)
             if not interesting or m.size > max_member_mb * 1e6:
@@ -455,7 +561,23 @@ def digest_tarball(fileobj, wanted=None, max_member_mb: float = 60) -> dict:
                 if base.startswith("cpl.log"):
                     d["last_model_date"] = last_model_date(text)
                     d["last_init"] = last_init(text)
-        diff, models = compare_block(status.get(test, ""))
+                if base.startswith("atm.log"):
+                    d["atm_progress"] = atm_progress(text)
+        st_text = status.get(test, "")
+        d["earlier_error"] = earlier_error(st_text)
+        if (phase or "").startswith("COMPARE_"):  # the test's own comparison, not the baseline one
+            d["status"] = {"errors": [{"line_no": 1, "count": 1, "text": [compare_failure(test, phase, st_text)]}],
+                           "secondary": 0, "traceback": [], "identical_tracebacks": 0, "more": 0}
+            f_cls = "compare-fail"
+        if cpl_ok[test] and "job killed by" in " ".join(f_lines) and not d["run"]:
+            d["status"]["errors"].insert(0, {"line_no": 1, "count": 1, "text": [
+                f"the model finished normally ({cpl_ok[test]} run{'s' if cpl_ok[test] > 1 else ''} reached SUCCESSFUL "
+                "TERMINATION in cpl.log), then the job was killed during CIME's post-run steps, possibly by the batch "
+                "time limit"]})
+            f_cls = "post-run-kill"
+        diff, models = compare_block(st_text)
+        if f_cls == "compare-fail":
+            diff, models = False, []
         d["diff_models"] = models
         if not phase and d["build"]:
             d["phase"] = "MODEL_BUILD"
@@ -506,10 +628,16 @@ def render(d: dict, limit: int = MAX_CASE_BYTES) -> str:
             L += [f"    {t}" for t in r["traceback"]]
         if r["secondary"]:
             L.append(f"  ({r['secondary']} follow-on abort/kill lines from other ranks omitted)")
+        if r.get("flood"):
+            L.append(f"  (preceded by {r['flood'][0]:,} repeated warnings like: {r['flood'][1]})")
     if d.get("diff_models"):
         L.append("baseline mismatch in: " + ", ".join(d["diff_models"]))
+    if d.get("earlier_error") and d["earlier_error"] not in "\n".join(L):
+        L.append(f"earlier error in TestStatus.log: {d['earlier_error']}")
     if d.get("note"):
         L.append(f"note: {d['note']}")
+    if d.get("atm_progress"):
+        L.append(f"atmosphere reached: {d['atm_progress']}")
     if d.get("ctest"):
         L.append(f"when the log ends: {d['ctest']}")
     if d.get("last_init"):

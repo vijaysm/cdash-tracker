@@ -101,7 +101,9 @@ DIGEST_CLASS = {  # digest class -> error class used by the cause rules
     "time-limit": "timeout", "compiler-killed": "resource", "out-of-memory": "memory", "node-failure": "machine",
     "missing-input": "input", "missing-dependency": "dependency", "link-error": "build", "build-config": "build", "compile-error": "build",
     "segfault": "run", "floating-point": "run", "assertion": "run", "model-abort": "run", "baseline-diff": "diff",
-    "statistical-diff": "diff", "no-baseline": "diff", "memory-leak": "perf", "silent-failure": "run", "python-error": "run",
+    "statistical-diff": "diff", "no-baseline": "diff",
+    "disk-full": "machine", "filesystem": "machine", "module-error": "machine", "mpi-network": "machine",
+    "post-run-kill": "timeout", "compare-fail": "run", "memory-leak": "perf", "silent-failure": "run", "python-error": "run",
     "test-config": "build",  # a test that cannot be set up (e.g. a removed testmod) fails before it builds
     "process-killed": "memory",  # signal 9 from the launcher: usually the node's out-of-memory killer
 }
