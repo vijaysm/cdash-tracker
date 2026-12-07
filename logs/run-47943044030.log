@@ -1,0 +1,34 @@
+== probe 2026-12-07
+index.php 2026-12-07: top-level keys = ['all_buildgroups', 'banners', 'bugtracker', 'buildgroups', 'childview', 'comparecoverage', 'coverages', 'currentdate', 'date', 'date_set', 'datetime', 'displaylabels', 'documentation', 'dynamicanalyses', 'enableTestTiming', 'filterdata', 'filterurl', 'generationtime', 'home', 'logoid', 'menu', 'nextdate', 'nightlytime', 'parentid', 'previousdate', 'projectid', 'projectname', 'projectname_encoded', 'public', 'querytestfilters', 'showProcTime', 'showcalendar', 'showorder', 'showstarttime', 'showtesttime', 'startdate', 'subprojecttestsquery', 'thresholdgreen', 'thresholdyellow', 'title']
+build groups: [('Experimental', 79), ('E3SM_MustPass_wBaselines', 18), ('E3SM_Machine_Coverage', 9), ('E3SM_EAMXX', 30), ('E3SM_MustPass', 6), ('E3SM_Performance_Tests', 3)]
+parsed 91 builds; with failures: 39; failed tests per index: 416
+queryTests.php: not available (will ask build by build)
+target build 4544329 (pm-cpu / e3sm_bench_hires_tiny_next_intel), CDash reports 2 failed
+GraphQL: available; failed tests read for the build: 2
+source revision: dd67d5c1847e06722118145d5d18f4ac36f60915
+output of PFS_P16384.T62_RRSwISC6to18E3r5.GMPAS-IAF.pm-cpu_intel.bench-gmpas_noio: 32882 characters; details: 'Completed (FAIL)'; signature: {'class': 'run', 'line': "2026-11-15 21:11:30: ERROR: RUN FAIL: Command 'srun --label -n 16384 -N 128 --kill-on-bad-exit -c 2 --cpu-bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PFS_P16384.T62_RRSwISC6to18E3r5.GMPAS-IAF.pm-cpu_intel.bench-gmpas_noio.C.JNextBench_h", 'phase': 'RUN', 'others': {}, 'tokens': set()}
+output of PFS_P16384.ne120pg2_r025_RRSwISC6to18E3r5.F2010.pm-cpu_intel.eam-bench-noio: 34939 characters; details: 'Completed (FAIL)'; signature: {'class': 'run', 'line': "2026-11-15 21:19:00: ERROR: RUN FAIL: Command 'srun --label -n 16384 -N 128 --kill-on-bad-exit -c 2 --cpu-bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PFS_P16384.ne120pg2_r025_RRSwISC6to18E3r5.F2010.pm-cpu_intel.eam-bench-noio.C.JNextBen", 'phase': 'RUN', 'others': {}, 'tokens': set()}
+== report 2026-12-07
+CDash E3SM: 2026-12-07 vs 2026-12-06, history from 2026-11-30
+log digests: {'no archive': 12, 'downloaded': 27, 'MB': 110}
+revisions from test output: 0 of 20
+revisions from log archives: 0 of 33
+DIFF ranges bounded by the last bless: 47
+Model review (claude-sonnet-5-5 via anthropic): 50 reviewed, 0 from cache, 0 failed, 0 not reviewed; tokens in 408947, out 22332
+wrote data/reports/report-2026-12-07-vs-2026-12-06.html
+wrote data/reports/report-2026-12-07-vs-2026-12-06.md
+wrote data/reports/report-2026-12-07-vs-2026-12-06.json
+  cause [Machine or environment] pm-cpu: 34 tests
+  cause [Build ran out of memory] compiler killed: compose_cedr_sl_run_global.cpp: 5 tests
+  cause [Expected change (declared by its author)] #9177 tcclevenger: Update EKAT, changes from Legacy to MDSpan view imp: 5 tests
+  cause [Machine or environment] aurora: 1 tests
+  cause [Build ran out of memory] compiler killed: mpas_ocn_core_interface.f90: 2 tests
+  cause [Build ran out of memory] compiler killed: seq_map_type_mod.F90: 1 tests
+  cause [Build ran out of memory] compiler killed: ComposeTransportImplEnhancedTrajectory.cpp, ComposeTr: 1 tests
+  cause [Build ran out of memory] compiler killed: adios2pio-nm-lib.cxx: 1 tests
+28 new, 357 still failing, 33 fixed (1080 API calls)
+  #8814 whannah1: named for 9, candidate for 39 - EAMxx: add rayleigh_friction physics process
+  #9177 tcclevenger: named for 4, candidate for 9 - Update EKAT, changes from Legacy to MDSpan view impl in EAMx
+  #9208 xylar: named for 3, candidate for 11 - v4 Use shared physical constants in MPAS-Ocean
+  #9149 mperego: named for 2, candidate for 0 - Update MALI with MALI-Dev/develop through 2026-11-06
+  #9270 tcclevenger: named for 0, candidate for 132 - EAMxx: Update some CI test options
