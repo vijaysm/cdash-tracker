@@ -34,7 +34,7 @@ def resolve_date(s: str, today: dt.date, anchor: dt.date | None = None) -> dt.da
     return dt.date.fromisoformat(s)
 
 
-def collect_day(cdash: CDash, date: dt.date, today: dt.date, opts, only_keys=None) -> dict:
+def collect_day(cdash: CDash, date: dt.date, today: dt.date, opts, only_keys=None, profile=None) -> dict:
     """-> {key: build with 'tests' and 'notrun_tests'} for one testing day (latest build per key).
 
     `only_keys` limits the slow per-build fallback (used when the day query
@@ -49,6 +49,11 @@ def collect_day(cdash: CDash, date: dt.date, today: dt.date, opts, only_keys=Non
             continue
         if opts.build and not re.search(opts.build, b["buildname"], re.I):
             continue
+        ok, b["test_rx"] = profile.in_scope(b["group"], b["buildname"]) if profile else (True, None)
+        if not ok:
+            continue
+        if getattr(opts, "test", None):  # a test-name filter from the command line narrows every build
+            b["test_rx"] = re.compile(opts.test if not b["test_rx"] else f"(?={b['test_rx'].pattern})(?=.*(?:{opts.test}))")
         key = f"{b['group']} | {b['site']} | {b['buildname']}"
         b["key"], b["day"] = key, date
         if key not in keep or b["id"] > keep[key]["id"]:
@@ -60,10 +65,14 @@ def collect_day(cdash: CDash, date: dt.date, today: dt.date, opts, only_keys=Non
     def fill(b):
         b["nl_tests"] = nl.get(b["id"], {})
         got = (day or {}).get(b["id"], {})
+        rx = b.get("test_rx")
+        if rx:  # only part of this build is in scope: its totals no longer say how many tests to expect
+            got = {n: t for n, t in got.items() if rx.search(n)}
+            b["nl_tests"] = {n: t for n, t in b["nl_tests"].items() if rx.search(n)}
         notrun = {n for n, t in got.items() if re.sub(r"[\s_]", "", str(t["status"]).lower()) == "notrun"}
         tests = {n: t for n, t in got.items() if n not in notrun or opts.include_notrun}
         want = b["fail"] + (b["notrun"] if opts.include_notrun else 0)
-        if want and len(tests) < want and (only_keys is None or b["key"] in only_keys):
+        if want and len(tests) < want and not rx and (only_keys is None or b["key"] in only_keys):
             tests = cdash.build_failures(b, opts.include_notrun, cache) or tests
         b["tests"], b["notrun_tests"] = tests, notrun
         return b
@@ -214,12 +223,12 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
     notes = []
 
     print(f"CDash {profile.cdash_project}: {date} vs {ref}, history from {days[0]}", file=sys.stderr)
-    data = {date: collect_day(cdash, date, today, opts)}
-    data[ref] = collect_day(cdash, ref, today, opts)
+    data = {date: collect_day(cdash, date, today, opts, profile=profile)}
+    data[ref] = collect_day(cdash, ref, today, opts, profile=profile)
     focus = {k for k, b in data[date].items() if b["tests"]}
     for d in days:
         if d not in data:
-            data[d] = collect_day(cdash, d, today, opts, only_keys=focus)
+            data[d] = collect_day(cdash, d, today, opts, only_keys=focus, profile=profile)
     cur, old = data[date], data[ref]
     if not cur:
         notes.append(f"No builds found on {date}: nothing submitted yet, or the filters are too narrow.")
@@ -808,6 +817,15 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
     }
     from .health import build_health
     res["health"] = build_health(builds, failures, ranges, days, by_ident, ident, cur, old, cdash, changes, opts)
+    cov_cfg = profile.d.get("coverage") or {}
+    try:
+        cov = cdash.coverage(date.isoformat())
+    except Exception:  # noqa: BLE001 - optional
+        cov = []
+    if cov_cfg.get("build"):
+        cov = [c for c in cov if re.search(cov_cfg["build"], c["buildname"])]
+    res["health"]["coverage"] = {"target": cov_cfg.get("target"), "builds": cov}
+    res["meta"]["scope"] = (profile.d.get("scope") or {}).get("title", "")
     analyze_causes(res, profile)
     if getattr(opts, "release", True):
         from .release import build_release

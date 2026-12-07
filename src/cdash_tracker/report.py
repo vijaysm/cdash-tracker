@@ -34,6 +34,12 @@ def _md_health(res: dict) -> list[str]:
         L.append("- DIFFs that are gone: " + ", ".join(f"{n} {k}" for k, n in h["resolved_diffs"].items()))
     if h["stale"]:
         L.append("- Stale builds: " + ", ".join(f"{x['site']} / {x['buildname']} (last {x['last']})" for x in h["stale"][:12]))
+    cv = h.get("coverage") or {}
+    if cv.get("builds"):
+        L.append("- Coverage: " + ", ".join(
+            f"{c['site']} / {c['buildname']} {c['percentage']:.1f}%"
+            + (f" ({'meets' if c['percentage'] >= cv['target'] else 'below'} target {cv['target']}%)" if cv.get("target") else "")
+            for c in cv["builds"]))
     if h["not_completed"]:
         L.append("- Tests not completed: " + ", ".join(f"{x['site']} / {x['buildname']} {x['n']}" for x in h["not_completed"][:10]))
     return L

@@ -1,0 +1,18 @@
+# E3SM, scoped to EAMxx: every test of the EAMxx build group, and the tests of the
+# must-pass groups whose name mentions eamxx.  Everything else comes from e3sm.toml.
+extends = "e3sm"
+
+[project]
+name = "E3SM EAMxx"
+
+[scope]
+title = "EAMxx"
+# A build is in scope when its group matches a rule; with a `test` pattern only
+# those tests of it count.  The first matching rule applies.
+rules = [
+  { group = '^E3SM_EAMXX$' },
+  { group = '^E3SM_MustPass', test = '(?i)eamxx' },
+]
+
+[coverage]
+target = 90

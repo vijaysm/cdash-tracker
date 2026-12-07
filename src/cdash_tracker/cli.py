@@ -40,6 +40,7 @@ def build_parser():
     ap.add_argument("--group", help="regex filter on CDash build group")
     ap.add_argument("--site", help="regex filter on site (machine)")
     ap.add_argument("--build", help="regex filter on build name")
+    ap.add_argument("--test", help="regex filter on test name (scoped profiles set this per build group)")
     ap.add_argument("--include-notrun", action="store_true", help="count 'Not Run' tests as failures")
     ap.add_argument("--top", type=int, default=5, help="suspects kept per failing test (default: 5)")
     ap.add_argument("--max-logs", type=int, default=600,

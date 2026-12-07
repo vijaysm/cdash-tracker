@@ -80,6 +80,24 @@ class CDash:
     def index(self, date: str, cache=False):
         return self.http.get_json(self.url("index.php", project=self.project, date=date), cache=cache)
 
+    def coverage(self, date: str, cache=False) -> list:
+        """Coverage results of a testing day: [{site, buildname, buildid, percentage, diff, tested, untested}]."""
+        idx = self.index(date, cache)
+        seen, out = set(), []
+        for c in idx.get("coverages") or []:
+            bid = _int(c.get("buildid"))
+            if bid in seen or c.get("percentage") is None:  # the dashboard lists some coverage builds twice
+                continue
+            seen.add(bid)
+            try:
+                out.append({"site": c.get("site", ""), "buildname": c.get("buildname", ""), "buildid": bid,
+                            "percentage": float(c["percentage"]), "diff": c.get("percentagediff"),
+                            "tested": _int(c.get("loctested")), "untested": _int(c.get("locuntested")),
+                            "url": f"{self.base}/builds/{bid}/coverage"})
+            except (TypeError, ValueError):
+                continue
+        return out
+
     def builds(self, date: str, cache=False):
         """All builds submitted for a testing day, flattened across build groups."""
         out = []

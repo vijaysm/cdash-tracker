@@ -86,7 +86,7 @@ DEFAULTS = {
     ],
 }
 
-BUILTIN = ("e3sm", "generic")
+BUILTIN = ("e3sm", "e3sm-eamxx", "generic")
 
 
 def _merge(base, over):
@@ -105,6 +105,7 @@ def _tokens(text, minlen=4):
 
 class Profile:
     def __init__(self, data: dict, source: str = ""):
+        self.raw = data
         self.d = _merge(DEFAULTS, data)
         self.source = source
         p = self.d["project"]
@@ -136,11 +137,30 @@ class Profile:
     def load(cls, name_or_path: str) -> "Profile":
         p = Path(name_or_path)
         if p.suffix == ".toml" or p.exists():
-            return cls(tomllib.loads(p.read_text()), str(p))
-        if name_or_path not in BUILTIN:
+            data, source = tomllib.loads(p.read_text()), str(p)
+        elif name_or_path not in BUILTIN:
             raise SystemExit(f"Unknown profile '{name_or_path}'. Built in: {', '.join(BUILTIN)}; or pass a .toml path.")
-        text = resources.files("cdash_tracker").joinpath(f"profiles/{name_or_path}.toml").read_text()
-        return cls(tomllib.loads(text), f"builtin:{name_or_path}")
+        else:
+            data = tomllib.loads(resources.files("cdash_tracker").joinpath(f"profiles/{name_or_path}.toml").read_text())
+            source = f"builtin:{name_or_path}"
+        parent = data.pop("extends", None)  # a scoped or site profile states only what differs from its parent
+        if parent:
+            if parent == name_or_path:
+                raise SystemExit(f"Profile '{name_or_path}' extends itself.")
+            data = _merge(cls.load(parent).raw, data)
+        prof = cls(data, source)
+        prof.raw = data
+        return prof
+
+    def in_scope(self, group: str, buildname: str = ""):
+        """-> (in scope, test-name pattern or None) for a build, by the profile's [scope] rules."""
+        rules = (self.d.get("scope") or {}).get("rules") or []
+        if not rules:
+            return True, None
+        for r in rules:
+            if re.search(r.get("group", ""), group) and re.search(r.get("build", ""), buildname):
+                return True, (re.compile(r["test"]) if r.get("test") else None)
+        return False, None
 
     # ------------------------------------------------------------------ builds
     def branch_for(self, buildname: str) -> str:
