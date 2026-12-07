@@ -807,7 +807,7 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
     }
     analyze_causes(res, profile)
     mode = getattr(opts, "review", "off")
-    if mode == "on" or (mode == "auto" and os.environ.get("ANTHROPIC_API_KEY")):
+    if mode == "on" or (mode == "auto" and any(os.environ.get(k) for k in ("LLM_KEY", "LLM_ENDPOINT", "ANTHROPIC_API_KEY"))):
         from .review import review_causes
         review_causes(res, patches, opts)
     return res

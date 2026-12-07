@@ -46,7 +46,8 @@ def to_markdown(res: dict, max_list: int = 60) -> str:
     if res.get("causes"):
         order = ["code", "expected", "input", "resource", "machine", "suspected", "intermittent", "unknown", "noref", "preexisting"]
         cell = lambda t: str(t).replace("|", "/").replace("\n", " ")  # noqa: E731
-        L += ["", "## Summary", "", "| Failures | Started | Where | Cause | Responsible | Confidence | Evidence | Next step | Claude review |",
+        rv_name = (res["meta"].get("review") or {}).get("name") or "AI"
+        L += ["", "## Summary", "", f"| Failures | Started | Where | Cause | Responsible | Confidence | Evidence | Next step | {rv_name} review |",
               "|---|---|---|---|---|---|---|---|---|"]
         gs = sorted(res["causes"], key=lambda g: (order.index(g["type"]) if g["type"] in order else 99, -g["n"]))
         for g in gs[:30]:
@@ -141,10 +142,11 @@ $('sub').innerHTML=`One row per cause, across the last ${S.days.length} daily re
 $('foot').textContent=`Generated ${S.generated}. Causes are inferences from CDash history, test output and the merged changes; open a day's report for the evidence behind each row.`;
 const ext=(u,t)=>u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`:esc(t);
 function whoId(i){const c=S.changes[i];return c?who({id:i,...c}):esc(i)}
-const RV={agree:['ok','Claude agrees'],partly:['warn','Claude partly agrees'],disagree:['new','Claude disagrees'],uncertain:['low','Claude is unsure']};
+const RV={agree:['ok','agrees'],partly:['warn','partly agrees'],disagree:['new','disagrees'],uncertain:['low','is unsure']};
+const rname=v=>v&&(v.name||(/claude/i.test(v.model||'')?'Claude':'AI'))||'AI';
 const CL={code:'code change',expected:'expected change',suspected:'probably a code change',machine:'machine or environment',input:'missing input data',intermittent:'intermittent',resource:'out of memory / killed',preexisting:'started before the window',noref:'no reference build',unknown:'unexplained'};
 function review(v,whoFn,full){if(!v)return '';const [c,t]=RV[v.verdict]||RV.uncertain;
- const head=`<span class="chip ${c}" title="${esc((v.model||'')+', effort '+(v.effort||'')+(v.cached?', from cache':'')+(v.reviewed_at?', reviewed '+v.reviewed_at.slice(0,10):''))}">${t}</span> <span class="why">${esc(CL[v.cause]||v.cause)}${v.culprit?', '+whoFn(v.culprit):''} (${esc(v.confidence)})</span>`;
+ const head=`<span class="chip ${c}" title="${esc((v.model||'')+', effort '+(v.effort||'')+(v.cached?', from cache':'')+(v.reviewed_at?', reviewed '+v.reviewed_at.slice(0,10):''))}">${esc(rname(v))} ${t}</span> <span class="why">${esc(CL[v.cause]||v.cause)}${v.culprit?', '+whoFn(v.culprit):''} (${esc(v.confidence)})</span>`;
  const more=`<div style="margin-top:4px">${esc(v.reasoning)}</div>${v.fix?`<div style="margin-top:4px"><b>Fix:</b> ${esc(v.fix)}</div>`:''}${v.check?`<div class="why" style="margin-top:4px">To confirm: ${esc(v.check)}</div>`:''}`;
  return full?`<div class="hint" style="background:var(--bg);border:1px solid var(--line)">${head}<div style="margin-top:4px">${esc(v.summary)}</div>${more}</div>`
   :`${head}<div style="margin-top:3px">${esc(v.summary)}</div><details><summary class="why" style="cursor:pointer">why</summary>${more}</details>`}
@@ -155,7 +157,7 @@ function render(){const q=$('q').value.trim().toLowerCase();
  const rows=S.rows.map(r=>{const per=S.days.map(d=>(r.members[d]||[]).filter(m=>!q||(m+' '+r.text).toLowerCase().includes(q)));const seen=S.days.map(d=>r.builds.some(b=>(S.reported[d]||[]).includes(b)&&(!q||(b+' '+r.text).toLowerCase().includes(q))));return {r,per,seen,tot:per.reduce((a,b)=>a+b.length,0)}}).filter(x=>x.tot)
   .sort((a,b)=>(a.r.status.startsWith('still')?0:1)-(b.r.status.startsWith('still')?0:1)||ORDER.indexOf(a.r.type)-ORDER.indexOf(b.r.type)||b.tot-a.tot);
  if(!rows.length){$('view').innerHTML='<p style="padding:14px" class="why">Nothing matches.</p>';return}
- $('view').innerHTML=`<table><tr><th>Cause</th><th>Responsible</th><th>Confidence</th><th>Started</th><th>Where</th>${S.days.map(d=>`<th>${esc(d.slice(5))}</th>`).join('')}<th>Status</th><th>Evidence</th><th>Next step</th>${S.rows.some(r=>r.review)?'<th>Claude review</th>':''}</tr>`+rows.map(({r,per,seen})=>{
+ $('view').innerHTML=`<table><tr><th>Cause</th><th>Responsible</th><th>Confidence</th><th>Started</th><th>Where</th>${S.days.map(d=>`<th>${esc(d.slice(5))}</th>`).join('')}<th>Status</th><th>Evidence</th><th>Next step</th>${S.rows.some(r=>r.review)?'<th>${esc(rname(S.rows.map(r=>r.review).find(Boolean)))} review</th>':''}</tr>`+rows.map(({r,per,seen})=>{
   const builds=[...new Set(per.flat().map(m=>m.split(' :: ')[0]))];
   return `<tr><td><span class="chip ${CT[r.type]}">${esc(r.label)}</span></td><td>${r.ids.length?(r.ids.length>1&&r.type!=='input'?'one of ':'')+r.ids.map(who).join(', '):'<span class="why">none</span>'}</td><td>${esc(r.confidence)}</td><td>${r.first_onset?esc(r.first_onset):'<span class="why">before window</span>'}</td><td>${builds.slice(0,4).map(esc).join('<br>')}${builds.length>4?`<br><span class="why">+${builds.length-4} more</span>`:''}${tests(per)}</td>${per.map((x,k)=>`<td class="n${x.length?'':' z'}" title="${seen[k]?'':'no report from these builds'}">${x.length||(seen[k]?'0':'.')}</td>`).join('')}<td><span class="chip ${r.status.startsWith('still')?'new':r.status.startsWith('cleared by')?'ok':''}">${esc(r.status)}</span></td><td>${r.evidence.map(esc).join('; ')||'<span class="why">'+esc(r.why.slice(0,200))+'</span>'}</td><td>${esc(r.action)}</td>${S.rows.some(r=>r.review)?`<td style="min-width:260px">${review(r.review,whoId,false)||'<span class="why">not reviewed</span>'}</td>`:''}</tr>`}).join('')+'</table>'}
 $('q').addEventListener('input',render);render();

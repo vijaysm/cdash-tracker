@@ -36,8 +36,14 @@ jobs:
     runs-on: ubuntu-latest
     env:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      # optional: with this secret set, Claude reviews each cause group (see review.py)
+      # Optional model review of each cause group (see llm.py). Either the Anthropic key alone, or any
+      # server: LLM_KEY (secret), with LLM_ENDPOINT and LLM_MODEL (repository variables) for an
+      # OpenAI-compatible API. LLM_* take precedence when set.
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      LLM_KEY: ${{ secrets.LLM_KEY }}
+      LLM_ENDPOINT: ${{ vars.LLM_ENDPOINT }}
+      LLM_MODEL: ${{ vars.LLM_MODEL }}
+      LLM_API: ${{ vars.LLM_API }}
       DATES: ${{ inputs.dates }}
       CDASH_ADDRESS: ${{ inputs.cdash || vars.CDASH_ADDRESS }}
       SOURCE_REPO: ${{ inputs.source || vars.SOURCE_REPO }}

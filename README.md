@@ -197,27 +197,56 @@ start runs themselves: that would need a GitHub token stored in the browser.
   when nothing in this site's own onset range is a candidate; otherwise it is
   attributed normally and the older failures are mentioned.
 
-## Claude review (optional)
+## Model review (optional)
 
-With the repository secret `ANTHROPIC_API_KEY` set (Settings > Secrets and
-variables > Actions), each run asks Claude (`claude-sonnet-5-5` by default) for
-a second opinion on every cause group, largest and newest first (up to
-`--review-max`, default 80).  Claude is shown what the tracker saw: up to three
-representative failures with their log digests, pass/fail timelines and onset
-ranges, the tracker's cause and responsible change with its evidence for and
-against, the candidate changes with their descriptions and the parts of their
-diffs most related to the failure, and the other changes in the range.  It
-answers agree / partly / disagree / unsure, with the cause and change it thinks
-are responsible, its reasoning, a fix and what to check.  The answer appears
-beside the tracker's verdict (Causes and Summary tabs, the 7-day summary and
-the Markdown report); it never replaces it.
+With a model configured, each run asks it for a second opinion on every cause
+group, largest and newest first (up to `--review-max`, default 80).  The model
+is shown what the tracker saw: up to three representative failures with their
+log digests, pass/fail timelines, onset ranges and baseline facts, the
+tracker's cause and responsible change with its evidence for and against, the
+candidate changes with their descriptions and the parts of their diffs most
+related to the failure, and the other changes in the range.  It answers agree /
+partly / disagree / unsure, with the cause and change it thinks are
+responsible, its reasoning, a fix and what to check.  The answer appears beside
+the tracker's verdict (Causes and Summary tabs, the 7-day summary and the
+Markdown report); it never replaces it.
+
+Any model can do the review (`llm.py`):
+
+| Setting | Meaning |
+|---|---|
+| `LLM_KEY` | the key (`ANTHROPIC_API_KEY` also works; a local server may need none) |
+| `LLM_ENDPOINT` | the server: unset for Anthropic, else the base URL (`https://host/v1`) or full `.../chat/completions` URL of any OpenAI-compatible API (OpenAI, vLLM, Ollama, LiteLLM, lab gateways) |
+| `LLM_MODEL` | model name on that server (default `claude-sonnet-5-5` on Anthropic) |
+| `LLM_API` | `anthropic` or `openai`, only to override what the endpoint implies |
+| `LLM_AUTH_HEADER` | header carrying the key when it is not `Authorization: Bearer` (e.g. `api-key`) |
+
+In GitHub Actions set `LLM_KEY` (or `ANTHROPIC_API_KEY`) as a repository secret
+and `LLM_ENDPOINT`, `LLM_MODEL` as repository variables.  Servers differ in the
+optional parameters they accept (reasoning effort, JSON mode, the name of the
+token limit): one that a server rejects is dropped and the call repeated.
 
 Effort is `low` for plain cases (a declared or direct single suspect, missing
 input, a killed compiler, a time limit) and `medium` when there is something to
 weigh (several candidates, crashes, counter-evidence, no suspect).  Answers are
-cached by the case's tests, error signatures and candidate commits, so a
-failure that persists for days is reviewed once; "Recompute from scratch"
-reviews again.  Without the key the step is skipped (`--review on|off|auto`).
+cached by the model and the case's tests, error signatures and candidate
+commits, so a failure that persists for days is reviewed once; "Recompute from
+scratch" reviews again.  With nothing configured the step is skipped
+(`--review on|off|auto`).
+
+## Running from cron anywhere
+
+GitHub Actions is one way to run it.  On any machine with Python 3.11 and git:
+
+    pip install git+https://github.com/vijaysm/cdash-tracker
+    cp tools/run-cron.sh ~/bin/ && $EDITOR ~/.cdash-tracker.env    # GITHUB_TOKEN, LLM_*, SITE
+    crontab -e      # 15 10 * * *  ~/bin/run-cron.sh >> ~/cdash-tracker.log 2>&1
+
+`tools/run-cron.sh` writes the reports and the site (`index.html`,
+`summary.html`, `patterns.html`, `archive.html`) to `$SITE`, for example a
+`public_html` folder served by the machine's web server.  The cache
+(`~/.cache/cdash-tracker`: CDash answers of past days, log digests, the commit
+graph, model reviews) makes later runs short.
 
 Besides build and run logs, the digest reads what CIME reports only in
 `TestStatus.log`: the exception at the end of a Python traceback (with the frame

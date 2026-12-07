@@ -25,16 +25,13 @@ import json
 import os
 import re
 import sys
-import time
-import urllib.error
-import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+from .llm import LLM
 from .patterns import signature
 
 PROMPT_VERSION = 2
-DEFAULT_MODEL = "claude-sonnet-5-5"
 VERDICTS = ("agree", "partly", "disagree", "uncertain")
 CAUSES = ("code", "expected", "suspected", "machine", "input", "intermittent", "resource", "preexisting",
           "noref", "unknown")
@@ -199,31 +196,6 @@ def build_case(res: dict, g: dict, patches: dict) -> tuple[str, dict, list[str]]
     return "\n".join(L), key, cand
 
 
-def _call(model: str, system: str, user: str, effort: str, api_key: str, retries: int = 4) -> tuple[dict, dict]:
-    body = {"model": model, "max_tokens": 6000 if effort == "low" else 12000, "system": system,
-            "messages": [{"role": "user", "content": user}], "output_config": {"effort": effort}}
-    last = None
-    for attempt in range(retries):
-        url = os.environ.get("ANTHROPIC_BASE_URL", "https://api.anthropic.com").rstrip("/") + "/v1/messages"
-        req = urllib.request.Request(url, data=json.dumps(body).encode(), method="POST", headers={
-            "x-api-key": api_key, "anthropic-version": "2023-06-01", "content-type": "application/json"})
-        try:
-            with urllib.request.urlopen(req, timeout=300) as r:
-                out = json.loads(r.read().decode())
-            text = "".join(b.get("text", "") for b in out.get("content", []) if b.get("type") == "text")
-            return parse_answer(text), out.get("usage") or {}
-        except urllib.error.HTTPError as e:
-            last = f"HTTP {e.code}: {e.read()[:300].decode('utf-8', 'replace')}"
-            if e.code in (400, 401, 403, 404):
-                raise RuntimeError(last) from None
-            wait = float(e.headers.get("retry-after") or 0) or 5 * 2 ** attempt
-            time.sleep(min(wait, 60))
-        except (urllib.error.URLError, TimeoutError, ValueError) as e:
-            last = str(e)
-            time.sleep(5 * 2 ** attempt)
-    raise RuntimeError(last or "no answer")
-
-
 def parse_answer(text: str) -> dict:
     m = re.search(r"\{.*\}", text, re.S)
     if not m:
@@ -242,15 +214,15 @@ def parse_answer(text: str) -> dict:
 
 
 def review_causes(res: dict, patches: dict, opts) -> None:
-    """Attach a Claude review to the cause groups of `res` (in place) and record usage in res['meta']['review']."""
-    api_key = os.environ.get("ANTHROPIC_API_KEY", "")
+    """Attach a model's review to the cause groups of `res` (in place) and record usage in res['meta']['review']."""
+    llm = LLM(getattr(opts, "review_model", None))
     groups = sorted(res.get("causes") or [], key=lambda g: (not g.get("new"), -g["n_tests"]))
     todo, skipped = groups[: opts.review_max], max(0, len(groups) - opts.review_max)
-    meta = {"model": opts.review_model, "groups": len(groups), "reviewed": 0, "cached": 0, "failed": 0,
+    meta = {"model": llm.model, "name": llm.name, "api": llm.api, "groups": len(groups), "reviewed": 0, "cached": 0, "failed": 0,
             "skipped": skipped, "input_tokens": 0, "output_tokens": 0, "efforts": {"low": 0, "medium": 0}}
     res["meta"]["review"] = meta
-    if not api_key:
-        meta["note"] = "ANTHROPIC_API_KEY is not set"
+    if not llm.configured:
+        meta["note"] = "no model configured: set LLM_KEY (or ANTHROPIC_API_KEY), and LLM_ENDPOINT / LLM_MODEL for other servers"
         return
     cdir = Path(opts.cache_dir).expanduser() / "reviews"
     cdir.mkdir(parents=True, exist_ok=True)
@@ -260,7 +232,7 @@ def review_causes(res: dict, patches: dict, opts) -> None:
     def one(g):
         user, key, cand = build_case(res, g, patches)
         effort = effort_for(g, pick_members(res, g))
-        h = hashlib.sha256(json.dumps([opts.review_model, key], sort_keys=True).encode()).hexdigest()[:24]
+        h = hashlib.sha256(json.dumps([llm.model, key], sort_keys=True).encode()).hexdigest()[:24]
         path = cdir / f"{h}.json"
         if path.exists() and not opts.no_cache:
             try:
@@ -268,10 +240,11 @@ def review_causes(res: dict, patches: dict, opts) -> None:
             except ValueError:
                 pass
         try:
-            ans, usage = _call(opts.review_model, system, user, effort, api_key)
+            text, usage = llm.chat(system, user, effort, 6000 if effort == "low" else 12000)
+            ans = parse_answer(text)
         except Exception as e:  # a failed review leaves the tracker's verdict alone
             return g, None, str(e), effort
-        ans.update({"model": opts.review_model, "effort": effort, "candidates": cand,
+        ans.update({"model": llm.model, "name": llm.name, "effort": effort, "candidates": cand,
                     "reviewed_at": _dt.datetime.now(_dt.timezone.utc).isoformat(timespec="seconds"),
                     "usage": {k: usage.get(k, 0) for k in ("input_tokens", "output_tokens")}})
         path.write_text(json.dumps(ans))
@@ -289,7 +262,7 @@ def review_causes(res: dict, patches: dict, opts) -> None:
                 meta["efforts"][effort] += 1
                 meta["input_tokens"] += ans["usage"]["input_tokens"]
                 meta["output_tokens"] += ans["usage"]["output_tokens"]
-    print(f"Claude review ({opts.review_model}): {meta['reviewed']} reviewed, {meta['cached']} from cache, "
+    print(f"Model review ({llm.model} via {llm.api}): {meta['reviewed']} reviewed, {meta['cached']} from cache, "
           f"{meta['failed']} failed, {skipped} not reviewed; tokens in {meta['input_tokens']}, "
           f"out {meta['output_tokens']}", file=sys.stderr)
     for e in meta.get("errors", [])[:3]:

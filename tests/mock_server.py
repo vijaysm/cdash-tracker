@@ -100,6 +100,7 @@ def _archive():
 
 ARCHIVE = _archive()
 REVIEWS = []  # requests received by the mock Claude API
+CHATS = []  # requests received by the mock OpenAI-compatible API
 
 
 class H(BaseHTTPRequestHandler):
@@ -115,6 +116,18 @@ class H(BaseHTTPRequestHandler):
             out = json.dumps({"content": [{"type": "thinking", "thinking": "..."},
                                           {"type": "text", "text": "```json\n" + json.dumps(ans) + "\n```"}],
                               "usage": {"input_tokens": 1000, "output_tokens": 200}}).encode()
+            self.send_response(200); self.send_header("Content-Type", "application/json"); self.end_headers()
+            self.wfile.write(out); return
+        if self.path.endswith("/chat/completions"):  # a stand-in for an OpenAI-compatible server
+            CHATS.append({"body": body, "auth": self.headers.get("Authorization"), "path": self.path})
+            if "reasoning_effort" in body:  # like a server that does not know this parameter
+                err = json.dumps({"error": {"message": "Unrecognized request argument supplied: reasoning_effort"}}).encode()
+                self.send_response(400); self.send_header("Content-Type", "application/json"); self.end_headers()
+                self.wfile.write(err); return
+            ans = {"verdict": "agree", "cause": "code", "culprit": None, "confidence": "low", "summary": "ok",
+                   "reasoning": "r", "fix": "f", "check": ""}
+            out = json.dumps({"choices": [{"message": {"role": "assistant", "content": json.dumps(ans)}}],
+                              "usage": {"prompt_tokens": 500, "completion_tokens": 50}}).encode()
             self.send_response(200); self.send_header("Content-Type", "application/json"); self.end_headers()
             self.wfile.write(out); return
         if self.path.endswith("/graphql") and not LEGACY_ONLY[0]:
