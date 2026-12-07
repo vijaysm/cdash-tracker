@@ -161,8 +161,13 @@ pass its path to `--profile`.
 
 `.github/workflows/daily.yml` runs the tracker every day, stores each report
 and the failure history on a `data` branch, and publishes that branch with
-GitHub Pages: `index.html` is the latest report and `archive.html` lists all
-of them.  The Markdown summary also appears on the workflow run page.
+GitHub Pages: `index.html` is the latest report, `archive.html` lists all
+of them, `summary.html` consolidates the causes of the last 7 reports, and
+`patterns.html` groups the log digests of the last 14 days into recurring error
+patterns (also as `patterns.json`).  A pattern is the first real error of a
+digest with paths, addresses, ranks, job ids and times removed, plus the top
+stack frame that is not abort machinery, so one error on several machines,
+compilers or days is one row, with the causes and changes it was attributed to.  The Markdown summary also appears on the workflow run page.
 
 Setup:
 

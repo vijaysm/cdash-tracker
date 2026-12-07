@@ -112,7 +112,7 @@ const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&g
 const CT={code:'new',expected:'ok',suspected:'new',resource:'warn',machine:'warn',input:'warn',intermittent:'warn',preexisting:'',noref:'',unknown:''};
 const ORDER=['code','expected','input','resource','machine','suspected','intermittent','unknown','noref','preexisting'];
 $('h').textContent=`${S.project}: consolidated failure causes, ${S.days[0]} to ${S.days[S.days.length-1]}`;
-$('sub').innerHTML=`One row per cause, across the last ${S.days.length} daily reports. Day columns count failing tests with that cause; a dot means those builds did not report that day. Status follows each test to its build's latest report. <a href="index.html">Latest report</a> &middot; <a href="archive.html">archive</a>`;
+$('sub').innerHTML=`One row per cause, across the last ${S.days.length} daily reports. Day columns count failing tests with that cause; a dot means those builds did not report that day. Status follows each test to its build's latest report. <a href="index.html">Latest report</a> &middot; <a href="patterns.html">error patterns</a> &middot; <a href="archive.html">archive</a>`;
 $('foot').textContent=`Generated ${S.generated}. Causes are inferences from CDash history, test output and the merged changes; open a day's report for the evidence behind each row.`;
 function who(c){return c.url?`<a href="${esc(c.url)}">${esc(c.id)}</a> <span class="why">${esc(c.author)}</span>`:esc(c.id)}
 function render(){const q=$('q').value.trim().toLowerCase();
@@ -217,12 +217,14 @@ def write_site(site: Path, latest_html: Path, reports_dir: Path) -> None:
         rows.append(f"<tr><td><a href=\"{html.escape(str(rel))}\">{m['date']} vs {m['ref']}</a></td>"
                     f"<td>{c['new']}</td><td>{c['persist']}</td><td>{c['fixed']}</td></tr>")
     write_summary(site, reports_dir)
+    from .patterns import write_patterns
+    write_patterns(site, reports_dir)
     name = "CDash tracker"
     (site / "archive.html").write_text(
         "<!DOCTYPE html><html lang=\"en\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">"
         f"<title>{name} archive</title><style>body{{font:15px/1.5 system-ui,sans-serif;max-width:720px;margin:24px auto;padding:0 14px}}"
         "table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid #8884}</style>"
-        f"<h1>Report archive</h1><p><a href=\"index.html\">Latest report</a> &middot; <a href=\"summary.html\">7-day summary</a></p>"
+        f"<h1>Report archive</h1><p><a href=\"index.html\">Latest report</a> &middot; <a href=\"summary.html\">7-day summary</a> &middot; <a href=\"patterns.html\">error patterns</a></p>"
         "<table><tr><th>Comparison</th><th>New</th><th>Still failing</th><th>Fixed</th></tr>"
         + "".join(rows) + "</table></html>\n"
     )

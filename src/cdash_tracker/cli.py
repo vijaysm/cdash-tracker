@@ -15,6 +15,7 @@ from .core import resolve_date, run
 from .github import github_token
 from .http import Http
 from .profile import BUILTIN, Profile
+from .patterns import signature
 from .report import to_html, to_markdown, write_site
 
 DESCRIPTION = """Compare the failed tests on one CDash testing day with another day, find the
@@ -193,6 +194,8 @@ def main(argv=None) -> int:
              "kind": f["kind"], "class": f.get("digest_class", ""), "digest": f.get("digest", ""),
              "cause": (f.get("cause") or {}).get("type"), "attribution": f.get("attribution")}
             for f in res["failures"] if f.get("digest")]
+    for r in rows:
+        r["signature"] = signature(r)
     if rows:  # the corpus of digests and inferred causes, for evaluation and later training
         (out / f"digests-{res['meta']['date']}.jsonl").write_text("\n".join(json.dumps(r) for r in rows) + "\n")
     if args.site_dir:

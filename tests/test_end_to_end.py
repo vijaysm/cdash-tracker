@@ -137,3 +137,7 @@ def test_cli_writes_site(mock_url, tmp_path):
     assert (tmp_path / "summary.md").read_text().startswith("# E3SM CDash failures")
     rows = (site / "reports" / "digests-2026-12-03.jsonl").read_text().splitlines()
     assert any("error #6404" in json.loads(r)["digest"] for r in rows)
+    assert all(json.loads(r)["signature"] for r in rows)
+    pats = json.loads((site / "patterns.json").read_text())
+    assert pats["patterns"] and "__DATA__" not in (site / "patterns.html").read_text()
+    assert any("error #6404" in p["signature"] for p in pats["patterns"])
