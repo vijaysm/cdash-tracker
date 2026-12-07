@@ -7,8 +7,8 @@
   "cdash_url": "https://my.cdash.org",
   "cdash_project": "E3SM",
   "profile": "builtin:e3sm",
-  "generated": "2026-12-07T16:17:31+00:00",
-  "version": "0.13.0",
+  "generated": "2026-12-07T17:38:30+00:00",
+  "version": "0.14.0",
   "notes": [],
   "api_calls": 842,
   "days": [
@@ -47,6 +47,20 @@
    "named": 29,
    "none": 76
   },
+  "review": {
+   "model": "claude-sonnet-5-5",
+   "groups": 61,
+   "reviewed": 60,
+   "cached": 0,
+   "failed": 0,
+   "skipped": 1,
+   "input_tokens": 418804,
+   "output_tokens": 26643,
+   "efforts": {
+    "low": 8,
+    "medium": 52
+   }
+  },
   "rerun_url": "https://github.com/vijaysm/cdash-tracker/actions/workflows/daily.yml"
  },
  "builds": [
@@ -63,7 +77,7 @@
     "notrun": 0,
     "pass": 33,
     "revision": null,
-    "builddate": "2 hours ago",
+    "builddate": "4 hours ago",
     "start": 1796649750
    },
    "ref": {
@@ -92,7 +106,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": null,
-    "builddate": "31 minutes ago",
+    "builddate": "1 hour ago",
     "start": 1796658193
    },
    "ref": {
@@ -121,7 +135,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "7 hours ago",
+    "builddate": "8 hours ago",
     "start": 1796633479
    },
    "ref": {
@@ -150,7 +164,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "9 hours ago",
+    "builddate": "10 hours ago",
     "start": 1796626771
    },
    "ref": {
@@ -179,7 +193,7 @@
     "notrun": 0,
     "pass": 15,
     "revision": null,
-    "builddate": "4 hours ago",
+    "builddate": "5 hours ago",
     "start": 1796643479
    },
    "ref": {
@@ -208,7 +222,7 @@
     "notrun": 0,
     "pass": 1,
     "revision": null,
-    "builddate": "2 hours ago",
+    "builddate": "4 hours ago",
     "start": 1796650020
    },
    "ref": {
@@ -237,7 +251,7 @@
     "notrun": 0,
     "pass": 14,
     "revision": null,
-    "builddate": "8 hours ago",
+    "builddate": "10 hours ago",
     "start": 1796628473
    },
    "ref": {
@@ -266,7 +280,7 @@
     "notrun": 0,
     "pass": 229,
     "revision": null,
-    "builddate": "9 hours ago",
+    "builddate": "10 hours ago",
     "start": 1796627508
    },
    "ref": {
@@ -295,7 +309,7 @@
     "notrun": 0,
     "pass": 229,
     "revision": null,
-    "builddate": "8 hours ago",
+    "builddate": "10 hours ago",
     "start": 1796628586
    },
    "ref": {
@@ -324,7 +338,7 @@
     "notrun": 0,
     "pass": 229,
     "revision": null,
-    "builddate": "8 hours ago",
+    "builddate": "10 hours ago",
     "start": 1796627839
    },
    "ref": {
@@ -353,7 +367,7 @@
     "notrun": 0,
     "pass": 229,
     "revision": null,
-    "builddate": "8 hours ago",
+    "builddate": "9 hours ago",
     "start": 1796629460
    },
    "ref": {
@@ -382,7 +396,7 @@
     "notrun": 0,
     "pass": 265,
     "revision": null,
-    "builddate": "8 hours ago",
+    "builddate": "10 hours ago",
     "start": 1796627752
    },
    "ref": {
@@ -411,7 +425,7 @@
     "notrun": 0,
     "pass": 398,
     "revision": null,
-    "builddate": "4 hours ago",
+    "builddate": "5 hours ago",
     "start": 1796645481
    },
    "ref": {
@@ -440,7 +454,7 @@
     "notrun": 0,
     "pass": 309,
     "revision": null,
-    "builddate": "4 hours ago",
+    "builddate": "5 hours ago",
     "start": 1796645482
    },
    "ref": {
@@ -469,7 +483,7 @@
     "notrun": 0,
     "pass": 393,
     "revision": null,
-    "builddate": "4 hours ago",
+    "builddate": "5 hours ago",
     "start": 1796645554
    },
    "ref": {
@@ -498,7 +512,7 @@
     "notrun": 0,
     "pass": 530,
     "revision": null,
-    "builddate": "8 hours ago",
+    "builddate": "9 hours ago",
     "start": 1796630402
    },
    "ref": {
@@ -527,7 +541,7 @@
     "notrun": 0,
     "pass": 849,
     "revision": null,
-    "builddate": "3 hours ago",
+    "builddate": "5 hours ago",
     "start": 1796646403
    },
    "ref": {
@@ -556,7 +570,7 @@
     "notrun": 0,
     "pass": 852,
     "revision": null,
-    "builddate": "4 hours ago",
+    "builddate": "5 hours ago",
     "start": 1796645539
    },
    "ref": {
@@ -585,7 +599,7 @@
     "notrun": 0,
     "pass": 631,
     "revision": null,
-    "builddate": "4 hours ago",
+    "builddate": "5 hours ago",
     "start": 1796645540
    },
    "ref": {
@@ -614,7 +628,7 @@
     "notrun": 0,
     "pass": 840,
     "revision": null,
-    "builddate": "3 hours ago",
+    "builddate": "5 hours ago",
     "start": 1796646230
    },
    "ref": {
@@ -643,7 +657,7 @@
     "notrun": 0,
     "pass": 391,
     "revision": null,
-    "builddate": "8 hours ago",
+    "builddate": "10 hours ago",
     "start": 1796628550
    },
    "ref": {
@@ -672,7 +686,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": null,
-    "builddate": "8 hours ago",
+    "builddate": "9 hours ago",
     "start": 1796630368
    },
    "ref": {
@@ -701,7 +715,7 @@
     "notrun": 0,
     "pass": 696,
     "revision": null,
-    "builddate": "4 hours ago",
+    "builddate": "5 hours ago",
     "start": 1796645480
    },
    "ref": {
@@ -730,7 +744,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "15 hours ago",
+    "builddate": "16 hours ago",
     "start": 1796605200
    },
    "ref": {
@@ -759,7 +773,7 @@
     "notrun": 2,
     "pass": 0,
     "revision": "3c87c4fa992e43c14e8c3e7bde649fc099091383",
-    "builddate": "8 hours ago",
+    "builddate": "10 hours ago",
     "start": 1796628159
    },
    "ref": {
@@ -788,7 +802,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "6 hours ago",
+    "builddate": "8 hours ago",
     "start": 1796635714
    },
    "ref": {
@@ -817,7 +831,7 @@
     "notrun": 6,
     "pass": 0,
     "revision": null,
-    "builddate": "7 hours ago",
+    "builddate": "8 hours ago",
     "start": 1796633827
    },
    "ref": {
@@ -846,7 +860,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "17 hours ago",
+    "builddate": "19 hours ago",
     "start": 1796596543
    },
    "ref": {
@@ -856,7 +870,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "17 hours ago",
+    "builddate": "19 hours ago",
     "start": 1796596543
    },
    "status": "matched",
@@ -1020,7 +1034,7 @@
     "notrun": 63,
     "pass": 22,
     "revision": "11f0a8b83585cf87f0d655229a3075d9d6c6d7c1",
-    "builddate": "15 hours ago",
+    "builddate": "16 hours ago",
     "start": 1796605200
    },
    "ref": {
@@ -1049,7 +1063,7 @@
     "notrun": 2,
     "pass": 0,
     "revision": null,
-    "builddate": "15 hours ago",
+    "builddate": "16 hours ago",
     "start": 1796605200
    },
    "ref": {
@@ -1078,7 +1092,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": null,
-    "builddate": "8 hours ago",
+    "builddate": "9 hours ago",
     "start": 1796630159
    },
    "ref": {
@@ -1107,7 +1121,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": null,
-    "builddate": "8 hours ago",
+    "builddate": "9 hours ago",
     "start": 1796629778
    },
    "ref": {
@@ -1136,7 +1150,7 @@
     "notrun": 0,
     "pass": 3,
     "revision": null,
-    "builddate": "6 hours ago",
+    "builddate": "7 hours ago",
     "start": 1796636489
    },
    "ref": {
@@ -1194,7 +1208,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": "3c87c4fa992e43c14e8c3e7bde649fc099091383",
-    "builddate": "8 hours ago",
+    "builddate": "9 hours ago",
     "start": 1796630508
    },
    "ref": {
@@ -1223,7 +1237,7 @@
     "notrun": 0,
     "pass": 3,
     "revision": null,
-    "builddate": "7 hours ago",
+    "builddate": "8 hours ago",
     "start": 1796633862
    },
    "ref": {
@@ -1281,7 +1295,7 @@
     "notrun": 0,
     "pass": 47,
     "revision": null,
-    "builddate": "7 hours ago",
+    "builddate": "8 hours ago",
     "start": 1796634838
    },
    "ref": {
@@ -1310,7 +1324,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": null,
-    "builddate": "13 hours ago",
+    "builddate": "14 hours ago",
     "start": 1796612963
    },
    "ref": {
@@ -1339,7 +1353,7 @@
     "notrun": 0,
     "pass": 3,
     "revision": null,
-    "builddate": "6 hours ago",
+    "builddate": "8 hours ago",
     "start": 1796635172
    },
    "ref": {
@@ -1368,7 +1382,7 @@
     "notrun": 0,
     "pass": 162,
     "revision": null,
-    "builddate": "2 hours ago",
+    "builddate": "4 hours ago",
     "start": 1796650331
    },
    "ref": {
@@ -1397,7 +1411,7 @@
     "notrun": 0,
     "pass": 162,
     "revision": null,
-    "builddate": "6 hours ago",
+    "builddate": "7 hours ago",
     "start": 1796638479
    },
    "ref": {
@@ -1426,7 +1440,7 @@
     "notrun": 0,
     "pass": 6,
     "revision": null,
-    "builddate": "7 hours ago",
+    "builddate": "8 hours ago",
     "start": 1796632615
    },
    "ref": {
@@ -1455,7 +1469,7 @@
     "notrun": 0,
     "pass": 4,
     "revision": null,
-    "builddate": "6 hours ago",
+    "builddate": "7 hours ago",
     "start": 1796637255
    },
    "ref": {
@@ -1484,7 +1498,7 @@
     "notrun": 0,
     "pass": 11,
     "revision": null,
-    "builddate": "6 hours ago",
+    "builddate": "7 hours ago",
     "start": 1796637809
    },
    "ref": {
@@ -1513,7 +1527,7 @@
     "notrun": 0,
     "pass": 13,
     "revision": null,
-    "builddate": "10 hours ago",
+    "builddate": "11 hours ago",
     "start": 1796623127
    },
    "ref": {
@@ -1542,7 +1556,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": null,
-    "builddate": "9 hours ago",
+    "builddate": "10 hours ago",
     "start": 1796625778
    },
    "ref": {
@@ -1571,7 +1585,7 @@
     "notrun": 1,
     "pass": 8,
     "revision": null,
-    "builddate": "8 hours ago",
+    "builddate": "10 hours ago",
     "start": 1796628366
    },
    "ref": {
@@ -1600,7 +1614,7 @@
     "notrun": 0,
     "pass": 9,
     "revision": null,
-    "builddate": "6 hours ago",
+    "builddate": "8 hours ago",
     "start": 1796635441
    },
    "ref": {
@@ -1629,7 +1643,7 @@
     "notrun": 0,
     "pass": 105,
     "revision": null,
-    "builddate": "8 hours ago",
+    "builddate": "9 hours ago",
     "start": 1796630280
    },
    "ref": {
@@ -1658,7 +1672,7 @@
     "notrun": 0,
     "pass": 105,
     "revision": null,
-    "builddate": "4 hours ago",
+    "builddate": "5 hours ago",
     "start": 1796645409
    },
    "ref": {
@@ -1716,7 +1730,7 @@
     "notrun": 18,
     "pass": 64,
     "revision": "11f0a8b83585cf87f0d655229a3075d9d6c6d7c1",
-    "builddate": "11 hours ago",
+    "builddate": "12 hours ago",
     "start": 1796620255
    },
    "ref": {
@@ -1745,7 +1759,7 @@
     "notrun": 11,
     "pass": 146,
     "revision": "11f0a8b83585cf87f0d655229a3075d9d6c6d7c1",
-    "builddate": "15 hours ago",
+    "builddate": "16 hours ago",
     "start": 1796605200
    },
    "ref": {
@@ -1774,7 +1788,7 @@
     "notrun": 0,
     "pass": 6,
     "revision": null,
-    "builddate": "15 hours ago",
+    "builddate": "16 hours ago",
     "start": 1796605200
    },
    "ref": {
@@ -1803,7 +1817,7 @@
     "notrun": 4,
     "pass": 0,
     "revision": null,
-    "builddate": "16 hours ago",
+    "builddate": "18 hours ago",
     "start": 1796599147
    },
    "ref": {
@@ -1813,7 +1827,7 @@
     "notrun": 4,
     "pass": 0,
     "revision": null,
-    "builddate": "16 hours ago",
+    "builddate": "18 hours ago",
     "start": 1796599147
    },
    "status": "matched",
@@ -1861,7 +1875,7 @@
     "notrun": 0,
     "pass": 11,
     "revision": null,
-    "builddate": "1 hour ago",
+    "builddate": "2 hours ago",
     "start": 1796656247
    },
    "ref": {
@@ -1871,7 +1885,7 @@
     "notrun": 0,
     "pass": 11,
     "revision": null,
-    "builddate": "17 hours ago",
+    "builddate": "18 hours ago",
     "start": 1796597020
    },
    "status": "matched",
@@ -1890,7 +1904,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": null,
-    "builddate": "10 hours ago",
+    "builddate": "12 hours ago",
     "start": 1796621344
    },
    "ref": {
@@ -1977,7 +1991,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "9 hours ago",
+    "builddate": "10 hours ago",
     "start": 1796627398
    },
    "ref": null,
@@ -1997,7 +2011,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "9 hours ago",
+    "builddate": "10 hours ago",
     "start": 1796627498
    },
    "ref": null,
@@ -2017,7 +2031,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "9 hours ago",
+    "builddate": "10 hours ago",
     "start": 1796627382
    },
    "ref": null,
@@ -2037,7 +2051,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "8 hours ago",
+    "builddate": "9 hours ago",
     "start": 1796630412
    },
    "ref": null,
@@ -2057,7 +2071,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "8 hours ago",
+    "builddate": "9 hours ago",
     "start": 1796630589
    },
    "ref": null,
@@ -2077,7 +2091,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "7 hours ago",
+    "builddate": "8 hours ago",
     "start": 1796632655
    },
    "ref": null,
@@ -2097,7 +2111,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "4 hours ago",
+    "builddate": "5 hours ago",
     "start": 1796645229
    },
    "ref": null,
@@ -2117,7 +2131,7 @@
     "notrun": 0,
     "pass": 260,
     "revision": null,
-    "builddate": "3 hours ago",
+    "builddate": "5 hours ago",
     "start": 1796645814
    },
    "ref": {
@@ -2146,7 +2160,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "8 hours ago",
+    "builddate": "10 hours ago",
     "start": 1796628413
    },
    "ref": null,
@@ -2166,7 +2180,7 @@
     "notrun": 0,
     "pass": 221,
     "revision": null,
-    "builddate": "4 hours ago",
+    "builddate": "5 hours ago",
     "start": 1796645480
    },
    "ref": {
@@ -2195,7 +2209,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "9 hours ago",
+    "builddate": "10 hours ago",
     "start": 1796627636
    },
    "ref": null,
@@ -2215,7 +2229,7 @@
     "notrun": 0,
     "pass": 257,
     "revision": null,
-    "builddate": "3 hours ago",
+    "builddate": "5 hours ago",
     "start": 1796646351
    },
    "ref": {
@@ -2244,7 +2258,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "8 hours ago",
+    "builddate": "10 hours ago",
     "start": 1796627902
    },
    "ref": null,
@@ -2264,7 +2278,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "9 hours ago",
+    "builddate": "10 hours ago",
     "start": 1796627386
    },
    "ref": null,
@@ -2284,7 +2298,7 @@
     "notrun": 0,
     "pass": 48,
     "revision": null,
-    "builddate": "9 hours ago",
+    "builddate": "10 hours ago",
     "start": 1796627172
    },
    "ref": {
@@ -2313,7 +2327,7 @@
     "notrun": 0,
     "pass": 42,
     "revision": null,
-    "builddate": "9 hours ago",
+    "builddate": "10 hours ago",
     "start": 1796627172
    },
    "ref": {
@@ -2342,7 +2356,7 @@
     "notrun": 0,
     "pass": 86,
     "revision": null,
-    "builddate": "8 hours ago",
+    "builddate": "9 hours ago",
     "start": 1796630105
    },
    "ref": {
@@ -2371,7 +2385,7 @@
     "notrun": 0,
     "pass": 74,
     "revision": null,
-    "builddate": "8 hours ago",
+    "builddate": "9 hours ago",
     "start": 1796630315
    },
    "ref": {
@@ -2400,7 +2414,7 @@
     "notrun": 0,
     "pass": 48,
     "revision": null,
-    "builddate": "9 hours ago",
+    "builddate": "10 hours ago",
     "start": 1796627173
    },
    "ref": {
@@ -2429,7 +2443,7 @@
     "notrun": 0,
     "pass": 42,
     "revision": null,
-    "builddate": "9 hours ago",
+    "builddate": "10 hours ago",
     "start": 1796627352
    },
    "ref": {
@@ -2458,7 +2472,7 @@
     "notrun": 0,
     "pass": 86,
     "revision": null,
-    "builddate": "9 hours ago",
+    "builddate": "10 hours ago",
     "start": 1796627172
    },
    "ref": {
@@ -2487,7 +2501,7 @@
     "notrun": 0,
     "pass": 74,
     "revision": null,
-    "builddate": "9 hours ago",
+    "builddate": "10 hours ago",
     "start": 1796627281
    },
    "ref": {
@@ -2629,7 +2643,7 @@
    "head": null,
    "method": "time-window",
    "approximate": true,
-   "n_commits": 76,
+   "n_commits": 77,
    "changes": [
     "#9276",
     "#9271",
@@ -2660,7 +2674,7 @@
    "head": null,
    "method": "time-window",
    "approximate": true,
-   "n_commits": 64,
+   "n_commits": 65,
    "changes": [
     "#9235",
     "#8814",
@@ -2691,7 +2705,7 @@
    "head": null,
    "method": "time-window",
    "approximate": true,
-   "n_commits": 64,
+   "n_commits": 65,
    "changes": [
     "#9235",
     "#8814",
@@ -2722,7 +2736,7 @@
    "head": null,
    "method": "time-window",
    "approximate": true,
-   "n_commits": 76,
+   "n_commits": 77,
    "changes": [
     "#9276",
     "#9271",
@@ -2753,7 +2767,7 @@
    "head": null,
    "method": "time-window",
    "approximate": true,
-   "n_commits": 64,
+   "n_commits": 65,
    "changes": [
     "#9235",
     "#8814",
@@ -2784,7 +2798,7 @@
    "head": null,
    "method": "time-window",
    "approximate": true,
-   "n_commits": 76,
+   "n_commits": 77,
    "changes": [
     "#9276",
     "#9271",
@@ -2815,7 +2829,7 @@
    "head": null,
    "method": "time-window",
    "approximate": true,
-   "n_commits": 70,
+   "n_commits": 71,
    "changes": [
     "#9276",
     "#9271",
@@ -2843,7 +2857,7 @@
    "head": null,
    "method": "time-window",
    "approximate": true,
-   "n_commits": 62,
+   "n_commits": 63,
    "changes": [
     "#9235",
     "#8814",
@@ -2872,7 +2886,7 @@
    "head": null,
    "method": "time-window",
    "approximate": true,
-   "n_commits": 76,
+   "n_commits": 77,
    "changes": [
     "#9276",
     "#9271",
@@ -2903,7 +2917,7 @@
    "head": null,
    "method": "time-window",
    "approximate": true,
-   "n_commits": 62,
+   "n_commits": 63,
    "changes": [
     "#9235",
     "#8814",
@@ -2932,7 +2946,7 @@
    "head": null,
    "method": "time-window",
    "approximate": true,
-   "n_commits": 70,
+   "n_commits": 71,
    "changes": [
     "#9276",
     "#9271",
@@ -2960,7 +2974,7 @@
    "head": null,
    "method": "time-window",
    "approximate": true,
-   "n_commits": 64,
+   "n_commits": 65,
    "changes": [
     "#9235",
     "#8814",
@@ -2991,7 +3005,7 @@
    "head": null,
    "method": "time-window",
    "approximate": true,
-   "n_commits": 76,
+   "n_commits": 77,
    "changes": [
     "#9276",
     "#9271",
@@ -3022,7 +3036,7 @@
    "head": null,
    "method": "time-window",
    "approximate": true,
-   "n_commits": 64,
+   "n_commits": 65,
    "changes": [
     "#9235",
     "#8814",
@@ -3115,7 +3129,7 @@
    "head": "3c87c4fa992e43c14e8c3e7bde649fc099091383",
    "method": "time-window",
    "approximate": true,
-   "n_commits": 81,
+   "n_commits": 82,
    "changes": [
     "#9235",
     "#8814",
@@ -3420,7 +3434,7 @@
    "head": null,
    "method": "time-window",
    "approximate": true,
-   "n_commits": 82,
+   "n_commits": 83,
    "changes": [
     "#9235",
     "#8814",
@@ -3457,7 +3471,7 @@
    "head": null,
    "method": "time-window",
    "approximate": true,
-   "n_commits": 64,
+   "n_commits": 65,
    "changes": [
     "#9235",
     "#8814",
@@ -3488,7 +3502,7 @@
    "head": null,
    "method": "time-window",
    "approximate": true,
-   "n_commits": 76,
+   "n_commits": 77,
    "changes": [
     "#9276",
     "#9271",
@@ -3519,7 +3533,7 @@
    "head": null,
    "method": "time-window",
    "approximate": true,
-   "n_commits": 64,
+   "n_commits": 65,
    "changes": [
     "#9235",
     "#8814",
@@ -3767,8 +3781,8 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9271",
    "n_files": 1,
    "areas": [
-    "eamxx",
     "eam",
+    "eamxx",
     "homme"
    ],
    "sample_files": [
@@ -4154,8 +4168,8 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9262",
    "n_files": 1,
    "areas": [
-    "eamxx",
     "eam",
+    "eamxx",
     "homme"
    ],
    "sample_files": [
@@ -4513,8 +4527,8 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9258",
    "n_files": 1,
    "areas": [
-    "eamxx",
     "eam",
+    "eamxx",
     "homme"
    ],
    "sample_files": [
@@ -4566,8 +4580,8 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9154",
    "n_files": 8,
    "areas": [
-    "eamxx",
     "eam",
+    "eamxx",
     "homme"
    ],
    "sample_files": [
@@ -4601,8 +4615,8 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9227",
    "n_files": 7,
    "areas": [
-    "eamxx",
     "eam",
+    "eamxx",
     "homme"
    ],
    "sample_files": [
@@ -4638,8 +4652,8 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9269",
    "n_files": 6,
    "areas": [
-    "eamxx",
     "eam",
+    "eamxx",
     "homme"
    ],
    "sample_files": [
@@ -4672,8 +4686,8 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9267",
    "n_files": 5,
    "areas": [
-    "eamxx",
     "eam",
+    "eamxx",
     "homme"
    ],
    "sample_files": [
@@ -49143,7 +49157,26 @@
     "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ld30.f45_g37.IELMFATES.pm-cpu_gnu.elm-fates_cold_sizeagemort.C.JNextDeveloper20261205_221026/bld/e3sm.bldlog.261205-222935",
     "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Vmct.ne30pg2_f09_oEC60to30v3.SSP245_ZATM_BGC.pm-cpu_intel.C.JNextIntegration20261205_190534/bld/e3sm.bldlog.261205-194407"
    ],
-   "n": 9
+   "n": 9,
+   "review": {
+    "verdict": "partly",
+    "cause": "resource",
+    "culprit": null,
+    "confidence": "medium",
+    "summary": "Builds on pm-cpu fail because the compiler process (gfortran f951, Intel clang++) is killed by a signal, most likely out of memory, with no code change involved.",
+    "reasoning": "The last good and first failing builds ran the same revision (onset range has 0 commits), so no change is responsible. All logs show the compiler killed ('Killed signal terminated program f951', 'terminated by kill signal') in unrelated files across gnu and intel, which indicates memory pressure or an OOM/limit kill rather than a code error. Timelines also flip between pass and fail (FFPFFPPF), which fits sporadic resource problems. The tracker's 'machine' label is close, but 'resource' is more specific.",
+    "fix": "Rerun the failed builds. If it recurs, reduce build parallelism (fewer make jobs per node) or check for memory limits and competing jobs on the pm-cpu build nodes.",
+    "check": "Check the node's OOM/dmesg or Slurm job memory records (sacct MaxRSS or OOM state) for the failed build jobs, and see whether they ran concurrently with other builds.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [],
+    "reviewed_at": "2026-12-07T17:38:35+00:00",
+    "usage": {
+     "input_tokens": 3132,
+     "output_tokens": 404
+    },
+    "cached": false
+   }
   },
   {
    "type": "resource",
@@ -49179,7 +49212,29 @@
    "log_paths": [
     "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ld3.ne4pg2_oQU480.F2010.pm-cpu_nvidia.eam-thetahy_sl_pg2.JNextDeveloper20261205_205622/bld/e3sm.bldlog.261205-212222"
    ],
-   "n": 5
+   "n": 5,
+   "review": {
+    "verdict": "agree",
+    "cause": "resource",
+    "culprit": null,
+    "confidence": "medium",
+    "summary": "The nvidia compiler (nvcpfe) was killed by signal 9 while compiling compose_cedr_sl_run_global.cpp on pm-cpu, so five EAM tests fail to build.",
+    "reasoning": "The log digest shows 'nvcpfe TERMINATED by signal 9' on a single Homme compose file. That points to the OOM killer or a resource limit rather than a compile error. The failures are all in one build on one machine and share the same file. Neither suspect (#9018, EAMxx/namelist changes; #9235, a CI workflow file) touches compose or this build path, and the same tests pass on mappy with those changes. The evidence is limited to one build, so a code-driven rise in compile cost cannot be fully excluded.",
+    "fix": "Rerun the build to see if it recurs. If it does, reduce build parallelism or raise the memory limit for the nvidia build on pm-cpu.",
+    "check": "Look at the node memory use or OOM messages for the build job. Check whether compose_cedr_sl_run_global.cpp built in earlier passing runs and whether other nvidia builds fail on it.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [
+     "#9018",
+     "#9235"
+    ],
+    "reviewed_at": "2026-12-07T17:38:34+00:00",
+    "usage": {
+     "input_tokens": 9273,
+     "output_tokens": 411
+    },
+    "cached": false
+   }
   },
   {
    "type": "expected",
@@ -49222,7 +49277,32 @@
     "the same test started failing on chrysalis (2026-12-04) without this change (it was not in that build's onset range)"
    ],
    "log_paths": [],
-   "n": 3
+   "n": 3,
+   "review": {
+    "verdict": "partly",
+    "cause": "expected",
+    "culprit": null,
+    "confidence": "low",
+    "summary": "Baseline DIFFs on pm-gpu EAMxx tests are most likely from declared non-BFB EAMxx changes, but the onset differs by build and #9177 cannot be singled out.",
+    "reasoning": "The cause 'expected' is plausible: the log shows a baseline-diff in scream/elm/cpl, and several declared non-BFB EAMxx PRs are in range (#9106, #8814, #8870, #9100, #9177). Onsets differ: the v1 builds start failing 2026-12-03 (range 412caf..fb1596), while the extra_large build fails 2026-12-07 (range up to 3c87c4). #9177 (merged 12-01) is not clearly tied to the v1 onset on 12-03, and chrysalis fails from 12-04 without it. #8814 merged 12-04, so it cannot explain the 12-03 onset. #9106 (merged 12-03) fits the 12-03/12-04 onsets and #9100 fits an early onset, though #9177 is only non-BFB in release mode. The perturb test fails with FileNotFoundError for missing scream output, so it is not a plain baseline diff and may be a separate problem.",
+    "fix": "Separate the failures per build. Compare baselines against #9106 and #9100 for the 12-03 onset, and against #8814 for the 12-07 onset. Bless only after confirming each diff is intended. Investigate the missing scream output in the perturb test separately.",
+    "check": "Check whether the pm-gpu and chrysalis first-failing builds include #9106 and #9100 but not #9177, and why the perturb run produced no scream output.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [
+     "#9177",
+     "#8814",
+     "#9106",
+     "#9100",
+     "#9255"
+    ],
+    "reviewed_at": "2026-12-07T17:38:35+00:00",
+    "usage": {
+     "input_tokens": 18909,
+     "output_tokens": 578
+    },
+    "cached": false
+   }
   },
   {
    "type": "machine",
@@ -49254,7 +49334,26 @@
    "log_paths": [
     "/lus/flare/projects/E3SM_Dec/azamat/scratch/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod.JMasterGpucxx20261207_071041/run/e3sm.log.9177989.261207-074306"
    ],
-   "n": 1
+   "n": 1,
+   "review": {
+    "verdict": "partly",
+    "cause": "intermittent",
+    "culprit": null,
+    "confidence": "low",
+    "summary": "ERS eamxx-output-prod run on Aurora aborts in the model (mpiexec failed, cpl.log stops at 00010112) with no code change between the last pass and the first failure.",
+    "reasoning": "The last good and first failing builds used the same revision (onset range has 0 commits), so no change can be responsible. The timeline PPPPFPPF shows the test flipping between pass and fail, which points to intermittent behavior rather than a persistent machine fault. The digest shows a model-abort class failure with only a generic mpiexec error, so no specific machine problem (modules, filesystem, queue) is visible. The tracker's 'machine' cause is plausible, since GPU or MPI faults on Aurora can cause this, but it is not demonstrated.",
+    "fix": "Rerun the test. Read e3sm.log.9177989.261207-074306 and the atm/cpl logs for the actual abort reason (MPI/GPU runtime error, node failure, or a model error). If it recurs on the same revision, treat it as a machine issue and report it to the site.",
+    "check": "Compare the node and job status for job 9177989 against the passing runs, and check whether the other eamxx-output-prod failures on Aurora show the same error.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [],
+    "reviewed_at": "2026-12-07T17:38:35+00:00",
+    "usage": {
+     "input_tokens": 1475,
+     "output_tokens": 437
+    },
+    "cached": false
+   }
   },
   {
    "type": "resource",
@@ -49286,7 +49385,26 @@
    "log_paths": [
     "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS.f09_g16.IELMBC.pm-cpu_nvidia.elm-simple_decomp.JNextDeveloper20261205_205622/bld/e3sm.bldlog.261205-211554"
    ],
-   "n": 1
+   "n": 1,
+   "review": {
+    "verdict": "agree",
+    "cause": "resource",
+    "culprit": null,
+    "confidence": "medium",
+    "summary": "The pm-cpu nvidia build failed because llc was killed by signal 9 while compiling seq_map_type_mod.F90, which points to an out-of-memory kill on the build node.",
+    "reasoning": "The log shows 'llc TERMINATED by signal 9' on a single file, and the failure class is compiler-killed. Signal 9 is typical of an OOM kill. The timeline shows 7 passes and then one failure. None of the listed changes (a CI workflow rebalance, the EAMxx COSP port, EAMxx subcycling) touches the driver-moab coupler file or nvidia build settings, so no culprit can be tied to the error. A one-off memory spike on a shared node is plausible.",
+    "fix": "Rerun the build. If it recurs, reduce build parallelism or raise the memory available to the build job on pm-cpu. Check whether other nodes or compilers also fail on this file.",
+    "check": "Check the build node's memory and OOM-killer logs for the job. Also check whether the next nightly build passes without any changes.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [],
+    "reviewed_at": "2026-12-07T17:38:38+00:00",
+    "usage": {
+     "input_tokens": 1946,
+     "output_tokens": 377
+    },
+    "cached": false
+   }
   },
   {
    "type": "resource",
@@ -49318,7 +49436,26 @@
    "log_paths": [
     "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_D.ne4pg2_oQU480.F2010.pm-cpu_nvidia.eam-hommexx.JNextDeveloper20261205_205622/bld/e3sm.bldlog.261205-212206"
    ],
-   "n": 1
+   "n": 1,
+   "review": {
+    "verdict": "agree",
+    "cause": "resource",
+    "culprit": null,
+    "confidence": "medium",
+    "summary": "pm-cpu nvidia build fails because nvc++ frontend (nvcpfe) was killed by signal 9 while compiling two HOMME Compose C++ files, most likely from memory exhaustion.",
+    "reasoning": "Both failures are 'nvcpfe TERMINATED by signal 9' (log class compiler-killed), which points to an OOM kill rather than a compile error. No compiler diagnostics appear. The listed candidate changes (CI workflow matrix, COSP port, eamxx subcycling) don't touch the HOMME Compose files. The timeline is a single new failure after 7 passes, with only one test and build affected, so a transient memory-pressure event is plausible, but a heavier compile can't be ruled out.",
+    "fix": "Rerun the build; if it fails again, reduce build parallelism or raise memory for the nvidia build on pm-cpu, and check whether any change in range made these Compose files heavier to compile.",
+    "check": "Check whether the next night's pm-cpu nvidia build passes, and look at node memory/OOM messages (e.g. dmesg or slurm) for the build job.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [],
+    "reviewed_at": "2026-12-07T17:38:38+00:00",
+    "usage": {
+     "input_tokens": 2086,
+     "output_tokens": 411
+    },
+    "cached": false
+   }
   },
   {
    "type": "resource",
@@ -49350,7 +49487,26 @@
    "log_paths": [
     "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PEM_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-DISMF.pm-cpu_nvidia.JNextDeveloper20261205_205622/bld/e3sm.bldlog.261205-211748"
    ],
-   "n": 1
+   "n": 1,
+   "review": {
+    "verdict": "agree",
+    "cause": "resource",
+    "culprit": null,
+    "confidence": "medium",
+    "summary": "The nvfortran compiler (fort2) was killed by signal 9 while compiling mpas_ocn_core_interface.f90 on pm-cpu, most likely from running out of memory.",
+    "reasoning": "The log shows 'fort2 TERMINATED by signal 9' on a single MPAS ocean file, which points to an OOM kill and not a compile error. The timeline passed 7 times before failing once. None of the listed changes (a CI workflow matrix, EAMxx COSP port, EAMxx time step subcycling) touch MPAS ocean code, so none can be tied to this failure. Memory pressure on a shared build node is more likely than a code regression. Without a memory log or a rerun, the OOM cause can't be fully confirmed.",
+    "fix": "Rerun the build to see if it passes. If it fails again, lower build parallelism or raise the memory limit for the nvidia build on pm-cpu.",
+    "check": "Check whether the build node's OOM-kill record (dmesg or Slurm job accounting) shows memory exhaustion, and whether later nightly runs pass or hit the same file again.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [],
+    "reviewed_at": "2026-12-07T17:38:38+00:00",
+    "usage": {
+     "input_tokens": 2125,
+     "output_tokens": 407
+    },
+    "cached": false
+   }
   },
   {
    "type": "resource",
@@ -49380,7 +49536,29 @@
    "evidence": [],
    "against": [],
    "log_paths": [],
-   "n": 1
+   "n": 1,
+   "review": {
+    "verdict": "agree",
+    "cause": "resource",
+    "culprit": null,
+    "confidence": "medium",
+    "summary": "The pm-cpu nvidia shared-library build fails because the compiler front end was killed by signal 9 while compiling adios2pio-nm-lib.cxx in the spio build.",
+    "reasoning": "The log shows 'nvcpfe TERMINATED by signal 9' in SHAREDLIB_BUILD (spio), which points to an OOM or system kill rather than a compile error. The failing file belongs to the externally vendored spio library, and neither #9018 (eamxx/eam changes) nor #9235 (a CI workflow file) touches it. Only one build is affected, with no code diagnostic, so a transient node or memory problem is the likeliest cause. The tracker's 'resource' conclusion with no culprit fits, though a single failure cannot rule out an intermittent kill.",
+    "fix": "Rerun the build on pm-cpu. If it recurs, reduce build parallelism or raise memory for the nvidia spio build.",
+    "check": "Check whether the next nvidia build on pm-cpu passes, and check the node's memory or OOM logs for the failed job.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [
+     "#9018",
+     "#9235"
+    ],
+    "reviewed_at": "2026-12-07T17:38:39+00:00",
+    "usage": {
+     "input_tokens": 8937,
+     "output_tokens": 390
+    },
+    "cached": false
+   }
   },
   {
    "type": "expected",
@@ -49482,7 +49660,30 @@
    ],
    "against": [],
    "log_paths": [],
-   "n": 61
+   "n": 61,
+   "review": {
+    "verdict": "partly",
+    "cause": "expected",
+    "culprit": null,
+    "confidence": "medium",
+    "summary": "EAMxx baseline comparisons fail on chrysalis and pm-gpu since 2026-12-04, consistent with declared non-BFB changes merged 2026-12-03.",
+    "reasoning": "The cause 'expected' fits: the failures are pure baseline DIFFs with no build or run errors. #9106 (RRTMGP asymmetric VIS/NIR split on by default) and #8870 (set_cld_frac_r_to_one now true everywhere) both change default behavior for all EAMxx F2010-SCREAMv1 tests and are declared non-BFB. #8799 was merged 2026-10-13, well before the 2026-12-03 last pass, so it cannot be in the onset range. It only touches the MAM srf emissions process, so it cannot explain the non-MAM failures such as ne4 output-preset tests. The MAM4xx tests could be affected by #9106 or #8870, since both change the default radiation and microphysics settings.",
+    "fix": "Drop #8799 from the suspects. Treat #9106 and #8870 jointly as the intended non-BFB changes, confirm the diffs are intended, then bless baselines on chrysalis and pm-gpu.",
+    "check": "Rerun one failing test with do_asym_vis_nir_split=false and set_cld_frac_r_to_one=false to confirm BFB, and check the merge date of #8799.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [
+     "#9106",
+     "#8870",
+     "#8799"
+    ],
+    "reviewed_at": "2026-12-07T17:38:42+00:00",
+    "usage": {
+     "input_tokens": 13690,
+     "output_tokens": 491
+    },
+    "cached": false
+   }
   },
   {
    "type": "expected",
@@ -49528,7 +49729,32 @@
    ],
    "against": [],
    "log_paths": [],
-   "n": 9
+   "n": 9,
+   "review": {
+    "verdict": "agree",
+    "cause": "expected",
+    "culprit": "#8814",
+    "confidence": "medium",
+    "summary": "Nine EAMxx baseline-compare diffs (chrysalis MAM4xx, pm-cpu eamxx-output-prod and an OMEGA case) start on 2026-12-05 after #8814 added rayleigh_friction, which is declared non-BFB.",
+    "reasoning": "#8814 adds rayleigh_friction to the default atm_procs_list for all EAMxx compsets (including MAM4xx) and removes the old Homme Rayleigh friction, whose bug made it ineffective. Its author says non-BFB for all EAMxx cases, which matches the baseline mismatch in cpl/scream. The other suspects are declared BFB: #9251 only adds options and diagnostics with default off, #9235 changes CI only, and #8964 keeps the Fortran COSP by default. #9018 declares NL DIFFs but is BFB. The OMEGA case is not clearly EAMxx, so it is less certain.",
+    "fix": "Confirm the changed answers are the intended effect of Rayleigh friction, then bless the baselines on chrysalis and pm-cpu.",
+    "check": "Check that the OMEGA test (WCYCLXX1850NS-OMEGA) uses EAMxx atmosphere with the new rayleigh_friction process; compare its cpl diff against the others.",
+    "model": "claude-sonnet-5-5",
+    "effort": "low",
+    "candidates": [
+     "#8814",
+     "#9251",
+     "#9235",
+     "#8964",
+     "#9018"
+    ],
+    "reviewed_at": "2026-12-07T17:38:47+00:00",
+    "usage": {
+     "input_tokens": 18483,
+     "output_tokens": 470
+    },
+    "cached": false
+   }
   },
   {
    "type": "expected",
@@ -49573,7 +49799,30 @@
     "the same test started failing on chrysalis (2026-12-04) without this change (it was not in that build's onset range)"
    ],
    "log_paths": [],
-   "n": 6
+   "n": 6,
+   "review": {
+    "verdict": "partly",
+    "cause": "expected",
+    "culprit": "#9256",
+    "confidence": "medium",
+    "summary": "Six MAM4xx ERS/REP tests on pm-gpu gnugpu show a baseline DIFF (cpl) from 2026-12-03, most likely from the declared non-BFB mam4xx convproc dz fix in #9256.",
+    "reasoning": "#9256 updates the mam4xx submodule and declares non-BFB for mam4xx tests, with differences appearing after a few steps. All six failing tests use the F2010-EAMxx-MAM4xx compset, which matches. #9177 is also declared non-BFB, but only for release-mode EAMxx/OMEGA cases, and its changes are view/subfield refactors that do not obviously tie to MAM4xx. The tracker names both PRs, which is too broad. The chrysalis failure starting a day later without these PRs in its range weakens either attribution, though that could be due to different build timing.",
+    "fix": "Bless the pm-gpu gnugpu baselines for these MAM4xx tests once #9256's answer change is confirmed as intended. Do not attribute the diff to #9177 unless non-MAM4xx tests also differ.",
+    "check": "Check whether non-MAM4xx EAMxx tests on pm-gpu are BFB across the range; if so, #9256 is the sole cause. Also check which commit range the chrysalis failure fell in.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [
+     "#9177",
+     "#9256",
+     "#9100"
+    ],
+    "reviewed_at": "2026-12-07T17:38:52+00:00",
+    "usage": {
+     "input_tokens": 10866,
+     "output_tokens": 474
+    },
+    "cached": false
+   }
   },
   {
    "type": "expected",
@@ -49612,7 +49861,30 @@
    ],
    "against": [],
    "log_paths": [],
-   "n": 3
+   "n": 3,
+   "review": {
+    "verdict": "partly",
+    "cause": "expected",
+    "culprit": null,
+    "confidence": "medium",
+    "summary": "Three EAMxx long-suite tests on pm-gpu fail baseline/statistical comparison since 2026-12-05, consistent with non-BFB EAMxx changes that landed in the onset range.",
+    "reasoning": "The cause type (expected) fits: the cpl baseline mismatch and the KS test failure on P3 and RH vertical averages appear in the tests. However, #8814 (rayleigh friction on every EAMxx case), #9106 (RRTMGP VIS/NIR split) and #8870 (rain cloud fraction default for P3) are all declared non-BFB and all touch the default namelists, so none can be singled out. The onset range is approximate with 82 commits. The tracker is right to name no single culprit, but listing all three is less specific than the evidence allows. Other EAMxx changes in the range could also alter answers.",
+    "fix": "Treat all three PRs as expected non-BFB changes. Confirm the diffs are only from them, then bless the baselines for pm-gpu gnugpu and refresh the perturbation ensemble baseline.",
+    "check": "Compare the cpl and output diffs on a run with each of the three changes reverted (rayleigh_friction decay time 0, do_asym_vis_nir_split=false, set_cld_frac_r_to_one=false) to see which ones account for the differences.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [
+     "#8814",
+     "#9106",
+     "#8870"
+    ],
+    "reviewed_at": "2026-12-07T17:38:58+00:00",
+    "usage": {
+     "input_tokens": 13235,
+     "output_tokens": 473
+    },
+    "cached": false
+   }
   },
   {
    "type": "expected",
@@ -49655,7 +49927,31 @@
    ],
    "against": [],
    "log_paths": [],
-   "n": 2
+   "n": 2,
+   "review": {
+    "verdict": "partly",
+    "cause": "expected",
+    "culprit": "#9208",
+    "confidence": "medium",
+    "summary": "SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010 shows a baseline DIFF in cpl on chrysalis and pm-gpu starting 2026-12-04, most likely from the declared non-BFB MPAS-Ocean constants change #9208.",
+    "reasoning": "The test is a coupled case on EC30to60E2r2 and the mismatch is in cpl. #9208 is labeled NML/NCC, changes the EC30to60E2r2 ocean IC files (ic_date to 20261118) and replaces config_density0 with shared constants, so ocean state and coupled fields should change. The EAMxx PRs (#9106, #8870) are also non-BFB, and the coupled case uses EAMxx (WCYCLXX), so they could also change cpl output. #8799 merged in October, before the onset range, so it cannot be the cause. The evidence cannot separate #9208 from the EAMxx changes.",
+    "fix": "Drop #8799 from the list. Confirm that the cpl diffs are intended, then bless baselines for chrysalis intel and pm-gpu gnugpu, noting #9208 as the main cause and #9106 and #8870 as possible contributors.",
+    "check": "Check whether other EAMxx-only coupled or atmosphere tests also show diffs from #9106/#8870, and whether the new EC30to60E2r2 IC files at 20261118 exist in inputdata.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [
+     "#9208",
+     "#9106",
+     "#8870",
+     "#8799"
+    ],
+    "reviewed_at": "2026-12-07T17:39:05+00:00",
+    "usage": {
+     "input_tokens": 13562,
+     "output_tokens": 515
+    },
+    "cached": false
+   }
   },
   {
    "type": "expected",
@@ -49694,7 +49990,30 @@
    ],
    "against": [],
    "log_paths": [],
-   "n": 2
+   "n": 2,
+   "review": {
+    "verdict": "partly",
+    "cause": "expected",
+    "culprit": null,
+    "confidence": "medium",
+    "summary": "Coupled WCYCL1850 and BGCEXP tests on pm-cpu show cpl baseline diffs since Dec 5, most plausibly from declared non-BFB MPAS-Ocean changes (#8047 and/or #9208).",
+    "reasoning": "The failure is a baseline compare mismatch in cpl only, with no build or run error. #8047 (land ice melt equations, NML) and #9208 (shared physical constants, NML/NCC) both change MPAS-Ocean behavior in ways that would alter ocean fluxes, and both declare non-BFB, so 'expected' fits. The onset range is approximate (99 commits, from build times) and the timeline is noisy (FFPPPFFF), so the tracker could not separate the two; naming one would be a guess. #8814 is EAMxx-only and these tests use EAM, so it is unlikely.",
+    "fix": "Confirm the cpl differences come from the ocean changes, then bless the pm-cpu intel baselines for both tests. Ask the #8047 and #9208 authors to confirm the changes are intended.",
+    "check": "Compare cpl history fields to see whether the ocean-to-coupler fluxes (ice-shelf melt, frazil, density constants) differ first. Check whether merged dates (#9208 Dec 3, #8047 Dec 4) fit the last-pass build on Dec 4.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [
+     "#8047",
+     "#9208",
+     "#8814"
+    ],
+    "reviewed_at": "2026-12-07T17:38:57+00:00",
+    "usage": {
+     "input_tokens": 14435,
+     "output_tokens": 498
+    },
+    "cached": false
+   }
   },
   {
    "type": "suspected",
@@ -49785,7 +50104,30 @@
    ],
    "against": [],
    "log_paths": [],
-   "n": 51
+   "n": 51,
+   "review": {
+    "verdict": "partly",
+    "cause": "suspected",
+    "culprit": null,
+    "confidence": "low",
+    "summary": "EAMxx CI unit-test builds on ghci-gnu and ghci-intel (debug_tools, rayleigh_friction_tests_omp*) fail from 2026-12-04, but no log is available to explain why.",
+    "reasoning": "No log digest exists, so the error is unknown. The onset range is approximate because CDash has no revision for one build. #9270 changes -Og debug flags for gnu, which could plausibly affect gnu debug builds. However, failures also occur in ghci-intel and in gnu release builds, which do not use the debug flags, so #9270 does not explain them. #9285 (the ghci gnu release -O2 flags) and other in-range changes are also plausible, though their diffs are not shown. Naming #9270 alone is premature.",
+    "fix": "Fetch the build and test logs for the failing builds to find the first error. Then bisect the range, checking #9285 and #9270 first and the ghci-intel failure separately.",
+    "check": "Compare the ghci-intel and ghci-gnu release failures: do they show the same error? Check whether #9285 touched the release flags or shared ghci settings.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [
+     "#9270",
+     "#9230",
+     "#9143"
+    ],
+    "reviewed_at": "2026-12-07T17:38:42+00:00",
+    "usage": {
+     "input_tokens": 6621,
+     "output_tokens": 409
+    },
+    "cached": false
+   }
   },
   {
    "type": "suspected",
@@ -49855,7 +50197,32 @@
    ],
    "against": [],
    "log_paths": [],
-   "n": 27
+   "n": 27,
+   "review": {
+    "verdict": "uncertain",
+    "cause": "unknown",
+    "culprit": null,
+    "confidence": "low",
+    "summary": "Baseline-comparison tests (homme_shoc_cld_*, rrtmgp_standalone_chunked) fail from 2026-12-04 on ghci cuda/hip/intel; no logs are available and no candidate is clearly tied to them.",
+    "reasoning": "There is no log digest, so the failure mode is unknown. The names are *_baseline_cmp tests, which points to an answer difference, but the tracker only lists the suspects by area. Several BFB-labeled PRs in the range look unrelated (#9230 diagnostics, #9270 gnu-only flags, #9143 compsets, #9271 cuda flag, #9262 Hash.cpp). Unlisted PRs look more plausible for changing answers: #9106 (RRTMGP VIS/NIR split) hits the rrtmgp tests, #9099 (SHOC parameter) and #9052 (ZM mixing) hit the shoc/cld tests, and #8870 changes a cld_frac default. A non-BFB change like these would explain baseline diffs across all compilers. The onset range is also approximate (77 commits).",
+    "fix": "Open the baseline_cmp output to see which fields differ. Check whether #9106, #9099, #8870 or #9052 declared non-BFB changes. If so, bless the baselines; if not, bisect those changes first.",
+    "check": "The baseline_cmp logs from one failing build, and the labels and BFB claims of #9106, #9099, #8870 and #9052.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [
+     "#9230",
+     "#9270",
+     "#9143",
+     "#9271",
+     "#9262"
+    ],
+    "reviewed_at": "2026-12-07T17:38:49+00:00",
+    "usage": {
+     "input_tokens": 11885,
+     "output_tokens": 527
+    },
+    "cached": false
+   }
   },
   {
    "type": "suspected",
@@ -49931,7 +50298,32 @@
    ],
    "against": [],
    "log_paths": [],
-   "n": 27
+   "n": 27,
+   "review": {
+    "verdict": "partly",
+    "cause": "expected",
+    "culprit": "#8814",
+    "confidence": "medium",
+    "summary": "Baseline comparisons (homme_*_baseline_cmp, rayleigh_friction_tests_omp1) and unit tests fail starting 2026-12-05, most likely from the non-BFB rayleigh_friction process in #8814.",
+    "reasoning": "#8814 is the only candidate labelled non-BFB. It adds rayleigh_friction to every atm_procs_list and removes the old homme Rayleigh friction, so answers change and baseline_cmp tests must differ. A failing rayleigh_friction_tests_omp1 test points at the same component. #9251, #9230, #9270 and #8964 are labelled BFB and their changes are unrelated to homme baselines. The unit-test failures in scream_unit_tests_* may come from the new rayleigh_friction tests or the build, but no logs are available to confirm this.",
+    "fix": "Check that the baseline diffs are expected from #8814 and bless the new baselines. Look at the rayleigh_friction_tests_omp1 failure separately, since it may be a real bug or a build problem.",
+    "check": "Compare the baseline_cmp output with the #8814 changes. Read the scream_unit_tests and rayleigh_friction_tests_omp1 logs for compile or runtime errors.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [
+     "#9251",
+     "#9230",
+     "#9270",
+     "#8814",
+     "#8964"
+    ],
+    "reviewed_at": "2026-12-07T17:38:53+00:00",
+    "usage": {
+     "input_tokens": 14897,
+     "output_tokens": 451
+    },
+    "cached": false
+   }
   },
   {
    "type": "suspected",
@@ -49984,7 +50376,32 @@
    ],
    "against": [],
    "log_paths": [],
-   "n": 14
+   "n": 14,
+   "review": {
+    "verdict": "partly",
+    "cause": "expected",
+    "culprit": "#9106",
+    "confidence": "medium",
+    "summary": "Seven homme_shoc_cld_* baseline_cmp tests fail on both ghci-gnu builds starting 2026-12-04, most likely because the declared non-BFB #9106 changed RRTMGP SW results.",
+    "reasoning": "All failing tests are baseline comparisons (_baseline_cmp), which indicates a numerical difference rather than a crash. The tests that fail are those that run RRTMGP (rrtmgp or rrtmgp_mam_optics). #9106 is labeled non-BFB and changes the default VIS/NIR split from 50/50 to 55.5/44.5 (do_asym_vis_nir_split defaults to true), which alters surface fluxes and albedos. The other candidates (#9230, #9262, #9271 and #9270) are labeled BFB, though #9270 and #9285 change compiler flags on ghci-gnu and could in principle shift answers. No logs are available, so this is not confirmed.",
+    "fix": "Confirm the baseline differences are confined to the RRTMGP-related fields, then regenerate and bless the baselines for #9106. If the differences appear in non-radiation tests, check the ghci-gnu flag changes in #9270 and #9285.",
+    "check": "Compare the baseline_cmp diffs for surface SW flux and albedo fields. Rerun one test with do_asym_vis_nir_split=false and see whether it passes against the old baselines.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [
+     "#9230",
+     "#9270",
+     "#9271",
+     "#9262",
+     "#9106"
+    ],
+    "reviewed_at": "2026-12-07T17:38:50+00:00",
+    "usage": {
+     "input_tokens": 13080,
+     "output_tokens": 514
+    },
+    "cached": false
+   }
   },
   {
    "type": "suspected",
@@ -50033,7 +50450,32 @@
    ],
    "against": [],
    "log_paths": [],
-   "n": 11
+   "n": 11,
+   "review": {
+    "verdict": "partly",
+    "cause": "expected",
+    "culprit": "#8814",
+    "confidence": "medium",
+    "summary": "Homme/SHOC baseline comparison tests and rayleigh_friction_tests_omp1 fail on ghci-hip debug; #8814 is the most likely cause, and the tracker only called it suspected.",
+    "reasoning": "The failures are mostly *_baseline_cmp tests, which point to answer changes rather than build or crash errors. #8814 is labeled non-BFB for all EAMxx cases and adds rayleigh_friction to the default atm_procs_list. It also removes the old Homme Rayleigh friction source, and rayleigh_friction_tests_omp1 is a test of this new process. The other candidates (#9251, #9230, #9270, #9143) are labeled BFB with defaults off or unrelated changes. No logs are available, so this is not confirmed.",
+    "fix": "Confirm the baseline diffs are limited to upper-level winds and T_mid, then bless the baselines for #8814. Check that rayleigh_friction_tests_omp1 builds and runs on the HIP debug build.",
+    "check": "Compare the baseline_cmp diffs against the Rayleigh friction level range, and look at the rayleigh_friction_tests_omp1 log, which is missing here.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [
+     "#9251",
+     "#9230",
+     "#9270",
+     "#9143",
+     "#8814"
+    ],
+    "reviewed_at": "2026-12-07T17:38:46+00:00",
+    "usage": {
+     "input_tokens": 13849,
+     "output_tokens": 434
+    },
+    "cached": false
+   }
   },
   {
    "type": "suspected",
@@ -50072,7 +50514,30 @@
    "log_paths": [
     "/lcrc/group/e3sm/e3smtest/scratch/chrys/SMS_D_Ld40.ne4pg2_oQU480.F2010-EAMxx-MAM4xx-MPASSI.chrysalis_intel.eamxx-L72.JMasterEamxx_mam4xx_long_runtime20261207_075612/run/e3sm.log.1342705.261207-080459"
    ],
-   "n": 1
+   "n": 1,
+   "review": {
+    "verdict": "partly",
+    "cause": "suspected",
+    "culprit": null,
+    "confidence": "low",
+    "summary": "The 40-day MAM4xx+MPASSI debug test hit the Slurm time limit (model date only 0001-01-22), so it is probably a slowdown or hang from a change in the onset range, but the log does not say which one.",
+    "reasoning": "The only evidence is a time-limit cancellation, with no error message or crash from the model code. #9177 (non-BFB, EKAT MDSpan view swap, strided-view paths in field sync/hash) could plausibly slow a debug (-D) build. #9256 updates mam4xx and could change the solution or convproc behavior, and it is labeled non-BFB for mam4xx tests. Neither is tied to the timeout by the log, and the machine-file edit in #9177 is for ghci-cuda only, which is irrelevant here. The timeline also shows failing every day since 12-02, which is consistent with a code change but also with a machine slowdown or load.",
+    "fix": "Compare the run time per step before and after #9177 and #9256, for example by rerunning with each reverted. Check whether the run is slow or hung at model date 0001-01-22, and consider raising the wall-clock limit if it is only slower.",
+    "check": "Look at the e3sm.log timestamps and the cpl.log step timing, and compare with the last passing run on 2026-12-01. Also check whether other chrysalis tests slowed on the same dates.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [
+     "#9177",
+     "#9256",
+     "#9266"
+    ],
+    "reviewed_at": "2026-12-07T17:39:05+00:00",
+    "usage": {
+     "input_tokens": 10809,
+     "output_tokens": 483
+    },
+    "cached": false
+   }
   },
   {
    "type": "suspected",
@@ -50113,7 +50578,30 @@
    "log_paths": [
     "/eagle/E3SMinput/azamat/scratch/polaris/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.polaris_gnu.allactive-wcprodssp.JNextIntegration20261204_070806/run/e3sm.log.7948230.261204-102613"
    ],
-   "n": 1
+   "n": 1,
+   "review": {
+    "verdict": "partly",
+    "cause": "suspected",
+    "culprit": null,
+    "confidence": "low",
+    "summary": "SMS_D_Ld1 allactive-wcprodssp on polaris/gnu hits SIGFPE while the coupler initializes ocn; the cause is probably an MPAS-Ocean change (#8047 or #9208), but neither is pinned.",
+    "reasoning": "The SIGFPE occurs during ocn initialization, which fits the MPAS-Ocean changes #8047 (land-ice flux mode and package changes, config_land_ice_flux_mode 'active') and #9208 (shared constants, removed namelist options, new radius and Coriolis computed at init). Both touch ocn_comp_mct.F and mention the IcoswISC30E3r5 mesh. The same test passes on chrysalis, which suggests a gnu debug (-D) floating-point trap or a polaris-specific setup, such as a stale namelist or input, and argues against an unconditional code bug. No evidence separates the two PRs, so naming either would be a guess.",
+    "fix": "Read the e3sm.log backtrace for the SIGFPE line and routine. Rerun with #9208 reverted, then with #8047 reverted, to see which clears it. Check whether the polaris case uses user_nl_mpaso or an initial condition that still sets the removed options.",
+    "check": "Backtrace in e3sm.log.7948230 and ocn.log. Compare the gnu debug build on chrysalis against polaris. Check that the IcoswISC30E3r5 initial-condition file on polaris is the version converted to the new radius.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [
+     "#8047",
+     "#9208",
+     "#9077"
+    ],
+    "reviewed_at": "2026-12-07T17:39:06+00:00",
+    "usage": {
+     "input_tokens": 15178,
+     "output_tokens": 535
+    },
+    "cached": false
+   }
   },
   {
    "type": "machine",
@@ -50149,7 +50637,30 @@
    "evidence": [],
    "against": [],
    "log_paths": [],
-   "n": 7
+   "n": 7,
+   "review": {
+    "verdict": "disagree",
+    "cause": "expected",
+    "culprit": "#9106",
+    "confidence": "medium",
+    "summary": "Seven EAMxx tests on chrysalis intel fail only at BASELINE COMPARE (cpl mismatch) after non-BFB EAMxx changes merged on 2026-12-03, so this is an expected baseline difference, not a machine problem.",
+    "reasoning": "The failures are pure baseline diffs (cpl), with no build or run errors, and the tests ran to completion. #9106 changes the RRTMGP VIS/NIR split by default (55.5/44.5), which alters surface fluxes and albedos and therefore the coupler fields, and it is declared non-BFB. #8870 (set_cld_frac_r_to_one default) is also non-BFB and touches the same EAMxx defaults, so it may contribute. The same tests also fail on pm-gpu a day earlier, which argues against a chrysalis-specific machine cause. A change that fell outside this build's range would explain that earlier pm-gpu onset, so it does not clear these two changes.",
+    "fix": "Confirm the diffs come from #9106 and #8870, then bless the baselines for the affected EAMxx tests. If the diff is unexpected, rerun with do_asym_vis_nir_split=false to isolate #9106.",
+    "check": "Compare cpl fields against the baseline with each change toggled. Check whether the pm-gpu failures trace to the same non-BFB PRs.",
+    "model": "claude-sonnet-5-5",
+    "effort": "low",
+    "candidates": [
+     "#9106",
+     "#8870",
+     "#8799"
+    ],
+    "reviewed_at": "2026-12-07T17:38:51+00:00",
+    "usage": {
+     "input_tokens": 11051,
+     "output_tokens": 489
+    },
+    "cached": false
+   }
   },
   {
    "type": "machine",
@@ -50186,7 +50697,30 @@
    "evidence": [],
    "against": [],
    "log_paths": [],
-   "n": 7
+   "n": 7,
+   "review": {
+    "verdict": "disagree",
+    "cause": "expected",
+    "culprit": "#9106",
+    "confidence": "medium",
+    "summary": "Baseline diffs in EAMxx runs on pm-gpu since 2026-12-04 are most likely caused by declared non-BFB EAMxx changes, not the machine.",
+    "reasoning": "All 7 failures are BASELINE COMPARE diffs (scream/cpl), not crashes or infrastructure errors. Candidates #9106 (asymmetric 55.5/44.5 VIS/NIR split, default on, changes surface fluxes and albedos in every EAMxx run) and #8870 (set_cld_frac_r_to_one now true everywhere, which changes P3 on ne30/ne120) are both labelled non-BFB and edit EAMxx defaults. Both merged 2026-12-03, inside the onset range. #8799 merged in October, before the last passing run, so it is not responsible. #9106 affects every failing case, including the ne4 and ne30 MAM4xx ones, so it is the best single culprit. #8870 also contributes to the ne120 and ne256 cases.",
+    "fix": "Confirm the diffs are limited to radiation and cloud-fraction effects, then bless the baselines for #9106 and #8870. Rerun to confirm they pass.",
+    "check": "Rerun one test on pm-gpu with do_asym_vis_nir_split=false and set_cld_frac_r_to_one=false. See whether it matches the old baseline. Check whether other sites' EAMxx tests also show diffs.",
+    "model": "claude-sonnet-5-5",
+    "effort": "low",
+    "candidates": [
+     "#9106",
+     "#8870",
+     "#8799"
+    ],
+    "reviewed_at": "2026-12-07T17:38:53+00:00",
+    "usage": {
+     "input_tokens": 11436,
+     "output_tokens": 515
+    },
+    "cached": false
+   }
   },
   {
    "type": "machine",
@@ -50218,7 +50752,26 @@
    "log_paths": [
     "/lcrc/group/e3sm/e3smtest/scratch/improv/SMS_Vmct_D_Ln3.TL319_IcoswISC30E3r5_wQU225Icos30E3r5.GMPAS-JRA1p5-WW3.improv_gnu.ww3-jra_1958.JNextExtra_coverage20261201_183257/run/e3sm.log.7888292.261201-184138"
    ],
-   "n": 1
+   "n": 1,
+   "review": {
+    "verdict": "partly",
+    "cause": "resource",
+    "culprit": null,
+    "confidence": "low",
+    "summary": "A debug WW3 GMPAS run on improv is killed by signal 9 while the coupler is initializing ice, and it has failed in every recorded build.",
+    "reasoning": "mpirun reports rank 0 exited on signal 9 (Killed), the usual sign of an out-of-memory kill or a scheduler kill, not a machine fault. The run stops during ice initialization in a debug (_D) build, which uses more memory. The timeline is FFFFFFFF with no passing build, so it is preexisting and no change in an onset range is implicated. The logs do not show whether memory or something else caused the kill.",
+    "fix": "Check the node's memory use and the kill reason (dmesg, scheduler or OOM logs) for job 7888292. Rerun with more nodes or fewer tasks per node, or lower the memory footprint of the debug test. Confirm whether the test has ever passed.",
+    "check": "Look at the job's memory and OOM records, and at the e3sm.log, to see what the ice component was doing when it was killed.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [],
+    "reviewed_at": "2026-12-07T17:39:06+00:00",
+    "usage": {
+     "input_tokens": 1576,
+     "output_tokens": 369
+    },
+    "cached": false
+   }
   },
   {
    "type": "input",
@@ -50281,7 +50834,31 @@
     "the same test started failing on pm-cpu (2026-12-07) without this change (it was not in that build's onset range)"
    ],
    "log_paths": [],
-   "n": 23
+   "n": 23,
+   "review": {
+    "verdict": "partly",
+    "cause": "input",
+    "culprit": "#9208",
+    "confidence": "medium",
+    "summary": "Aurora run tests fail because the new 20261118 MPAS-Ocean initial-condition/mesh files that #9208 points to are not in /lus/flare/projects/E3SMinput, and the copy hit a disk quota error.",
+    "reasoning": "Every digest shows 'Model mpaso missing file' for a *.20261118.nc path across several grids (IcoswISC30E3r5, oQU120, EC30to60E2r2). #9208 changed buildnml ic_date to '20261118' for these grids and is labeled inputdata, so it introduced the references. The files are absent on aurora because the upload failed with 'Disk quota exceeded'. The same tests also fail on pm-cpu, where #9208 was in the onset range for 2026-12-03 but not for the later onset, so the cause is partly input staging. The tracker's 'exact file match' is credible, but the code change only exposes the missing data; the real defect is the machine or data side.",
+    "fix": "Free quota on /lus/flare/projects/E3SMinput, re-sync the 20261118 inputdata files (ocean.*, mpaso.*rstFromG*) to aurora, then rerun. Check that pm-cpu has them too.",
+    "check": "ls the 20261118 files under /lus/flare/projects/E3SMinput/data/ocn/mpas-o/*, check their sizes and the quota, and confirm they exist on the inputdata server.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [
+     "#9208",
+     "#8047",
+     "#9269",
+     "#9270"
+    ],
+    "reviewed_at": "2026-12-07T17:38:43+00:00",
+    "usage": {
+     "input_tokens": 17559,
+     "output_tokens": 512
+    },
+    "cached": false
+   }
   },
   {
    "type": "input",
@@ -50313,7 +50890,26 @@
    "log_paths": [
     "/eagle/E3SMinput/azamat/scratch/polaris/ERS_Vmct.ne30pg2_f09_oEC60to30v3.SSP245_ZATM_BGC.polaris_gnu.JNextIntegration20261204_070806/bld/e3sm.bldlog.261204-075542"
    ],
-   "n": 1
+   "n": 1,
+   "review": {
+    "verdict": "disagree",
+    "cause": "machine",
+    "culprit": null,
+    "confidence": "medium",
+    "summary": "The GCAM (iac) component fails to compile on polaris gnu because the Boost header boost/iostreams/filtering_stream.hpp is not found.",
+    "reasoning": "The missing file is a C++ system library header (Boost iostreams) included from GCAM's auto_file.h, not a model input data file. That points to a missing or misconfigured Boost module or include path in the polaris gnu environment. The test failed in all 8 runs with no passing baseline, so no change in an onset range is implicated. The 'input' classification comes from the log matcher seeing 'No such file'.",
+    "fix": "Check that the polaris gnu environment (modules or machine config) provides Boost with the iostreams component and that its include path reaches the iac/GCAM build. If this is a new GCAM dependency, add Boost to the machine config.",
+    "check": "Check the Boost module and BOOST_ROOT in the polaris gnu config_machines entry. Look at the compile command in e3sm.bldlog for -I paths. Check whether other machines build GCAM successfully.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [],
+    "reviewed_at": "2026-12-07T17:39:09+00:00",
+    "usage": {
+     "input_tokens": 1837,
+     "output_tokens": 379
+    },
+    "cached": false
+   }
   },
   {
    "type": "intermittent",
@@ -50345,7 +50941,30 @@
    "evidence": [],
    "against": [],
    "log_paths": [],
-   "n": 2
+   "n": 2,
+   "review": {
+    "verdict": "uncertain",
+    "cause": "unknown",
+    "culprit": null,
+    "confidence": "low",
+    "summary": "A Homme/EAMxx baseline-comparison test fails on ghci-cuda (debug and release); the available evidence does not establish whether it is flaky or caused by a code change.",
+    "reasoning": "There are no logs, so the failure mode is unknown. The history PPFPFFFF shows an earlier fail-then-pass, which supports flakiness, but the last four days are all failures, which looks like a persistent onset on 2026-12-04. The onset range is approximate (77 commits). Several candidates are plausible for a baseline compare, such as #9262 and #9271 (Homme CUDA changes) and #9099, #9052 and #9106 (physics changes), and #9230, #9270 and #9143 do not clearly touch CUDA or Homme. The tracker's 'intermittent' label is therefore not well supported.",
+    "fix": "Fetch the actual test log to see whether it is a baseline mismatch, a crash or a timeout. Rerun on ghci-cuda. If it is a persistent mismatch, check the Homme CUDA changes (#9262, #9271) and the physics-parameter PRs (#9099, #9052, #9106) for non-BFB behavior.",
+    "check": "Look at the failing log of homme_shoc_cld_spa_p3_rrtmgp_zm_mam4_wetscav_baseline_cmp on ghci-cuda and compare it with the diffs of #9262 and #9271.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [
+     "#9230",
+     "#9270",
+     "#9143"
+    ],
+    "reviewed_at": "2026-12-07T17:39:13+00:00",
+    "usage": {
+     "input_tokens": 8836,
+     "output_tokens": 513
+    },
+    "cached": false
+   }
   },
   {
    "type": "intermittent",
@@ -50377,7 +50996,26 @@
    "log_paths": [
     "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS.T62_oQU240.COMEGA-IAF.pm-cpu_gnu.C.JNextDeveloper20261205_221026/bld/e3sm.bldlog.261205-222712"
    ],
-   "n": 1
+   "n": 1,
+   "review": {
+    "verdict": "agree",
+    "cause": "resource",
+    "culprit": null,
+    "confidence": "medium",
+    "summary": "The OmegaLib compile of Ops.cpp on pm-cpu gnu was killed (cc1plus killed by signal), which points to memory exhaustion on the build node rather than a code error.",
+    "reasoning": "The log shows 'g++-14: fatal error: Killed signal terminated program cc1plus' with no compiler diagnostics, the classic out-of-memory kill. The history FFPPPPFF shows the build passing on the same code range and failing again, which does not fit a deterministic code break. None of the listed changes (CI matrix, EAMxx COSP port, EAMxx time step) touch Omega's Ops.cpp. The tracker's cause type 'intermittent' is close, but 'resource' is the more accurate label, with the same absence of a culprit.",
+    "fix": "Rerun the build. If it recurs, reduce build parallelism (fewer make jobs) or use a node with more memory for the Omega build. Check whether Omega's Ops.cpp needs very high compiler memory.",
+    "check": "Look at the node's memory/OOM messages (dmesg or scheduler logs) for the killed build, and compare make -j settings between the passing and failing days.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [],
+    "reviewed_at": "2026-12-07T17:39:13+00:00",
+    "usage": {
+     "input_tokens": 1734,
+     "output_tokens": 420
+    },
+    "cached": false
+   }
   },
   {
    "type": "intermittent",
@@ -50409,7 +51047,28 @@
    "log_paths": [
     "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ld5.T62_oQU120.CMPASO-NYF.pm-cpu_gnu.C.JNextDeveloper20261205_221026/bld/e3sm.bldlog.261205-222324"
    ],
-   "n": 1
+   "n": 1,
+   "review": {
+    "verdict": "agree",
+    "cause": "resource",
+    "culprit": null,
+    "confidence": "medium",
+    "summary": "The pm-cpu gnu build of the MPAS-Ocean file mpas_ocn_core_interface.f90 was killed (f951 'Killed signal'), which points to the build running out of memory rather than a code error.",
+    "reasoning": "The log shows gfortran's f951 killed by a signal with no compiler diagnostics, which is the signature of an out-of-memory kill. The history FFPFFFFF shows it passing once with no code change that fits. #9208 touches MPAS-Ocean, but its changes are namelist and constants edits, and the same test passes on mappy with it included. Two commits in the onset range, #9276 (disable batched builds on perlmutter) and #9261 (require more memory for pm batch builds), concern pm build memory and fit a resource cause. The tracker's 'intermittent' label is therefore close, but 'resource' is the better category.",
+    "fix": "Rerun the build. If it recurs, check that the pm batch-build memory changes (#9261, #9276) are in effect and that builds get enough memory, rather than marking the test flaky.",
+    "check": "Check the scheduler or system logs for an OOM kill of the build job, and the memory request of the pm-cpu build jobs after #9261 and #9276.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [
+     "#9208"
+    ],
+    "reviewed_at": "2026-12-07T17:39:14+00:00",
+    "usage": {
+     "input_tokens": 7926,
+     "output_tokens": 441
+    },
+    "cached": false
+   }
   },
   {
    "type": "intermittent",
@@ -50441,7 +51100,28 @@
    "log_paths": [
     "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ld5.T62_oQU240wLI.GMPAS-DIB-IAF-DISMF.pm-cpu_gnu.C.JNextDeveloper20261205_221026/bld/e3sm.bldlog.261205-222410"
    ],
-   "n": 1
+   "n": 1,
+   "review": {
+    "verdict": "partly",
+    "cause": "resource",
+    "culprit": null,
+    "confidence": "medium",
+    "summary": "The pm-cpu gnu build of the MPAS-Ocean file mpas_ocn_core_interface.f90 fails because gfortran's f951 was killed, which points to memory exhaustion in the build and not to a flaky test.",
+    "reasoning": "The log shows \"gfortran-14: fatal error: Killed signal terminated program f951\", which is the compiler being killed by the system, most likely out of memory. The change list includes #9261 \"Require more mem for pm batch builds\" and #9276 \"For perlmutter, disable batched builds\", both of which point to memory pressure on pm-cpu builds. #9208 is a plausible but unproven trigger: it touches MPAS-Ocean files and the same test passes on mappy, but nothing ties it to a compiler kill. The history FFPFFFFF is mostly failing with one pass, which fits a resource problem that depends on build load better than a test that fails at random.",
+    "fix": "Rerun the build with batched builds disabled or with more memory per build, and check whether the changes to pm batch build settings (#9261, #9276) fixed it. If it still fails when built alone, look at the compile memory use of the MPAS-Ocean files changed by #9208.",
+    "check": "Check the Slurm or OOM-kill records for the build job on pm-cpu and see whether other builds that ran at the same time were also killed. Then rebuild the case on its own.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [
+     "#9208"
+    ],
+    "reviewed_at": "2026-12-07T17:39:13+00:00",
+    "usage": {
+     "input_tokens": 7977,
+     "output_tokens": 496
+    },
+    "cached": false
+   }
   },
   {
    "type": "intermittent",
@@ -50473,7 +51153,28 @@
    "log_paths": [
     "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ld5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.pm-cpu_gnu.C.JNextDeveloper20261205_221026/bld/e3sm.bldlog.261205-222747"
    ],
-   "n": 1
+   "n": 1,
+   "review": {
+    "verdict": "partly",
+    "cause": "resource",
+    "culprit": null,
+    "confidence": "medium",
+    "summary": "The pm-cpu gnu build of the MPAS ocean and seaice cores fails because gfortran's f951 compiler process is killed, which points to memory exhaustion rather than a code error.",
+    "reasoning": "The log shows 'Killed signal terminated program f951' on two unrelated MPAS files (ocn_core_interface and seaice_core_interface_structs). A compiler killed by a signal with no syntax or compile error is the signature of an out-of-memory kill. Two onset-range changes point at the same thing: #9261 'Require more mem for pm batch builds' and #9276 'disable batched builds' on perlmutter. #9208 shows no compile error tied to these files, and the same test passes on mappy with it included. 'Intermittent' is therefore the wrong label, since the failures cluster around a memory-pressure problem on the pm-cpu build nodes.",
+    "fix": "Rerun after #9261 and #9276 are in the build. If it still fails, increase the memory per build task or reduce build parallelism on pm-cpu for this test.",
+    "check": "Check the node memory use or Slurm OOM report for the build job, and whether later builds with #9261 and #9276 pass.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [
+     "#9208"
+    ],
+    "reviewed_at": "2026-12-07T17:39:17+00:00",
+    "usage": {
+     "input_tokens": 8119,
+     "output_tokens": 426
+    },
+    "cached": false
+   }
   },
   {
    "type": "intermittent",
@@ -50505,7 +51206,26 @@
    "log_paths": [
     "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ln9.TL319_EC30to60E2r2.GOMEGA-JRA1p5.pm-cpu_gnu.omega-jra_1958.C.JNextDeveloper20261205_221026/bld/e3sm.bldlog.261205-222918"
    ],
-   "n": 1
+   "n": 1,
+   "review": {
+    "verdict": "partly",
+    "cause": "resource",
+    "culprit": null,
+    "confidence": "medium",
+    "summary": "The Omega library build on pm-cpu fails because g++-14 (cc1plus) was killed while compiling omega/src/analysis/operators/Ops.cpp, most likely from running out of memory.",
+    "reasoning": "The log shows 'Killed signal terminated program cc1plus', which means the OS killed the compiler, typically for memory exhaustion. That is a resource failure, not a code error such as a compile error. The timeline FFPFFPFF alternates without any matching change. The onset-range PRs (CI workflow matrix, EAMxx COSP port, EAMxx time step) do not touch Omega, so none is tied to this error. 'Intermittent' is close, but 'resource' is the more specific cause.",
+    "fix": "Rerun the build. If it recurs, reduce build parallelism on pm-cpu or build on a node with more memory. Also check whether the compile of Omega's Ops.cpp is memory-heavy.",
+    "check": "Check the bldlog and Slurm/node logs for OOM kills, and compare the build node's memory and parallel job count on passing and failing days.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [],
+    "reviewed_at": "2026-12-07T17:39:18+00:00",
+    "usage": {
+     "input_tokens": 1830,
+     "output_tokens": 400
+    },
+    "cached": false
+   }
   },
   {
    "type": "intermittent",
@@ -50537,7 +51257,28 @@
    "log_paths": [
     "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.GMPAS-JRA1p5-DIB-PISMF-DIS.pm-cpu_gnu.mpaso-ocn_glcshelf.C.JNextDeveloper20261205_221026/bld/e3sm.bldlog.261205-222801"
    ],
-   "n": 1
+   "n": 1,
+   "review": {
+    "verdict": "agree",
+    "cause": "resource",
+    "culprit": null,
+    "confidence": "medium",
+    "summary": "The pm-cpu gnu build fails because gfortran's compiler process (f951) was killed by a signal, which points to memory exhaustion in the build rather than a code error.",
+    "reasoning": "The log shows 'Killed signal terminated program f951' on two unrelated MPAS files (ocn core interface and seaice core interface structs), with no Fortran syntax or semantic errors. That pattern fits the build running out of memory. #9208 touches mpas-ocean but only changes namelist options and IC dates, which cannot make the compiler get killed. The onset range also includes #9261 'Require more mem for pm batch builds' and #9276 'disable batched builds', which show pm builds were already hitting memory limits. The timeline FFPFFFFF, with a pass in the middle, also fits a resource problem. The tracker's label 'intermittent' is therefore less precise than 'resource', but it names no culprit, as expected.",
+    "fix": "Rerun after the memory/batch-build changes (#9261, #9276) are in effect. If the build is still killed, lower build parallelism or raise the memory limit for pm-cpu gnu builds.",
+    "check": "Look for OOM-kill messages in the build job's scheduler logs, and check whether the build ran in a batch with many parallel compiles when it was killed.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [
+     "#9208"
+    ],
+    "reviewed_at": "2026-12-07T17:39:17+00:00",
+    "usage": {
+     "input_tokens": 8255,
+     "output_tokens": 469
+    },
+    "cached": false
+   }
   },
   {
    "type": "intermittent",
@@ -50569,7 +51310,28 @@
    "log_paths": [
     "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.GMPAS-JRA1p5-DIB-PISMF-SIS.pm-cpu_gnu.mpaso-ocn_glcshelf.C.JNextDeveloper20261205_221026/bld/e3sm.bldlog.261205-222853"
    ],
-   "n": 1
+   "n": 1,
+   "review": {
+    "verdict": "partly",
+    "cause": "resource",
+    "culprit": null,
+    "confidence": "medium",
+    "summary": "The gfortran compiler process (f951) was killed during the MPAS ocean and seaice core interface builds on pm-cpu, which points to out-of-memory during a parallel build rather than a code error.",
+    "reasoning": "The log shows 'Killed signal terminated program f951' on two unrelated files (mpas_ocn_core_interface and mpas_seaice_core_interface_structs), with no Fortran syntax or compile errors. That is the typical signature of the OOM killer. The history FFPFFFFF is not a clean flaky pattern. The onset range also holds #9261 'Require more mem for pm batch builds' and #9276 'disable batched builds' for perlmutter, which fit a memory problem on pm builds. #9208 is a weak suspect: it only removes namelist options and changes IC dates, and it passes on mappy.",
+    "fix": "Rerun the build after the pm memory and batched-build changes (#9261, #9276) are in. If it still fails, reduce build parallelism or raise the memory for this test's build on pm-cpu.",
+    "check": "Check the Slurm/OOM kill messages for the build job and the memory settings in #9261 and #9276. Confirm later pm-cpu builds of this test pass.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [
+     "#9208"
+    ],
+    "reviewed_at": "2026-12-07T17:39:17+00:00",
+    "usage": {
+     "input_tokens": 8255,
+     "output_tokens": 440
+    },
+    "cached": false
+   }
   },
   {
    "type": "intermittent",
@@ -50601,7 +51363,28 @@
    "log_paths": [
     "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.MPAS_LISIO_JRA1p5.pm-cpu_gnu.mpaso-ocn_glcshelf.C.JNextDeveloper20261205_221026/bld/e3sm.bldlog.261205-222852"
    ],
-   "n": 1
+   "n": 1,
+   "review": {
+    "verdict": "partly",
+    "cause": "resource",
+    "culprit": null,
+    "confidence": "medium",
+    "summary": "The pm-cpu gnu build of the glcshelf test fails because gfortran's f951 compiler process was killed, which points to memory exhaustion during a batched build, not a code error.",
+    "reasoning": "The log shows 'Killed signal terminated program f951' on two unrelated MPAS files (ocean core interface and seaice core interface structs). That is a compiler OOM or system kill, with no Fortran syntax or type error. The onset range includes #9261 'Require more mem for pm batch builds' and #9276 'For perlmutter, disable batched builds', which confirm that pm builds were running out of memory in this window. The tracker's 'intermittent' label is close, but the cause is resource exhaustion. #9208 does not explain a killed compiler, and its diff shows no compile error.",
+    "fix": "Rerun after the pm memory and batching changes (#9261, #9276) are in the tested build. If kills continue, reduce build parallelism or raise the memory request for pm-cpu builds.",
+    "check": "Check the scheduler or node logs for an OOM kill at the 2026-12-05 22:28 build time. Confirm whether #9261 and #9276 were included in this build.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [
+     "#9208"
+    ],
+    "reviewed_at": "2026-12-07T17:39:21+00:00",
+    "usage": {
+     "input_tokens": 8221,
+     "output_tokens": 423
+    },
+    "cached": false
+   }
   },
   {
    "type": "intermittent",
@@ -50633,7 +51416,26 @@
    "log_paths": [
     "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PEM.T62_oQU240.GOMEGA-IAF.pm-cpu_gnu.C.JNextDeveloper20261205_221026/bld/e3sm.bldlog.261205-222957"
    ],
-   "n": 1
+   "n": 1,
+   "review": {
+    "verdict": "partly",
+    "cause": "resource",
+    "culprit": null,
+    "confidence": "medium",
+    "summary": "The pm-cpu gnu build of OmegaLib fails because the OS killed g++-14 (cc1plus) while compiling omega/src/analysis/operators/Ops.cpp, which points to memory exhaustion rather than a flaky test.",
+    "reasoning": "The log digest classifies the failure as compiler-killed: 'g++-14: fatal error: Killed signal terminated program cc1plus' on Ops.cpp.o, which is the usual out-of-memory kill signature. The alternating history (FFPFFPFF) fits a build that only sometimes exceeds memory, depending on parallel compile load on the node. None of the listed changes (a CI workflow, an EAMxx COSP port, EAMxx time-step subcycling) touch Omega or this file. 'Intermittent' is the right shape, but 'resource' is the more specific cause.",
+    "fix": "Reduce build parallelism or raise the memory available for the pm-cpu build. Check whether Ops.cpp is a heavy template/Kokkos translation unit, then rerun the build.",
+    "check": "Check the build node's memory use or OOM-kill messages (e.g. dmesg or the scheduler's job accounting) and the make -j level. Also check whether Ops.cpp was added or changed recently, since the first failure may predate this window.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [],
+    "reviewed_at": "2026-12-07T17:39:22+00:00",
+    "usage": {
+     "input_tokens": 1839,
+     "output_tokens": 473
+    },
+    "cached": false
+   }
   },
   {
    "type": "intermittent",
@@ -50665,7 +51467,26 @@
    "log_paths": [
     "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PEM_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-DISMF.pm-cpu_gnu.C.JNextDeveloper20261205_221026/bld/e3sm.bldlog.261205-223008"
    ],
-   "n": 1
+   "n": 1,
+   "review": {
+    "verdict": "partly",
+    "cause": "resource",
+    "culprit": null,
+    "confidence": "medium",
+    "summary": "The gnu build on pm-cpu fails because gfortran's f951 compiler process was killed (likely out of memory) while compiling MPAS ocean and sea-ice interface files.",
+    "reasoning": "The log class is compiler-killed, and f951 'Killed signal terminated program' is the usual sign of an OOM kill. It hit two separate MPAS files in the same build, which fits memory pressure rather than a code error. The onset range holds #9261 (more memory for pm batch builds) and #9276 (disable batched builds on perlmutter), both about build resources on this machine. The fail/pass history (FFPFFFFF) shows the failure is not tied to a single code change, but 'intermittent' hides the real cause, which is resource exhaustion.",
+    "fix": "Rerun the build to confirm. Check whether #9261 and #9276 are in the tested tree and whether pm-cpu batched builds still run in parallel with too little memory. Reduce build parallelism or raise the memory request if needed.",
+    "check": "Check the Slurm job or node memory usage and OOM messages for the build time, and compare against the dates when #9261 and #9276 merged.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [],
+    "reviewed_at": "2026-12-07T17:39:21+00:00",
+    "usage": {
+     "input_tokens": 2471,
+     "output_tokens": 414
+    },
+    "cached": false
+   }
   },
   {
    "type": "intermittent",
@@ -50697,7 +51518,28 @@
    "log_paths": [
     "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PEM_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.pm-cpu_gnu.C.JNextDeveloper20261205_221026/bld/e3sm.bldlog.261205-223004"
    ],
-   "n": 1
+   "n": 1,
+   "review": {
+    "verdict": "partly",
+    "cause": "resource",
+    "culprit": null,
+    "confidence": "medium",
+    "summary": "The pm-cpu gnu build of the MPAS ocean and sea-ice sources fails because gfortran (f951) was killed, which points to running out of memory during compilation.",
+    "reasoning": "The log shows \"Killed signal terminated program f951\" on two unrelated MPAS files (ocn core interface and seaice core interface structs). Those are not syntax errors and no compiler diagnostics appear, so the system killed the compiler, most likely the OOM killer. Onset-range changes #9261 (\"Require more mem for pm batch builds\") and #9276 (\"disable batched builds\") both concern pm build memory, which supports this. The timeline FFPFFFFF is mostly failing, so \"intermittent\" fits poorly. #9208 would cause compile errors, not a kill, and it passes on mappy.",
+    "fix": "Rerun on pm-cpu with the memory and batched-build changes (#9261, #9276) in place. If the kills persist, reduce build parallelism or raise the build memory limit for MPAS targets.",
+    "check": "Look in the build node's job or scheduler logs for OOM kill messages around 2026-12-05 22:30. Check whether #9261 and #9276 are in the failing build's commit.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [
+     "#9208"
+    ],
+    "reviewed_at": "2026-12-07T17:39:22+00:00",
+    "usage": {
+     "input_tokens": 8396,
+     "output_tokens": 443
+    },
+    "cached": false
+   }
   },
   {
    "type": "intermittent",
@@ -50729,7 +51571,26 @@
    "log_paths": [
     "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PEM_Ln9.TL319_EC30to60E2r2.COMEGA-JRA1p5.pm-cpu_gnu.omega-jra_1958.C.JNextDeveloper20261205_221026/bld/e3sm.bldlog.261205-223836"
    ],
-   "n": 1
+   "n": 1,
+   "review": {
+    "verdict": "partly",
+    "cause": "resource",
+    "culprit": null,
+    "confidence": "medium",
+    "summary": "The Omega library build on pm-cpu fails because the g++-14 compiler process (cc1plus) was killed while compiling omega/src/analysis/operators/Ops.cpp.",
+    "reasoning": "The log shows 'Killed signal terminated program cc1plus' while compiling Ops.cpp.o. That is the signature of the system killing the process, usually from running out of memory, and not a compile error in the code. The timeline FFPFFPFF with no change tied to Omega fits an environment or load effect. The listed changes (CI matrix, EAMxx COSP, eamxx subcycling) do not touch Omega. 'Intermittent' is close, but 'resource' names the mechanism more precisely.",
+    "fix": "Rerun the test. If it recurs, lower build parallelism or give the build more memory on pm-cpu. If Ops.cpp is memory-heavy to compile, look at that file.",
+    "check": "Check the node's memory or OOM-killer messages and the build parallelism (-j) for this build. Check whether other builds that compile Omega are killed at the same file.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [],
+    "reviewed_at": "2026-12-07T17:39:24+00:00",
+    "usage": {
+     "input_tokens": 1927,
+     "output_tokens": 396
+    },
+    "cached": false
+   }
   },
   {
    "type": "intermittent",
@@ -50761,7 +51622,26 @@
    "log_paths": [
     "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-DISMF.pm-cpu_gnu.C.JNextDeveloper20261205_221026/bld/e3sm.bldlog.261205-223010"
    ],
-   "n": 1
+   "n": 1,
+   "review": {
+    "verdict": "partly",
+    "cause": "resource",
+    "culprit": null,
+    "confidence": "medium",
+    "summary": "The gfortran compiler process (f951) was killed by a signal while compiling MPAS ocean and sea-ice interface files on pm-cpu, so the build ran out of resources.",
+    "reasoning": "The log digest classifies the failure as compiler-killed: \"Killed signal terminated program f951\" appears on several unrelated MPAS files (ocn and ice core interfaces). A kill signal is typical of out-of-memory or node limits, not a source error. The history FFPFFPFF with no compile diagnostics and no candidate change touching MPAS ocean or sea-ice points to the environment, not code. The tracker's \"no culprit\" is right, but \"intermittent\" is less precise than \"resource\".",
+    "fix": "Rerun the build. If it recurs, reduce build parallelism (fewer make jobs) or check memory on the pm-cpu build node, and check whether the scheduler or OOM killer terminated the job.",
+    "check": "Look for OOM or killed-process messages in the build node and scheduler logs for the 2026-12-05 22:30 build. Also check whether other builds ran concurrently on the same node.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [],
+    "reviewed_at": "2026-12-07T17:39:25+00:00",
+    "usage": {
+     "input_tokens": 2250,
+     "output_tokens": 413
+    },
+    "cached": false
+   }
   },
   {
    "type": "intermittent",
@@ -50793,7 +51673,28 @@
    "log_paths": [
     "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.pm-cpu_gnu.C.JNextDeveloper20261205_221026/bld/e3sm.bldlog.261205-223015"
    ],
-   "n": 1
+   "n": 1,
+   "review": {
+    "verdict": "partly",
+    "cause": "resource",
+    "culprit": null,
+    "confidence": "medium",
+    "summary": "The pm-cpu gnu build of the MPAS ocean and sea-ice core interface files fails because gfortran's f951 was killed, which points to out-of-memory during the build.",
+    "reasoning": "The log class is compiler-killed: \"Killed signal terminated program f951\" on two files (mpas_ocn_core_interface.f90 and mpas_seaice_core_interface_structs.f90), with no Fortran syntax or type errors. The timeline FFPFFFFF has a pass in the middle, which fits a load-dependent failure rather than a code break. #9208 is in the range, but it passes on mappy and the log shows no compile error. Range commits #9261 (\"Require more mem for pm batch builds\") and #9276 (\"disable batched builds\") concern pm build memory. This is a resource problem, not a random intermittent one.",
+    "fix": "Rerun the build. If it recurs, give pm-cpu builds more memory or lower build parallelism, and check whether #9261 and #9276 have reached the tested next branch.",
+    "check": "Look in the build log and Slurm/OOM records for the node's memory at the time of the kill. Check whether the other failing builds were batched, and whether the failure stops after #9261 and #9276.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [
+     "#9208"
+    ],
+    "reviewed_at": "2026-12-07T17:39:27+00:00",
+    "usage": {
+     "input_tokens": 8392,
+     "output_tokens": 444
+    },
+    "cached": false
+   }
   },
   {
    "type": "intermittent",
@@ -50825,7 +51726,28 @@
    "log_paths": [
     "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_D_Ld1.TL319_IcoswISC30E3r5.GMPAS-JRA1p5-DIB-PISMF.pm-cpu_gnu.mpaso-jra_1958.C.JNextDeveloper20261205_221026/bld/e3sm.bldlog.261205-222648"
    ],
-   "n": 1
+   "n": 1,
+   "review": {
+    "verdict": "disagree",
+    "cause": "code",
+    "culprit": "#9208",
+    "confidence": "medium",
+    "summary": "The MPAS-Ocean build fails to compile mpas_ocn_core_interface.f90 on pm-cpu after the shared-constants change in #9208.",
+    "reasoning": "The failure is a deterministic compile error (code=1) in the ocean core (core_ocean/driver/mpas_ocn_core_interface.f90.o), and it fails on every day after onset on 2026-12-03 except one pass in the history. #9208, merged 2026-12-03 inside the onset range, rewrites MPAS-Ocean to use shr_const_mod and edits the mpas-ocean Makefile dependencies (mpas_ocn_mesh.o now depends on mpas_ocn_constants.o), and it removes registry options. That makes a missing module dependency or a stale reference to a removed config option plausible. The intermittent label is weak because a compile error is not a typical flake. The single pass could be explained by a build-order race, as with the Makefile dependency or Omega's build-system race fixed in #9268, or by a batch-build or memory change (#9261, #9276). The mappy pass counts against #9208, though it may use different build ordering.",
+    "fix": "Read the e3sm.bldlog to find the actual Fortran error (the first error before the FAILED line). Then fix the missing use or dependency, or the removed config reference, in mpas-ocean. A likely place is the module dependencies in the Makefile.",
+    "check": "Open the pm-cpu e3sm.bldlog.261205-222648 and look for the first 'Error:' line for mpas_ocn_core_interface.f90. Check whether it mentions the constants module or a removed config_* variable.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [
+     "#9208"
+    ],
+    "reviewed_at": "2026-12-07T17:39:27+00:00",
+    "usage": {
+     "input_tokens": 8169,
+     "output_tokens": 579
+    },
+    "cached": false
+   }
   },
   {
    "type": "intermittent",
@@ -50857,7 +51779,26 @@
    "log_paths": [
     "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.pm-cpu_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.C.JNextIntegration20261205_190534/run/e3sm.log.62730547.261206-133556"
    ],
-   "n": 1
+   "n": 1,
+   "review": {
+    "verdict": "disagree",
+    "cause": "suspected",
+    "culprit": null,
+    "confidence": "low",
+    "summary": "ERS_D land test aborts in ELM column water balance check (BalanceCheckMod.F90:794) with NaN forcing from datm, which is a deterministic-looking model error rather than a clear flake.",
+    "reasoning": "The failure is an ELM ENDRUN in colwaterbalancecheck, and the datm log shows max values NaN. This is a numerical or science error, not a machine or MPI fault; the MPI errors are follow-on aborts from other ranks. The history FFPFFFFF shows only one pass, so it has mostly failed, and calling it intermittent is weak. None of the listed changes (mostly EAMxx, Homme, build system) obviously touches ELM, datm or the water balance, so no culprit can be named.",
+    "fix": "Inspect the e3sm.log for the water balance error details (column, imbalance size) and the datm NaN source. Check whether the commits in the range changed ELM, datm or mapping/input data for this grid and compset. Rerun once to see if it reproduces.",
+    "check": "Compare the passing 2026-12-02 and failing 2026-12-03 runs for ELM/datm/driver changes. Check the datm forcing NaN and whether the failure is reproducible with the same build.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [],
+    "reviewed_at": "2026-12-07T17:39:29+00:00",
+    "usage": {
+     "input_tokens": 2878,
+     "output_tokens": 441
+    },
+    "cached": false
+   }
   },
   {
    "type": "intermittent",
@@ -50889,7 +51830,26 @@
    "log_paths": [
     "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JNextIntegration20261205_190534/run/e3sm.log.62730545.261206-133042"
    ],
-   "n": 1
+   "n": 1,
+   "review": {
+    "verdict": "disagree",
+    "cause": "suspected",
+    "culprit": null,
+    "confidence": "low",
+    "summary": "ERS_D I1850WCCNPPHSWFMCROP aborts in ELM's BalanceCheckMod (soil water balance error) at the first model date, so it is a land-model science/code failure, not a flaky one.",
+    "reasoning": "The abort is a deterministic ELM balance-check ENDRUN (BalanceCheckMod.F90:794, colwaterbalancech called from elm_driver), with a 'soil balance error' warning; the MPI errors are only follow-on aborts. The history FFPFFFFF is mostly failing, with one pass, so 'intermittent' is a weak fit. None of the listed onset-range changes obviously touches ELM (they are EAMxx, Homme, Omega, ZM and build changes), so no culprit can be named. A pass on 12-02 could still reflect a nondeterministic water-balance violation in a debug build.",
+    "fix": "Inspect the full e3sm.log for the soil balance error details (column, magnitude). Check the 45 commits in the range for ELM, coupling or data-input changes. Rerun to see whether it reproduces.",
+    "check": "Run git log on the range for ELM and driver files; compare with the 12-02 passing run and with other failures in this test's history.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [],
+    "reviewed_at": "2026-12-07T17:39:30+00:00",
+    "usage": {
+     "input_tokens": 2834,
+     "output_tokens": 442
+    },
+    "cached": false
+   }
   },
   {
    "type": "intermittent",
@@ -50921,7 +51881,30 @@
    "log_paths": [
     "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.pm-cpu_intel.allactive-wcprodssp.C.JNextIntegration20261205_190534/run/e3sm.log.62734292.261206-125326"
    ],
-   "n": 1
+   "n": 1,
+   "review": {
+    "verdict": "disagree",
+    "cause": "suspected",
+    "culprit": "#9208",
+    "confidence": "low",
+    "summary": "The run aborts with a floating divide by zero in mpas_sphere_angle during MPAS-Ocean initialization (tracer advection derivative setup), which looks like a code failure rather than flakiness.",
+    "reasoning": "The traceback is deterministic and sits inside MPAS-Ocean (computederivtwo -> mpas_sphere_angle, called from ocn_core_init). The history FFPPPFFF is a transitional pattern (the fail-then-pass-then-fail run can also come from the changing next branch), not proof of randomness. #9208 changes shared physical constants and the Earth radius across MPAS-Ocean and the framework, and moves initial conditions to a new-radius version, which plausibly produces a zero-length geometry on this mesh. #8047 also touches mpas-ocean, but its diff shown concerns land-ice flux modes, not geometry. The suspects all pass on chrysalis, which weakens the case for each of them; a machine-specific input or a pm-cpu intel difference is also possible.",
+    "fix": "Rerun the test to see whether it fails again, and check whether the ocean initial-condition file or mesh used for IcoswISC30E3r5 on pm-cpu matches the radius that #9208 expects. Compare with the chrysalis run, and verify that the pm-cpu inputdata is up to date.",
+    "check": "Look at mpas_geometry_utils.f90 line 74 (mpas_sphere_angle) and the sphere_radius/mesh files for IcoswISC30E3r5 on pm-cpu. Check whether the test passes on pm-cpu with #9208 reverted.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [
+     "#8047",
+     "#9208",
+     "#9271"
+    ],
+    "reviewed_at": "2026-12-07T17:39:31+00:00",
+    "usage": {
+     "input_tokens": 12348,
+     "output_tokens": 577
+    },
+    "cached": false
+   }
   },
   {
    "type": "intermittent",
@@ -50953,7 +51936,28 @@
    "log_paths": [
     "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_D_Ld1.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.pm-cpu_intel.C.JNextIntegration20261205_190534/bld/e3sm.bldlog.261205-193748"
    ],
-   "n": 1
+   "n": 1,
+   "review": {
+    "verdict": "agree",
+    "cause": "resource",
+    "culprit": null,
+    "confidence": "medium",
+    "summary": "The link step of e3sm.exe on pm-cpu was killed by a signal (ifx/ld terminated by kill signal), which looks like a build resource problem, not a code error.",
+    "reasoning": "The only error is 'ld ... terminated by kill signal' with no compile errors, which points to the linker being killed, typically from running out of memory. The timeline FFPFFFFF shows the test passing and failing without a matching change. The suspect #8799 touches only EAMxx MAM emissions code, which is not built in this OMEGA compset and produced no compiler error. Changes #9261 'Require more mem for pm batch builds' and #9276 'disable batched builds' in the onset range suggest known memory pressure on pm builds. The tracker's 'intermittent' label is close, but 'resource' fits better.",
+    "fix": "Rerun the build. Check that the memory increase from #9261 and the batching change from #9276 are in effect for this build. Look for OOM or kill messages in the node's job logs.",
+    "check": "Check the Slurm/node logs for an OOM kill at 2026-12-05 19:37 and whether the build ran in a batched, memory-constrained job.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [
+     "#8799"
+    ],
+    "reviewed_at": "2026-12-07T17:39:32+00:00",
+    "usage": {
+     "input_tokens": 3895,
+     "output_tokens": 418
+    },
+    "cached": false
+   }
   },
   {
    "type": "preexisting",
@@ -51002,7 +52006,26 @@
     "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ln22.ne30_ne30.F2010-SCREAMv1.pm-cpu_gnu.eamxx-internal_diagnostics_level--eamxx-output-preset-3.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215316",
     "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ln22.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-preset-4.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215317"
    ],
-   "n": 14
+   "n": 14,
+   "review": {
+    "verdict": "partly",
+    "cause": "resource",
+    "culprit": null,
+    "confidence": "low",
+    "summary": "A mix of baseline diffs, run time-outs and compiler kills fail on every report of this build; 'preexisting' fits only the diff/timeout members, while the build failures look like memory kills.",
+    "reasoning": "All 8 timeline entries fail, so no onset or culprit can be named and 'preexisting' is plausible for the group overall. However, the build example shows 'g++-14: fatal error: Killed signal terminated program cc1plus' while compiling field_sync.cpp.o, which points to the compiler being killed for memory, not to a code change. The timeout run only reached model date 00010109 before the step was cancelled for time limit, which suggests slow or oversubscribed nodes or too short a limit. The baseline diff in cpl may be a separate, older problem. These are different causes lumped into one group.",
+    "fix": "Split the group by failure kind. Rebuild the build-kind tests with lower parallelism or more memory. Check the time limit and node performance for the timeouts. Compare the cpl baseline diffs against the baseline and bless them if they come from a known non-BFB change.",
+    "check": "Check the build log memory/OOM messages on pm-cpu, the wallclock settings of the timed-out runs, and when the cpl baseline last matched.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [],
+    "reviewed_at": "2026-12-07T17:38:43+00:00",
+    "usage": {
+     "input_tokens": 3042,
+     "output_tokens": 451
+    },
+    "cached": false
+   }
   },
   {
    "type": "preexisting",
@@ -51046,7 +52069,26 @@
     "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Lh4.ne4_ne4.F2010-SCREAMv1.pm-cpu_nvidia.eamxx-output-preset-1--eamxx-fixer_debug_output.JNextDeveloper20261205_205622/bld/e3sm.bldlog.261205-212441",
     "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Lh4.ne4pg2_ne4pg2.F2010-SCREAMv1.pm-cpu_nvidia.eamxx-output-preset-1--eamxx-output-prod.JNextDeveloper20261205_205622/bld/e3sm.bldlog.261205-213213"
    ],
-   "n": 12
+   "n": 12,
+   "review": {
+    "verdict": "partly",
+    "cause": "preexisting",
+    "culprit": null,
+    "confidence": "low",
+    "summary": "All 12 nvidia builds on pm-cpu fail in the build phase, with at least three different errors: missing METIS_ROOT in OMEGA buildlib, a spio sharedlib build failure, and nvc++ killed by signal 9 in EAMxx.",
+    "reasoning": "The history is FFFFFFFF with no passing day, so no onset range or candidate change exists and 'preexisting' is the only supportable label. However, the group is not one cause. The KeyError 'METIS_ROOT' in buildlib_cmake points to a missing environment variable for the OMEGA build, which looks like a machine or config issue. The nvcpfe 'terminated by signal 9' errors in EAMxx look like out-of-memory kills (resource). The spio failure has no visible error text.",
+    "fix": "Split the group. Check that the pm-cpu nvidia module and env setup defines METIS_ROOT for OMEGA. Reduce build parallelism or give the EAMxx compile more memory. Read the full spio.bldlog for the spio error.",
+    "check": "Open spio.bldlog.261205-205936 and the e3sm.bldlog files. Look for OOM kills on the build node, and check whether METIS_ROOT is set in the machine config for nvidia.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [],
+    "reviewed_at": "2026-12-07T17:38:45+00:00",
+    "usage": {
+     "input_tokens": 3110,
+     "output_tokens": 453
+    },
+    "cached": false
+   }
   },
   {
    "type": "preexisting",
@@ -51083,7 +52125,26 @@
     "/lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.aurora_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.JNextIntegration20261204_085648/run/e3sm.log.9159786.261204-091328",
     "/lus/flare/projects/E3SM_Dec/azamat/scratch/ERS_Vmct.ne30pg2_f09_oEC60to30v3.SSP245_ZATM_BGC.aurora_intel.JNextIntegration20261204_085648/bld/e3sm.bldlog.261204-085927"
    ],
-   "n": 3
+   "n": 3,
+   "review": {
+    "verdict": "agree",
+    "cause": "preexisting",
+    "culprit": null,
+    "confidence": "medium",
+    "summary": "Two ELM runs abort in a column water balance check, and one build fails because Boost headers are missing, all failing in every report since before the window.",
+    "reasoning": "The timeline is FFFFFFFF with no passing day and no onset range or suspects, so no change can be tied to the failures. The build failure ('boost/iostreams/filtering_stream.hpp' file not found in gcam/iac) points to a missing Boost on aurora, which is an environment problem and not a code regression. The ELM abort comes from a water balance check (BalanceCheckMod.F90:794) at model date 0001-01-01. This is a separate, long-standing failure. The tracker's 'preexisting' label fits all three, but the build failure may more precisely be a machine/environment issue.",
+    "fix": "Make Boost available to the aurora intel build, via a module or include path for the gcam/iac C++ code. Separately, investigate the ELM column water balance error in the I1850 GSW/WC CNPPHS cases, starting with the first failing day.",
+    "check": "Run with --ref on an older date to find when these tests last passed. Check whether the aurora module environment for this build includes Boost.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [],
+    "reviewed_at": "2026-12-07T17:38:58+00:00",
+    "usage": {
+     "input_tokens": 3638,
+     "output_tokens": 415
+    },
+    "cached": false
+   }
   },
   {
    "type": "preexisting",
@@ -51119,7 +52180,31 @@
     "/eagle/E3SMinput/azamat/scratch/polaris/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.polaris_gnu.JNextIntegration20261204_070806/run/case2run/e3sm.log.7949331.261204-163720",
     "/lus/flare/projects/E3SM_Dec/azamat/scratch/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.aurora_intel.JNextIntegration20261204_085648/run/case2run/e3sm.log.9159781.261204-094111"
    ],
-   "n": 2
+   "n": 2,
+   "review": {
+    "verdict": "uncertain",
+    "cause": "suspected",
+    "culprit": null,
+    "confidence": "low",
+    "summary": "PEM_D_Ld3 WCYCLXX1850NS-OMEGA hangs/gets killed at the atm-to-cpl exchange (component_exch_mo) on aurora and polaris, starting 2026-12-05, with no rank reporting an error.",
+    "reasoning": "The timeline shows passes through 12-04 on both machines, so 'preexisting' contradicts the data; the tracker's own note that mappy and pm-cpu failed earlier suggests a cause that predates these two machines' onsets, but does not show that these runs failed before 12-05. The log has no error message, only ranks stuck in MPI (sched_yield) in component_exch_mo, which looks like a hang or a crash in another component that was not logged. #9143 changed the WCYCLXX1850NS-OMEGA compset definition (removed SCREAM%BETA) and #9177 changed EAMxx views (non-BFB for EAMxx/OMEGA cases). Both are plausible but unproven, and the same test passes on chrysalis with them included.",
+    "fix": "Find the first failing day on mappy and pm-cpu, then compare it with the aurora/polaris onset. Inspect the atm and cpl logs for the first rank that stopped. Rerun with the compset before and after #9143 and #9177.",
+    "check": "Check whether the test passed on chrysalis only because of different settings, and look at the atm.log tail for the point where the ranks stopped.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [
+     "#8799",
+     "#9143",
+     "#9208",
+     "#9177"
+    ],
+    "reviewed_at": "2026-12-07T17:39:34+00:00",
+    "usage": {
+     "input_tokens": 11927,
+     "output_tokens": 512
+    },
+    "cached": false
+   }
   },
   {
    "type": "preexisting",
@@ -51150,7 +52235,26 @@
    "evidence": [],
    "against": [],
    "log_paths": [],
-   "n": 2
+   "n": 2,
+   "review": {
+    "verdict": "agree",
+    "cause": "preexisting",
+    "culprit": null,
+    "confidence": "medium",
+    "summary": "Both ERP tests fail at CREATE_NEWCASE because the testmods 'condidiag_dcape' and 'condidiag_rhi' cannot be found, and they have failed in every report in the window.",
+    "reasoning": "The timeline is FFFFFFFF with no passing run, so no onset commit exists in the window and none can be blamed. The log shows 'Could not locate testmod' for both tests in the CREATE_NEWCASE phase. This is a test-configuration problem: the testmod directories are missing or misnamed relative to the test definitions. It has been failing since before the window.",
+    "fix": "Check whether eam/condidiag_dcape and condidiag_rhi testmods exist under the EAM testmods directory. Either add them or correct the test names in the e3sm_extra_coverage suite definition.",
+    "check": "Search the repo for the condidiag_dcape and condidiag_rhi testmods directories and for where the test suite references them. Use git log on those paths to see when they were removed or renamed.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [],
+    "reviewed_at": "2026-12-07T17:38:57+00:00",
+    "usage": {
+     "input_tokens": 1556,
+     "output_tokens": 368
+    },
+    "cached": false
+   }
   },
   {
    "type": "preexisting",
@@ -51184,7 +52288,26 @@
     "/eagle/E3SMinput/azamat/scratch/polaris/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.polaris_gnu.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.JNextIntegration20261204_070806/run/e3sm.log.7947792.261204-072415",
     "/eagle/E3SMinput/azamat/scratch/polaris/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.polaris_gnu.elm-elm_wc_I1850WCCNPPHSWFMCROP.JNextIntegration20261204_070806/run/e3sm.log.7947838.261204-075205"
    ],
-   "n": 2
+   "n": 2,
+   "review": {
+    "verdict": "agree",
+    "cause": "preexisting",
+    "culprit": null,
+    "confidence": "medium",
+    "summary": "Two ELM ERS_D I1850 CNPPHS crop tests abort in ColWaterBalanceCheck (BalanceCheckMod.F90:794) on polaris gnu, and have failed on every report since 2026-11-30.",
+    "reasoning": "The timeline is FFFFFFFF with no passing run and no onset range, so no change can be tied to the failure. The abort is an ELM water balance check error in the land model, raised from elm_drv. This points to a model or science problem that predates the window rather than a machine problem. The cause of the water balance violation is not identified.",
+    "fix": "Read the water balance error details in the ELM log (column, imbalance size) and find the first failing day with an earlier --ref. Then check the land changes merged around 2026-11-30.",
+    "check": "Search e3sm.log and lnd.log for the water balance error message and the column index. Check whether the same compsets fail on other machines or compilers.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [],
+    "reviewed_at": "2026-12-07T17:39:01+00:00",
+    "usage": {
+     "input_tokens": 2437,
+     "output_tokens": 340
+    },
+    "cached": false
+   }
   },
   {
    "type": "preexisting",
@@ -51218,7 +52341,26 @@
     "/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.chrysalis_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.C.JMasterIntegration20261207_035639/run/e3sm.log.1342533.261207-044648",
     "/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.chrysalis_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JMasterIntegration20261207_035639/run/e3sm.log.1342532.261207-044625"
    ],
-   "n": 2
+   "n": 2,
+   "review": {
+    "verdict": "agree",
+    "cause": "preexisting",
+    "culprit": null,
+    "confidence": "medium",
+    "summary": "Two ERS_D ELM CNP-crop tests abort at runtime: the water balance check in ColWaterBalanceCh calls endrun_globalindex from a threaded region, and get_proc_bounds then aborts.",
+    "reasoning": "All 8 reports in the history fail (FFFFFFFF), so there is no passing baseline and no onset range or candidate change. The traceback shows the real problem is hidden behind a column water balance error (BalanceCheckMod.F90:794). The reporting routine, endrun_globalindex, calls get_proc_bounds inside an OpenMP region, which triggers the abort. The failure is therefore not a machine or input issue, and it predates the window.",
+    "fix": "Find the underlying water balance error in ColWaterBalanceCh for these CNP crop configs, which is the real failure. Also fix the endrun_globalindex path so it does not call get_proc_bounds from a threaded region. Then check an earlier date (--ref) to find when it started.",
+    "check": "Open the e3sm.log and the lnd log to read the water balance error message before the abort. Run an earlier dashboard date to find the first failing day.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [],
+    "reviewed_at": "2026-12-07T17:39:01+00:00",
+    "usage": {
+     "input_tokens": 2275,
+     "output_tokens": 415
+    },
+    "cached": false
+   }
   },
   {
    "type": "preexisting",
@@ -51252,7 +52394,26 @@
     "/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.chrysalis_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP.C.JNextIntegration20261206_233653/run/e3sm.log.1342301.261207-000559",
     "/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.chrysalis_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP.C.JNextIntegration20261206_233653/run/e3sm.log.1342292.261206-235732"
    ],
-   "n": 2
+   "n": 2,
+   "review": {
+    "verdict": "agree",
+    "cause": "preexisting",
+    "culprit": null,
+    "confidence": "medium",
+    "summary": "Two ELM ERS_D runs abort in ColWaterBalanceCheck when the water balance error handler calls get_proc_bounds from inside a threaded region; the failures predate the history window.",
+    "reasoning": "All 8 reports in the timeline fail (FFFFFFFF) with no passing run, so there is no onset range and no candidate change to name. The traceback shows endrun_globalindex called from colwaterbalancech (BalanceCheckMod.F90) inside an OpenMP region, which means a water balance check failed first and the abort path itself is a threaded-region error. The run aborts at the first model date (00010101), so the water balance error appears at startup in these CNP/crop compsets. The tracker's preexisting classification fits, but the underlying cause is unexplained.",
+    "fix": "Rerun with threading off or in a non-threaded region to expose the real water balance error message. Then find which ELM change introduced the imbalance. Compare against an older dashboard day to find when it began.",
+    "check": "Look at the e3sm.log and the elm log for the water balance error text before the abort, and check earlier days for the last passing run of these two tests.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [],
+    "reviewed_at": "2026-12-07T17:39:01+00:00",
+    "usage": {
+     "input_tokens": 2274,
+     "output_tokens": 411
+    },
+    "cached": false
+   }
   },
   {
    "type": "preexisting",
@@ -51286,7 +52447,26 @@
     "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PFS_P16384.T62_RRSwISC6to18E3r5.GMPAS-IAF.pm-cpu_intel.bench-gmpas_noio.C.JNextBench_hires_tiny20261115_015122/run/e3sm.log.61334495.261115-210851",
     "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PFS_P16384.ne120pg2_r025_RRSwISC6to18E3r5.F2010.pm-cpu_intel.eam-bench-noio.C.JNextBench_hires_tiny20261115_015122/run/e3sm.log.61334642.261115-210849"
    ],
-   "n": 2
+   "n": 2,
+   "review": {
+    "verdict": "agree",
+    "cause": "preexisting",
+    "culprit": null,
+    "confidence": "low",
+    "summary": "Two 16384-task PFS benchmark runs on pm-cpu fail at the srun step in every report in the history, so the failure predates the window.",
+    "reasoning": "The timeline is FFFFFFFF with no passing report, so there is no onset range and no candidate change can be tied to the failure. The log digest shows only that the srun command failed, with no error text pointing to code, input or resource causes. 'Preexisting' fits the evidence, but the actual root cause is unknown. The dates are inconsistent (log timestamps 2026-11-15, onset 2026-11-30), which weakens the digest.",
+    "fix": "Open the e3sm.log (and cesm/coupler logs) for the failed runs to find the real error behind the srun failure. Check whether the 128-node job hit a machine, scheduler or memory problem on pm-cpu.",
+    "check": "Read the end of e3sm.log.61334495 and the srun/slurm output for the node-failure, OOM or MPI abort message. Compare against an earlier date with --ref to see when these tests last passed.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [],
+    "reviewed_at": "2026-12-07T17:39:02+00:00",
+    "usage": {
+     "input_tokens": 2164,
+     "output_tokens": 382
+    },
+    "cached": false
+   }
   },
   {
    "type": "preexisting",
@@ -51318,7 +52498,26 @@
    "log_paths": [
     "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PEM_Ld3_D.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.pemod-omp1.JNextSuperbfb20261205_003033/run/case2run/e3sm.log.62676135.261206-025128"
    ],
-   "n": 1
+   "n": 1,
+   "review": {
+    "verdict": "partly",
+    "cause": "unknown",
+    "culprit": null,
+    "confidence": "low",
+    "summary": "PEM_Ld3_D on pm-cpu intel hits the time limit after a SIGSEGV in linoz_data_adv -> tracer_data vert_interp_uci_s, so the failure is a crash and not a plain timeout.",
+    "reasoning": "The failure is real and has been present on all 8 reports, so 'preexisting' is plausible. However, the tracker treats it as a timeout. The log shows 1021+ ranks with SIGSEGV in vert_interp_uci_s (tracer_data.F90) called from linoz_data_adv, and chemini prints f107,f107a = NaN. The time-limit cancel is likely a consequence of the hung or aborting job. No onset range or candidate change exists, so the cause cannot be tied to a PR.",
+    "fix": "Investigate the Linoz data path: check that the linoz/tracer input files and the namelist for this IcoswISC30E3r5 WCYCL1850 case are readable and have valid vertical levels. Rerun the debug build with floating-point traps and bounds checks to locate the bad index in vert_interp_uci_s.",
+    "check": "Compare the earlier first-failure day (2026-11-30) and the atm.log for linoz file reads and the NaN f107 values. Check whether the non-superbfb PEM_Ld3_D case also fails.",
+    "model": "claude-sonnet-5-5",
+    "effort": "low",
+    "candidates": [],
+    "reviewed_at": "2026-12-07T17:39:34+00:00",
+    "usage": {
+     "input_tokens": 2162,
+     "output_tokens": 473
+    },
+    "cached": false
+   }
   },
   {
    "type": "preexisting",
@@ -51348,7 +52547,26 @@
    "evidence": [],
    "against": [],
    "log_paths": [],
-   "n": 1
+   "n": 1,
+   "review": {
+    "verdict": "agree",
+    "cause": "preexisting",
+    "culprit": null,
+    "confidence": "low",
+    "summary": "ERS_Ld3 allactive-landiceBG on chrysalis gnu fails BASELINE COMPARE (cpl, mali differ) and has failed in every report in the window.",
+    "reasoning": "The timeline is FFFFFFFF with no passing report, so no onset range or suspect commits exist. The log shows only a baseline mismatch in cpl and mali, with no build or run error. Preexisting fits the data, but the evidence cannot show whether the baseline is stale after an earlier intended answer change or a real regression. No change can be named.",
+    "fix": "Find the last date this test passed with an earlier --ref. Check whether a non-BFB MALI or coupler change was merged around then. If it was intended, bless the baselines. If not, bisect.",
+    "check": "Compare the cpl and mali diffs against the baseline generation date, and check MALI-related PRs merged shortly before 2026-11-30.",
+    "model": "claude-sonnet-5-5",
+    "effort": "low",
+    "candidates": [],
+    "reviewed_at": "2026-12-07T17:39:36+00:00",
+    "usage": {
+     "input_tokens": 1285,
+     "output_tokens": 335
+    },
+    "cached": false
+   }
   },
   {
    "type": "preexisting",
@@ -51380,7 +52598,26 @@
    "log_paths": [
     "/home/e3sm-jenkins/acme/scratch/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JMasterDeveloper20261206_210920/run/case2run/e3sm.log.2881467.261206-235626"
    ],
-   "n": 1
+   "n": 1,
+   "review": {
+    "verdict": "agree",
+    "cause": "preexisting",
+    "culprit": null,
+    "confidence": "medium",
+    "summary": "PEM_D_Ld3 WCYCLXX1850NS-OMEGA on mappy_gnu hits the Slurm time limit during RUN and has failed in every report in the window.",
+    "reasoning": "The timeline is FFFFFFFF with no passing run, so there is no onset range and no commit can be tied to it. The log shows slurmstepd cancelling the step due to TIME LIMIT, and the coupler had only reached model date 00010102. A debug (D) run of a 3-day test on a slow node could simply exceed the wall limit. The evidence does not rule out a machine or performance problem, but it does not support blaming a code change either.",
+    "fix": "Check whether the test's wall-clock limit is too short for a debug run on mappy. Raise the limit or reduce the test, and look at whether the OMEGA config hangs or is just slow.",
+    "check": "Compare the run time per simulated day against other mappy debug tests, and look at the earlier history for the last passing date.",
+    "model": "claude-sonnet-5-5",
+    "effort": "low",
+    "candidates": [],
+    "reviewed_at": "2026-12-07T17:39:36+00:00",
+    "usage": {
+     "input_tokens": 1622,
+     "output_tokens": 357
+    },
+    "cached": false
+   }
   },
   {
    "type": "preexisting",
@@ -51412,7 +52649,26 @@
    "log_paths": [
     "/home/e3sm-jenkins/acme/scratch/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu.C.JNextDeveloper20261207_010028/run/case2run/e3sm.log.2881567.261207-034720"
    ],
-   "n": 1
+   "n": 1,
+   "review": {
+    "verdict": "agree",
+    "cause": "preexisting",
+    "culprit": null,
+    "confidence": "medium",
+    "summary": "PEM_D_Ld3 WCYCLXX1850NS-OMEGA on mappy_gnu hits the Slurm time limit in RUN and has failed in every report in the history.",
+    "reasoning": "The timeline is FFFFFFFF with no passing report, so there is no onset range and no change can be tied to it. The log shows the step cancelled due to time limit, and the coupler only reached model date 00010102 of a 3-day run. This looks like a slow or hung run, or too small a wallclock, rather than a regression from a specific commit. Whether it is a hang or just slowness cannot be told from the digest.",
+    "fix": "Check whether the run is slow or hung: look at the e3sm.log timing and the last progress lines. If it is only slow, raise the job wallclock or reduce the test. Also check mappy load and the OMEGA compset setup for this PEM_D test.",
+    "check": "Compare e3sm.log and cpl.log timestamps across ranks to see where progress stops; see whether other mappy_gnu tests with a similar run length pass.",
+    "model": "claude-sonnet-5-5",
+    "effort": "low",
+    "candidates": [],
+    "reviewed_at": "2026-12-07T17:39:37+00:00",
+    "usage": {
+     "input_tokens": 1584,
+     "output_tokens": 384
+    },
+    "cached": false
+   }
   },
   {
    "type": "preexisting",
@@ -51442,7 +52698,26 @@
    "evidence": [],
    "against": [],
    "log_paths": [],
-   "n": 1
+   "n": 1,
+   "review": {
+    "verdict": "agree",
+    "cause": "preexisting",
+    "culprit": null,
+    "confidence": "medium",
+    "summary": "ERS_Ld3 WCYCLXX1850NS-OMEGA on pm-cpu gnu fails the baseline compare in the cpl component, and it has failed in every report in the window.",
+    "reasoning": "The timeline is FFFFFFFF with no passing report, so there is no onset range and no candidate change to blame. The only log evidence is a baseline mismatch in cpl. The test is an OMEGA configuration, so it may have no valid baseline at all, but the evidence does not show that. Preexisting is consistent with the data, though the cause is not explained.",
+    "fix": "Check whether a baseline exists for this OMEGA test on pm-cpu. If one does, find the last passing day with --ref and the commits merged then. If the cpl difference is expected, bless it.",
+    "check": "Compare the cpl history files against the baseline and check when the baseline was last generated for this test.",
+    "model": "claude-sonnet-5-5",
+    "effort": "low",
+    "candidates": [],
+    "reviewed_at": "2026-12-07T17:39:37+00:00",
+    "usage": {
+     "input_tokens": 1244,
+     "output_tokens": 326
+    },
+    "cached": false
+   }
   },
   {
    "type": "preexisting",
