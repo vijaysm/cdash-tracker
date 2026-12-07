@@ -7,7 +7,7 @@
   "cdash_url": "https://my.cdash.org",
   "cdash_project": "E3SM",
   "profile": "builtin:e3sm",
-  "generated": "2026-12-07T20:47:57+00:00",
+  "generated": "2026-12-07T21:03:07+00:00",
   "version": "0.15.0",
   "notes": [],
   "api_calls": 875,
@@ -51,15 +51,15 @@
   "review": {
    "model": "claude-sonnet-5-5",
    "groups": 49,
-   "reviewed": 23,
-   "cached": 26,
+   "reviewed": 0,
+   "cached": 49,
    "failed": 0,
    "skipped": 0,
-   "input_tokens": 255206,
-   "output_tokens": 11249,
+   "input_tokens": 0,
+   "output_tokens": 0,
    "efforts": {
-    "low": 5,
-    "medium": 18
+    "low": 0,
+    "medium": 0
    }
   },
   "rerun_url": "https://github.com/vijaysm/cdash-tracker/actions/workflows/daily.yml"
@@ -3790,8 +3790,8 @@
    "n_files": 12,
    "areas": [
     "eamxx",
-    "eam",
-    "homme"
+    "homme",
+    "eam"
    ],
    "sample_files": [
     "components/eamxx/cime_config/eamxx_buildnml.py",
@@ -3889,9 +3889,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9271",
    "n_files": 1,
    "areas": [
-    "eam",
     "eamxx",
-    "homme"
+    "homme",
+    "eam"
    ],
    "sample_files": [
     "components/homme/CMakeLists.txt"
@@ -3952,9 +3952,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9269",
    "n_files": 6,
    "areas": [
-    "eam",
     "eamxx",
-    "homme"
+    "homme",
+    "eam"
    ],
    "sample_files": [
     "components/homme/cmake/machineFiles/cech-bfb.cmake",
@@ -3983,9 +3983,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9262",
    "n_files": 1,
    "areas": [
-    "eam",
     "eamxx",
-    "homme"
+    "homme",
+    "eam"
    ],
    "sample_files": [
     "components/homme/src/share/cxx/utilities/Hash.cpp"
@@ -4012,9 +4012,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9267",
    "n_files": 5,
    "areas": [
-    "eam",
     "eamxx",
-    "homme"
+    "homme",
+    "eam"
    ],
    "sample_files": [
     "components/homme/cmake/HommeMacros.cmake",
@@ -4606,9 +4606,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9258",
    "n_files": 1,
    "areas": [
-    "eam",
     "eamxx",
-    "homme"
+    "homme",
+    "eam"
    ],
    "sample_files": [
     "components/homme/cmake/machineFiles/chrysalis.cmake"
@@ -4659,9 +4659,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9154",
    "n_files": 8,
    "areas": [
-    "eam",
     "eamxx",
-    "homme"
+    "homme",
+    "eam"
    ],
    "sample_files": [
     "components/homme/src/preqx/share/prim_state_mod.F90",
@@ -4694,9 +4694,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9227",
    "n_files": 7,
    "areas": [
-    "eam",
     "eamxx",
-    "homme"
+    "homme",
+    "eam"
    ],
    "sample_files": [
     "components/homme/src/share/compose/cedr_local.cpp",
@@ -4729,8 +4729,8 @@
    "n_files": 16,
    "areas": [
     "eamxx",
-    "eam",
     "homme",
+    "eam",
     "shared infrastructure"
    ],
    "sample_files": [
@@ -41962,12 +41962,12 @@
    ],
    "peers": [
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -42347,12 +42347,12 @@
    ],
    "peers": [
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -42493,12 +42493,12 @@
    ],
    "peers": [
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -43898,12 +43898,12 @@
    ],
    "peers": [
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -44057,13 +44057,13 @@
    "peers": [
     {
      "site": "chrysalis",
-     "day": "2026-12-02",
-     "range": "29181720712f..f2708b1eead2"
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
     },
     {
      "site": "chrysalis",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
+     "day": "2026-12-02",
+     "range": "29181720712f..f2708b1eead2"
     }
    ],
    "cause": {
@@ -44231,6 +44231,11 @@
    ],
    "peers": [
     {
+     "site": "chrysalis",
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
+    },
+    {
      "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
@@ -44239,11 +44244,6 @@
      "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
-    },
-    {
-     "site": "chrysalis",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
     }
    ],
    "cause": {
@@ -44411,14 +44411,14 @@
    ],
    "peers": [
     {
-     "site": "mappy",
-     "day": "2026-12-03",
-     "range": "f2708b1eead2..b6f26158f809"
-    },
-    {
      "site": "chrysalis",
      "day": "2026-12-04",
      "range": "fb1596f32c70..87a98836ef6c"
+    },
+    {
+     "site": "mappy",
+     "day": "2026-12-03",
+     "range": "f2708b1eead2..b6f26158f809"
     },
     {
      "site": "chrysalis",
@@ -44972,12 +44972,12 @@
    ],
    "peers": [
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -45409,12 +45409,12 @@
    ],
    "peers": [
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -45525,12 +45525,12 @@
    ],
    "peers": [
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -46164,12 +46164,12 @@
    ],
    "peers": [
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -47019,12 +47019,12 @@
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "pm-cpu",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "pm-cpu",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -47251,12 +47251,12 @@
    ],
    "peers": [
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -48457,17 +48457,17 @@
    ],
    "peers": [
     {
+     "site": "mappy",
+     "day": "2026-12-03",
+     "range": "f2708b1eead2..b6f26158f809"
+    },
+    {
      "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
      "site": "pm-cpu",
-     "day": "2026-12-03",
-     "range": "f2708b1eead2..b6f26158f809"
-    },
-    {
-     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -54022,12 +54022,12 @@
    ],
    "peers": [
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -54358,12 +54358,12 @@
    ],
    "peers": [
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -54474,12 +54474,12 @@
    ],
    "peers": [
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -54985,12 +54985,12 @@
    ],
    "peers": [
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -55684,12 +55684,12 @@
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "pm-cpu",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "pm-cpu",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -56031,12 +56031,12 @@
    ],
    "peers": [
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -56959,17 +56959,17 @@
    ],
    "peers": [
     {
+     "site": "mappy",
+     "day": "2026-12-03",
+     "range": "f2708b1eead2..b6f26158f809"
+    },
+    {
      "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
      "site": "pm-cpu",
-     "day": "2026-12-03",
-     "range": "f2708b1eead2..b6f26158f809"
-    },
-    {
-     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -58221,7 +58221,7 @@
      "input_tokens": 19977,
      "output_tokens": 563
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -58305,7 +58305,7 @@
      "input_tokens": 17485,
      "output_tokens": 422
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -58441,7 +58441,7 @@
      "input_tokens": 14810,
      "output_tokens": 548
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -58509,7 +58509,7 @@
      "input_tokens": 16903,
      "output_tokens": 592
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -58589,7 +58589,7 @@
      "input_tokens": 14617,
      "output_tokens": 524
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -58652,7 +58652,7 @@
      "input_tokens": 19066,
      "output_tokens": 504
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -58718,7 +58718,7 @@
      "input_tokens": 19860,
      "output_tokens": 554
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -58788,7 +58788,7 @@
      "input_tokens": 14533,
      "output_tokens": 439
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -58905,7 +58905,7 @@
      "input_tokens": 7999,
      "output_tokens": 477
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -59120,7 +59120,7 @@
      "input_tokens": 14537,
      "output_tokens": 538
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -59326,7 +59326,7 @@
      "input_tokens": 12933,
      "output_tokens": 538
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -59388,7 +59388,7 @@
      "input_tokens": 11682,
      "output_tokens": 554
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -59449,7 +59449,7 @@
      "input_tokens": 13028,
      "output_tokens": 454
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -59508,7 +59508,7 @@
      "input_tokens": 10431,
      "output_tokens": 491
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -59806,7 +59806,7 @@
      "input_tokens": 8850,
      "output_tokens": 496
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -59867,7 +59867,7 @@
      "input_tokens": 5951,
      "output_tokens": 489
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -60071,7 +60071,7 @@
      "input_tokens": 1889,
      "output_tokens": 399
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -60179,7 +60179,7 @@
      "input_tokens": 5150,
      "output_tokens": 486
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -60247,7 +60247,7 @@
      "input_tokens": 2783,
      "output_tokens": 374
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -60310,7 +60310,7 @@
      "input_tokens": 2386,
      "output_tokens": 470
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -60367,7 +60367,7 @@
      "input_tokens": 2762,
      "output_tokens": 365
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -61037,7 +61037,7 @@
      "input_tokens": 8817,
      "output_tokens": 466
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -61090,7 +61090,7 @@
      "input_tokens": 8757,
      "output_tokens": 506
     },
-    "cached": false
+    "cached": true
    }
   }
  ]

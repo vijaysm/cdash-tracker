@@ -7,7 +7,7 @@
   "cdash_url": "https://my.cdash.org",
   "cdash_project": "E3SM",
   "profile": "builtin:e3sm",
-  "generated": "2026-12-07T20:50:34+00:00",
+  "generated": "2026-12-07T21:06:01+00:00",
   "version": "0.15.0",
   "notes": [],
   "api_calls": 886,
@@ -50,15 +50,15 @@
   "review": {
    "model": "claude-sonnet-5-5",
    "groups": 50,
-   "reviewed": 16,
-   "cached": 34,
+   "reviewed": 0,
+   "cached": 50,
    "failed": 0,
    "skipped": 0,
-   "input_tokens": 149279,
-   "output_tokens": 7205,
+   "input_tokens": 0,
+   "output_tokens": 0,
    "efforts": {
-    "low": 4,
-    "medium": 12
+    "low": 0,
+    "medium": 0
    }
   },
   "rerun_url": "https://github.com/vijaysm/cdash-tracker/actions/workflows/daily.yml"
@@ -3557,8 +3557,8 @@
    "n_files": 41,
    "areas": [
     "mpas-ocean",
-    "mpas-albany-landice",
-    "mpas-seaice"
+    "mpas-seaice",
+    "mpas-albany-landice"
    ],
    "sample_files": [
     "components/mpas-framework/src/framework/Makefile",
@@ -3682,9 +3682,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9271",
    "n_files": 1,
    "areas": [
-    "eam",
     "eamxx",
-    "homme"
+    "homme",
+    "eam"
    ],
    "sample_files": [
     "components/homme/CMakeLists.txt"
@@ -4069,9 +4069,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9262",
    "n_files": 1,
    "areas": [
-    "eam",
     "eamxx",
-    "homme"
+    "homme",
+    "eam"
    ],
    "sample_files": [
     "components/homme/src/share/cxx/utilities/Hash.cpp"
@@ -4302,8 +4302,8 @@
    "n_files": 12,
    "areas": [
     "eamxx",
-    "eam",
-    "homme"
+    "homme",
+    "eam"
    ],
    "sample_files": [
     "components/eamxx/cime_config/eamxx_buildnml.py",
@@ -4428,9 +4428,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9258",
    "n_files": 1,
    "areas": [
-    "eam",
     "eamxx",
-    "homme"
+    "homme",
+    "eam"
    ],
    "sample_files": [
     "components/homme/cmake/machineFiles/chrysalis.cmake"
@@ -4481,9 +4481,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9154",
    "n_files": 8,
    "areas": [
-    "eam",
     "eamxx",
-    "homme"
+    "homme",
+    "eam"
    ],
    "sample_files": [
     "components/homme/src/preqx/share/prim_state_mod.F90",
@@ -4516,9 +4516,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9227",
    "n_files": 7,
    "areas": [
-    "eam",
     "eamxx",
-    "homme"
+    "homme",
+    "eam"
    ],
    "sample_files": [
     "components/homme/src/share/compose/cedr_local.cpp",
@@ -4553,9 +4553,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9269",
    "n_files": 6,
    "areas": [
-    "eam",
     "eamxx",
-    "homme"
+    "homme",
+    "eam"
    ],
    "sample_files": [
     "components/homme/cmake/machineFiles/cech-bfb.cmake",
@@ -4587,9 +4587,9 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9267",
    "n_files": 5,
    "areas": [
-    "eam",
     "eamxx",
-    "homme"
+    "homme",
+    "eam"
    ],
    "sample_files": [
     "components/homme/cmake/HommeMacros.cmake",
@@ -4620,8 +4620,8 @@
    "n_files": 16,
    "areas": [
     "eamxx",
-    "eam",
     "homme",
+    "eam",
     "shared infrastructure"
    ],
    "sample_files": [
@@ -43045,9 +43045,9 @@
    ],
    "peers": [
     {
-     "site": "chrysalis",
-     "day": "2026-12-02",
-     "range": "29181720712f..f2708b1eead2"
+     "site": "pm-cpu",
+     "day": "2026-12-03",
+     "range": "013cccb20653..f203348d4571"
     },
     {
      "site": "chrysalis",
@@ -43055,9 +43055,9 @@
      "range": "fb1596f32c70..87a98836ef6c"
     },
     {
-     "site": "pm-cpu",
-     "day": "2026-12-03",
-     "range": "013cccb20653..f203348d4571"
+     "site": "chrysalis",
+     "day": "2026-12-02",
+     "range": "29181720712f..f2708b1eead2"
     }
    ],
    "cause": {
@@ -43226,11 +43226,6 @@
    "peers": [
     {
      "site": "chrysalis",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
-    },
-    {
-     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
@@ -43238,6 +43233,11 @@
      "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
+    },
+    {
+     "site": "chrysalis",
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
     }
    ],
    "cause": {
@@ -47834,11 +47834,6 @@
    "peers": [
     {
      "site": "chrysalis",
-     "day": "2026-12-02",
-     "range": "29181720712f..f2708b1eead2"
-    },
-    {
-     "site": "chrysalis",
      "day": "2026-12-04",
      "range": "fb1596f32c70..87a98836ef6c"
     },
@@ -47846,6 +47841,11 @@
      "site": "pm-cpu",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
+    },
+    {
+     "site": "chrysalis",
+     "day": "2026-12-02",
+     "range": "29181720712f..f2708b1eead2"
     }
    ],
    "cause": {
@@ -52706,7 +52706,7 @@
      "input_tokens": 2596,
      "output_tokens": 406
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -52760,7 +52760,7 @@
      "input_tokens": 1770,
      "output_tokens": 444
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -52817,7 +52817,7 @@
      "input_tokens": 7615,
      "output_tokens": 380
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -52873,7 +52873,7 @@
      "input_tokens": 1914,
      "output_tokens": 402
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -52928,7 +52928,7 @@
      "input_tokens": 7548,
      "output_tokens": 389
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -53217,7 +53217,7 @@
      "input_tokens": 16754,
      "output_tokens": 569
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -53422,7 +53422,7 @@
      "input_tokens": 14255,
      "output_tokens": 475
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -53620,7 +53620,7 @@
      "input_tokens": 11957,
      "output_tokens": 504
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -53681,7 +53681,7 @@
      "input_tokens": 14018,
      "output_tokens": 434
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -53741,7 +53741,7 @@
      "input_tokens": 11647,
      "output_tokens": 401
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -54398,7 +54398,7 @@
      "input_tokens": 18971,
      "output_tokens": 552
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -54468,7 +54468,7 @@
      "input_tokens": 15628,
      "output_tokens": 497
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -54528,7 +54528,7 @@
      "input_tokens": 6094,
      "output_tokens": 472
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -54587,7 +54587,7 @@
      "input_tokens": 15432,
      "output_tokens": 494
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -54876,7 +54876,7 @@
      "input_tokens": 1457,
      "output_tokens": 439
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -55058,7 +55058,7 @@
      "input_tokens": 1623,
      "output_tokens": 347
     },
-    "cached": false
+    "cached": true
    }
   },
   {

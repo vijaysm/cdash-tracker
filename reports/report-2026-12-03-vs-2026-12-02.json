@@ -7,7 +7,7 @@
   "cdash_url": "https://my.cdash.org",
   "cdash_project": "E3SM",
   "profile": "builtin:e3sm",
-  "generated": "2026-12-07T20:42:59+00:00",
+  "generated": "2026-12-07T20:57:28+00:00",
   "version": "0.15.0",
   "notes": [],
   "api_calls": 529,
@@ -39,9 +39,9 @@
    "preexisting": 56,
    "expected": 80,
    "machine": 15,
-   "resource": 15,
+   "resource": 24,
    "unknown": 7,
-   "code": 17,
+   "code": 8,
    "intermittent": 1
   },
   "attribution_counts": {
@@ -51,16 +51,16 @@
   },
   "review": {
    "model": "claude-sonnet-5-5",
-   "groups": 43,
-   "reviewed": 32,
-   "cached": 11,
+   "groups": 44,
+   "reviewed": 2,
+   "cached": 42,
    "failed": 0,
    "skipped": 0,
-   "input_tokens": 228999,
-   "output_tokens": 14597,
+   "input_tokens": 23142,
+   "output_tokens": 1012,
    "efforts": {
-    "low": 9,
-    "medium": 23
+    "low": 2,
+    "medium": 0
    }
   },
   "rerun_url": "https://github.com/vijaysm/cdash-tracker/actions/workflows/daily.yml"
@@ -2905,8 +2905,8 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9271",
    "n_files": 1,
    "areas": [
-    "eamxx",
     "eam",
+    "eamxx",
     "homme"
    ],
    "sample_files": [
@@ -3340,8 +3340,8 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9258",
    "n_files": 1,
    "areas": [
-    "eamxx",
     "eam",
+    "eamxx",
     "homme"
    ],
    "sample_files": [
@@ -3393,8 +3393,8 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9154",
    "n_files": 8,
    "areas": [
-    "eamxx",
     "eam",
+    "eamxx",
     "homme"
    ],
    "sample_files": [
@@ -3428,8 +3428,8 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9227",
    "n_files": 7,
    "areas": [
-    "eamxx",
     "eam",
+    "eamxx",
     "homme"
    ],
    "sample_files": [
@@ -19290,11 +19290,11 @@
    "diff_models": [],
    "peers": [],
    "cause": {
-    "type": "code",
-    "label": "Code change",
-    "group": "#9208 xylar: v4 Use shared physical constants in MPAS-Ocean",
-    "why": "Failing since 2026-12-03 (last passed 2026-12-02). #9208 by xylar (xylar:mpaso/use-pcd-constants) is the only change in the onset range that the evidence singles out (high confidence): touches mpas-ocean, mpas-seaice (46 files); its diff mentions oQU120. Test output: \"gfortran-14: fatal error: Killed signal terminated program f951\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ld5.T62_oQU120.CMPASO-NYF.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222114 on pm-cpu.",
-    "action": "Check the build log for the first error. A machine-file or compiler-flag change in the range is the usual cause; reverting it on a test branch confirms quickly. To confirm, revert #9208 on a test branch and rerun this test."
+    "type": "resource",
+    "label": "Build ran out of memory",
+    "group": "compiler killed: mpas_ocn_core_interface.f90",
+    "why": "Failing since 2026-12-03 (last passed 2026-12-02). The compiler was killed while building mpas_ocn_core_interface.f90, usually because the build node ran out of memory. Changes in the onset range that could have made it heavier: #9208 by xylar (xylar:mpaso/use-pcd-constants). Test output: \"gfortran-14: fatal error: Killed signal terminated program f951\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ld5.T62_oQU120.CMPASO-NYF.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222114 on pm-cpu.",
+    "action": "The compiler was killed while compiling a file, usually for lack of memory on the build node. If the same file fails on several machines or compilers, a recent change probably made it much heavier to compile; otherwise reduce build parallelism or raise the build job's memory."
    }
   },
   {
@@ -19415,11 +19415,11 @@
    "diff_models": [],
    "peers": [],
    "cause": {
-    "type": "code",
-    "label": "Code change",
-    "group": "#9208 xylar: v4 Use shared physical constants in MPAS-Ocean",
-    "why": "Failing since 2026-12-03 (last passed 2026-12-02). #9208 by xylar (xylar:mpaso/use-pcd-constants) is the only change in the onset range that the evidence singles out (high confidence): touches mpas-ocean, mpas-seaice (46 files); its diff mentions oQU240wLI. Test output: \"gfortran-14: fatal error: Killed signal terminated program f951\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ld5.T62_oQU240wLI.GMPAS-DIB-IAF-DISMF.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-221817 on pm-cpu.",
-    "action": "Check the build log for the first error. A machine-file or compiler-flag change in the range is the usual cause; reverting it on a test branch confirms quickly. To confirm, revert #9208 on a test branch and rerun this test."
+    "type": "resource",
+    "label": "Build ran out of memory",
+    "group": "compiler killed: mpas_ocn_core_interface.f90",
+    "why": "Failing since 2026-12-03 (last passed 2026-12-02). The compiler was killed while building mpas_ocn_core_interface.f90, usually because the build node ran out of memory. Changes in the onset range that could have made it heavier: #9208 by xylar (xylar:mpaso/use-pcd-constants). Test output: \"gfortran-14: fatal error: Killed signal terminated program f951\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ld5.T62_oQU240wLI.GMPAS-DIB-IAF-DISMF.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-221817 on pm-cpu.",
+    "action": "The compiler was killed while compiling a file, usually for lack of memory on the build node. If the same file fails on several machines or compilers, a recent change probably made it much heavier to compile; otherwise reduce build parallelism or raise the build job's memory."
    }
   },
   {
@@ -19540,11 +19540,11 @@
    "diff_models": [],
    "peers": [],
    "cause": {
-    "type": "code",
-    "label": "Code change",
-    "group": "#9208 xylar: v4 Use shared physical constants in MPAS-Ocean",
-    "why": "Failing since 2026-12-03 (last passed 2026-12-02). #9208 by xylar (xylar:mpaso/use-pcd-constants) is the only change in the onset range that the evidence singles out (high confidence): touches mpas-ocean, mpas-seaice (46 files); its diff mentions oQU240wLI. Test output: \"gfortran-14: fatal error: Killed signal terminated program f951\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ld5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222052 on pm-cpu.",
-    "action": "Check the build log for the first error. A machine-file or compiler-flag change in the range is the usual cause; reverting it on a test branch confirms quickly. To confirm, revert #9208 on a test branch and rerun this test."
+    "type": "resource",
+    "label": "Build ran out of memory",
+    "group": "compiler killed: mpas_ocn_core_interface.f90, mpas_seaice_core_interface_structs.f90",
+    "why": "Failing since 2026-12-03 (last passed 2026-12-02). The compiler was killed while building mpas_ocn_core_interface.f90, mpas_seaice_core_interface_structs.f90, usually because the build node ran out of memory. Changes in the onset range that could have made it heavier: #9208 by xylar (xylar:mpaso/use-pcd-constants). Test output: \"gfortran-14: fatal error: Killed signal terminated program f951\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ld5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222052 on pm-cpu.",
+    "action": "The compiler was killed while compiling a file, usually for lack of memory on the build node. If the same file fails on several machines or compilers, a recent change probably made it much heavier to compile; otherwise reduce build parallelism or raise the build job's memory."
    }
   },
   {
@@ -19856,11 +19856,11 @@
    "diff_models": [],
    "peers": [],
    "cause": {
-    "type": "code",
-    "label": "Code change",
-    "group": "#9208 xylar: v4 Use shared physical constants in MPAS-Ocean",
-    "why": "Failing since 2026-12-03 (last passed 2026-12-02). #9208 by xylar (xylar:mpaso/use-pcd-constants) is the only change in the onset range that the evidence singles out (high confidence): touches mpas-ocean, mpas-seaice (46 files); its diff mentions oQU240wLI. Test output: \"gfortran-14: fatal error: Killed signal terminated program f951\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.GMPAS-JRA1p5-DIB-PISMF-DIS.pm-cpu_gnu.mpaso-ocn_glcshelf.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222341 on pm-cpu.",
-    "action": "Check the build log for the first error. A machine-file or compiler-flag change in the range is the usual cause; reverting it on a test branch confirms quickly. To confirm, revert #9208 on a test branch and rerun this test."
+    "type": "resource",
+    "label": "Build ran out of memory",
+    "group": "compiler killed: mpas_ocn_core_interface.f90, mpas_seaice_core_interface_structs.f90",
+    "why": "Failing since 2026-12-03 (last passed 2026-12-02). The compiler was killed while building mpas_ocn_core_interface.f90, mpas_seaice_core_interface_structs.f90, usually because the build node ran out of memory. Changes in the onset range that could have made it heavier: #9208 by xylar (xylar:mpaso/use-pcd-constants). Test output: \"gfortran-14: fatal error: Killed signal terminated program f951\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.GMPAS-JRA1p5-DIB-PISMF-DIS.pm-cpu_gnu.mpaso-ocn_glcshelf.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222341 on pm-cpu.",
+    "action": "The compiler was killed while compiling a file, usually for lack of memory on the build node. If the same file fails on several machines or compilers, a recent change probably made it much heavier to compile; otherwise reduce build parallelism or raise the build job's memory."
    }
   },
   {
@@ -19981,11 +19981,11 @@
    "diff_models": [],
    "peers": [],
    "cause": {
-    "type": "code",
-    "label": "Code change",
-    "group": "#9208 xylar: v4 Use shared physical constants in MPAS-Ocean",
-    "why": "Failing since 2026-12-03 (last passed 2026-12-02). #9208 by xylar (xylar:mpaso/use-pcd-constants) is the only change in the onset range that the evidence singles out (high confidence): touches mpas-ocean, mpas-seaice (46 files); its diff mentions oQU240wLI. Test output: \"gfortran-14: fatal error: Killed signal terminated program f951\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.GMPAS-JRA1p5-DIB-PISMF-SIS.pm-cpu_gnu.mpaso-ocn_glcshelf.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222511 on pm-cpu.",
-    "action": "Check the build log for the first error. A machine-file or compiler-flag change in the range is the usual cause; reverting it on a test branch confirms quickly. To confirm, revert #9208 on a test branch and rerun this test."
+    "type": "resource",
+    "label": "Build ran out of memory",
+    "group": "compiler killed: mpas_ocn_core_interface.f90, mpas_seaice_core_interface_structs.f90",
+    "why": "Failing since 2026-12-03 (last passed 2026-12-02). The compiler was killed while building mpas_ocn_core_interface.f90, mpas_seaice_core_interface_structs.f90, usually because the build node ran out of memory. Changes in the onset range that could have made it heavier: #9208 by xylar (xylar:mpaso/use-pcd-constants). Test output: \"gfortran-14: fatal error: Killed signal terminated program f951\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.GMPAS-JRA1p5-DIB-PISMF-SIS.pm-cpu_gnu.mpaso-ocn_glcshelf.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222511 on pm-cpu.",
+    "action": "The compiler was killed while compiling a file, usually for lack of memory on the build node. If the same file fails on several machines or compilers, a recent change probably made it much heavier to compile; otherwise reduce build parallelism or raise the build job's memory."
    }
   },
   {
@@ -20106,11 +20106,11 @@
    "diff_models": [],
    "peers": [],
    "cause": {
-    "type": "code",
-    "label": "Code change",
-    "group": "#9208 xylar: v4 Use shared physical constants in MPAS-Ocean",
-    "why": "Failing since 2026-12-03 (last passed 2026-12-02). #9208 by xylar (xylar:mpaso/use-pcd-constants) is the only change in the onset range that the evidence singles out (high confidence): touches mpas-albany-landice, mpas-ocean (46 files); its diff mentions oQU240wLI. Test output: \"gfortran-14: fatal error: Killed signal terminated program f951\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.MPAS_LISIO_JRA1p5.pm-cpu_gnu.mpaso-ocn_glcshelf.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222436 on pm-cpu.",
-    "action": "Check the build log for the first error. A machine-file or compiler-flag change in the range is the usual cause; reverting it on a test branch confirms quickly. To confirm, revert #9208 on a test branch and rerun this test."
+    "type": "resource",
+    "label": "Build ran out of memory",
+    "group": "compiler killed: mpas_ocn_core_interface.f90, mpas_seaice_core_interface_structs.f90",
+    "why": "Failing since 2026-12-03 (last passed 2026-12-02). The compiler was killed while building mpas_ocn_core_interface.f90, mpas_seaice_core_interface_structs.f90, usually because the build node ran out of memory. Changes in the onset range that could have made it heavier: #9208 by xylar (xylar:mpaso/use-pcd-constants). Test output: \"gfortran-14: fatal error: Killed signal terminated program f951\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.MPAS_LISIO_JRA1p5.pm-cpu_gnu.mpaso-ocn_glcshelf.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222436 on pm-cpu.",
+    "action": "The compiler was killed while compiling a file, usually for lack of memory on the build node. If the same file fails on several machines or compilers, a recent change probably made it much heavier to compile; otherwise reduce build parallelism or raise the build job's memory."
    }
   },
   {
@@ -20668,11 +20668,11 @@
    "diff_models": [],
    "peers": [],
    "cause": {
-    "type": "code",
-    "label": "Code change",
-    "group": "#9208 xylar: v4 Use shared physical constants in MPAS-Ocean",
-    "why": "Failing since 2026-12-03 (last passed 2026-12-02). #9208 by xylar (xylar:mpaso/use-pcd-constants) is the only change in the onset range that the evidence singles out (high confidence): touches mpas-ocean, mpas-seaice (46 files); its diff mentions oQU240wLI. Test output: \"gfortran-14: fatal error: Killed signal terminated program f951\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PEM_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-DISMF.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222615 on pm-cpu.",
-    "action": "Check the build log for the first error. A machine-file or compiler-flag change in the range is the usual cause; reverting it on a test branch confirms quickly. To confirm, revert #9208 on a test branch and rerun this test."
+    "type": "resource",
+    "label": "Build ran out of memory",
+    "group": "compiler killed: mpas_ocn_core_interface.f90, mpas_seaice_core_interface_structs.f90",
+    "why": "Failing since 2026-12-03 (last passed 2026-12-02). The compiler was killed while building mpas_ocn_core_interface.f90, mpas_seaice_core_interface_structs.f90, usually because the build node ran out of memory. Changes in the onset range that could have made it heavier: #9208 by xylar (xylar:mpaso/use-pcd-constants). Test output: \"gfortran-14: fatal error: Killed signal terminated program f951\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PEM_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-DISMF.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222615 on pm-cpu.",
+    "action": "The compiler was killed while compiling a file, usually for lack of memory on the build node. If the same file fails on several machines or compilers, a recent change probably made it much heavier to compile; otherwise reduce build parallelism or raise the build job's memory."
    }
   },
   {
@@ -20793,11 +20793,11 @@
    "diff_models": [],
    "peers": [],
    "cause": {
-    "type": "code",
-    "label": "Code change",
-    "group": "#9208 xylar: v4 Use shared physical constants in MPAS-Ocean",
-    "why": "Failing since 2026-12-03 (last passed 2026-12-02). #9208 by xylar (xylar:mpaso/use-pcd-constants) is the only change in the onset range that the evidence singles out (high confidence): touches mpas-ocean, mpas-seaice (46 files); its diff mentions oQU240wLI. Test output: \"gfortran-14: fatal error: Killed signal terminated program f951\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PEM_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222815 on pm-cpu.",
-    "action": "Check the build log for the first error. A machine-file or compiler-flag change in the range is the usual cause; reverting it on a test branch confirms quickly. To confirm, revert #9208 on a test branch and rerun this test."
+    "type": "resource",
+    "label": "Build ran out of memory",
+    "group": "compiler killed: mpas_ocn_core_interface.f90",
+    "why": "Failing since 2026-12-03 (last passed 2026-12-02). The compiler was killed while building mpas_ocn_core_interface.f90, usually because the build node ran out of memory. Changes in the onset range that could have made it heavier: #9208 by xylar (xylar:mpaso/use-pcd-constants). Test output: \"gfortran-14: fatal error: Killed signal terminated program f951\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PEM_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222815 on pm-cpu.",
+    "action": "The compiler was killed while compiling a file, usually for lack of memory on the build node. If the same file fails on several machines or compilers, a recent change probably made it much heavier to compile; otherwise reduce build parallelism or raise the build job's memory."
    }
   },
   {
@@ -21181,11 +21181,11 @@
    "diff_models": [],
    "peers": [],
    "cause": {
-    "type": "code",
-    "label": "Code change",
-    "group": "#9208 xylar: v4 Use shared physical constants in MPAS-Ocean",
-    "why": "Failing since 2026-12-03 (last passed 2026-12-02). #9208 by xylar (xylar:mpaso/use-pcd-constants) is the only change in the onset range that the evidence singles out (high confidence): touches mpas-ocean, mpas-seaice (46 files); its diff mentions oQU240wLI. Test output: \"gfortran-14: fatal error: Killed signal terminated program f951\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-223426 on pm-cpu.",
-    "action": "Check the build log for the first error. A machine-file or compiler-flag change in the range is the usual cause; reverting it on a test branch confirms quickly. To confirm, revert #9208 on a test branch and rerun this test."
+    "type": "resource",
+    "label": "Build ran out of memory",
+    "group": "compiler killed: mpas_ocn_core_interface.f90",
+    "why": "Failing since 2026-12-03 (last passed 2026-12-02). The compiler was killed while building mpas_ocn_core_interface.f90, usually because the build node ran out of memory. Changes in the onset range that could have made it heavier: #9208 by xylar (xylar:mpaso/use-pcd-constants). Test output: \"gfortran-14: fatal error: Killed signal terminated program f951\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-223426 on pm-cpu.",
+    "action": "The compiler was killed while compiling a file, usually for lack of memory on the build node. If the same file fails on several machines or compilers, a recent change probably made it much heavier to compile; otherwise reduce build parallelism or raise the build job's memory."
    }
   },
   {
@@ -21587,14 +21587,14 @@
    "diff_models": [],
    "peers": [
     {
-     "site": "chrysalis",
-     "day": "2026-12-02",
-     "range": "29181720712f..f2708b1eead2"
-    },
-    {
      "site": "pm-cpu",
      "day": "2026-12-03",
      "range": "013cccb20653..f203348d4571"
+    },
+    {
+     "site": "chrysalis",
+     "day": "2026-12-02",
+     "range": "29181720712f..f2708b1eead2"
     }
    ],
    "cause": {
@@ -25238,15 +25238,15 @@
  "rollup": [
   {
    "id": "#9208",
-   "top": 64,
-   "any": 65,
-   "score": 438.0,
+   "top": 55,
+   "any": 56,
+   "score": 393.0,
    "sites": [
     "chrysalis",
     "mappy",
     "pm-cpu"
    ],
-   "n_tests": 65
+   "n_tests": 56
   },
   {
    "id": "#9143",
@@ -25505,88 +25505,7 @@
      "input_tokens": 14244,
      "output_tokens": 473
     },
-    "cached": false
-   }
-  },
-  {
-   "type": "code",
-   "label": "Code change",
-   "group": "#9208 xylar: v4 Use shared physical constants in MPAS-Ocean",
-   "why": "Failing since 2026-12-03 (last passed 2026-12-02). #9208 by xylar (xylar:mpaso/use-pcd-constants) is the only change in the onset range that the evidence singles out (high confidence): touches mpas-ocean, mpas-seaice (46 files); its diff mentions IcoswISC30E3r5. Test output: \"job killed by SIGTERM (signal 15), usually the batch system's time limit\"",
-   "action": "Compare wallclock with the reference day. Look for changes to test length, PE layout or queue settings, or a machine slowdown. To confirm, revert #9208 on a test branch and rerun this test.",
-   "members": [
-    87,
-    156,
-    157,
-    158,
-    161,
-    162,
-    163,
-    168,
-    169,
-    172,
-    174,
-    197
-   ],
-   "sites": [
-    "chrysalis",
-    "pm-cpu"
-   ],
-   "new": 12,
-   "key": "code|#9208",
-   "n_tests": 12,
-   "builds": [
-    "chrysalis / e3sm_integration_next_intel",
-    "pm-cpu / e3sm_developer_next_gnu",
-    "pm-cpu / e3sm_nbfb_next_intel"
-   ],
-   "kinds": {
-    "timeout": 2,
-    "build": 10
-   },
-   "first_onset": "2026-12-03",
-   "last_onset": "2026-12-03",
-   "ids": [
-    "#9208"
-   ],
-   "confidence": "high",
-   "evidence": [
-    "touches mpas-ocean, mpas-seaice (46 files)",
-    "its diff mentions oQU240wLI",
-    "its diff mentions IcoswISC30E3r5",
-    "its diff mentions oQU120"
-   ],
-   "against": [],
-   "log_paths": [
-    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ld5.T62_oQU120.CMPASO-NYF.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222114",
-    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ld5.T62_oQU240wLI.GMPAS-DIB-IAF-DISMF.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-221817",
-    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ld5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222052"
-   ],
-   "n": 12,
-   "review": {
-    "verdict": "uncertain",
-    "cause": "unknown",
-    "culprit": null,
-    "confidence": "low",
-    "summary": "Ten MPAS-ocean-related tests on pm-cpu gnu fail at build when the compiler is killed, and two runs hit the time limit; the evidence does not show that #9208 caused either.",
-    "reasoning": "Most failures (10 of 12) are build failures where gfortran f951 was 'Killed' while compiling mpas_ocn_core_interface.f90. That points to out-of-memory on the batch build node, not a Fortran error. Candidate #9261 (adds --mem=32G) and #9276 (disables batched builds) both touch pm-cpu build resources and landed just before onset, so the machine/resource explanation fits at least as well. #9208 touches mpas-ocean and changes initial-condition dates, but no compile error or missing-symbol line is shown. The timeouts are weaker evidence: the chrysalis timeout shows only SIGTERM with eam/elm mismatches, and the pm-cpu MVKO one shows a SIGSEGV plus a time-limit kill. #9208 could plausibly slow or break those runs (new IC files, removed namelist options), but that is not shown. The timelines show intermittent F/P patterns, which also fits resource or machine noise.",
-    "fix": "Check the build node memory and OOM kills on pm-cpu, and the effect of #9261 and #9276 on build jobs. Rerun a failing gnu build. Separately, inspect the chrysalis and MVKO run logs for how far each run got and whether #9208 changed behavior.",
-    "check": "Look at the slurm/sacct MaxRSS and OOM state for the failed build jobs; compare cpl.log progress and wallclock for SMS_D_Ld1 on chrysalis before and after #9208.",
-    "model": "claude-sonnet-5-5",
-    "effort": "low",
-    "candidates": [
-     "#9208",
-     "#9271",
-     "#9276",
-     "#9261",
-     "#9210"
-    ],
-    "reviewed_at": "2026-12-07T20:43:05+00:00",
-    "usage": {
-     "input_tokens": 13601,
-     "output_tokens": 613
-    },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -25667,7 +25586,7 @@
      "input_tokens": 12714,
      "output_tokens": 564
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -25739,6 +25658,128 @@
   {
    "type": "resource",
    "label": "Build ran out of memory",
+   "group": "compiler killed: mpas_ocn_core_interface.f90",
+   "why": "Failing since 2026-12-03 (last passed 2026-12-02). The compiler was killed while building mpas_ocn_core_interface.f90, usually because the build node ran out of memory. Test output: \"gfortran-14: fatal error: Killed signal terminated program f951\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS.ne4pg2_u03-oi240-lr240.WCYCL1850NS.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222122 on pm-cpu.",
+   "action": "The compiler was killed while compiling a file, usually for lack of memory on the build node. If the same file fails on several machines or compilers, a recent change probably made it much heavier to compile; otherwise reduce build parallelism or raise the build job's memory.",
+   "members": [
+    153,
+    156,
+    157,
+    164,
+    169,
+    172
+   ],
+   "sites": [
+    "pm-cpu"
+   ],
+   "new": 6,
+   "key": "resource|compiler killed: mpas_ocn_core_interface.f90",
+   "n_tests": 6,
+   "builds": [
+    "pm-cpu / e3sm_developer_next_gnu"
+   ],
+   "kinds": {
+    "build": 6
+   },
+   "first_onset": "2026-12-03",
+   "last_onset": "2026-12-03",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS.ne4pg2_u03-oi240-lr240.WCYCL1850NS.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222122",
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ld5.T62_oQU120.CMPASO-NYF.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222114",
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ld5.T62_oQU240wLI.GMPAS-DIB-IAF-DISMF.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-221817"
+   ],
+   "n": 6,
+   "review": {
+    "verdict": "agree",
+    "cause": "resource",
+    "culprit": null,
+    "confidence": "medium",
+    "summary": "The gfortran compiler (f951) was killed while building mpas_ocn_core_interface.f90 on pm-cpu, which points to an out-of-memory build node rather than a code error.",
+    "reasoning": "The log shows 'Killed signal terminated program f951', with no Fortran syntax or type error, which is the usual out-of-memory signature. Neither suspect fits: #9271 only changes a Homme CUDA flag, which does not apply to a CPU gnu build. #9208 touches MPAS-Ocean but makes no change that would plausibly make this file heavy to compile, and the same test failed on mappy without #9208 in its onset range. The onset range also contains #9261 'Require more mem for pm batch builds' and #9276 'disable batched builds' for Perlmutter, which suggest a known memory problem with pm builds. The timeline PFFFFFPF shows a later pass, which is consistent with a resource problem rather than a code break.",
+    "fix": "Rerun the build and confirm the pass. Make sure the memory and batched-build changes from #9261 and #9276 are active on the pm-cpu nightly. Lower build parallelism if the kill recurs.",
+    "check": "Look for OOM or killed messages in the Slurm or node logs for this build time. Check whether later runs with #9261 and #9276 in place build mpas_ocn_core_interface.f90 cleanly.",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "candidates": [
+     "#9208",
+     "#9271"
+    ],
+    "reviewed_at": "2026-12-07T20:43:08+00:00",
+    "usage": {
+     "input_tokens": 8653,
+     "output_tokens": 493
+    },
+    "cached": true
+   }
+  },
+  {
+   "type": "resource",
+   "label": "Build ran out of memory",
+   "group": "compiler killed: mpas_ocn_core_interface.f90, mpas_seaice_core_interface_structs.f90",
+   "why": "Failing since 2026-12-03 (last passed 2026-12-02). The compiler was killed while building mpas_ocn_core_interface.f90, mpas_seaice_core_interface_structs.f90, usually because the build node ran out of memory. Changes in the onset range that could have made it heavier: #9208 by xylar (xylar:mpaso/use-pcd-constants). Test output: \"gfortran-14: fatal error: Killed signal terminated program f951\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ld5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222052 on pm-cpu.",
+   "action": "The compiler was killed while compiling a file, usually for lack of memory on the build node. If the same file fails on several machines or compilers, a recent change probably made it much heavier to compile; otherwise reduce build parallelism or raise the build job's memory.",
+   "members": [
+    158,
+    161,
+    162,
+    163,
+    168
+   ],
+   "sites": [
+    "pm-cpu"
+   ],
+   "new": 5,
+   "key": "resource|compiler killed: mpas_ocn_core_interface.f90, mpas_seaice_core_interface_structs.f90",
+   "n_tests": 5,
+   "builds": [
+    "pm-cpu / e3sm_developer_next_gnu"
+   ],
+   "kinds": {
+    "build": 5
+   },
+   "first_onset": "2026-12-03",
+   "last_onset": "2026-12-03",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ld5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222052",
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.GMPAS-JRA1p5-DIB-PISMF-DIS.pm-cpu_gnu.mpaso-ocn_glcshelf.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222341",
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.GMPAS-JRA1p5-DIB-PISMF-SIS.pm-cpu_gnu.mpaso-ocn_glcshelf.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222511"
+   ],
+   "n": 5,
+   "review": {
+    "verdict": "partly",
+    "cause": "resource",
+    "culprit": null,
+    "confidence": "medium",
+    "summary": "Five pm-cpu gnu builds fail because gfortran (f951) was killed while compiling MPAS ocean and seaice files, most likely from build-node memory exhaustion.",
+    "reasoning": "The log class is compiler-killed (\"Killed signal terminated program f951\"), which points to the OOM killer rather than a source error. #9261 added --mem=32G to pm batch builds and #9276 disabled batched builds on the same day. Both are machine-config changes that plausibly changed the memory available for the build, which fits onset on 12-03. #9208 touches MPAS ocean and seaice, but its diff shows removed namelist options and a Makefile dependency, nothing that would make compilation much heavier. The tracker's resource cause is probably right, but naming #9208 as a suspect is weakly supported. A deterministic 'code' failure is unlikely, since a source error would produce a compile error, not a kill.",
+    "fix": "Rerun the tests. If the kills persist, check the memory limit on pm-cpu build jobs and whether the #9276/#9261 batching change leaves the builds with too little memory. Raise the job memory or lower build parallelism (GMAKE_J) if needed.",
+    "check": "Compare with the earlier passing build. Check the Slurm job memory/OOM records for the failed builds. Check whether the builds ran unbatched on the login node after #9276.",
+    "model": "claude-sonnet-5-5",
+    "effort": "low",
+    "candidates": [
+     "#9208",
+     "#9276",
+     "#9261"
+    ],
+    "reviewed_at": "2026-12-07T20:57:33+00:00",
+    "usage": {
+     "input_tokens": 9345,
+     "output_tokens": 491
+    },
+    "cached": false
+   }
+  },
+  {
+   "type": "resource",
+   "label": "Build ran out of memory",
    "group": "compiler killed: Ops.cpp",
    "why": "Failing since 2026-12-03 (last passed 2026-12-02). The compiler was killed while building Ops.cpp, usually because the build node ran out of memory. Changes in the onset range that could have made it heavier: #9268 by andrewdnolan (andrewdnolan:omega/gswteos-build-race-condition). Test output: \"g++-14: fatal error: Killed signal terminated program cc1plus\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ln9.TL319_EC30to60E2r2.GOMEGA-JRA1p5.pm-cpu_gnu.omega-jra_1958.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222350 on pm-cpu.",
    "action": "The compiler was killed while compiling a file, usually for lack of memory on the build node. If the same file fails on several machines or compilers, a recent change probably made it much heavier to compile; otherwise reduce build parallelism or raise the build job's memory.",
@@ -25793,6 +25834,76 @@
     "usage": {
      "input_tokens": 5639,
      "output_tokens": 464
+    },
+    "cached": true
+   }
+  },
+  {
+   "type": "code",
+   "label": "Code change",
+   "group": "#9208 xylar: v4 Use shared physical constants in MPAS-Ocean",
+   "why": "Failing since 2026-12-03 (last passed 2026-12-02). #9208 by xylar (xylar:mpaso/use-pcd-constants) is the only change in the onset range that the evidence singles out (high confidence): touches mpas-ocean, mpas-seaice (46 files); its diff mentions IcoswISC30E3r5. Test output: \"job killed by SIGTERM (signal 15), usually the batch system's time limit\"",
+   "action": "Compare wallclock with the reference day. Look for changes to test length, PE layout or queue settings, or a machine slowdown. To confirm, revert #9208 on a test branch and rerun this test.",
+   "members": [
+    87,
+    174,
+    197
+   ],
+   "sites": [
+    "chrysalis",
+    "pm-cpu"
+   ],
+   "new": 3,
+   "key": "code|#9208",
+   "n_tests": 3,
+   "builds": [
+    "chrysalis / e3sm_integration_next_intel",
+    "pm-cpu / e3sm_developer_next_gnu",
+    "pm-cpu / e3sm_nbfb_next_intel"
+   ],
+   "kinds": {
+    "timeout": 2,
+    "build": 1
+   },
+   "first_onset": "2026-12-03",
+   "last_onset": "2026-12-03",
+   "ids": [
+    "#9208"
+   ],
+   "confidence": "high",
+   "evidence": [
+    "touches mpas-ocean, mpas-seaice (46 files)",
+    "its diff mentions IcoswISC30E3r5",
+    "its diff mentions oQU240"
+   ],
+   "against": [],
+   "log_paths": [
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/MVKO_PS.T62_oQU240.GMPAS-NYF.pm-cpu_intel.C.JNextNbfb20261203_002818/run/e3sm.log.62486000.261203-124832",
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_D_Ld1.TL319_IcoswISC30E3r5.GMPAS-JRA1p5-DIB-PISMF.pm-cpu_gnu.mpaso-jra_1958.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222045"
+   ],
+   "n": 3,
+   "review": {
+    "verdict": "partly",
+    "cause": "suspected",
+    "culprit": null,
+    "confidence": "low",
+    "summary": "Two timeouts (chrysalis, pm-cpu) and one pm-cpu gnu MPAS-Ocean build error, all starting 2026-12-03; #9208 is plausible but not pinned.",
+    "reasoning": "#9208 removes the ocean_constants namelist options and adds a mpas_ocn_mesh dependency on mpas_ocn_constants in the Makefile. That fits the gnu compile failure in mpas_ocn_core_interface.f90.o, but the digest does not show the compiler error text. The timeouts have no direct tie: the logs show SIGTERM and time-limit cancellation, and one example also shows SIGSEGV. The pm-cpu timeline for MVKO_PS (PFFFFPPF) shows earlier failures, so it is not a clean onset. The chrysalis test also has baseline mismatches in eam and elm, which #9208 (MPAS-only) does not explain. Moving ocean ICs to new files could cause a hang or crash, but that is not shown.",
+    "fix": "Read the full gnu build log for the first compile error in mpas_ocn_core_interface. Check whether the ocean IC files dated 20261118 exist in inputdata. Compare the timeout runs' progress with the last passing day, and check #9208 against the SIGSEGV.",
+    "check": "Revert #9208 on a test branch and rerun the build and the timeout tests; also inspect the compile error and cpl.log progress.",
+    "model": "claude-sonnet-5-5",
+    "effort": "low",
+    "candidates": [
+     "#9208",
+     "#9271",
+     "#9210",
+     "#9255",
+     "#9276"
+    ],
+    "reviewed_at": "2026-12-07T20:57:33+00:00",
+    "usage": {
+     "input_tokens": 13797,
+     "output_tokens": 521
     },
     "cached": false
    }
@@ -25861,7 +25972,7 @@
      "input_tokens": 12356,
      "output_tokens": 560
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -25931,7 +26042,7 @@
      "input_tokens": 12288,
      "output_tokens": 504
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -25991,63 +26102,7 @@
      "input_tokens": 5426,
      "output_tokens": 433
     },
-    "cached": false
-   }
-  },
-  {
-   "type": "resource",
-   "label": "Build ran out of memory",
-   "group": "compiler killed: mpas_ocn_core_interface.f90",
-   "why": "Failing since 2026-12-03 (last passed 2026-12-02). The compiler was killed while building mpas_ocn_core_interface.f90, usually because the build node ran out of memory. Test output: \"gfortran-14: fatal error: Killed signal terminated program f951\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS.ne4pg2_u03-oi240-lr240.WCYCL1850NS.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222122 on pm-cpu.",
-   "action": "The compiler was killed while compiling a file, usually for lack of memory on the build node. If the same file fails on several machines or compilers, a recent change probably made it much heavier to compile; otherwise reduce build parallelism or raise the build job's memory.",
-   "members": [
-    153,
-    164
-   ],
-   "sites": [
-    "pm-cpu"
-   ],
-   "new": 2,
-   "key": "resource|compiler killed: mpas_ocn_core_interface.f90",
-   "n_tests": 2,
-   "builds": [
-    "pm-cpu / e3sm_developer_next_gnu"
-   ],
-   "kinds": {
-    "build": 2
-   },
-   "first_onset": "2026-12-03",
-   "last_onset": "2026-12-03",
-   "ids": [],
-   "confidence": "",
-   "evidence": [],
-   "against": [],
-   "log_paths": [
-    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS.ne4pg2_u03-oi240-lr240.WCYCL1850NS.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222122",
-    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Vmoab.ne4pg2_oQU480.WCYCL1850NS.pm-cpu_gnu.C.JNextDeveloper20261202_220548/bld/e3sm.bldlog.261202-222123"
-   ],
-   "n": 2,
-   "review": {
-    "verdict": "agree",
-    "cause": "resource",
-    "culprit": null,
-    "confidence": "medium",
-    "summary": "The gfortran compiler (f951) was killed while building mpas_ocn_core_interface.f90 on pm-cpu, which points to an out-of-memory build node rather than a code error.",
-    "reasoning": "The log shows 'Killed signal terminated program f951', with no Fortran syntax or type error, which is the usual out-of-memory signature. Neither suspect fits: #9271 only changes a Homme CUDA flag, which does not apply to a CPU gnu build. #9208 touches MPAS-Ocean but makes no change that would plausibly make this file heavy to compile, and the same test failed on mappy without #9208 in its onset range. The onset range also contains #9261 'Require more mem for pm batch builds' and #9276 'disable batched builds' for Perlmutter, which suggest a known memory problem with pm builds. The timeline PFFFFFPF shows a later pass, which is consistent with a resource problem rather than a code break.",
-    "fix": "Rerun the build and confirm the pass. Make sure the memory and batched-build changes from #9261 and #9276 are active on the pm-cpu nightly. Lower build parallelism if the kill recurs.",
-    "check": "Look for OOM or killed messages in the Slurm or node logs for this build time. Check whether later runs with #9261 and #9276 in place build mpas_ocn_core_interface.f90 cleanly.",
-    "model": "claude-sonnet-5-5",
-    "effort": "medium",
-    "candidates": [
-     "#9208",
-     "#9271"
-    ],
-    "reviewed_at": "2026-12-07T20:43:08+00:00",
-    "usage": {
-     "input_tokens": 8653,
-     "output_tokens": 493
-    },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -26102,7 +26157,7 @@
      "input_tokens": 2739,
      "output_tokens": 431
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -26161,7 +26216,7 @@
      "input_tokens": 11201,
      "output_tokens": 451
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -26226,7 +26281,7 @@
      "input_tokens": 13566,
      "output_tokens": 462
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -26285,7 +26340,7 @@
      "input_tokens": 11848,
      "output_tokens": 447
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -26340,7 +26395,7 @@
      "input_tokens": 5472,
      "output_tokens": 442
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -26394,7 +26449,7 @@
      "input_tokens": 3075,
      "output_tokens": 411
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -26461,7 +26516,7 @@
      "input_tokens": 8299,
      "output_tokens": 360
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -26527,7 +26582,7 @@
      "input_tokens": 18817,
      "output_tokens": 547
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -26590,7 +26645,7 @@
      "input_tokens": 9178,
      "output_tokens": 602
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -26714,7 +26769,7 @@
      "input_tokens": 2512,
      "output_tokens": 442
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -26764,7 +26819,7 @@
      "input_tokens": 1679,
      "output_tokens": 387
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -26815,7 +26870,7 @@
      "input_tokens": 2482,
      "output_tokens": 378
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -26917,7 +26972,7 @@
      "input_tokens": 1922,
      "output_tokens": 387
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -26968,7 +27023,7 @@
      "input_tokens": 1992,
      "output_tokens": 408
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -27023,7 +27078,7 @@
      "input_tokens": 14647,
      "output_tokens": 401
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -27078,7 +27133,7 @@
      "input_tokens": 14141,
      "output_tokens": 407
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -27129,7 +27184,7 @@
      "input_tokens": 2881,
      "output_tokens": 520
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -27180,7 +27235,7 @@
      "input_tokens": 2827,
      "output_tokens": 508
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -27242,7 +27297,7 @@
      "input_tokens": 3775,
      "output_tokens": 417
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -27305,7 +27360,7 @@
      "input_tokens": 2062,
      "output_tokens": 363
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -27368,7 +27423,7 @@
      "input_tokens": 3296,
      "output_tokens": 524
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -27419,7 +27474,7 @@
      "input_tokens": 1646,
      "output_tokens": 362
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -27472,7 +27527,7 @@
      "input_tokens": 2213,
      "output_tokens": 372
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -27938,7 +27993,7 @@
      "input_tokens": 1808,
      "output_tokens": 464
     },
-    "cached": false
+    "cached": true
    }
   }
  ]
