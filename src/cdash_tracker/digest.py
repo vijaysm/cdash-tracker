@@ -28,7 +28,7 @@ import tarfile
 from collections import Counter, OrderedDict
 
 # Bump when what a digest contains changes, so cached digests of older archives are redone.
-DIGEST_VERSION = 3
+DIGEST_VERSION = 4
 MAX_LINE = 300
 MAX_CASE_BYTES = 4000
 
@@ -61,6 +61,9 @@ CLASSES = [  # first match wins, checked over the kept error lines
     ("compiler-killed", r"TERMINATED by signal 9|internal compiler error|\bKilled\b.*(cc1|nvc|ifx|icpx|f951|nvcpfe)"),
     ("out-of-memory", r"OUT_OF_MEMORY|oom-kill|Out Of Memory|Cannot allocate memory|std::bad_alloc"),
     ("node-failure", r"NODE_FAIL|node failure|Bus error|Input/output error|Stale file handle"),
+    ("missing-dependency", r"(?:fatal error|error)\W.*\.(?:h|hh|hpp|hxx|inc|mod)\W*:? *(?:No such file or directory|file not found)"
+                           r"|cannot find -l\w+|Could NOT find \w+|Could not find a package configuration file"
+                           r"|Can't open module file|Cannot open module file|error #7002"),
     ("missing-input", r"missing file|Could not find all inputdata|No such file or directory"),
     ("link-error", r"undefined reference|ld returned|cannot find -l"),
     ("build-config", r"CMake Error|No rule to make target"),
@@ -84,7 +87,7 @@ def _norm(s: str) -> str:
     return NUM.sub("N", RANK.sub("", s)).strip()
 
 
-BUILD_ONLY = {"compiler-killed", "link-error", "build-config", "compile-error"}
+BUILD_ONLY = {"compiler-killed", "link-error", "build-config", "compile-error", "missing-dependency"}
 
 
 def classify(lines, build: bool = False) -> str:

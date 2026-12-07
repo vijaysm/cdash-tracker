@@ -97,7 +97,7 @@ def _streaks(tl: str, kinds: list):
 
 DIGEST_CLASS = {  # digest class -> error class used by the cause rules
     "time-limit": "timeout", "compiler-killed": "resource", "out-of-memory": "memory", "node-failure": "machine",
-    "missing-input": "input", "link-error": "build", "build-config": "build", "compile-error": "build",
+    "missing-input": "input", "missing-dependency": "dependency", "link-error": "build", "build-config": "build", "compile-error": "build",
     "segfault": "run", "floating-point": "run", "assertion": "run", "model-abort": "run", "baseline-diff": "diff",
     "statistical-diff": "diff", "no-baseline": "diff", "memory-leak": "perf", "silent-failure": "run", "python-error": "run",
     "test-config": "build",  # a test that cannot be set up (e.g. a removed testmod) fails before it builds
@@ -191,7 +191,7 @@ def digest_logs(cdash, profile, failures, builds, opts, notes, info_of) -> None:
                           "from": "log archive"}
             if cls == "input" and "input" not in others:
                 f["error"]["others"]["input"] = first
-            if dg.get("phase", "").startswith("MODEL_BUILD") or cls in ("build", "resource"):
+            if dg.get("phase", "").startswith("MODEL_BUILD") or cls in ("build", "resource", "dependency"):
                 f["kind"] = "build"
             elif cls in ("timeout", "diff") or (cls == "run" and f["kind"] in ("unknown", "run")):
                 f["kind"] = cls if cls != "diff" or f["kind"] in ("unknown", "diff") else f["kind"]
@@ -697,6 +697,16 @@ def analyze_causes(res: dict, profile: Profile) -> None:
     start = Counter((f["build"], f["onset"]["day"]) for f in fails if cur_fail(f) and f["onset"]["known"])
     sys_err = Counter((f["build"], f["onset"]["day"]) for f in fails if cur_fail(f) and f["onset"]["known"]
                       and (f.get("error") or {}).get("class") in ("machine", "memory"))
+    # baseline differences that started together on one build, and the changes declared answer-changing for them
+    n_diff = Counter((f["build"], f["onset"]["day"]) for f in fails if cur_fail(f) and f["onset"]["known"]
+                     and f["kind"] == "diff")
+    decl = defaultdict(Counter)
+    diff_models = defaultdict(Counter)
+    for f in fails:
+        if cur_fail(f) and f["onset"]["known"] and f["kind"] == "diff":
+            k = (f["build"], f["onset"]["day"])
+            decl[k].update(s["id"] for s in f["suspects"] if s.get("declared") and not s.get("contradicted"))
+            diff_models[k].update(f.get("diff_models") or [])
     onset_sites = defaultdict(set)
     for f in fails:
         if cur_fail(f) and f["onset"]["known"]:
@@ -740,8 +750,25 @@ def analyze_causes(res: dict, profile: Profile) -> None:
         alone = o["known"] and n_start >= 5 and total and n_start / total >= 0.5 and len(onset_sites[(f["norm"], o["day"])]) == 1
         named = att["status"] == "named"
         declared = bool(att["ids"]) and all(sus.get(i, {}).get("declared") for i in att["ids"])
+        cause_ids = None  # set when the cause names changes other than the failure's own attribution
+        tl = f.get("timeline") or ""
+        rep = tl.replace(".", "").replace("N", "")  # reported pass/fail outcomes, oldest first
+        streak = len(rep) - len(rep.rstrip("F"))
+        # Flaky: it already failed and recovered in the window and the current failure is short. One pass inside
+        # a long failure that was there from the start of the window is not flakiness: the failure is older.
+        flaky = bool(o["recurrences"]) and streak <= 2 and f["kind"] not in ("build", "diff")
+        broken_before = (bool(o["recurrences"]) and len(rep) >= 5 and streak >= 3 and rep[:1] == "F"
+                         and rep.count("P") <= 1 and rep.count("F") >= 0.6 * len(rep))
+        elsewhere_old = sorted(old_sites[f["norm"]] - {f["site"]})
+        dep = err.get("class") == "dependency"
 
-        if "input" in lines_by:
+        if dep and not named and att["status"] != "candidates":
+            ctype, group = "machine", f"{f['site']}: missing build dependency"
+            why = ((f"{since}. " if o["known"] else f"Failing on every report since {days[0]} (history: {f['timeline']}). ")
+                   + "The build cannot find a header, module or library it needs, and no change in the onset range "
+                   "singles itself out, so the dependency is probably missing from this machine's environment "
+                   "(modules, spack or the machine's config).")
+        elif "input" in lines_by and f["kind"] != "build":
             ctype, group = "input", f["site"]
             why = "The test output shows that a required input file is missing on this machine."
             if "machine" in lines_by:
@@ -756,8 +783,13 @@ def analyze_causes(res: dict, profile: Profile) -> None:
             quote = f" Test output: \"{lines_by['input']}\""
         elif err.get("class") in ("machine", "memory"):
             ctype, group, why = "machine", f["site"], "The test output shows a system error."
-        elif not o["known"]:
-            if not o["reported_before"]:
+        elif not o["known"] or (broken_before and not named):
+            if broken_before and o["known"]:
+                ctype, group = "preexisting", f"{f['site']} / {f['buildname']}"
+                why = (f"Failing in {rep.count('F')} of {len(rep)} reports since the start of the window (history: "
+                       f"{f['timeline']}); the single pass does not make it flaky. The failure probably started before "
+                       f"{days[0]}, so the onset on {o['day']} is not where it began.")
+            elif not o["reported_before"]:
                 ctype, group = "noref", f"{f['site']} / {f['buildname']}"
                 why = f"This build did not report between {days[0]} and {days[-2]}, so there is nothing to compare with."
             else:
@@ -767,7 +799,7 @@ def analyze_causes(res: dict, profile: Profile) -> None:
         elif r and r["method"] == "same-revision":
             ctype, group = "machine", f["site"]
             why = f"{since}, but the last good and the first failing build ran the same source revision, so no merge can be responsible."
-        elif o["recurrences"] and not named:
+        elif flaky and not named:
             ctype, group = "intermittent", f["norm"]
             why = (f"{since}, and it also failed earlier in the window and then passed again (history: {f['timeline']}), "
                    "with no change that singles itself out.")
@@ -775,8 +807,8 @@ def analyze_causes(res: dict, profile: Profile) -> None:
             ctype, group = "machine", f["site"]
             why = (f"{sys_err[key]} of the {n_start} tests that started failing on this build on {o['day']} show system "
                    "errors in their output, so the build as a whole was probably hit by a machine problem.")
-        elif len(old_sites[f["norm"]] - {f["site"]}) >= 2 and not named:
-            elsewhere = sorted(old_sites[f["norm"]] - {f["site"]})
+        elif len(elsewhere_old) >= 2 and att["status"] == "none":
+            elsewhere = elsewhere_old
             ctype, group = "preexisting", f"known failure: {f['norm']}"
             why = (f"{since}, but the same test was already failing on {len(elsewhere)} other sites "
                    f"({', '.join(elsewhere[:4])}) before the window, so its cause is older than these changes.")
@@ -798,6 +830,21 @@ def analyze_causes(res: dict, profile: Profile) -> None:
                    if info_files(f) else "") + ", usually because the build node ran out of memory.")
             if att["status"] == "candidates":
                 why += " Changes in the onset range that could have made it heavier: " + ", ".join(who(i) for i in att["ids"]) + "."
+        elif alone and n_diff.get(key, 0) >= 0.8 * n_start:
+            models = ", ".join(m for m, _ in diff_models[key].most_common(4)) or "several components"
+            ids = [i for i, _ in decl[key].most_common(3)]
+            head = (f"{since}. {n_start} of {total} tests in this build started failing on the same day, and "
+                    f"{n_diff[key]} of them are baseline differences (in {models}). Many diffs at once point to a "
+                    "merge that changes answers, not to the machine.")
+            if ids:
+                ctype, group, cause_ids = "expected", label_ids(ids), ids
+                why = head + " Changes in the onset range declared answer-changing for these tests: " + \
+                    ", ".join(who(i) for i in ids) + "."
+            else:
+                ctype, group = "suspected", f"{f['site']}: baseline diffs from {o['day']}"
+                cause_ids = att["ids"][:5]
+                why = head + (" No change in the range declares answer changes; check whether one changes answers "
+                              "without saying so, or whether the baselines were regenerated in between.")
         elif alone:
             ctype, group = "machine", f["site"]
             why = (f"{since}. {n_start} of {total} tests in this build started failing on the same day, and none of "
@@ -816,6 +863,9 @@ def analyze_causes(res: dict, profile: Profile) -> None:
             why = (f"{since}. No change in the onset range touches what this test exercises." if r and r["changes"]
                    else f"{since}. The commit range for this failure could not be determined." if o["known"]
                    else "No commit range.")
+        if elsewhere_old and ctype in ("code", "expected", "suspected", "unknown"):
+            why += (f" The same test was already failing before the window on {', '.join(elsewhere_old[:4])}, "
+                    "possibly for another reason.")
         why = (why + quote + logp).strip()
         if ctype == "code":
             action = (f["hint"] or hints.get("unknown", "")) + (
@@ -830,6 +880,8 @@ def analyze_causes(res: dict, profile: Profile) -> None:
         elif f.get("log_path"):
             action = f"Read {f['log_path']} on {f['site']}. " + action
         f["cause"] = {"type": ctype, "label": CAUSE_LABELS[ctype], "group": group, "why": why, "action": action}
+        if cause_ids is not None:
+            f["cause"]["ids"] = cause_ids
 
     groups = {}
     for i, f in enumerate(fails):
@@ -839,8 +891,8 @@ def analyze_causes(res: dict, profile: Profile) -> None:
         g = groups.setdefault((c["type"], c["group"]), {
             "type": c["type"], "label": c["label"], "group": c["group"], "why": c["why"], "action": c["action"],
             "members": [], "sites": set(), "new": 0, "key": "|".join([c["type"]] + (
-                sorted((f.get("attribution") or {}).get("ids", [])) if c["type"] in ("code", "expected", "suspected")
-                else [c["group"]]))})
+                sorted(c.get("ids", (f.get("attribution") or {}).get("ids", [])))
+                if c["type"] in ("code", "expected", "suspected") else [c["group"]]))})
         g["members"].append(i)
         g["sites"].add(f["site"])
         g["new"] += f["category"] == "new"
@@ -852,7 +904,8 @@ def analyze_causes(res: dict, profile: Profile) -> None:
         g["builds"] = sorted({f"{m['site']} / {m['buildname']}" for m in ms})
         g["kinds"] = dict(Counter(m["kind"] for m in ms))
         g["first_onset"], g["last_onset"] = (onsets[0], onsets[-1]) if onsets else ("", "")
-        g["ids"] = list(atts[0].get("ids", [])) if g["type"] in ("code", "expected", "suspected") else []
+        g["ids"] = (list(ms[0]["cause"].get("ids", atts[0].get("ids", [])))
+                    if g["type"] in ("code", "expected", "suspected") else [])
         if g["type"] == "input":
             g["ids"] = sorted({s["id"] for m in ms for s in m["suspects"] if "input-file" in s["tags"]})[:2]
         confs = [a.get("confidence") for a in atts if a.get("status") == "named"]

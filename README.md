@@ -179,6 +179,24 @@ its data is and, from GitHub's public API, whether a run is queued or running,
 and offers a reload once a newer analysis has been published.  The pages do not
 start runs themselves: that would need a GitHub token stored in the browser.
 
+### Rules tightened from Claude's reviews
+
+* Many tests of one build starting to fail on the same day means the machine,
+  unless they are baseline differences: then it is an answer-changing merge
+  (an *expected* change when the range has changes declared non-BFB for them,
+  otherwise a *suspected* one, with a note to check for unannounced answer
+  changes or regenerated baselines).
+* A build that cannot find a header, Fortran module, library or CMake package
+  has a missing build dependency, never missing input data; with no candidate
+  change in the range it is the machine's environment.
+* *Intermittent* needs a short current failure (two reports at most) after an
+  earlier recovery, and never applies to build failures or baseline diffs.  A
+  long failure with a single pass, failing from the start of the window, started
+  before the window.
+* A test failing on other sites before the window is a known failure here only
+  when nothing in this site's own onset range is a candidate; otherwise it is
+  attributed normally and the older failures are mentioned.
+
 ## Claude review (optional)
 
 With the repository secret `ANTHROPIC_API_KEY` set (Settings > Secrets and
