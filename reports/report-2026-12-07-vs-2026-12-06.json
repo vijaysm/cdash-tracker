@@ -7,7 +7,7 @@
   "cdash_url": "https://my.cdash.org",
   "cdash_project": "E3SM",
   "profile": "builtin:e3sm",
-  "generated": "2026-12-08T06:35:47+00:00",
+  "generated": "2026-12-08T06:41:43+00:00",
   "version": "0.18.0",
   "notes": [
    "11 of the 88 builds listed for 2026-12-07 did not run that day: the dashboard carries their last submission forward. Their failures are shown as last known state, not as today's."
@@ -57,15 +57,15 @@
    "name": "Claude",
    "api": "anthropic",
    "groups": 40,
-   "reviewed": 8,
-   "cached": 32,
+   "reviewed": 0,
+   "cached": 40,
    "failed": 0,
    "skipped": 0,
-   "input_tokens": 44394,
-   "output_tokens": 3466,
+   "input_tokens": 0,
+   "output_tokens": 0,
    "efforts": {
-    "low": 3,
-    "medium": 5
+    "low": 0,
+    "medium": 0
    }
   },
   "rerun_url": "https://github.com/vijaysm/cdash-tracker/actions/workflows/daily.yml",
@@ -421,7 +421,7 @@
     "notrun": 0,
     "pass": 6,
     "revision": "11f0a8b835",
-    "builddate": "21 hours ago",
+    "builddate": "22 hours ago",
     "start": 1796632615,
     "stale_days": 0,
     "ran_on": "2026-12-07",
@@ -680,7 +680,7 @@
     "notrun": 0,
     "pass": 15,
     "revision": null,
-    "builddate": "18 hours ago",
+    "builddate": "19 hours ago",
     "start": 1796643479,
     "stale_days": 0,
     "ran_on": "2026-12-07",
@@ -1355,7 +1355,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "21 hours ago",
+    "builddate": "22 hours ago",
     "start": 1796632655,
     "stale_days": 0,
     "ran_on": "2026-12-07",
@@ -3834,8 +3834,8 @@
    "n_files": 41,
    "areas": [
     "mpas-ocean",
-    "mpas-albany-landice",
-    "mpas-seaice"
+    "mpas-seaice",
+    "mpas-albany-landice"
    ],
    "sample_files": [
     "components/mpas-framework/src/framework/Makefile",
@@ -5020,8 +5020,8 @@
    "n_files": 38,
    "areas": [
     "mpas-albany-landice",
-    "mpas-ocean",
     "mpas-seaice",
+    "mpas-ocean",
     "shared infrastructure"
    ],
    "sample_files": [
@@ -7743,13 +7743,13 @@
    "peers": [
     {
      "site": "pm-cpu",
-     "day": "2026-12-07",
-     "range": "c2c9ad672369..11f0a8b83585"
+     "day": "2026-12-03",
+     "range": "f2708b1eead2..b6f26158f809"
     },
     {
      "site": "pm-cpu",
-     "day": "2026-12-03",
-     "range": "f2708b1eead2..b6f26158f809"
+     "day": "2026-12-07",
+     "range": "c2c9ad672369..11f0a8b83585"
     }
    ],
    "streak": 1,
@@ -20203,17 +20203,22 @@
    "standalone": true,
    "peers": [
     {
-     "site": "ghci-hip",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
      "site": "ghci-cuda",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
+     "site": "ghci-gnu",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
      "site": "ghci-intel",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -20226,11 +20231,6 @@
      "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "fb1596f32c70..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
     }
    ],
    "streak": 3,
@@ -21105,21 +21105,6 @@
    "standalone": true,
    "peers": [
     {
-     "site": "ghci-hip",
-     "day": "2026-12-05",
-     "range": "fb1596f32c70..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-hip",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
      "site": "ghci-intel",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
@@ -21130,7 +21115,22 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "fb1596f32c70..3c87c4fa992e"
+    },
+    {
      "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     }
@@ -21567,22 +21567,12 @@
    "standalone": true,
    "peers": [
     {
-     "site": "ghci-hip",
+     "site": "ghci-cuda",
      "day": "2026-12-05",
-     "range": "fb1596f32c70..3c87c4fa992e"
+     "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
      "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-hip",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-cuda",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -21592,9 +21582,19 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
      "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "fb1596f32c70..3c87c4fa992e"
     }
    ],
    "streak": 3,
@@ -21786,17 +21786,12 @@
    ],
    "peers": [
     {
-     "site": "ghci-hip",
-     "day": "2026-12-05",
-     "range": "fb1596f32c70..3c87c4fa992e"
-    },
-    {
      "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-hip",
+     "site": "ghci-cuda",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -21811,6 +21806,16 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
+     "site": "ghci-gnu",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "fb1596f32c70..3c87c4fa992e"
+    },
+    {
      "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
@@ -21821,12 +21826,7 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-cuda",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-gnu",
+     "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     }
@@ -22023,17 +22023,12 @@
    ],
    "peers": [
     {
-     "site": "ghci-hip",
-     "day": "2026-12-05",
-     "range": "fb1596f32c70..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-gnu",
+     "site": "ghci-cuda",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-hip",
+     "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -22048,6 +22043,16 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
+     "site": "ghci-gnu",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "fb1596f32c70..3c87c4fa992e"
+    },
+    {
      "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
@@ -22058,12 +22063,7 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-cuda",
+     "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     }
@@ -22943,16 +22943,6 @@
    "standalone": true,
    "peers": [
     {
-     "site": "ghci-hip",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-intel",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
      "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
@@ -22963,14 +22953,24 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
+     "site": "ghci-intel",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
      "site": "ghci-hip",
      "day": "2026-12-05",
-     "range": "fb1596f32c70..3c87c4fa992e"
+     "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
      "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "fb1596f32c70..3c87c4fa992e"
     }
    ],
    "streak": 3,
@@ -23845,14 +23845,9 @@
    "standalone": true,
    "peers": [
     {
-     "site": "ghci-cuda",
+     "site": "ghci-intel",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-hip",
-     "day": "2026-12-05",
-     "range": "fb1596f32c70..3c87c4fa992e"
     },
     {
      "site": "ghci-gnu",
@@ -23865,7 +23860,12 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-intel",
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "fb1596f32c70..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-cuda",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -24307,22 +24307,12 @@
    "standalone": true,
    "peers": [
     {
-     "site": "ghci-cuda",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-hip",
-     "day": "2026-12-05",
-     "range": "fb1596f32c70..3c87c4fa992e"
-    },
-    {
      "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-hip",
+     "site": "ghci-cuda",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -24332,9 +24322,19 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
      "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "fb1596f32c70..3c87c4fa992e"
     }
    ],
    "streak": 3,
@@ -24526,9 +24526,9 @@
    ],
    "peers": [
     {
-     "site": "ghci-hip",
+     "site": "ghci-cuda",
      "day": "2026-12-05",
-     "range": "fb1596f32c70..3c87c4fa992e"
+     "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
      "site": "ghci-gnu",
@@ -24536,7 +24536,7 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-hip",
+     "site": "ghci-cuda",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -24551,22 +24551,22 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-hip",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-cuda",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
      "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-cuda",
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "fb1596f32c70..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     }
@@ -25780,7 +25780,12 @@
    "standalone": true,
    "peers": [
     {
-     "site": "ghci-hip",
+     "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -25795,12 +25800,7 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-cuda",
+     "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -26682,7 +26682,12 @@
    "standalone": true,
    "peers": [
     {
-     "site": "ghci-cuda",
+     "site": "ghci-intel",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -26692,22 +26697,17 @@
      "range": "fb1596f32c70..3c87c4fa992e"
     },
     {
-     "site": "ghci-hip",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-intel",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-gnu",
+     "site": "ghci-cuda",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
      "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     }
@@ -27149,12 +27149,7 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-hip",
-     "day": "2026-12-05",
-     "range": "fb1596f32c70..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-hip",
+     "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -27169,9 +27164,14 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-gnu",
+     "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "fb1596f32c70..3c87c4fa992e"
     }
    ],
    "streak": 3,
@@ -27363,9 +27363,9 @@
    ],
    "peers": [
     {
-     "site": "ghci-hip",
+     "site": "ghci-cuda",
      "day": "2026-12-05",
-     "range": "fb1596f32c70..3c87c4fa992e"
+     "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
      "site": "ghci-gnu",
@@ -27373,7 +27373,7 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-hip",
+     "site": "ghci-cuda",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -27390,10 +27390,10 @@
     {
      "site": "ghci-hip",
      "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
+     "range": "fb1596f32c70..3c87c4fa992e"
     },
     {
-     "site": "ghci-cuda",
+     "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -27403,7 +27403,7 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-cuda",
+     "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     }
@@ -29216,12 +29216,12 @@
    ],
    "peers": [
     {
-     "site": "ghci-intel",
+     "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-gnu",
+     "site": "ghci-intel",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -29630,12 +29630,12 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-gnu",
+     "site": "ghci-intel",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-intel",
+     "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     }
@@ -30039,12 +30039,12 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-gnu",
+     "site": "ghci-intel",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-intel",
+     "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     }
@@ -30638,12 +30638,12 @@
     {
      "site": "ghci-gnu",
      "day": "2026-12-04",
-     "range": "49ac0234f7aa..87a98836ef6c"
+     "range": "fb1596f32c70..87a98836ef6c"
     },
     {
      "site": "ghci-gnu",
      "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
+     "range": "49ac0234f7aa..87a98836ef6c"
     }
    ],
    "streak": 4,
@@ -30830,12 +30830,17 @@
    ],
    "peers": [
     {
-     "site": "ghci-hip",
+     "site": "ghci-cuda",
      "day": "2026-12-05",
-     "range": "fb1596f32c70..3c87c4fa992e"
+     "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-hip",
+     "site": "ghci-gnu",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-cuda",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -30852,10 +30857,10 @@
     {
      "site": "ghci-hip",
      "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
+     "range": "fb1596f32c70..3c87c4fa992e"
     },
     {
-     "site": "ghci-cuda",
+     "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -30865,12 +30870,7 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-cuda",
+     "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     }
@@ -32683,12 +32683,12 @@
    ],
    "peers": [
     {
-     "site": "ghci-intel",
+     "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-gnu",
+     "site": "ghci-intel",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -33097,12 +33097,12 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-gnu",
+     "site": "ghci-intel",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-intel",
+     "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     }
@@ -33506,12 +33506,12 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-gnu",
+     "site": "ghci-intel",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-intel",
+     "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     }
@@ -34795,7 +34795,7 @@
    "standalone": true,
    "peers": [
     {
-     "site": "ghci-hip",
+     "site": "ghci-cuda",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -34810,7 +34810,12 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-cuda",
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -34818,11 +34823,6 @@
      "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "fb1596f32c70..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
     }
    ],
    "streak": 3,
@@ -35697,14 +35697,9 @@
    "standalone": true,
    "peers": [
     {
-     "site": "ghci-cuda",
+     "site": "ghci-intel",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-hip",
-     "day": "2026-12-05",
-     "range": "fb1596f32c70..3c87c4fa992e"
     },
     {
      "site": "ghci-gnu",
@@ -35717,7 +35712,12 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-intel",
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "fb1596f32c70..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-cuda",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -36164,9 +36164,19 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
+     "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-intel",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
      "site": "ghci-hip",
      "day": "2026-12-05",
-     "range": "fb1596f32c70..3c87c4fa992e"
+     "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
      "site": "ghci-gnu",
@@ -36176,17 +36186,7 @@
     {
      "site": "ghci-hip",
      "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-cuda",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-intel",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
+     "range": "fb1596f32c70..3c87c4fa992e"
     }
    ],
    "streak": 3,
@@ -36378,17 +36378,12 @@
    ],
    "peers": [
     {
-     "site": "ghci-hip",
-     "day": "2026-12-05",
-     "range": "fb1596f32c70..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-gnu",
+     "site": "ghci-cuda",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-hip",
+     "site": "ghci-cuda",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -36398,6 +36393,21 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
+     "site": "ghci-gnu",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-gnu",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "fb1596f32c70..3c87c4fa992e"
+    },
+    {
      "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
@@ -36408,17 +36418,7 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-cuda",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-cuda",
+     "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     }
@@ -38640,17 +38640,17 @@
    ],
    "peers": [
     {
-     "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
      "site": "ghci-intel",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-gnu",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     }
@@ -39049,17 +39049,17 @@
    ],
    "peers": [
     {
-     "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
      "site": "ghci-intel",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-gnu",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     }
@@ -40295,7 +40295,12 @@
    "standalone": true,
    "peers": [
     {
-     "site": "ghci-hip",
+     "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -40310,12 +40315,7 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-cuda",
+     "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -41149,7 +41149,7 @@
    "standalone": true,
    "peers": [
     {
-     "site": "ghci-cuda",
+     "site": "ghci-intel",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -41164,17 +41164,17 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-intel",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-gnu",
+     "site": "ghci-cuda",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
      "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     }
@@ -41607,17 +41607,17 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-hip",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
      "site": "ghci-cuda",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
      "site": "ghci-intel",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -41819,12 +41819,17 @@
    ],
    "peers": [
     {
+     "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
      "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-hip",
+     "site": "ghci-cuda",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -41839,6 +41844,11 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
+     "site": "ghci-gnu",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
      "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
@@ -41849,17 +41859,7 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-cuda",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-cuda",
+     "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     }
@@ -42056,12 +42056,17 @@
    ],
    "peers": [
     {
-     "site": "ghci-hip",
+     "site": "ghci-cuda",
      "day": "2026-12-05",
-     "range": "fb1596f32c70..3c87c4fa992e"
+     "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
      "site": "ghci-gnu",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-cuda",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -42076,22 +42081,17 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
+     "site": "ghci-gnu",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
      "site": "ghci-hip",
      "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
+     "range": "fb1596f32c70..3c87c4fa992e"
     },
     {
-     "site": "ghci-cuda",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-cuda",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-gnu",
+     "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -42323,16 +42323,6 @@
    "standalone": true,
    "peers": [
     {
-     "site": "ghci-gnu",
-     "day": "2026-12-04",
-     "range": "49ac0234f7aa..87a98836ef6c"
-    },
-    {
-     "site": "ghci-cuda",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
-    },
-    {
      "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "fb1596f32c70..3c87c4fa992e"
@@ -42341,6 +42331,16 @@
      "site": "ghci-cuda",
      "day": "2026-12-04",
      "range": "fb1596f32c70..87a98836ef6c"
+    },
+    {
+     "site": "ghci-cuda",
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
+    },
+    {
+     "site": "ghci-gnu",
+     "day": "2026-12-04",
+     "range": "49ac0234f7aa..87a98836ef6c"
     },
     {
      "site": "ghci-intel",
@@ -42572,14 +42572,9 @@
    "standalone": true,
    "peers": [
     {
-     "site": "ghci-cuda",
+     "site": "ghci-intel",
      "day": "2026-12-04",
      "range": "fb1596f32c70..87a98836ef6c"
-    },
-    {
-     "site": "ghci-hip",
-     "day": "2026-12-05",
-     "range": "fb1596f32c70..3c87c4fa992e"
     },
     {
      "site": "ghci-gnu",
@@ -42587,12 +42582,17 @@
      "range": "49ac0234f7aa..87a98836ef6c"
     },
     {
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "fb1596f32c70..3c87c4fa992e"
+    },
+    {
      "site": "ghci-cuda",
      "day": "2026-12-04",
      "range": "fb1596f32c70..87a98836ef6c"
     },
     {
-     "site": "ghci-intel",
+     "site": "ghci-cuda",
      "day": "2026-12-04",
      "range": "fb1596f32c70..87a98836ef6c"
     },
@@ -42821,14 +42821,9 @@
    "standalone": true,
    "peers": [
     {
-     "site": "ghci-cuda",
+     "site": "ghci-gnu",
      "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
-    },
-    {
-     "site": "ghci-cuda",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
+     "range": "49ac0234f7aa..87a98836ef6c"
     },
     {
      "site": "ghci-hip",
@@ -42836,12 +42831,7 @@
      "range": "fb1596f32c70..3c87c4fa992e"
     },
     {
-     "site": "ghci-gnu",
-     "day": "2026-12-04",
-     "range": "49ac0234f7aa..87a98836ef6c"
-    },
-    {
-     "site": "ghci-intel",
+     "site": "ghci-cuda",
      "day": "2026-12-04",
      "range": "fb1596f32c70..87a98836ef6c"
     },
@@ -42849,6 +42839,16 @@
      "site": "ghci-gnu",
      "day": "2026-12-04",
      "range": "49ac0234f7aa..87a98836ef6c"
+    },
+    {
+     "site": "ghci-cuda",
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
+    },
+    {
+     "site": "ghci-intel",
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
     }
    ],
    "streak": 4,
@@ -43068,11 +43068,6 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-intel",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
      "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
@@ -43083,14 +43078,19 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-hip",
+     "site": "ghci-intel",
      "day": "2026-12-05",
-     "range": "fb1596f32c70..3c87c4fa992e"
+     "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
      "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "fb1596f32c70..3c87c4fa992e"
     }
    ],
    "streak": 3,
@@ -43312,19 +43312,19 @@
    "standalone": true,
    "peers": [
     {
-     "site": "ghci-hip",
-     "day": "2026-12-05",
-     "range": "fb1596f32c70..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-gnu",
+     "site": "ghci-cuda",
      "day": "2026-12-04",
-     "range": "49ac0234f7aa..87a98836ef6c"
+     "range": "fb1596f32c70..87a98836ef6c"
     },
     {
      "site": "ghci-cuda",
      "day": "2026-12-04",
      "range": "fb1596f32c70..87a98836ef6c"
+    },
+    {
+     "site": "ghci-gnu",
+     "day": "2026-12-04",
+     "range": "49ac0234f7aa..87a98836ef6c"
     },
     {
      "site": "ghci-intel",
@@ -43337,9 +43337,9 @@
      "range": "49ac0234f7aa..87a98836ef6c"
     },
     {
-     "site": "ghci-cuda",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "fb1596f32c70..3c87c4fa992e"
     }
    ],
    "streak": 4,
@@ -43561,9 +43561,19 @@
    "standalone": true,
    "peers": [
     {
+     "site": "ghci-cuda",
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
+    },
+    {
      "site": "ghci-gnu",
      "day": "2026-12-04",
      "range": "49ac0234f7aa..87a98836ef6c"
+    },
+    {
+     "site": "ghci-cuda",
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
     },
     {
      "site": "ghci-intel",
@@ -43574,16 +43584,6 @@
      "site": "ghci-gnu",
      "day": "2026-12-04",
      "range": "49ac0234f7aa..87a98836ef6c"
-    },
-    {
-     "site": "ghci-cuda",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
-    },
-    {
-     "site": "ghci-cuda",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
     },
     {
      "site": "ghci-hip",
@@ -43815,11 +43815,6 @@
      "range": "49ac0234f7aa..87a98836ef6c"
     },
     {
-     "site": "ghci-cuda",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
-    },
-    {
      "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "fb1596f32c70..3c87c4fa992e"
@@ -43830,14 +43825,19 @@
      "range": "fb1596f32c70..87a98836ef6c"
     },
     {
-     "site": "ghci-intel",
+     "site": "ghci-gnu",
+     "day": "2026-12-04",
+     "range": "49ac0234f7aa..87a98836ef6c"
+    },
+    {
+     "site": "ghci-cuda",
      "day": "2026-12-04",
      "range": "fb1596f32c70..87a98836ef6c"
     },
     {
-     "site": "ghci-gnu",
+     "site": "ghci-intel",
      "day": "2026-12-04",
-     "range": "49ac0234f7aa..87a98836ef6c"
+     "range": "fb1596f32c70..87a98836ef6c"
     }
    ],
    "streak": 4,
@@ -44052,21 +44052,6 @@
    "standalone": true,
    "peers": [
     {
-     "site": "ghci-cuda",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-hip",
-     "day": "2026-12-05",
-     "range": "fb1596f32c70..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
      "site": "ghci-intel",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
@@ -44077,7 +44062,22 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "fb1596f32c70..3c87c4fa992e"
+    },
+    {
      "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     }
@@ -44301,9 +44301,9 @@
    "standalone": true,
    "peers": [
     {
-     "site": "ghci-cuda",
+     "site": "ghci-gnu",
      "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
+     "range": "49ac0234f7aa..87a98836ef6c"
     },
     {
      "site": "ghci-intel",
@@ -44316,9 +44316,9 @@
      "range": "49ac0234f7aa..87a98836ef6c"
     },
     {
-     "site": "ghci-gnu",
-     "day": "2026-12-04",
-     "range": "49ac0234f7aa..87a98836ef6c"
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "fb1596f32c70..3c87c4fa992e"
     },
     {
      "site": "ghci-cuda",
@@ -44326,9 +44326,9 @@
      "range": "fb1596f32c70..87a98836ef6c"
     },
     {
-     "site": "ghci-hip",
-     "day": "2026-12-05",
-     "range": "fb1596f32c70..3c87c4fa992e"
+     "site": "ghci-cuda",
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
     }
    ],
    "streak": 4,
@@ -44548,11 +44548,6 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-hip",
-     "day": "2026-12-05",
-     "range": "fb1596f32c70..3c87c4fa992e"
-    },
-    {
      "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
@@ -44571,6 +44566,11 @@
      "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "fb1596f32c70..3c87c4fa992e"
     }
    ],
    "streak": 3,
@@ -44762,9 +44762,9 @@
    ],
    "peers": [
     {
-     "site": "ghci-hip",
+     "site": "ghci-cuda",
      "day": "2026-12-05",
-     "range": "fb1596f32c70..3c87c4fa992e"
+     "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
      "site": "ghci-gnu",
@@ -44772,7 +44772,7 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-hip",
+     "site": "ghci-cuda",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -44787,22 +44787,22 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-cuda",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-cuda",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
      "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "fb1596f32c70..3c87c4fa992e"
+    },
+    {
      "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     }
@@ -45034,17 +45034,17 @@
      "range": "fb1596f32c70..87a98836ef6c"
     },
     {
+     "site": "ghci-intel",
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
+    },
+    {
      "site": "ghci-gnu",
      "day": "2026-12-04",
      "range": "49ac0234f7aa..87a98836ef6c"
     },
     {
      "site": "ghci-cuda",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
-    },
-    {
-     "site": "ghci-intel",
      "day": "2026-12-04",
      "range": "fb1596f32c70..87a98836ef6c"
     },
@@ -45926,11 +45926,6 @@
    "standalone": true,
    "peers": [
     {
-     "site": "ghci-hip",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
      "site": "ghci-cuda",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
@@ -45942,6 +45937,16 @@
     },
     {
      "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -45949,11 +45954,6 @@
      "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "fb1596f32c70..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
     }
    ],
    "streak": 3,
@@ -46828,7 +46828,12 @@
    "standalone": true,
    "peers": [
     {
-     "site": "ghci-cuda",
+     "site": "ghci-gnu",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -46838,22 +46843,17 @@
      "range": "fb1596f32c70..3c87c4fa992e"
     },
     {
-     "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-hip",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-gnu",
+     "site": "ghci-cuda",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
      "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     }
@@ -47295,17 +47295,7 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-hip",
-     "day": "2026-12-05",
-     "range": "fb1596f32c70..3c87c4fa992e"
-    },
-    {
      "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -47315,9 +47305,19 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
      "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "fb1596f32c70..3c87c4fa992e"
     }
    ],
    "streak": 3,
@@ -47509,26 +47509,36 @@
    ],
    "peers": [
     {
+     "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-gnu",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-gnu",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-gnu",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
      "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "fb1596f32c70..3c87c4fa992e"
     },
     {
-     "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-hip",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
      "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
@@ -47539,17 +47549,7 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-cuda",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-cuda",
+     "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     }
@@ -51482,12 +51482,12 @@
    ],
    "peers": [
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
@@ -59611,12 +59611,12 @@
    ],
    "peers": [
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -60301,12 +60301,12 @@
    ],
    "peers": [
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -61406,14 +61406,14 @@
    ],
    "peers": [
     {
-     "site": "chrysalis",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
-    },
-    {
      "site": "pm-cpu",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
+    },
+    {
+     "site": "chrysalis",
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
     }
    ],
    "streak": 3,
@@ -75267,7 +75267,7 @@
      "input_tokens": 3771,
      "output_tokens": 420
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -75373,7 +75373,7 @@
      "input_tokens": 1869,
      "output_tokens": 480
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -76247,7 +76247,7 @@
      "input_tokens": 9394,
      "output_tokens": 409
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -76520,7 +76520,7 @@
      "input_tokens": 16298,
      "output_tokens": 479
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -77075,7 +77075,7 @@
      "input_tokens": 2135,
      "output_tokens": 409
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -77457,7 +77457,7 @@
      "input_tokens": 1502,
      "output_tokens": 394
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -77618,7 +77618,7 @@
      "input_tokens": 7925,
      "output_tokens": 496
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -77828,7 +77828,7 @@
      "input_tokens": 1500,
      "output_tokens": 379
     },
-    "cached": false
+    "cached": true
    }
   }
  ],
