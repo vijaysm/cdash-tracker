@@ -42,6 +42,17 @@ def _days(a: str, b: str) -> int:
     return (_d(b) - _d(a)).days
 
 
+def fingerprint(f: dict) -> str:
+    """How a test differs from its baseline: the number of differing fields and the largest differences.
+
+    A deterministic test gives the same fingerprint every day until its answers change again."""
+    bl = f.get("baseline") or {}
+    if f.get("kind") != "diff" or not bl.get("fields_differing"):
+        return ""
+    worst = ", ".join(f"{w['var']} {w['normalized_rms']:.2e}" for w in (bl.get("worst_fields") or [])[:3])
+    return f"{bl['fields_differing']} fields in {bl.get('files_differing') or '?'} files" + (f" ({worst})" if worst else "")
+
+
 def key_of(f: dict) -> str:
     return f"{f['site']} | {f['buildname']} | {f['test']}"
 
@@ -113,6 +124,13 @@ def apply(entries: dict, res: dict) -> dict:
             "ids": (cause.get("ids") if cause.get("ids") is not None else attr.get("ids") or [])[:3],
             "named": attr.get("status") == "named" or cause.get("type") == "expected",
         })
+        fp, bless = fingerprint(f), (f.get("baseline") or {}).get("bless_sha") or ""
+        if fp and not carried:
+            # same baselines, another difference: the answers changed again while the test was already failing
+            if ep.get("fp") and ep["fp"] != fp and ep.get("fp_bless", "") == bless and ep.get("fp_day", "") < day:
+                ep["fp_changes"] = (ep.get("fp_changes") or [])[-(MAX_EPISODES - 1):] + [{"day": day, "from": ep["fp"], "to": fp}]
+            if ep.get("fp_day", "") <= day:
+                ep["fp"], ep["fp_bless"], ep["fp_day"] = fp, bless, day
         e["url"], e["group"] = f.get("url") or e.get("url", ""), f.get("group") or e.get("group", "")
         touched.add(k)
     for k, e in entries.items():  # open records that today's report does not mention
@@ -164,6 +182,9 @@ def facts(e: dict, day: str) -> dict:
         "regressed": bool(prev and prev.get("closed") and _days(prev["closed"], ep["opened"]) <= REGRESS_WITHIN),
         "prev_closed": prev["closed"] if prev and prev.get("closed") else "",
         "prev_how": prev.get("how", "") if prev else "",
+        # the differences from the baseline changed today / change from run to run
+        "answers_changed": next((c for c in ep.get("fp_changes") or [] if c["day"] == day), None),
+        "unstable": len(ep.get("fp_changes") or []) >= 3,
     }
 
 
@@ -176,6 +197,28 @@ def annotate(res: dict, ledger: dict) -> None:
         e = ledger["entries"].get(key_of(f))
         if e and f["category"] != "fixed" and _open(e):
             f["ledger"] = facts(e, day)
+            ac = f["ledger"]["answers_changed"]
+            if ac and not f["ledger"]["unstable"]:
+                ac["candidates"] = _merged_between(res, f)
+
+
+def _merged_between(res: dict, f: dict) -> list[str]:
+    """Changes (among those the report describes) merged between the reference build and today's build of
+    this failure, that edit a component the test runs."""
+    b = res["builds"][f["build"]] if isinstance(f.get("build"), int) and f["build"] < len(res["builds"]) else {}
+    t0, t1 = (b.get("ref") or {}).get("start"), (b.get("cur") or {}).get("start")
+    if not (t0 and t1):
+        return []
+    comps = {c.lower() for c in (f.get("comps") or []) + (f.get("diff_models") or [])}
+    out = []
+    for cid, c in (res.get("changes") or {}).items():
+        try:
+            t = dt.datetime.fromisoformat((c.get("merged_at") or "").replace("Z", "+00:00")).timestamp()
+        except ValueError:
+            continue
+        if t0 - 3600 < t <= t1 and comps & {a.lower() for a in c.get("areas") or []}:
+            out.append(cid)
+    return out[:6]
 
 
 def summarize(ledger: dict, span: int = 30) -> dict:

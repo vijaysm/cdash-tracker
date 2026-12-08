@@ -167,3 +167,30 @@ def decide(ranked: list, kind: str, profile) -> dict:
                 if conflict else ""}
     return {"status": "candidates", "ids": [top["id"]] + [r["id"] for r in rivals][:4], "confidence": "low",
             "reason": "Not named because " + "; ".join(blockers) + "."}
+
+
+def decide_diff(a: dict, ranked: list, diff_comps: list, profile) -> dict:
+    """The decision for a baseline difference.
+
+    Answers that differ after several changes declared answer-changing cannot be divided between those
+    changes from one comparison: every one of them moves the fields.  So the declared changes that edit
+    the component whose output differs (or, when the differing component is not known, a component the
+    test runs) are returned together, however their scores compare; scores only order them.  One such
+    change is named even when undeclared changes score as high, with lower confidence.
+    """
+    medium = profile.w["medium"]
+    part = [s for s in ranked if s.get("declared") and s["score"] >= medium and not s.get("contradicted")
+            and (s.get("hits_diff") if diff_comps else "component" in s["tags"])]
+    where = ", ".join(diff_comps) or "the components this test runs"
+    if len(part) >= 2:
+        ids = [s["id"] for s in part]
+        return {"status": "set", "ids": ids[:6], "confidence": "medium",
+                "reason": f"{len(ids)} changes in the onset range declare answer changes and edit {where}; the "
+                          "difference is expected from them together and one comparison cannot divide it between them."}
+    if len(part) == 1 and a["status"] != "named":
+        others = [s["id"] for s in ranked if s["id"] != part[0]["id"] and s["score"] >= part[0]["score"] - MARGIN
+                  and s["score"] >= medium][:3]
+        return {"status": "named", "ids": [part[0]["id"]], "confidence": "medium" if not others else "low",
+                "reason": f"The only change in the onset range that declares answer changes and edits {where}."
+                          + (f" Also scoring close, without declaring answer changes: {', '.join(others)}." if others else "")}
+    return a

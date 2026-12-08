@@ -762,7 +762,8 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
                 why2 = why2 + [f"the baseline mismatch is in {', '.join(hitd)}, which this change edits"]
                 tags2 = tags2 | {"log"}
             ranked.append({"id": cid, "score": round(sc + d2, 2), "why": why + why2, "against": against,
-                           "tags": tags | tags2, "declared": declared, "contradicted": False})
+                           "tags": tags | tags2, "declared": declared, "contradicted": False,
+                           "hits_diff": bool(hitd)})
         scored[i] = ranked
 
     # ---- cross-build evidence: every onset of the same test, of the same kind, on another build
@@ -780,6 +781,8 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
             if (p["ident"] == f["ident"] or p["kind"] != f["kind0"] or not pr_ or pr_["approximate"]
                     or pr_["method"] == "same-revision" or (p["ident"], p["day"]) in bad_peer):
                 continue
+            if lg and pr_["head"] != r["head"] and lg.is_ancestor(pr_["head"], r["base"]):
+                continue  # this build passed (or was blessed) with that onset's changes already in: another event
             peers.append((p, pr_))
         f["peers"] = [{"site": p["site"], "day": p["day"], "range": pr_["id"]} for p, pr_ in peers]
         for s in scored[i]:
@@ -791,7 +794,7 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
                 s["score"] = round(s["score"] + min(2.0, 1.0 * len(inside)), 2)
                 s["why"].append(f"also merged just before the same test started failing on {', '.join(inside[:4])}")
                 s["tags"].add("cross-build")
-            elif outside and "machine" not in s["tags"]:
+            elif outside and "machine" not in s["tags"] and f["kind0"] not in ("diff", "nml"):
                 s["score"] = round(s["score"] - 3.0, 2)
                 s["against"].append(f"the same test started failing on {', '.join(outside[:4])} without this change "
                                     "(it was not in that build's onset range)")
@@ -839,7 +842,9 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
         ranked = sorted(scored[i], key=lambda x: -x["score"])
         r = ranges.get(f["range"] or "")
         a = attribution.decide(ranked, f["kind"], profile)
-        if a["status"] == "named" and r and r["approximate"]:
+        if f["kind"] == "diff":
+            a = attribution.decide_diff(a, ranked, sorted(infos[i].get("diff_comps", ())), profile)
+        if a["status"] in ("named", "set") and r and r["approximate"]:
             a = {**a, "status": "candidates", "confidence": "low",
                  "reason": "Not named because the onset range is approximate (CDash has no source revision for one "
                            "of the two builds)."}
@@ -970,7 +975,9 @@ def analyze_causes(res: dict, profile: Profile) -> None:
         c = ch[cid]
         return f"{c['id']} by {c['author']}" + (f" ({c['branch']})" if c["branch"] else "")
 
-    def label_ids(ids):
+    def label_ids(ids, together=False):
+        if together:
+            return "together: " + ", ".join(f"{ch[i]['id']} {ch[i]['author']}" for i in sorted(ids)[:6])
         if len(ids) == 1:
             c = ch[ids[0]]
             return f"{c['id']} {c['author']}: {c['title'][:70]}"
@@ -998,7 +1005,8 @@ def analyze_causes(res: dict, profile: Profile) -> None:
         cb = builds[f["build"]]["cur"] or {}
         total = (cb.get("fail") or 0) + (cb.get("pass") or 0) + (cb.get("notrun") or 0)
         alone = o["known"] and n_start >= 5 and total and n_start / total >= 0.5 and len(onset_sites[(f["norm"], o["day"])]) == 1
-        named = att["status"] == "named"
+        together = att["status"] == "set"  # several declared answer changes, not separable
+        named = att["status"] == "named" or together
         declared = bool(att["ids"]) and all(sus.get(i, {}).get("declared") for i in att["ids"])
         cause_ids = None  # set when the cause names changes other than the failure's own attribution
         tl = f.get("timeline") or ""
@@ -1069,6 +1077,10 @@ def analyze_causes(res: dict, profile: Profile) -> None:
             ctype, group = "preexisting", f"known failure: {f['norm']}"
             why = (f"{since}, but the same test was already failing on {len(elsewhere)} other sites "
                    f"({', '.join(elsewhere[:4])}) before the window, so its cause is older than these changes.")
+        elif together:
+            ctype, group, cause_ids = "expected", label_ids(att["ids"], together=True), list(att["ids"])
+            why = (f"{since}. {att['reason']} " + "; ".join(
+                f"{who(i)} [{', '.join(sus[i]['why'][:3])}]" for i in att["ids"] if i in sus) + ".")
         elif named:
             cid = att["ids"][0]
             ctype = "expected" if declared else "code"
@@ -1161,7 +1173,8 @@ def analyze_causes(res: dict, profile: Profile) -> None:
                     if g["type"] in ("code", "expected", "suspected") else [])
         if g["type"] == "input":
             g["ids"] = sorted({s["id"] for m in ms for s in m["suspects"] if "input-file" in s["tags"]})[:2]
-        confs = [a.get("confidence") for a in atts if a.get("status") == "named"]
+        confs = [a.get("confidence") for a in atts if a.get("status") in ("named", "set")]
+        g["together"] = bool(ms[0]["cause"]["group"].startswith("together: "))
         g["confidence"] = (("high" if all(c == "high" for c in confs) else "medium") if confs and g["type"] in ("code", "expected")
                            else "exact file match" if g["type"] == "input" and g["ids"]
                            else "low" if g["type"] == "suspected" else "")
@@ -1183,7 +1196,7 @@ def analyze_causes(res: dict, profile: Profile) -> None:
             e["score"] += next((s["score"] for s in f["suspects"] if s["id"] == cid), 0)
             e["sites"].add(f["site"])
             e["tests"].add(f["test"])
-            e["top"] += att["status"] == "named"
+            e["top"] += att["status"] in ("named", "set")
     res["rollup"] = sorted(
         ({"id": k, "top": v["top"], "any": v["any"], "score": round(v["score"], 1), "sites": sorted(v["sites"]),
           "n_tests": len(v["tests"])} for k, v in roll.items()),

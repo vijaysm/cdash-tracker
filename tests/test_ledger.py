@@ -78,3 +78,29 @@ def test_skipped_days_are_read_from_the_reports_and_the_page_is_written(tmp_path
     assert [x["open"] for x in s["series"]] == [2, 1, 1]
     page = ledger.write_history(tmp_path, led, {"#1": {"url": "https://x/1", "author": "a"}}).read_text()
     assert "__DATA__" not in page and "rerunWidget" in page and '"#1"' in page
+
+
+def test_a_second_answer_change_behind_a_standing_diff_is_seen():
+    def diff(day, n, rms, bless="aaa"):
+        r = rep(day, [("t", "2026-12-01")])
+        r["failures"][0].update(kind="diff", build=0, comps=["eam"], baseline={
+            "fields_differing": n, "files_differing": 1, "bless_sha": bless, "worst_fields": [{"var": "T", "normalized_rms": rms}]})
+        r["builds"][0].update(ref={"start": 1000}, cur={"id": 1, "start": 90000, "stale_days": 0})
+        r["changes"] = {"#5": {"merged_at": "1970-01-01T12:00:00Z", "areas": ["eam"]},
+                        "#6": {"merged_at": "1970-01-01T12:00:00Z", "areas": ["mpas-ocean"]},
+                        "#7": {"merged_at": "1970-01-03T12:00:00Z", "areas": ["eam"]}}
+        return r
+    led = ledger.update(None, diff("2026-12-01", 12, 1e-3))
+    led = ledger.update(led, diff("2026-12-02", 12, 1e-3))
+    assert not led["entries"]["m | b | t"]["episodes"][-1].get("fp_changes")
+    res = diff("2026-12-03", 40, 2e-2)
+    led = ledger.update(led, res)
+    ledger.annotate(res, led)
+    ac = res["failures"][0]["ledger"]["answers_changed"]
+    assert ac["day"] == "2026-12-03" and ac["from"].startswith("12 fields") and ac["to"].startswith("40 fields")
+    assert ac["candidates"] == ["#5"]
+    # new baselines explain a new difference: not a second change
+    res = diff("2026-12-04", 3, 5e-6, bless="bbb")
+    led = ledger.update(led, res)
+    ledger.annotate(res, led)
+    assert res["failures"][0]["ledger"]["answers_changed"] is None

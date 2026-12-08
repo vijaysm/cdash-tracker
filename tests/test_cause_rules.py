@@ -97,3 +97,38 @@ def test_a_killed_compiler_is_a_resource_problem_even_when_a_change_edits_the_fi
     att = {"status": "named", "ids": ["#1"], "confidence": "high", "reason": ""}
     c = causes(report([fail("OCN", kind="build", error=err, suspects=[{"id": "#1", "tags": {"log"}}], att=att)]))
     assert c["OCN"]["type"] == "resource" and "could have made it heavier: #1" in c["OCN"]["why"]
+
+
+def _s(cid, score, declared=True, hits=True, tags=("component", "declared"), **kw):
+    return {"id": cid, "score": score, "declared": declared, "hits_diff": hits, "tags": set(tags), "why": ["touches eamxx"],
+            "against": [], "contradicted": False, **kw}
+
+
+def test_declared_answer_changes_in_one_range_are_named_together():
+    from cdash_tracker import attribution
+    # #3 outscores the others only through generic bonuses; the difference cannot be divided between them
+    ranked = [_s("#3", 8.5), _s("#1", 6.0), _s("#2", 6.0), _s("#4", 5.5, declared=False), _s("#5", 6.0, hits=False)]
+    a = attribution.decide_diff(attribution.decide(ranked, "diff", PROFILE), ranked, ["eamxx"], PROFILE)
+    assert a["status"] == "set" and a["ids"] == ["#3", "#1", "#2"] and "together" in a["reason"]
+    # one declared change that edits the differing component is named, even with an undeclared rival close by
+    ranked = [_s("#1", 6.0), _s("#4", 6.0, declared=False), _s("#5", 6.0, hits=False)]
+    a = attribution.decide_diff(attribution.decide(ranked, "diff", PROFILE), ranked, ["eamxx"], PROFILE)
+    assert (a["status"], a["ids"], a["confidence"]) == ("named", ["#1"], "low") and "#4" in a["reason"]
+    # nothing declared: the ordinary decision stands
+    ranked = [_s("#4", 4.0, declared=False), _s("#6", 3.9, declared=False)]
+    base = attribution.decide(ranked, "diff", PROFILE)
+    assert attribution.decide_diff(base, ranked, ["eamxx"], PROFILE) is base
+    # the differing component is not known: declared changes touching a component the test runs
+    ranked = [_s("#1", 6.0, hits=False), _s("#2", 6.0, hits=False), _s("#7", 6.0, hits=False, tags=("declared",))]
+    assert attribution.decide_diff(base, ranked, [], PROFILE)["ids"] == ["#1", "#2"]
+
+
+def test_a_set_of_declared_changes_is_one_expected_cause():
+    att = {"status": "set", "ids": ["#2", "#1"], "confidence": "medium", "reason": "2 changes declare answer changes."}
+    sus = [{"id": "#1", "declared": True}, {"id": "#2", "declared": True}]
+    res = report([fail("T0", kind="diff", suspects=sus, att=att), fail("T1", kind="diff", suspects=sus, att=att)])
+    c = causes(res)
+    assert c["T0"]["type"] == "expected" and c["T0"]["group"] == "together: #1 a, #2 a" and c["T0"]["ids"] == ["#2", "#1"]
+    g = res["causes"][0]
+    assert g["together"] and g["n"] == 2 and g["confidence"] == "medium" and sorted(g["ids"]) == ["#1", "#2"]
+    assert {r["id"]: r["top"] for r in res["rollup"]} == {"#1": 2, "#2": 2}

@@ -31,6 +31,16 @@ def _md_ledger(res: dict) -> list[str]:
          f"{len(fs)} failures on record; {len(old)} have been open longer than the {window}-day window "
          f"(oldest {max(f['ledger']['age'] for f in fs)} days), {len(back)} came back within a week of closing, "
          f"{len(flaky)} are intermittent (three or more episodes in 30 days)."]
+    again = [f for f in fs if f["ledger"].get("answers_changed") and not f["ledger"].get("unstable")]
+    if again:
+        L += ["", f"**Answers changed again today** ({len(again)} tests already differing from their baselines now differ "
+                  "in another way, against the same baselines; a second change is hidden behind the first)", ""]
+        for f in again[:15]:
+            ac = f["ledger"]["answers_changed"]
+            L.append(f"- `{f['test']}` on {f['site']} / {f['buildname']}: {ac['from']} -> {ac['to']}"
+                     + (f"; merged since the reference build: {', '.join(ac['candidates'])}" if ac.get("candidates") else ""))
+        if len(again) > 15:
+            L.append(f"- and {len(again) - 15} more")
     for title, rows in (("Came back", back), ("Intermittent", flaky)):
         if rows:
             L += ["", f"**{title}**", ""] + [
@@ -138,7 +148,7 @@ def to_markdown(res: dict, max_list: int = 60) -> str:
         gs = sorted(res["causes"], key=lambda g: (order.index(g["type"]) if g["type"] in order else 99, -g["n"]))
         for g in gs[:30]:
             ids = g.get("ids") or []
-            resp = (("one of " if len(ids) > 1 and g["type"] != "input" else "")
+            resp = ((("together: " if g.get("together") else "one of ") if len(ids) > 1 and g["type"] != "input" else "")
                     + ", ".join(f"[{ch[i]['id']}]({ch[i]['url']}) {ch[i]['author']}" for i in ids if i in ch)) or "none"
             started = (g.get("first_onset") or "before window") + (
                 f" to {g['last_onset']}" if g.get("last_onset") and g["last_onset"] != g.get("first_onset") else "")
@@ -166,7 +176,7 @@ def to_markdown(res: dict, max_list: int = 60) -> str:
         L += ["", "## Failures attributed to code changes"]
         for f in sorted(cur, key=lambda f: (f["cause"]["type"], f["site"], f["test"]))[:max_list]:
             a = f.get("attribution") or {}
-            status = "named" if a.get("status") == "named" else "candidates only"
+            status = {"named": "named", "set": "declared answer changes, together"}.get(a.get("status"), "candidates only")
             L += ["", f"- [{f['test']}]({f['url']}) on {f['site']} ({f['kind']}), history `{f.get('timeline', '')}`: "
                       f"**{f['cause']['label']}**, {status}"]
             for s in f["suspects"][:3]:
@@ -249,7 +259,7 @@ function render(){const q=$('q').value.trim().toLowerCase();
  if(!rows.length){$('view').innerHTML='<p style="padding:14px" class="why">Nothing matches.</p>';return}
  $('view').innerHTML=`<table><tr><th>Cause</th><th>Responsible</th><th>Confidence</th><th>Started</th><th>Where</th>${S.days.map(d=>`<th>${esc(d.slice(5))}</th>`).join('')}<th>Status</th><th>Evidence</th><th>Next step</th>${S.rows.some(r=>r.review)?`<th>${esc(rname(S.rows.map(r=>r.review).find(Boolean)))} review</th>`:''}</tr>`+rows.map(({r,per,seen})=>{
   const builds=[...new Set(per.flat().map(m=>m.split(' :: ')[0]))];
-  return `<tr><td><span class="chip ${CT[r.type]}">${esc(r.label)}</span></td><td>${r.ids.length?(r.ids.length>1&&r.type!=='input'?'one of ':'')+r.ids.map(who).join(', '):'<span class="why">none</span>'}</td><td>${esc(r.confidence)}</td><td>${r.first_onset?esc(r.first_onset):'<span class="why">before window</span>'}</td><td>${builds.slice(0,4).map(esc).join('<br>')}${builds.length>4?`<br><span class="why">+${builds.length-4} more</span>`:''}${tests(per)}</td>${per.map((x,k)=>`<td class="n${x.length?'':' z'}" title="${seen[k]?'':'no report from these builds'}">${x.length||(seen[k]?'0':'.')}</td>`).join('')}<td><span class="chip ${r.status.startsWith('still')?'new':r.status.startsWith('cleared by')?'ok':''}">${esc(r.status)}</span></td><td>${r.evidence.map(esc).join('; ')||'<span class="why">'+esc(r.why.slice(0,200))+'</span>'}</td><td>${esc(r.action)}</td>${S.rows.some(r=>r.review)?`<td style="min-width:260px">${review(r.review,whoId,false)||'<span class="why">not reviewed</span>'}</td>`:''}</tr>`}).join('')+'</table>'}
+  return `<tr><td><span class="chip ${CT[r.type]}">${esc(r.label)}</span></td><td>${r.ids.length?(r.ids.length>1&&r.type!=='input'?(r.together?'together: ':'one of '):'')+r.ids.map(who).join(', '):'<span class="why">none</span>'}</td><td>${esc(r.confidence)}</td><td>${r.first_onset?esc(r.first_onset):'<span class="why">before window</span>'}</td><td>${builds.slice(0,4).map(esc).join('<br>')}${builds.length>4?`<br><span class="why">+${builds.length-4} more</span>`:''}${tests(per)}</td>${per.map((x,k)=>`<td class="n${x.length?'':' z'}" title="${seen[k]?'':'no report from these builds'}">${x.length||(seen[k]?'0':'.')}</td>`).join('')}<td><span class="chip ${r.status.startsWith('still')?'new':r.status.startsWith('cleared by')?'ok':''}">${esc(r.status)}</span></td><td>${r.evidence.map(esc).join('; ')||'<span class="why">'+esc(r.why.slice(0,200))+'</span>'}</td><td>${esc(r.action)}</td>${S.rows.some(r=>r.review)?`<td style="min-width:260px">${review(r.review,whoId,false)||'<span class="why">not reviewed</span>'}</td>`:''}</tr>`}).join('')+'</table>'}
 $('q').addEventListener('input',render);render();
 /*__RERUN_JS__*/
 rerunWidget($('rerun'),S.rerun_url,S.generated);
@@ -291,7 +301,7 @@ def write_summary(site: Path, reports_dir: Path, days: int = SUMMARY_DAYS, rerun
                                  f"{r['failures'][i]['test']}" for i in g["members"]]
             for i, m in zip(g["members"], row["members"][d]):
                 urls[m] = r["failures"][i].get("url", "")
-            row.update(ids=g.get("ids", []), confidence=g.get("confidence", ""), evidence=g.get("evidence", []),
+            row.update(ids=g.get("ids", []), together=bool(g.get("together")), confidence=g.get("confidence", ""), evidence=g.get("evidence", []),
                        why=g["why"], action=g["action"], last=d, label=g["label"], review=g.get("review"))
             for i in [x for x in [(g.get("review") or {}).get("culprit")] if x and x in r.get("changes", {})]:
                 ch_all.setdefault(i, r["changes"][i])

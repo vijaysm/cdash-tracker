@@ -50,7 +50,7 @@ def signature_of(f: dict) -> tuple[str, str]:
             return "no-baseline", "no baseline for this test"
         if bl.get("fieldlist_only"):
             return "baseline-diff", "only the list of output fields differs from the baseline"
-        comps = sorted({w.split(".")[0] for w in (bl.get("files_differing") or [])})
+        comps = sorted(f.get("diff_models") or [])
         return "baseline-diff", KIND_WORDS[f["kind"]] + (" in " + ", ".join(comps) if comps else "")
     line = (f.get("error") or {}).get("line") or ""
     if line:

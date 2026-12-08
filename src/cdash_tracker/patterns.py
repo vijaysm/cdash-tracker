@@ -213,7 +213,7 @@ def build_patterns(dates: list[str], rows: list[dict]) -> list[dict]:
         g["tests"][(r.get("site", ""), r.get("build", ""), r.get("test", ""))] = (r["date"], r.get("url", ""))
         g["causes"][r.get("cause") or "unknown"] += 1
         a = r.get("attribution") or {}
-        if a.get("status") == "named":
+        if a.get("status") in ("named", "set"):
             g["labelled"] += 1
             for i in a.get("ids", []):
                 g["named"][i] += 1

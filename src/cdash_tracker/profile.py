@@ -103,6 +103,13 @@ def _tokens(text, minlen=4):
     return {t for t in re.split(r"[^a-z0-9]+", text.lower()) if len(t) >= minlen and not t.isdigit()}
 
 
+def src_key(path: str) -> str:
+    """A source file's name as logs and changes can both give it: a traceback names the preprocessed
+    `ocn_comp_mct.f90` where the change edits `ocn_comp_mct.F`."""
+    name = path.rsplit("/", 1)[-1].lower()
+    return re.sub(r"\.(f90|f95|f03|f08|for|f)$", ".f", name)
+
+
 class Profile:
     def __init__(self, data: dict, source: str = ""):
         self.raw = data
@@ -279,7 +286,7 @@ class Profile:
             elif kind == "machine":
                 machine_files.append(f.lower())
             tokens |= _tokens(f)
-        names = {f.rsplit("/", 1)[-1].lower() for f in files}
+        names = {src_key(f) for f in files}
         return {"comp_n": dict(comp_n), "kinds": dict(kinds), "shared": shared, "machine_files": machine_files,
                 "tokens": tokens, "names": names, "n": len(files)}
 
@@ -326,7 +333,7 @@ class Profile:
             if comp and re.search(rf"(^|[^a-z0-9]){re.escape(comp)}([^a-z0-9]|$)", blob):
                 s += w["compiler_match"]
                 why.append(f"mentions compiler {comp}")
-        named = sorted(tinfo.get("log_files", set()) & fs["names"])
+        named = sorted(n for n in tinfo.get("log_files", set()) if src_key(n) in fs["names"])
         if named:
             s += w["log_file"]
             why.append(f"the failing output names {', '.join(named[:3])}, which this change edits")

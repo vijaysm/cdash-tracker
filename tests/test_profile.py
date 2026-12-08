@@ -101,3 +101,11 @@ def test_label_conflict_lowers_confidence():
     top = {"id": "#1", "score": 6.0, "tags": {"component", "patch", "label-conflict"}, "contradicted": False}
     d = decide([top], "diff", E)
     assert d["status"] == "named" and d["confidence"] == "medium" and "labels" in d["reason"]
+
+
+def test_preprocessed_fortran_names_match_the_edited_source():
+    from cdash_tracker.profile import Profile, src_key
+    assert src_key("components/mpas-ocean/driver/ocn_comp_mct.F") == src_key("ocn_comp_mct.f90") == "ocn_comp_mct.f"
+    assert src_key("a/b/Field.cpp") == "field.cpp"
+    p = Profile.load("e3sm")
+    assert "ocn_comp_mct.f" in p.summarize_files(["components/mpas-ocean/driver/ocn_comp_mct.F"])["names"]
