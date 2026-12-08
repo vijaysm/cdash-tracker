@@ -22,6 +22,12 @@ def _when(c) -> str:
     return (c.get("commit", {}).get("committer") or {}).get("date", "")
 
 
+def _utc(iso: str) -> str:
+    """An ISO time in UTC (commit times carry the committer's own zone)."""
+    t = _epoch(iso)
+    return dt.datetime.fromtimestamp(t, dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ") if t else ""
+
+
 def _epoch(iso: str):
     try:
         return dt.datetime.fromisoformat(iso.replace("Z", "+00:00")).timestamp()
@@ -74,6 +80,13 @@ def build_release(profile, lg, gh, days, data, builds_of_day, rollup, changes_kn
         if c["commit"]["message"].startswith("Revert") and (m or pr):
             reverted[pr or m.group(1)] = _when(c)
 
+    # a change merged again after updates: the newest merge is the row, the first merge is kept beside it
+    first_merge = {}
+    for c in merged:  # newest first
+        n = gh._pr_number(c["commit"]["message"].split("\n", 1)[0])
+        if n and not c["commit"]["message"].startswith("Revert"):
+            first_merge[n] = _when(c)
+
     rows = []
     for chg in gh.changes_from_commits(merged, src):
         if chg["msg"].startswith("Revert"):
@@ -110,7 +123,11 @@ def build_release(profile, lg, gh, days, data, builds_of_day, rollup, changes_kn
         roll = rollup.get(cid) or {}
         rows.append({
             "id": cid, "title": d.get("title") or chg["msg"], "author": d.get("author", ""), "url": d.get("url", ""),
-            "into_src": _when(c), "into_dst": _when(land) if land else "", "on_dst": on_dst, "reverted": rev or "",
+            "into_src": _utc(_when(c)), "into_dst": _utc(_when(land)) if land else "", "on_dst": on_dst,
+            "reverted": _utc(rev) if rev else "",
+            "first_into_src": _utc(first_merge.get(str(chg["pr"]), "")) if chg["pr"] and
+            first_merge.get(str(chg["pr"])) != _when(c) else "",
+            "landing_sha": land["sha"] if land else "",
             "state": state, "gate": gate, "impact": tags, "outside": outside[:3], "n_outside": len(outside),
             "tested_on": sites_ok, "named": roll.get("named", 0), "candidate": roll.get("candidate", 0),
             "summary": (d.get("summary") or "").split("\n")[0][:140],
