@@ -37,6 +37,19 @@ def main():
     (out / "outputs").mkdir(parents=True, exist_ok=True)
     cd = CDash(Http(cache_dir=None), a.cdash, a.project)
     res = {"date": a.date, "queries": {}, "details": {}}
+    # the day index: which fields say when the testing day starts, and which builds are older than it
+    idx = cd.index(a.date)
+    res["index_scalars"] = {k: v for k, v in idx.items() if not isinstance(v, (list, dict))}
+    res["index_keys"] = sorted(idx)
+    res["groups"] = []
+    for g in idx.get("buildgroups", []):
+        bs = g.get("builds", [])
+        res["groups"].append({**{k: v for k, v in g.items() if not isinstance(v, (list, dict))}, "n": len(bs),
+                              "builds": [{k: b.get(k) for k in ("id", "site", "buildname", "builddate", "builddatefull",
+                                                                "builddateelapsed", "expected", "label", "uploadfilecount")}
+                                         | {"test": {k: (b.get("test") or {}).get(k) for k in ("pass", "fail", "notrun")}
+                                            if isinstance(b.get("test"), dict) else b.get("test"),
+                                            "keys": sorted(b)} for b in bs]})
     rows = {}
     for name, filters in {
         "failed": [("status", 61, "Failed")],
