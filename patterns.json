@@ -18,7 +18,7 @@
    "per_day": {
     "2026-12-03": 59,
     "2026-12-04": 82,
-    "2026-12-05": 106,
+    "2026-12-05": 105,
     "2026-12-06": 100,
     "2026-12-07": 81,
     "2026-12-08": 81
@@ -28,13 +28,13 @@
    "last_seen": "2026-12-08",
    "in_latest": true,
    "new": false,
-   "occurrences": 509,
-   "n_tests": 174,
+   "occurrences": 508,
+   "n_tests": 173,
    "n_builds": 16,
    "sites": {
     "chrysalis": 203,
     "pm-gpu": 152,
-    "pm-cpu": 133,
+    "pm-cpu": 132,
     "mappy": 21
    },
    "tests": [
@@ -460,27 +460,28 @@
     }
    ],
    "causes": {
-    "expected": 373,
-    "suspected": 95,
-    "preexisting": 26,
-    "machine": 12,
-    "code": 3
+    "expected": 443,
+    "preexisting": 33,
+    "suspected": 26,
+    "code": 3,
+    "machine": 2,
+    "noref": 1
    },
    "named": {
-    "#9208": 129,
-    "#8814": 36,
-    "#9177": 9,
-    "#9143": 3,
-    "#8047": 2
+    "#9208": 142,
+    "#8814": 131,
+    "#9106": 83,
+    "#8870": 83,
+    "#8799": 83
    },
    "candidates": {
-    "#8870": 128,
-    "#9106": 127,
-    "#8799": 118,
-    "#8814": 118,
-    "#9177": 43
+    "#8870": 71,
+    "#9106": 69,
+    "#8799": 65,
+    "#8814": 27,
+    "#9177": 22
    },
-   "labelled": 179,
+   "labelled": 347,
    "example": "failed phase: BASELINE COMPARE; class: baseline-diff\nbaseline mismatch in: cpl",
    "example_of": "2026-12-08 pm-cpu :: SMS_Ld1.ne30pg2_r05_EC30to60E2r2.WCYCLXX1850NS-OMEGA.pm-cpu_intel"
   },
@@ -820,20 +821,23 @@
     }
    ],
    "causes": {
-    "expected": 118,
-    "suspected": 52,
+    "expected": 157,
+    "suspected": 13,
     "preexisting": 12
    },
    "named": {
-    "#8814": 4
+    "#8814": 51,
+    "#9106": 47,
+    "#8870": 47,
+    "#8799": 47
    },
    "candidates": {
-    "#9106": 106,
-    "#8870": 106,
-    "#8799": 106,
-    "#8814": 60
+    "#9106": 59,
+    "#8870": 59,
+    "#8799": 59,
+    "#8814": 13
    },
-   "labelled": 4,
+   "labelled": 98,
    "example": "failed phase: BASELINE COMPARE; class: baseline-diff\nbaseline mismatch in: scream, cpl",
    "example_of": "2026-12-08 pm-cpu :: SMS_Lh4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_intel.eamxx-output-prod"
   },
@@ -996,8 +1000,8 @@
     }
    ],
    "causes": {
-    "preexisting": 46,
-    "resource": 6
+    "resource": 27,
+    "preexisting": 25
    },
    "named": {},
    "candidates": {
@@ -1141,18 +1145,18 @@
     }
    ],
    "causes": {
-    "resource": 38,
-    "preexisting": 14,
-    "suspected": 3,
+    "resource": 47,
+    "preexisting": 7,
+    "suspected": 1,
     "unknown": 1
    },
    "named": {
     "#9208": 15
    },
    "candidates": {
-    "#9208": 26,
+    "#9208": 27,
+    "#8047": 3,
     "#9269": 2,
-    "#8047": 2,
     "#9271": 1
    },
    "labelled": 15,
@@ -1501,9 +1505,9 @@
    "per_day": {
     "2026-12-03": 6,
     "2026-12-04": 6,
-    "2026-12-05": 4,
-    "2026-12-06": 4,
-    "2026-12-07": 4,
+    "2026-12-05": 6,
+    "2026-12-06": 6,
+    "2026-12-07": 6,
     "2026-12-08": 4
    },
    "days_seen": 6,
@@ -1511,13 +1515,13 @@
    "last_seen": "2026-12-08",
    "in_latest": true,
    "new": false,
-   "occurrences": 28,
+   "occurrences": 34,
    "n_tests": 6,
    "n_builds": 3,
    "sites": {
     "aurora": 12,
     "polaris": 12,
-    "pm-cpu": 4
+    "pm-cpu": 10
    },
    "tests": [
     {
@@ -1552,19 +1556,20 @@
      "site": "pm-cpu",
      "build": "e3sm_integration_next_intel",
      "test": "ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.pm-cpu_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP",
-     "last": "2026-12-04",
-     "url": "https://my.cdash.org/tests/626153909"
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/634585663"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_integration_next_intel",
      "test": "ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP",
-     "last": "2026-12-04",
-     "url": "https://my.cdash.org/tests/626153910"
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/634585664"
     }
    ],
    "causes": {
-    "preexisting": 28
+    "preexisting": 30,
+    "intermittent": 4
    },
    "named": {},
    "candidates": {},
@@ -1800,15 +1805,14 @@
     }
    ],
    "causes": {
-    "expected": 6
+    "expected": 3,
+    "preexisting": 3
    },
    "named": {
-    "#9177": 5
+    "#9177": 3
    },
-   "candidates": {
-    "#9177": 1
-   },
-   "labelled": 5,
+   "candidates": {},
+   "labelled": 3,
    "example": "failed phase: TEST SCRIPT; class: python-error\n[TestStatus.log] FileNotFoundError: Missing scream output in ...ugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261206_045350/run or ...4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb (raised in run_stats_comparison at rcs_stats.py:784)",
    "example_of": "2026-12-08 pm-gpu :: RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb"
   },
@@ -2146,8 +2150,8 @@
     }
    ],
    "causes": {
-    "resource": 61,
-    "machine": 12
+    "resource": 67,
+    "machine": 6
    },
    "named": {},
    "candidates": {},
@@ -2163,7 +2167,7 @@
     "2026-12-04": 1,
     "2026-12-05": 0,
     "2026-12-06": 7,
-    "2026-12-07": 5,
+    "2026-12-07": 4,
     "2026-12-08": 4
    },
    "days_seen": 5,
@@ -2171,11 +2175,11 @@
    "last_seen": "2026-12-08",
    "in_latest": true,
    "new": false,
-   "occurrences": 18,
+   "occurrences": 17,
    "n_tests": 12,
    "n_builds": 1,
    "sites": {
-    "pm-cpu": 18
+    "pm-cpu": 17
    },
    "tests": [
     {
@@ -2210,8 +2214,8 @@
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "ERS_D.ne4pg2_oQU480.F2010.pm-cpu_gnu.eam-hommexx",
-     "last": "2026-12-07",
-     "url": "https://my.cdash.org/tests/632668033"
+     "last": "2026-12-04",
+     "url": "https://my.cdash.org/tests/625917808"
     },
     {
      "site": "pm-cpu",
@@ -2264,9 +2268,9 @@
     }
    ],
    "causes": {
-    "resource": 9,
-    "machine": 7,
-    "preexisting": 2
+    "resource": 13,
+    "machine": 3,
+    "preexisting": 1
    },
    "named": {},
    "candidates": {
@@ -2350,8 +2354,8 @@
     }
    ],
    "causes": {
-    "resource": 22,
-    "machine": 6
+    "resource": 25,
+    "machine": 3
    },
    "named": {},
    "candidates": {
@@ -2416,20 +2420,25 @@
     }
    ],
    "causes": {
-    "expected": 8,
-    "suspected": 4,
-    "preexisting": 2
+    "expected": 10,
+    "preexisting": 2,
+    "noref": 1,
+    "suspected": 1
    },
    "named": {
-    "#9177": 2
+    "#8814": 3,
+    "#9106": 3,
+    "#8870": 3,
+    "#8799": 3,
+    "#9177": 1
    },
    "candidates": {
-    "#9106": 6,
-    "#8870": 6,
-    "#8799": 6,
-    "#8814": 4
+    "#9106": 3,
+    "#8870": 3,
+    "#8799": 3,
+    "#8814": 1
    },
-   "labelled": 2,
+   "labelled": 7,
    "example": "failed phase: BASELINE COMPARE; class: baseline-diff\nbaseline mismatch in: scream, elm, cpl",
    "example_of": "2026-12-08 pm-gpu :: ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-output-prod"
   },
@@ -2480,16 +2489,17 @@
     }
    ],
    "causes": {
-    "suspected": 6,
+    "suspected": 4,
+    "preexisting": 2,
     "machine": 2
    },
    "named": {},
    "candidates": {
-    "#9177": 4,
-    "#9269": 4,
     "#9230": 2,
     "#9270": 2,
-    "#9143": 2
+    "#9177": 2,
+    "#9269": 2,
+    "#9271": 1
    },
    "labelled": 0,
    "example": "failed phase: RUN; class: model-abort\n[TestStatus.log] ERROR: RUN FAIL: command 'mpiexec ...' failed\natmosphere reached: atmosphere step 528 (model time 0001-01-12 00:00:00)\nlast model date in cpl.log: 00010112",
@@ -2586,12 +2596,12 @@
     "input": 36
    },
    "named": {
-    "#9208": 33
+    "#9208": 32
    },
    "candidates": {
-    "#9208": 3
+    "#9208": 4
    },
-   "labelled": 33,
+   "labelled": 32,
    "example": "failed phase: RUN; class: missing-input\n[TestStatus.log] Model mpaso missing file mesh = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc' | Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc'\n[TestStatus.log] Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc' | Loading input file list: 'Buildconf/drof.input_data_list'\n[TestStatus.log] Cannot write to \u2018/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc.tmp.44611db08a074163ab391fd7e5501dd4\u2019 (Disk quota exceeded).",
    "example_of": "2026-12-08 aurora :: PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.aurora_intel"
   },
@@ -2672,10 +2682,13 @@
     "input": 28
    },
    "named": {
-    "#9208": 28
+    "#9208": 25
    },
-   "candidates": {},
-   "labelled": 28,
+   "candidates": {
+    "#9208": 3,
+    "#9271": 3
+   },
+   "labelled": 25,
    "example": "failed phase: RUN; class: missing-input\n[TestStatus.log] Model mpaso missing file mesh = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.rstFromG-chrysalis.20261118.nc' | Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.rstFromG-chrysalis.20261118.nc'\n[TestStatus.log] Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.rstFromG-chrysalis.20261118.nc' | Loading input file list: 'Buildconf/mosart.input_data_list'\n[TestStatus.log] Cannot write to \u2018/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.rstFromG-chrysalis.20261118.nc.tmp.284b0e6b44d545e7a0b2fa0bda64aee2\u2019 (Disk quota exceeded).",
    "example_of": "2026-12-08 aurora :: SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.aurora_intel.allactive-wcprodssp"
   },
@@ -2795,7 +2808,8 @@
     }
    ],
    "causes": {
-    "preexisting": 4
+    "preexisting": 3,
+    "resource": 1
    },
    "named": {},
    "candidates": {},
@@ -2954,53 +2968,6 @@
    "example_of": "2026-12-08 aurora :: SMS_Ld2.ne30pg2_r05_IcoswISC30E3r5.BGCEXP_CNTL_CNPRDCTC_1850.aurora_intel.elm-bgcexp"
   },
   {
-   "class": "mpi-network",
-   "signature": "mpi network: ERROR in BalanceCheckMod.F90 at line 794",
-   "per_day": {
-    "2026-12-03": 0,
-    "2026-12-04": 0,
-    "2026-12-05": 2,
-    "2026-12-06": 2,
-    "2026-12-07": 2,
-    "2026-12-08": 2
-   },
-   "days_seen": 4,
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-08",
-   "in_latest": true,
-   "new": false,
-   "occurrences": 8,
-   "n_tests": 2,
-   "n_builds": 1,
-   "sites": {
-    "pm-cpu": 8
-   },
-   "tests": [
-    {
-     "site": "pm-cpu",
-     "build": "e3sm_integration_next_intel",
-     "test": "ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.pm-cpu_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP",
-     "last": "2026-12-08",
-     "url": "https://my.cdash.org/tests/634585663"
-    },
-    {
-     "site": "pm-cpu",
-     "build": "e3sm_integration_next_intel",
-     "test": "ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP",
-     "last": "2026-12-08",
-     "url": "https://my.cdash.org/tests/634585664"
-    }
-   ],
-   "causes": {
-    "machine": 8
-   },
-   "named": {},
-   "candidates": {},
-   "labelled": 0,
-   "example": "failed phase: RUN; class: mpi-network\n[TestStatus.log] ERROR: RUN FAIL: command 'srun ...' failed\n[e3sm.log.62787670.261207-092851:16902] ENDRUN: | ERROR in BalanceCheckMod.F90 at line 794\n[e3sm.log.62787670.261207-092851:16910] ERROR: Unknown error submitted to shr_abort_abort. | Image PC Routine Line Source\n[e3sm.log.62787670.261207-092851:16929] (x225) MPICH ERROR [Rank 458] [job id 62787670.0] [Mon Dec 7 09:31:14 2026] [nid006025] - Abort(136458639) (rank 458 in comm 0): Fatal error in internal_Recv: Other MPI error, error stack: | internal_Recv(127)............: MPI_Recv(buf=0x140d0a90, count=268, MPI_UNSIGNED_CHAR, 13, 19, comm=0xc400000b, status=0x7ffe71e87574) failed\n[e3sm.log.62787670.261207-092851:16934] (x450) MPIDI_OFI_handle_cq_error(979): OFI poll failed (ofi_events.c:981:MPIDI_OFI_handle_cq_error:Input/output error - PTLTE_NOT_FOUND) | \n  traceback (same on 2 ranks):\n    Image PC Routine Line Source\n    e3sm.exe 00000000042842C5 shr_abort_backtra 114 shr_abort_mod.F90\n    e3sm.exe 000000000428417D shr_abort_abort 61 shr_abort_mod.F90\n    e3sm.exe 0000000000914DB3 endrun_globalinde 77 abortutils.F90\n    e3sm.exe 00000000015F3012 colwaterbalancech 794 BalanceCheckMod.F90\n    e3sm.exe 00000000009562D8 elm_drv 1241 elm_driver.F90\n    e3sm.exe 00000000008B5CA0 lnd_run_mct 634 lnd_comp_mct.F90\n    e3sm.exe 00000000004C64B7 component_run 832 component_mod.F90\n    e3sm.exe 000000000048AB27 cime_run 3248 cime_comp_mod.F90\n    e3sm.exe 00000000004B21CD cime_driver 153 cime_driver.F90\n    e3sm.exe 00000000004521CD Unknown Unknown Unknown\n    libc.so.6 00001553EACDBEEC Unknown Unknown Unknown\n    libc.so.6 00001553EACDBFB5 __libc_start_main Unknown Unknown\n    e3sm.exe 00000000004520D1 Unknown Unknown Unknown\n  (696 follow-on abort/kill lines from other ranks omitted)\nlast model date in cpl.log: 00010101",
-   "example_of": "2026-12-08 pm-cpu :: ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP"
-  },
-  {
    "class": "missing-input",
    "signature": "missing input ocean.EC30to60E2r2.20261118.nc (download failed: disk quota exceeded)",
    "per_day": {
@@ -3035,58 +3002,14 @@
     "input": 4
    },
    "named": {
-    "#9208": 1
-   },
-   "candidates": {
     "#9208": 3
    },
-   "labelled": 1,
+   "candidates": {
+    "#9208": 1
+   },
+   "labelled": 3,
    "example": "failed phase: RUN; class: missing-input\n[TestStatus.log] Model mpaso missing file mesh = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/EC30to60E2r2/ocean.EC30to60E2r2.20261118.nc' | Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/EC30to60E2r2/ocean.EC30to60E2r2.20261118.nc'\n[TestStatus.log] Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/EC30to60E2r2/ocean.EC30to60E2r2.20261118.nc' | Loading input file list: 'Buildconf/mosart.input_data_list'\n[TestStatus.log] Cannot write to \u2018/lus/flare/projects/E3SMinput/data/ocn/mpas-o/EC30to60E2r2/ocean.EC30to60E2r2.20261118.nc.tmp.0f581ff6cf434bda9140fa9f98f00436\u2019 (Disk quota exceeded).",
    "example_of": "2026-12-08 aurora :: SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.aurora_intelgpu"
-  },
-  {
-   "class": "statistical-diff",
-   "signature": "ensemble statistical test (Kolmogorov-Smirnov) failed: distributions differ from the baseline",
-   "per_day": {
-    "2026-12-03": 0,
-    "2026-12-04": 0,
-    "2026-12-05": 1,
-    "2026-12-06": 1,
-    "2026-12-07": 1,
-    "2026-12-08": 1
-   },
-   "days_seen": 4,
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-08",
-   "in_latest": true,
-   "new": false,
-   "occurrences": 4,
-   "n_tests": 1,
-   "n_builds": 1,
-   "sites": {
-    "pm-gpu": 4
-   },
-   "tests": [
-    {
-     "site": "pm-gpu",
-     "build": "e3sm_eamxx_v1_long_master_gnugpu",
-     "test": "RCS_Vmct_C4.ne4pg2_ne4pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb",
-     "last": "2026-12-08",
-     "url": "https://my.cdash.org/tests/632447860"
-    }
-   ],
-   "causes": {
-    "expected": 4
-   },
-   "named": {},
-   "candidates": {
-    "#8814": 4,
-    "#9106": 4,
-    "#8870": 4
-   },
-   "labelled": 0,
-   "example": "failed phase: STATISTICAL COMPARE; class: statistical-diff\n[TestStatus.log] ensemble statistical test (Kolmogorov-Smirnov) failed: 17 of 81 variables differ (at most 0 allowed); e.g. RelativeHumidity_vert_avg_dp_weighted, qc_vert_avg_dp_weighted, qr_vert_avg_dp_weighted, nc_vert_avg_dp_weighted, nr_vert_avg_dp_weighted",
-   "example_of": "2026-12-08 pm-gpu :: RCS_Vmct_C4.ne4pg2_ne4pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb"
   },
   {
    "class": "silent-failure",
@@ -3135,50 +3058,6 @@
   },
   {
    "class": "floating-point",
-   "signature": "Program received signal SIGFPE: Floating-point exception - erroneous arithmetic operation.",
-   "per_day": {
-    "2026-12-03": 0,
-    "2026-12-04": 0,
-    "2026-12-05": 1,
-    "2026-12-06": 1,
-    "2026-12-07": 1,
-    "2026-12-08": 1
-   },
-   "days_seen": 4,
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-08",
-   "in_latest": true,
-   "new": false,
-   "occurrences": 4,
-   "n_tests": 1,
-   "n_builds": 1,
-   "sites": {
-    "polaris": 4
-   },
-   "tests": [
-    {
-     "site": "polaris",
-     "build": "e3sm_integration_next_gnu",
-     "test": "SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.polaris_gnu.allactive-wcprodssp",
-     "last": "2026-12-08",
-     "url": "https://my.cdash.org/tests/631125188"
-    }
-   ],
-   "causes": {
-    "suspected": 4
-   },
-   "named": {},
-   "candidates": {
-    "#9269": 4,
-    "#8047": 4,
-    "#9208": 4
-   },
-   "labelled": 0,
-   "example": "failed phase: RUN; class: floating-point\n[TestStatus.log] ERROR: RUN FAIL: command 'mpiexec ...' failed\n[e3sm.log.7948230.261204-102613:298] (x64) Program received signal SIGFPE: Floating-point exception - erroneous arithmetic operation.\nstopped while the coupler was initializing: ocn",
-   "example_of": "2026-12-08 polaris :: SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.polaris_gnu.allactive-wcprodssp"
-  },
-  {
-   "class": "floating-point",
    "signature": "forrtl: error (73): floating divide by zero in mpas_sphere_angle (mpas_geometry_utils.f90:74)",
    "per_day": {
     "2026-12-03": 0,
@@ -3209,17 +3088,112 @@
     }
    ],
    "causes": {
-    "suspected": 4
+    "intermittent": 3,
+    "suspected": 1
    },
    "named": {},
    "candidates": {
-    "#9269": 4,
     "#8047": 4,
-    "#9208": 4
+    "#9208": 4,
+    "#9269": 1
    },
    "labelled": 0,
    "example": "failed phase: RUN; class: floating-point\n[TestStatus.log] ERROR: RUN FAIL: command 'srun ...' failed\n[e3sm.log.62791296.261206-225930:506] (x1024) forrtl: error (73): floating divide by zero | Image PC Routine Line Source\n  traceback:\n    Image PC Routine Line Source\n    libc.so.6 0000146B04726920 Unknown Unknown Unknown\n    e3sm.exe 000000000BFE8D72 mpas_sphere_angle 74 mpas_geometry_utils.f90\n    e3sm.exe 000000000997F5FC computederivtwo 478 mpas_ocn_tracer_advection_shared.f90\n    e3sm.exe 000000000996C543 ocn_tracer_advect 137 mpas_ocn_tracer_advection_shared.f90\n    e3sm.exe 000000000992C0DE ocn_tracer_advect 171 mpas_ocn_tracer_advection.f90\n    e3sm.exe 000000000AA05353 ocn_forward_mode_ 485 mpas_ocn_forward_mode.f90\n    e3sm.exe 000000000ABA7E40 ocn_core_init 86 mpas_ocn_core.f90\n    e3sm.exe 000000000945A081 ocn_init_mct 607 ocn_comp_mct.f90\n    e3sm.exe 00000000004BD97E component_init_cc 267 component_mod.F90\n    e3sm.exe 0000000000469574 cime_init 1611 cime_comp_mod.F90\n    e3sm.exe 00000000004B6320 cime_driver 122 cime_driver.F90\n    e3sm.exe 000000000045641D Unknown Unknown Unknown\n    libc.so.6 0000146B0470FEEC Unknown Unknown Unknown\n[atm.log.62791296.261206-225930:3152] chemini: f107,f107a = NaN NaN | (GETFIL): attempting to find local file temp_prs_GT200nm_JPL10_c130206.nc\nstopped while the coupler was initializing: ocn",
    "example_of": "2026-12-08 pm-cpu :: SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.pm-cpu_intel.allactive-wcprodssp"
+  },
+  {
+   "class": "statistical-diff",
+   "signature": "ensemble statistical test (Kolmogorov-Smirnov) failed: distributions differ from the baseline",
+   "per_day": {
+    "2026-12-03": 0,
+    "2026-12-04": 0,
+    "2026-12-05": 1,
+    "2026-12-06": 1,
+    "2026-12-07": 1,
+    "2026-12-08": 1
+   },
+   "days_seen": 4,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-08",
+   "in_latest": true,
+   "new": false,
+   "occurrences": 4,
+   "n_tests": 1,
+   "n_builds": 1,
+   "sites": {
+    "pm-gpu": 4
+   },
+   "tests": [
+    {
+     "site": "pm-gpu",
+     "build": "e3sm_eamxx_v1_long_master_gnugpu",
+     "test": "RCS_Vmct_C4.ne4pg2_ne4pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb",
+     "last": "2026-12-08",
+     "url": "https://my.cdash.org/tests/632447860"
+    }
+   ],
+   "causes": {
+    "expected": 4
+   },
+   "named": {
+    "#8814": 3,
+    "#9106": 3,
+    "#8870": 3,
+    "#8799": 3
+   },
+   "candidates": {
+    "#8814": 1,
+    "#9106": 1,
+    "#8870": 1
+   },
+   "labelled": 3,
+   "example": "failed phase: STATISTICAL COMPARE; class: statistical-diff\n[TestStatus.log] ensemble statistical test (Kolmogorov-Smirnov) failed: 17 of 81 variables differ (at most 0 allowed); e.g. RelativeHumidity_vert_avg_dp_weighted, qc_vert_avg_dp_weighted, qr_vert_avg_dp_weighted, nc_vert_avg_dp_weighted, nr_vert_avg_dp_weighted",
+   "example_of": "2026-12-08 pm-gpu :: RCS_Vmct_C4.ne4pg2_ne4pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb"
+  },
+  {
+   "class": "floating-point",
+   "signature": "Program received signal SIGFPE: Floating-point exception - erroneous arithmetic operation.",
+   "per_day": {
+    "2026-12-03": 0,
+    "2026-12-04": 0,
+    "2026-12-05": 1,
+    "2026-12-06": 1,
+    "2026-12-07": 1,
+    "2026-12-08": 1
+   },
+   "days_seen": 4,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-08",
+   "in_latest": true,
+   "new": false,
+   "occurrences": 4,
+   "n_tests": 1,
+   "n_builds": 1,
+   "sites": {
+    "polaris": 4
+   },
+   "tests": [
+    {
+     "site": "polaris",
+     "build": "e3sm_integration_next_gnu",
+     "test": "SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.polaris_gnu.allactive-wcprodssp",
+     "last": "2026-12-08",
+     "url": "https://my.cdash.org/tests/631125188"
+    }
+   ],
+   "causes": {
+    "suspected": 2,
+    "preexisting": 2
+   },
+   "named": {},
+   "candidates": {
+    "#9269": 2,
+    "#8047": 2,
+    "#9208": 2
+   },
+   "labelled": 0,
+   "example": "failed phase: RUN; class: floating-point\n[TestStatus.log] ERROR: RUN FAIL: command 'mpiexec ...' failed\n[e3sm.log.7948230.261204-102613:298] (x64) Program received signal SIGFPE: Floating-point exception - erroneous arithmetic operation.\nstopped while the coupler was initializing: ocn",
+   "example_of": "2026-12-08 polaris :: SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.polaris_gnu.allactive-wcprodssp"
   },
   {
    "class": "silent-failure",
@@ -3420,7 +3394,7 @@
    "example_of": "2026-12-08 pm-cpu :: SMS_Ln5.ne4pg2_oQU480.F2010.pm-cpu_gnu.eam-thetahy_sl_pg2_ftype0"
   },
   {
-   "class": "compile-error",
+   "class": "compiler-killed",
    "signature": "compiler killed building adios2pio-nm.exe",
    "per_day": {
     "2026-12-03": 0,
@@ -3458,12 +3432,13 @@
     }
    ],
    "causes": {
-    "machine": 2,
-    "preexisting": 2
+    "resource": 2,
+    "machine": 1,
+    "preexisting": 1
    },
    "named": {},
    "candidates": {
-    "#9208": 2
+    "#9208": 1
    },
    "labelled": 0,
    "example": "failed phase: SHAREDLIB_BUILD; class: compile-error\n[TestStatus.log] ERROR: /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next/E3SM/share/build/buildlib.spio FAILED, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PEM_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-DISMF.pm-cpu_gnu.C.JNextDeveloper20261206_220913/bld/spio.bldlog.261206-221322\n[spio.bldlog.261206-221322] FAILED [code=1] tools/adios2pio-nm/adios2pio-nm.exe\n    collect2: fatal error: ld terminated with signal 9 [Killed]\n    compilation terminated.\n[spio.bldlog.261206-221322] FAILED [code=1] tools/adios2pio-nm/adios2pio-nm.exe\n    collect2: fatal error: ld terminated with signal 9 [Killed]\n    compilation terminated.",
@@ -3508,19 +3483,20 @@
     }
    ],
    "causes": {
-    "preexisting": 2,
-    "machine": 2
+    "resource": 2,
+    "preexisting": 1,
+    "machine": 1
    },
    "named": {},
    "candidates": {
-    "#9208": 1
+    "#9208": 2
    },
    "labelled": 0,
    "example": "failed phase: SHAREDLIB_BUILD; class: compiler-killed\n[TestStatus.log] ERROR: /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next/E3SM/share/build/buildlib.ekat FAILED, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_D_Ln5.ne4pg2_oQU480.F2010.pm-cpu_gnu.C.JNextDeveloper20261206_220913/bld/ekat.bldlog.261206-221157\n[ekat.bldlog.261206-221157] FAILED [code=1] externals/kokkos/core/src/CMakeFiles/kokkoscore.dir/impl/Kokkos_Core.cpp.o\n    g++-14: fatal error: Killed signal terminated program cc1plus\n    compilation terminated.\n[ekat.bldlog.261206-221157] FAILED [code=1] externals/kokkos/core/src/CMakeFiles/kokkoscore.dir/impl/Kokkos_Error.cpp.o\n    g++-14: fatal error: Killed signal terminated program cc1plus\n    compilation terminated.",
    "example_of": "2026-12-08 pm-cpu :: SMS_D_Ln5.ne4pg2_oQU480.F2010.pm-cpu_gnu"
   },
   {
-   "class": "compile-error",
+   "class": "compiler-killed",
    "signature": "compiler killed building spio_finfo.exe",
    "per_day": {
     "2026-12-03": 0,
@@ -3558,13 +3534,54 @@
     }
    ],
    "causes": {
-    "machine": 4
+    "resource": 2,
+    "machine": 2
    },
    "named": {},
    "candidates": {},
    "labelled": 0,
    "example": "failed phase: SHAREDLIB_BUILD; class: compile-error\n[TestStatus.log] ERROR: /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next/E3SM/share/build/buildlib.spio FAILED, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_R_Ld5.ne4_ne4.FSCM-ARM97.pm-cpu_gnu.eam-scm.C.JNextDeveloper20261206_220913/bld/spio.bldlog.261206-221316\n[spio.bldlog.261206-221316] FAILED [code=1] tools/spio_finfo/spio_finfo.exe\n    collect2: fatal error: ld terminated with signal 9 [Killed]\n    compilation terminated.",
    "example_of": "2026-12-08 pm-cpu :: SMS_R_Ld5.ne4_ne4.FSCM-ARM97.pm-cpu_gnu.eam-scm"
+  },
+  {
+   "class": "compile-error",
+   "signature": "build failed in library ice; no compiler message was captured",
+   "per_day": {
+    "2026-12-03": 0,
+    "2026-12-04": 0,
+    "2026-12-05": 0,
+    "2026-12-06": 0,
+    "2026-12-07": 1,
+    "2026-12-08": 1
+   },
+   "days_seen": 2,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
+   "in_latest": true,
+   "new": false,
+   "occurrences": 2,
+   "n_tests": 1,
+   "n_builds": 1,
+   "sites": {
+    "pm-cpu": 2
+   },
+   "tests": [
+    {
+     "site": "pm-cpu",
+     "build": "e3sm_developer_next_gnu",
+     "test": "SMS_D_Ld1.TL319_IcoswISC30E3r5.DTESTM-JRA1p5.pm-cpu_gnu.mpassi-jra_1958",
+     "last": "2026-12-08",
+     "url": "https://my.cdash.org/tests/634453083"
+    }
+   ],
+   "causes": {
+    "machine": 2
+   },
+   "named": {},
+   "candidates": {},
+   "labelled": 0,
+   "example": "failed phase: MODEL_BUILD; class: compile-error\n[TestStatus.log] ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_D_Ld1.TL319_IcoswISC30E3r5.DTESTM-JRA1p5.pm-cpu_gnu.mpassi-jra_1958.C.JNextDeveloper20261206_220913/bld/e3sm.bldlog.261206-232618\n[e3sm.bldlog.261206-232618] FAILED [code=1] mpas-framework/src/CMakeFiles/ice.dir/__/__/core_seaice/model_forward/mpas_seaice_core_interface_structs.f90.o mpas-framework/src/seaice_core_interface_structs.mod",
+   "example_of": "2026-12-08 pm-cpu :: SMS_D_Ld1.TL319_IcoswISC30E3r5.DTESTM-JRA1p5.pm-cpu_gnu.mpassi-jra_1958"
   },
   {
    "class": "compiler-killed",
@@ -3647,23 +3664,23 @@
    "example_of": "2026-12-08 pm-cpu :: SMS_D_Ld1.T62_oQU240.GOMEGA-IAF.pm-cpu_nvidia"
   },
   {
-   "class": "compile-error",
-   "signature": "build failed in library ice; no compiler message was captured",
+   "class": "mpi-network",
+   "signature": "mpi network: ERROR in BalanceCheckMod.F90 at line 794",
    "per_day": {
     "2026-12-03": 0,
     "2026-12-04": 0,
     "2026-12-05": 0,
     "2026-12-06": 0,
-    "2026-12-07": 1,
-    "2026-12-08": 1
+    "2026-12-07": 0,
+    "2026-12-08": 2
    },
-   "days_seen": 2,
-   "first_seen": "2026-12-07",
+   "days_seen": 1,
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "in_latest": true,
-   "new": false,
+   "new": true,
    "occurrences": 2,
-   "n_tests": 1,
+   "n_tests": 2,
    "n_builds": 1,
    "sites": {
     "pm-cpu": 2
@@ -3671,10 +3688,17 @@
    "tests": [
     {
      "site": "pm-cpu",
-     "build": "e3sm_developer_next_gnu",
-     "test": "SMS_D_Ld1.TL319_IcoswISC30E3r5.DTESTM-JRA1p5.pm-cpu_gnu.mpassi-jra_1958",
+     "build": "e3sm_integration_next_intel",
+     "test": "ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.pm-cpu_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP",
      "last": "2026-12-08",
-     "url": "https://my.cdash.org/tests/634453083"
+     "url": "https://my.cdash.org/tests/634585663"
+    },
+    {
+     "site": "pm-cpu",
+     "build": "e3sm_integration_next_intel",
+     "test": "ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP",
+     "last": "2026-12-08",
+     "url": "https://my.cdash.org/tests/634585664"
     }
    ],
    "causes": {
@@ -3683,8 +3707,8 @@
    "named": {},
    "candidates": {},
    "labelled": 0,
-   "example": "failed phase: MODEL_BUILD; class: compile-error\n[TestStatus.log] ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_D_Ld1.TL319_IcoswISC30E3r5.DTESTM-JRA1p5.pm-cpu_gnu.mpassi-jra_1958.C.JNextDeveloper20261206_220913/bld/e3sm.bldlog.261206-232618\n[e3sm.bldlog.261206-232618] FAILED [code=1] mpas-framework/src/CMakeFiles/ice.dir/__/__/core_seaice/model_forward/mpas_seaice_core_interface_structs.f90.o mpas-framework/src/seaice_core_interface_structs.mod",
-   "example_of": "2026-12-08 pm-cpu :: SMS_D_Ld1.TL319_IcoswISC30E3r5.DTESTM-JRA1p5.pm-cpu_gnu.mpassi-jra_1958"
+   "example": "failed phase: RUN; class: mpi-network\n[TestStatus.log] ERROR: RUN FAIL: command 'srun ...' failed\n[e3sm.log.62787670.261207-092851:16902] ENDRUN: | ERROR in BalanceCheckMod.F90 at line 794\n[e3sm.log.62787670.261207-092851:16910] ERROR: Unknown error submitted to shr_abort_abort. | Image PC Routine Line Source\n[e3sm.log.62787670.261207-092851:16929] (x225) MPICH ERROR [Rank 458] [job id 62787670.0] [Mon Dec 7 09:31:14 2026] [nid006025] - Abort(136458639) (rank 458 in comm 0): Fatal error in internal_Recv: Other MPI error, error stack: | internal_Recv(127)............: MPI_Recv(buf=0x140d0a90, count=268, MPI_UNSIGNED_CHAR, 13, 19, comm=0xc400000b, status=0x7ffe71e87574) failed\n[e3sm.log.62787670.261207-092851:16934] (x450) MPIDI_OFI_handle_cq_error(979): OFI poll failed (ofi_events.c:981:MPIDI_OFI_handle_cq_error:Input/output error - PTLTE_NOT_FOUND) | \n  traceback (same on 2 ranks):\n    Image PC Routine Line Source\n    e3sm.exe 00000000042842C5 shr_abort_backtra 114 shr_abort_mod.F90\n    e3sm.exe 000000000428417D shr_abort_abort 61 shr_abort_mod.F90\n    e3sm.exe 0000000000914DB3 endrun_globalinde 77 abortutils.F90\n    e3sm.exe 00000000015F3012 colwaterbalancech 794 BalanceCheckMod.F90\n    e3sm.exe 00000000009562D8 elm_drv 1241 elm_driver.F90\n    e3sm.exe 00000000008B5CA0 lnd_run_mct 634 lnd_comp_mct.F90\n    e3sm.exe 00000000004C64B7 component_run 832 component_mod.F90\n    e3sm.exe 000000000048AB27 cime_run 3248 cime_comp_mod.F90\n    e3sm.exe 00000000004B21CD cime_driver 153 cime_driver.F90\n    e3sm.exe 00000000004521CD Unknown Unknown Unknown\n    libc.so.6 00001553EACDBEEC Unknown Unknown Unknown\n    libc.so.6 00001553EACDBFB5 __libc_start_main Unknown Unknown\n    e3sm.exe 00000000004520D1 Unknown Unknown Unknown\n  (696 follow-on abort/kill lines from other ranks omitted)\nlast model date in cpl.log: 00010101",
+   "example_of": "2026-12-08 pm-cpu :: ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP"
   },
   {
    "class": "baseline-diff",
@@ -3813,15 +3837,981 @@
     "expected": 20
    },
    "named": {
-    "#9208": 14
+    "#9208": 12
    },
    "candidates": {
-    "#8047": 6,
-    "#9208": 6
+    "#9208": 8,
+    "#8047": 8
    },
-   "labelled": 14,
+   "labelled": 12,
    "example": "failed phase: BASELINE COMPARE; class: baseline-diff\nbaseline mismatch in: eam, elm, cpl",
    "example_of": "2026-12-06 pm-cpu :: SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.allactive-wcprod"
+  },
+  {
+   "class": "baseline-diff",
+   "signature": "output file differs from its baseline",
+   "per_day": {
+    "2026-12-03": 0,
+    "2026-12-04": 0,
+    "2026-12-05": 71,
+    "2026-12-06": 71,
+    "2026-12-07": 71,
+    "2026-12-08": 0
+   },
+   "days_seen": 3,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-07",
+   "in_latest": false,
+   "new": false,
+   "occurrences": 213,
+   "n_tests": 71,
+   "n_builds": 7,
+   "sites": {
+    "ghci-hip": 63,
+    "ghci-cuda": 60,
+    "ghci-gnu": 60,
+    "ghci-intel": 30
+   },
+   "tests": [
+    {
+     "site": "ghci-cuda",
+     "build": "scream_unit_tests_full_debug",
+     "test": "homme_shoc_cld_mam_aci_p3_mam_optics_rrtmgp_mam_drydep_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633524311"
+    },
+    {
+     "site": "ghci-cuda",
+     "build": "scream_unit_tests_full_debug",
+     "test": "homme_shoc_cld_p3_mam_optics_rrtmgp_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633524307"
+    },
+    {
+     "site": "ghci-cuda",
+     "build": "scream_unit_tests_full_debug",
+     "test": "homme_shoc_cld_p3_rrtmgp_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633524288"
+    },
+    {
+     "site": "ghci-cuda",
+     "build": "scream_unit_tests_full_debug",
+     "test": "homme_shoc_cld_p3_rrtmgp_pg2_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633524294"
+    },
+    {
+     "site": "ghci-cuda",
+     "build": "scream_unit_tests_full_debug",
+     "test": "homme_shoc_cld_spa_p3_rrtmgp_128levels_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633524306"
+    },
+    {
+     "site": "ghci-cuda",
+     "build": "scream_unit_tests_full_debug",
+     "test": "homme_shoc_cld_spa_p3_rrtmgp_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633524298"
+    },
+    {
+     "site": "ghci-cuda",
+     "build": "scream_unit_tests_full_debug",
+     "test": "homme_shoc_cld_spa_p3_rrtmgp_mam4_wetscav_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633524313"
+    },
+    {
+     "site": "ghci-cuda",
+     "build": "scream_unit_tests_full_debug",
+     "test": "homme_shoc_cld_spa_p3_rrtmgp_pg2_dp_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633524303"
+    },
+    {
+     "site": "ghci-cuda",
+     "build": "scream_unit_tests_full_debug",
+     "test": "homme_shoc_cld_spa_p3_rrtmgp_zm_mam4_wetscav_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633524314"
+    },
+    {
+     "site": "ghci-cuda",
+     "build": "scream_unit_tests_full_debug",
+     "test": "homme_standalone_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633524214"
+    },
+    {
+     "site": "ghci-cuda",
+     "build": "scream_unit_tests_release",
+     "test": "homme_shoc_cld_mam_aci_p3_mam_optics_rrtmgp_mam_drydep_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633428299"
+    },
+    {
+     "site": "ghci-cuda",
+     "build": "scream_unit_tests_release",
+     "test": "homme_shoc_cld_p3_mam_optics_rrtmgp_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633428296"
+    },
+    {
+     "site": "ghci-cuda",
+     "build": "scream_unit_tests_release",
+     "test": "homme_shoc_cld_p3_rrtmgp_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633428284"
+    },
+    {
+     "site": "ghci-cuda",
+     "build": "scream_unit_tests_release",
+     "test": "homme_shoc_cld_p3_rrtmgp_pg2_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633428288"
+    },
+    {
+     "site": "ghci-cuda",
+     "build": "scream_unit_tests_release",
+     "test": "homme_shoc_cld_spa_p3_rrtmgp_128levels_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633428295"
+    },
+    {
+     "site": "ghci-cuda",
+     "build": "scream_unit_tests_release",
+     "test": "homme_shoc_cld_spa_p3_rrtmgp_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633428290"
+    },
+    {
+     "site": "ghci-cuda",
+     "build": "scream_unit_tests_release",
+     "test": "homme_shoc_cld_spa_p3_rrtmgp_mam4_wetscav_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633428300"
+    },
+    {
+     "site": "ghci-cuda",
+     "build": "scream_unit_tests_release",
+     "test": "homme_shoc_cld_spa_p3_rrtmgp_pg2_dp_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633428293"
+    },
+    {
+     "site": "ghci-cuda",
+     "build": "scream_unit_tests_release",
+     "test": "homme_shoc_cld_spa_p3_rrtmgp_zm_mam4_wetscav_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633428302"
+    },
+    {
+     "site": "ghci-cuda",
+     "build": "scream_unit_tests_release",
+     "test": "homme_standalone_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633428241"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_full_debug",
+     "test": "homme_shoc_cld_mam_aci_p3_mam_optics_rrtmgp_mam_drydep_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633391275"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_full_debug",
+     "test": "homme_shoc_cld_p3_mam_optics_rrtmgp_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633391272"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_full_debug",
+     "test": "homme_shoc_cld_p3_rrtmgp_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633391144"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_full_debug",
+     "test": "homme_shoc_cld_p3_rrtmgp_pg2_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633391148"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_full_debug",
+     "test": "homme_shoc_cld_spa_p3_rrtmgp_128levels_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633391270"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_full_debug",
+     "test": "homme_shoc_cld_spa_p3_rrtmgp_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633391263"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_full_debug",
+     "test": "homme_shoc_cld_spa_p3_rrtmgp_mam4_wetscav_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633391276"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_full_debug",
+     "test": "homme_shoc_cld_spa_p3_rrtmgp_pg2_dp_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633391188"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_full_debug",
+     "test": "homme_shoc_cld_spa_p3_rrtmgp_zm_mam4_wetscav_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633391336"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_full_debug",
+     "test": "homme_standalone_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633390886"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_release",
+     "test": "homme_shoc_cld_mam_aci_p3_mam_optics_rrtmgp_mam_drydep_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633421687"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_release",
+     "test": "homme_shoc_cld_p3_mam_optics_rrtmgp_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633421683"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_release",
+     "test": "homme_shoc_cld_p3_rrtmgp_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633421656"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_release",
+     "test": "homme_shoc_cld_p3_rrtmgp_pg2_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633421606"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_release",
+     "test": "homme_shoc_cld_spa_p3_rrtmgp_128levels_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633421673"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_release",
+     "test": "homme_shoc_cld_spa_p3_rrtmgp_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633421661"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_release",
+     "test": "homme_shoc_cld_spa_p3_rrtmgp_mam4_wetscav_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633421688"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_release",
+     "test": "homme_shoc_cld_spa_p3_rrtmgp_pg2_dp_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633421675"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_release",
+     "test": "homme_shoc_cld_spa_p3_rrtmgp_zm_mam4_wetscav_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633421691"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_release",
+     "test": "homme_standalone_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633421210"
+    },
+    {
+     "site": "ghci-hip",
+     "build": "scream_unit_tests_full_debug",
+     "test": "homme_shoc_cld_mam_aci_p3_mam_optics_rrtmgp_mam_drydep_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633516451"
+    },
+    {
+     "site": "ghci-hip",
+     "build": "scream_unit_tests_full_debug",
+     "test": "homme_shoc_cld_p3_mam_optics_rrtmgp_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633516450"
+    },
+    {
+     "site": "ghci-hip",
+     "build": "scream_unit_tests_full_debug",
+     "test": "homme_shoc_cld_p3_rrtmgp_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633516443"
+    },
+    {
+     "site": "ghci-hip",
+     "build": "scream_unit_tests_full_debug",
+     "test": "homme_shoc_cld_p3_rrtmgp_pg2_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633516444"
+    },
+    {
+     "site": "ghci-hip",
+     "build": "scream_unit_tests_full_debug",
+     "test": "homme_shoc_cld_spa_p3_rrtmgp_128levels_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633516448"
+    },
+    {
+     "site": "ghci-hip",
+     "build": "scream_unit_tests_full_debug",
+     "test": "homme_shoc_cld_spa_p3_rrtmgp_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633516446"
+    },
+    {
+     "site": "ghci-hip",
+     "build": "scream_unit_tests_full_debug",
+     "test": "homme_shoc_cld_spa_p3_rrtmgp_mam4_wetscav_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633516452"
+    },
+    {
+     "site": "ghci-hip",
+     "build": "scream_unit_tests_full_debug",
+     "test": "homme_shoc_cld_spa_p3_rrtmgp_pg2_dp_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633516449"
+    },
+    {
+     "site": "ghci-hip",
+     "build": "scream_unit_tests_full_debug",
+     "test": "homme_shoc_cld_spa_p3_rrtmgp_zm_mam4_wetscav_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633516453"
+    },
+    {
+     "site": "ghci-hip",
+     "build": "scream_unit_tests_full_debug",
+     "test": "homme_standalone_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633516400"
+    },
+    {
+     "site": "ghci-hip",
+     "build": "scream_unit_tests_release",
+     "test": "homme_shoc_cld_mam_aci_p3_mam_optics_rrtmgp_mam_drydep_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633428970"
+    },
+    {
+     "site": "ghci-hip",
+     "build": "scream_unit_tests_release",
+     "test": "homme_shoc_cld_p3_mam_optics_rrtmgp_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633428968"
+    },
+    {
+     "site": "ghci-hip",
+     "build": "scream_unit_tests_release",
+     "test": "homme_shoc_cld_p3_rrtmgp_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633428961"
+    },
+    {
+     "site": "ghci-hip",
+     "build": "scream_unit_tests_release",
+     "test": "homme_shoc_cld_p3_rrtmgp_pg2_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633428962"
+    },
+    {
+     "site": "ghci-hip",
+     "build": "scream_unit_tests_release",
+     "test": "homme_shoc_cld_spa_p3_rrtmgp_128levels_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633428969"
+    },
+    {
+     "site": "ghci-hip",
+     "build": "scream_unit_tests_release",
+     "test": "homme_shoc_cld_spa_p3_rrtmgp_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633428964"
+    },
+    {
+     "site": "ghci-hip",
+     "build": "scream_unit_tests_release",
+     "test": "homme_shoc_cld_spa_p3_rrtmgp_mam4_wetscav_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633428971"
+    },
+    {
+     "site": "ghci-hip",
+     "build": "scream_unit_tests_release",
+     "test": "homme_shoc_cld_spa_p3_rrtmgp_pg2_dp_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633428967"
+    },
+    {
+     "site": "ghci-hip",
+     "build": "scream_unit_tests_release",
+     "test": "homme_shoc_cld_spa_p3_rrtmgp_zm_mam4_wetscav_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633428972"
+    },
+    {
+     "site": "ghci-hip",
+     "build": "scream_unit_tests_release",
+     "test": "homme_standalone_baseline_cmp",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633428918"
+    }
+   ],
+   "causes": {
+    "expected": 189,
+    "suspected": 24
+   },
+   "named": {
+    "#8814": 189
+   },
+   "candidates": {
+    "#9230": 24,
+    "#9271": 24,
+    "#9262": 24
+   },
+   "labelled": 189,
+   "example": "failed phase: TEST (standalone); class: baseline-diff\n[test output] output differs from the baseline file: 5 of 32 fields differ; largest normalized RMS: horiz_winds (3.6e-06), T_mid (1.4e-08), p_int (2.3e-09), pseudo_density_dry (1.4e-09)\n[test output] tested revision 3c87c4fa99, baseline written at revision 87a98836ef",
+   "example_of": "2026-12-07 ghci-intel :: homme_standalone_baseline_cmp"
+  },
+  {
+   "class": "no-baseline",
+   "signature": "no baseline for rayleigh_friction_init_bfb, rayleigh_friction_tend_bfb",
+   "per_day": {
+    "2026-12-03": 0,
+    "2026-12-04": 0,
+    "2026-12-05": 58,
+    "2026-12-06": 58,
+    "2026-12-07": 58,
+    "2026-12-08": 0
+   },
+   "days_seen": 3,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-07",
+   "in_latest": false,
+   "new": false,
+   "occurrences": 174,
+   "n_tests": 58,
+   "n_builds": 10,
+   "sites": {
+    "ghci-gnu": 144,
+    "ghci-intel": 12,
+    "ghci-cuda": 9,
+    "ghci-hip": 9
+   },
+   "tests": [
+    {
+     "site": "ghci-cuda",
+     "build": "scream_unit_tests_full_debug",
+     "test": "rayleigh_friction_tests_omp1",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633524070"
+    },
+    {
+     "site": "ghci-cuda",
+     "build": "scream_unit_tests_full_sp_debug",
+     "test": "rayleigh_friction_tests_omp1",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633394052"
+    },
+    {
+     "site": "ghci-cuda",
+     "build": "scream_unit_tests_release",
+     "test": "rayleigh_friction_tests_omp1",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633428130"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_full_debug",
+     "test": "rayleigh_friction_tests_omp1",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633390907"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_full_debug",
+     "test": "rayleigh_friction_tests_omp10",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633391448"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_full_debug",
+     "test": "rayleigh_friction_tests_omp11",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633391459"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_full_debug",
+     "test": "rayleigh_friction_tests_omp12",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633391460"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_full_debug",
+     "test": "rayleigh_friction_tests_omp13",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633391461"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_full_debug",
+     "test": "rayleigh_friction_tests_omp14",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633391462"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_full_debug",
+     "test": "rayleigh_friction_tests_omp15",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633391463"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_full_debug",
+     "test": "rayleigh_friction_tests_omp16",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633391464"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_full_debug",
+     "test": "rayleigh_friction_tests_omp2",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633391101"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_full_debug",
+     "test": "rayleigh_friction_tests_omp3",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633391302"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_full_debug",
+     "test": "rayleigh_friction_tests_omp4",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633391305"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_full_debug",
+     "test": "rayleigh_friction_tests_omp5",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633391363"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_full_debug",
+     "test": "rayleigh_friction_tests_omp6",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633391368"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_full_debug",
+     "test": "rayleigh_friction_tests_omp7",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633391393"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_full_debug",
+     "test": "rayleigh_friction_tests_omp8",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633391443"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_full_debug",
+     "test": "rayleigh_friction_tests_omp9",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633391446"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_full_sp_debug",
+     "test": "rayleigh_friction_tests_omp1",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633378861"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_full_sp_debug",
+     "test": "rayleigh_friction_tests_omp10",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633379127"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_full_sp_debug",
+     "test": "rayleigh_friction_tests_omp11",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633379128"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_full_sp_debug",
+     "test": "rayleigh_friction_tests_omp12",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633379134"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_full_sp_debug",
+     "test": "rayleigh_friction_tests_omp13",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633379135"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_full_sp_debug",
+     "test": "rayleigh_friction_tests_omp14",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633379136"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_full_sp_debug",
+     "test": "rayleigh_friction_tests_omp15",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633379137"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_full_sp_debug",
+     "test": "rayleigh_friction_tests_omp16",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633379138"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_full_sp_debug",
+     "test": "rayleigh_friction_tests_omp2",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633378942"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_full_sp_debug",
+     "test": "rayleigh_friction_tests_omp3",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633379033"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_full_sp_debug",
+     "test": "rayleigh_friction_tests_omp4",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633379034"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_full_sp_debug",
+     "test": "rayleigh_friction_tests_omp5",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633379044"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_full_sp_debug",
+     "test": "rayleigh_friction_tests_omp6",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633379059"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_full_sp_debug",
+     "test": "rayleigh_friction_tests_omp7",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633379068"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_full_sp_debug",
+     "test": "rayleigh_friction_tests_omp8",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633379069"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_full_sp_debug",
+     "test": "rayleigh_friction_tests_omp9",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633379089"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_release",
+     "test": "rayleigh_friction_tests_omp1",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633421264"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_release",
+     "test": "rayleigh_friction_tests_omp10",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633422392"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_release",
+     "test": "rayleigh_friction_tests_omp11",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633422397"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_release",
+     "test": "rayleigh_friction_tests_omp12",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633422402"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_release",
+     "test": "rayleigh_friction_tests_omp13",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633422407"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_release",
+     "test": "rayleigh_friction_tests_omp14",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633422411"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_release",
+     "test": "rayleigh_friction_tests_omp15",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633422416"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_release",
+     "test": "rayleigh_friction_tests_omp16",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633422421"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_release",
+     "test": "rayleigh_friction_tests_omp2",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633421480"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_release",
+     "test": "rayleigh_friction_tests_omp3",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633421864"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_release",
+     "test": "rayleigh_friction_tests_omp4",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633421868"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_release",
+     "test": "rayleigh_friction_tests_omp5",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633421953"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_release",
+     "test": "rayleigh_friction_tests_omp6",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633422100"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_release",
+     "test": "rayleigh_friction_tests_omp7",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633422295"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_release",
+     "test": "rayleigh_friction_tests_omp8",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633422310"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_release",
+     "test": "rayleigh_friction_tests_omp9",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633422315"
+    },
+    {
+     "site": "ghci-hip",
+     "build": "scream_unit_tests_full_debug",
+     "test": "rayleigh_friction_tests_omp1",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633516398"
+    },
+    {
+     "site": "ghci-hip",
+     "build": "scream_unit_tests_full_sp_debug",
+     "test": "rayleigh_friction_tests_omp1",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633391658"
+    },
+    {
+     "site": "ghci-hip",
+     "build": "scream_unit_tests_release",
+     "test": "rayleigh_friction_tests_omp1",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633428916"
+    },
+    {
+     "site": "ghci-intel",
+     "build": "scream_unit_tests_release",
+     "test": "rayleigh_friction_tests_omp1",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633378027"
+    },
+    {
+     "site": "ghci-intel",
+     "build": "scream_unit_tests_release",
+     "test": "rayleigh_friction_tests_omp3",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633378153"
+    },
+    {
+     "site": "ghci-intel",
+     "build": "scream_unit_tests_release",
+     "test": "rayleigh_friction_tests_omp5",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633378159"
+    },
+    {
+     "site": "ghci-intel",
+     "build": "scream_unit_tests_release",
+     "test": "rayleigh_friction_tests_omp7",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633378160"
+    }
+   ],
+   "causes": {
+    "expected": 174
+   },
+   "named": {
+    "#8814": 174
+   },
+   "candidates": {},
+   "labelled": 174,
+   "example": "failed phase: TEST (standalone); class: no-baseline\n[test output] rayleigh_friction_init_tests.cpp:143: exception: Missing baselines: /projects/e3sm/data/baselines/scream/ghci-intel/release/data/rayleigh_friction_init_bfb FAILED CONDITION: 'm_ifile.good()'\n[test output] rayleigh_friction_tend_tests.cpp:176: exception: Missing baselines: /projects/e3sm/data/baselines/scream/ghci-intel/release/data/rayleigh_friction_tend_bfb FAILED CONDITION: 'm_ifile.good()'\n[test output] 2 of 4 test cases failed\nno baseline for this test: rayleigh_friction_init_bfb, rayleigh_friction_tend_bfb\ntest sources: src/physics/rayleigh_friction",
+   "example_of": "2026-12-07 ghci-intel :: rayleigh_friction_tests_omp7"
+  },
+  {
+   "class": "floating-point",
+   "signature": "uncaught std::runtime_error: FPE Intercepted (at debug_tools_tests.cpp:176)",
+   "per_day": {
+    "2026-12-03": 0,
+    "2026-12-04": 0,
+    "2026-12-05": 3,
+    "2026-12-06": 3,
+    "2026-12-07": 3,
+    "2026-12-08": 0
+   },
+   "days_seen": 3,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-07",
+   "in_latest": false,
+   "new": false,
+   "occurrences": 9,
+   "n_tests": 3,
+   "n_builds": 3,
+   "sites": {
+    "ghci-gnu": 9
+   },
+   "tests": [
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_debug_nopack_fpe",
+     "test": "debug_tools",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633429289"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_full_debug",
+     "test": "debug_tools",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633390673"
+    },
+    {
+     "site": "ghci-gnu",
+     "build": "scream_unit_tests_full_sp_debug",
+     "test": "debug_tools",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/633378544"
+    }
+   ],
+   "causes": {
+    "suspected": 9
+   },
+   "named": {},
+   "candidates": {
+    "#9230": 9,
+    "#9271": 9,
+    "#9270": 6,
+    "#9262": 3
+   },
+   "labelled": 0,
+   "example": "failed phase: TEST (standalone); class: floating-point\n[test output] debug_tools_tests.cpp:176: {Unknown expression after the reported line} due to a fatal error condition: SIGABRT - Abort (abnormal termination) signal\n[test output] 1 of 1 test cases failed\n[test output] uncaught std::runtime_error: FPE Intercepted\n[test output] killed by SIGABRT\ntest sources: ekat/tests/core",
+   "example_of": "2026-12-07 ghci-gnu :: debug_tools"
   },
   {
    "class": "time-limit",
@@ -4219,7 +5209,7 @@
    "named": {},
    "candidates": {},
    "labelled": 0,
-   "example": "failed phase: RUN; class: model-abort\n[TestStatus.log] ERROR: RUN FAIL: command 'srun ...' failed\n[e3sm.log.62594464.261204-191352:422] ENDRUN: | ERROR in /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_nvidia/E3SM/components/elm/src/biogeochem/EcosystemBalanceCheckMod.F90 at line 766\n[e3sm.log.62594464.261204-191352:424] ERROR: Unknown error submitted to shr_abort_abort. | MPICH ERROR [Rank 103] [job id 62594464.0] [Fri Dec 4 19:14:36 2026] [nid006329] - Abort(1001) (rank 103 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 1001) - process 103\n  (5 follow-on abort/kill lines from other ranks omitted)\nlast model date in cpl.log: 00010106",
+   "example": "failed phase: RUN; class: model-abort\n[TestStatus.log] ERROR: RUN FAIL: command 'srun ...' failed\n[e3sm.log.62594464.261204-191352:422] ENDRUN: | ERROR in /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_nvidia/E3SM/components/elm/src/biogeochem/EcosystemBalanceCheckMod.F90 at line 766\n[e3sm.log.62594464.261204-191352:424] ERROR: Unknown error submitted to shr_abort_abort. | MPICH ERROR [Rank 103] [job id 62594464.0] [Fri Dec 4 19:14:36 2026] [nid006329] - Abort(1001) (rank 103 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 1001) - process 103\n  just before, same rank: sminp_to_plant: = 0.000000000000000\n  just before, same rank: primp_to_labilep = 9.2120992867402963E-012\n  just before, same rank: supplement_to_sminp = 0.000000000000000\n  just before, same rank: secondp_to_occlp = 8.5831375397332590E-020\n  just before, same rank: sminp_leached = -3.0130329023719432E-007\n  (5 follow-on abort/kill lines from other ranks omitted)\nlast model date in cpl.log: 00010106",
    "example_of": "2026-12-06 pm-cpu :: ERS.f19_g16.I1850CNECACTCBC.pm-cpu_nvidia.elm-eca"
   },
   {
@@ -4537,56 +5527,16 @@
     }
    ],
    "causes": {
-    "unknown": 1
+    "intermittent": 1
    },
    "named": {},
    "candidates": {},
    "labelled": 0,
    "example": "failed phase: MEMLEAK; class: memory-leak\n[TestStatus.log] memory leak detected: highwater went from 498 to 628 MB in 4 years, 11 months, 29 days",
    "example_of": "2026-12-06 pm-cpu :: SMS_Ly5_P1x1.1x1_smallvilleIA.IELMCNCROP.pm-cpu_gnu.elm-force_netcdf_pio"
-  },
-  {
-   "class": "compile-error",
-   "signature": "compiler killed building library iac",
-   "per_day": {
-    "2026-12-03": 0,
-    "2026-12-04": 0,
-    "2026-12-05": 0,
-    "2026-12-06": 0,
-    "2026-12-07": 1,
-    "2026-12-08": 0
-   },
-   "days_seen": 1,
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07",
-   "in_latest": false,
-   "new": false,
-   "occurrences": 1,
-   "n_tests": 1,
-   "n_builds": 1,
-   "sites": {
-    "pm-cpu": 1
-   },
-   "tests": [
-    {
-     "site": "pm-cpu",
-     "build": "e3sm_integration_next_intel",
-     "test": "ERS_Vmct.ne30pg2_f09_oEC60to30v3.SSP245_ZATM_BGC.pm-cpu_intel",
-     "last": "2026-12-07",
-     "url": "https://my.cdash.org/tests/632565523"
-    }
-   ],
-   "causes": {
-    "machine": 1
-   },
-   "named": {},
-   "candidates": {},
-   "labelled": 0,
-   "example": "failed phase: MODEL_BUILD; class: compile-error\n[TestStatus.log] ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Vmct.ne30pg2_f09_oEC60to30v3.SSP245_ZATM_BGC.pm-cpu_intel.C.JNextIntegration20261205_190534/bld/e3sm.bldlog.261205-194407\n[e3sm.bldlog.261205-194407] FAILED [code=1] cmake/iac/CMakeFiles/iac.dir/__/__/gcam/src/iac/gcam/cpl/source/set_data_helper.cpp.o\n    icpx: error #10106: Fatal error in /opt/intel/oneapi/compiler/2025.3/bin/compiler/clang++, terminated by kill signal",
-   "example_of": "2026-12-07 pm-cpu :: ERS_Vmct.ne30pg2_f09_oEC60to30v3.SSP245_ZATM_BGC.pm-cpu_intel"
   }
  ],
- "n_rows": 1403,
+ "n_rows": 1796,
  "changes": {
   "#9208": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9208",
@@ -4648,6 +5598,10 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9230",
    "author": "bartgol"
   },
+  "#9262": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9262",
+   "author": "bartgol"
+  },
   "#9270": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9270",
    "author": "tcclevenger"
@@ -4669,5 +5623,5 @@
    "author": "mperego"
   }
  },
- "generated": "2026-12-08T04:50:21+00:00"
+ "generated": "2026-12-08T06:36:14+00:00"
 }
