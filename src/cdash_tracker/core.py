@@ -14,7 +14,7 @@ from . import __version__
 from .cdash import CDash
 from .github import GitHub, github_token
 from .http import Http
-from . import attribution, baseline, digest
+from . import attribution, baseline, ctest, digest
 import json
 import threading
 from .gitlocal import LocalGit
@@ -401,6 +401,20 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
             f["kind"] = k if k != "unknown" else f["kind"]
         if e and f["kind"] == "unknown" and e["class"] in ("timeout", "build", "diff", "run", "nml", "perf"):
             f["kind"] = e["class"]
+        if f["kind0"] == "unknown" and not (e and e.get("phase")):
+            # not a case-framework test (no phase in its details or output): a unit test or a file comparison
+            cd = ctest.digest(out)
+            if cd:
+                cls = DIGEST_CLASS.get(cd["class"], "run")
+                f["digest"], f["digest_class"], f["standalone"] = ctest.render(cd), cd["class"], True
+                f["kind"] = "diff" if cls == "diff" else "run"
+                keep = {} if not e or e.get("class") in (None, "run", "diff") else {e["class"]: e.get("line", "")}
+                f["error"] = {"class": cls, "line": cd["lines"][0], "phase": "TEST", "others": keep, "from": "test output"}
+                info = info_of[id(f)]
+                info["log_files"] = set(info.get("log_files", set())) | set(cd["sources"])
+                info["test_dirs"] = cd["test_dirs"]
+                if cd["missing_baselines"]:
+                    f["missing_baselines"] = cd["missing_baselines"]
 
     if want:
         with ThreadPoolExecutor(max_workers=opts.jobs) as ex:
@@ -515,6 +529,29 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
             if x.get("revision") and abs((x.get("start") or 0) - (b.get("start") or 0)) <= 6 * 3600:
                 b["revision"], b["revision_from"] = x["revision"], x["id"]
                 break
+    def checkout_of(b):
+        m = shared_rx.search(b["buildname"]) if shared_rx else None
+        return (b["site"], m.group(1) if m.groups() else m.group(0)) if m else None
+
+    def borrow_from_checkout(pool):
+        """Builds of one checkout (one CI job, several configurations) ran the revision any of them reports."""
+        n = 0
+        for b in pool:
+            co = checkout_of(b)
+            if b.get("revision") or not co:
+                continue
+            for x in data[b["day"]].values():
+                if x["id"] != b["id"] and checkout_of(x) == co and not x.get("revision") and x.get("tests") \
+                        and not x.get("rev_tried"):
+                    x["rev_tried"], x["revision"] = True, cdash.revision_from_tests(x)
+                if x.get("revision") and x["id"] != b["id"] and checkout_of(x) == co and \
+                        abs((x.get("start") or 0) - (b.get("start") or 0)) <= 3 * 3600:
+                    b["revision"], b["revision_from"] = x["revision"], f"build {x['id']} of the same checkout"
+                    n += 1
+                    break
+        return n
+
+    shared_rx = re.compile(profile.d["project"]["shared_checkout_pattern"]) if profile.d["project"].get("shared_checkout_pattern") else None
     # still none: the revision CIME prints in every test's output (one small request per build)
     for bi, rv in hint_rev.items():
         c = cur.get(builds[bi]["key"])
@@ -528,6 +565,10 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
             if rv:
                 b["revision"], b["revision_from"] = rv, "test output"
         print(f"revisions from test output: {sum(1 for r in revs if r)} of {len(lacking)}", file=sys.stderr)
+    if shared_rx:
+        n = borrow_from_checkout(need.values())
+        if n:
+            print(f"revisions from a build of the same checkout: {n}", file=sys.stderr)
     # then the start of the build's uploaded log archive (CIME logs record model_version)
     lacking = [b for b in need.values() if not b.get("revision")][: max(0, opts.max_archive_revisions)]
     if lacking and not opts.no_digest:
@@ -610,8 +651,20 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
         base, head = gb.get("revision"), ob.get("revision")
         return f"{base[:12]}..{head[:12]}" if base and head else f"{branch}@{gb['builddate']}..{ob['builddate']}"
 
+    ci_rx = re.compile(profile.d["project"]["ci_build_pattern"]) if profile.d["project"].get("ci_build_pattern") else None
+
     def resolve(gb, ob, exact_only):
         branch = profile.branch_for(ob["buildname"])
+        estimated = []
+        if lg and ci_rx and ci_rx.search(ob["buildname"]):
+            # a CI job without a recorded revision: the branch head when it started.  Half an hour earlier
+            # for the last good build, so a merge during its checkout stays inside the range.
+            for b, slack in ((gb, 1800), (ob, 0)):
+                if not b.get("revision") and b.get("start"):
+                    rv = lg.rev_at(branch, b["start"] - slack)
+                    if rv:
+                        b["revision"], b["revision_from"] = rv, "branch head when the build started"
+                        estimated.append("last good" if b is gb else "first failing")
         rk = range_key(gb, ob, branch)
         if rk in ranges or gh is None:
             return rk if rk in ranges else None
@@ -682,6 +735,10 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
         pr = pair_of(f)
         if pr:
             f["range"] = main_rk.get((pr[0]["id"], pr[1]["id"]))
+            est = [w for w, b in zip(("last good", "first failing"), pr)
+                   if b.get("revision_from") == "branch head when the build started"]
+            if est:  # a property of this pair of builds: other builds may share the same range with recorded revisions
+                f["revision_estimated"] = est
 
     changes, alias = {}, {}
     if gh and raw:
@@ -844,6 +901,9 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
         a = attribution.decide(ranked, f["kind"], profile)
         if f["kind"] == "diff":
             a = attribution.decide_diff(a, ranked, sorted(infos[i].get("diff_comps", ())), profile)
+        if a["status"] == "named" and f.get("revision_estimated") and a["confidence"] == "high":
+            a = {**a, "confidence": "medium", "reason": (a.get("reason") or "") + " Confidence lowered: a build's "
+                 "revision was estimated from its start time."}
         if a["status"] in ("named", "set") and r and r["approximate"]:
             a = {**a, "status": "candidates", "confidence": "low",
                  "reason": "Not named because the onset range is approximate (CDash has no source revision for one "
@@ -1009,6 +1069,7 @@ def analyze_causes(res: dict, profile: Profile) -> None:
         named = att["status"] == "named" or together
         declared = bool(att["ids"]) and all(sus.get(i, {}).get("declared") for i in att["ids"])
         cause_ids = None  # set when the cause names changes other than the failure's own attribution
+        own_action = ""   # set when the rule knows the next step better than the cause type's general hint
         tl = f.get("timeline") or ""
         rep = tl.replace(".", "").replace("N", "")  # reported pass/fail outcomes, oldest first
         streak = len(rep) - len(rep.rstrip("F"))
@@ -1027,6 +1088,19 @@ def analyze_causes(res: dict, profile: Profile) -> None:
                    if info_files(f) else "") + ", usually because the build node ran out of memory.")
             if att["ids"]:  # a change that edits the file being compiled can make it heavier, but did not break it
                 why += " Changes in the onset range that could have made it heavier: " + ", ".join(who(i) for i in att["ids"]) + "."
+        elif f.get("missing_baselines") or f.get("digest_class") == "no-baseline" or (f.get("baseline") or {}).get("no_baseline"):
+            # nothing to compare with: the test is new on this machine, or its baselines were removed
+            adds = [s["id"] for s in f["suspects"] if any("unit test checks" in w or "testmods" in w for w in s["why"])]
+            ids = adds[:2] or (att["ids"][:1] if named else [])
+            ctype, cause_ids = "expected", ids
+            group = ("no baselines yet: " + (label_ids(ids) if ids else f["norm"]))
+            names = ", ".join((f.get("missing_baselines") or [])[:3])
+            why = ((f"{since}. " if o["known"] else "") + "The test has no baseline to compare with on this machine"
+                   + (f" ({names})" if names else "") + ": it is new, or its baseline files were removed. "
+                   + (f"{who(ids[0])} edits the code this test checks and is in the onset range, so it probably added "
+                      "the test." if adds else "Nothing is wrong with the answers until baselines exist."))
+            own_action = ("Generate baselines for this test on this machine and configuration (a scheduled bless "
+                          "does it if the test is in its list).")
         elif dep and not named and att["status"] != "candidates":
             ctype, group = "machine", f"{f['site']}: missing build dependency"
             why = ((f"{since}. " if o["known"] else f"Failing on every report since {days[0]} (history: {f['timeline']}). ")
@@ -1129,6 +1203,9 @@ def analyze_causes(res: dict, profile: Profile) -> None:
         if elsewhere_old and ctype in ("code", "expected", "suspected", "unknown"):
             why += (f" The same test was already failing before the window on {', '.join(elsewhere_old[:4])}, "
                     "possibly for another reason.")
+        if f.get("revision_estimated"):
+            why += (f" CDash records no source revision for the {' and the '.join(f['revision_estimated'])} build of this "
+                    "suite; it was taken as the head of the branch when the build started.")
         if bnotes and f["kind"] in ("diff", "nml"):
             why += " CDash output: " + "; ".join(bnotes[:2]) + "."
         why = (why + quote + logp).strip()
@@ -1140,6 +1217,8 @@ def analyze_causes(res: dict, profile: Profile) -> None:
                       "or rerun with each candidate reverted." if r else hints.get("unknown", ""))
             if f.get("log_path"):
                 action += f" Read {f['log_path']} on {f['site']} first: the error message usually settles it."
+        elif own_action:
+            action = own_action
         elif ctype != "unknown":
             action = hints.get(f"cause_{ctype}", "")
         elif f.get("log_path"):

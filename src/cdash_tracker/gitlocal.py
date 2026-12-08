@@ -51,6 +51,13 @@ class LocalGit:
             return None
         return self._git("merge-base", "--is-ancestor", a, b).returncode == 0
 
+    def rev_at(self, branch: str, epoch: float):
+        """The last commit made directly on a branch before a time (what a build that started then checked out)."""
+        if not self.ok or not epoch:
+            return None
+        r = self._git("rev-list", "-1", "--first-parent", f"--before={int(epoch)}", f"refs/heads/{branch}")
+        return r.stdout.strip() or None if r.returncode == 0 else None
+
     def head(self, branch: str):
         """The commit a fetched branch points to, or None."""
         r = self._git("rev-parse", "--verify", "-q", f"refs/heads/{branch}") if self.ok else None

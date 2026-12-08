@@ -9,6 +9,12 @@ repo = "E3SM-Project/E3SM"
 default_branch = "master"
 # CIME uploads a build note "Commit <sha>" instead of a CTest update step.
 revision_note_pattern = 'Commit ([0-9a-f]{7,40})'
+# The EAMxx standalone suites build several configurations (release, full_debug, ...) from one checkout
+# in one CI job: builds of a site whose names share this group ran the same revision.
+shared_checkout_pattern = '^(scream_unit_tests)_'
+# These suites are CI jobs that check out the branch head and build at once, and CDash records no revision
+# for them.  When no test output gives it either, the revision is the branch head when the build started.
+ci_build_pattern = '^scream_unit_tests_'
 
 # Build name -> branch the build tests.  First match wins; "$0" is the match.
 [[branch_rules]]

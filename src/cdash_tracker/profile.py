@@ -23,6 +23,12 @@ DEFAULTS = {
         "default_branch": "main",
         # how a build note records the source revision when there is no update step
         "revision_note_pattern": r"(?i)\b(?:commit|revision|sha)\b[:= ]+([0-9a-f]{7,40})\b",
+        # builds of one site whose names share this regex's first group are configurations of one
+        # checkout (one CI job building several flavours): they ran the same source revision
+        "shared_checkout_pattern": "",
+        # builds that check out the head of their branch when they start (CI jobs); a missing revision
+        # is then estimated from the commit graph and the build's start time
+        "ci_build_pattern": "",
     },
     "merge": {
         "pr_patterns": [r"Merge pull request #(\d+)", r"\(#(\d+)\)\s*$"],
@@ -70,6 +76,8 @@ DEFAULTS = {
     "model_components": {},
     # uploaded file that holds a build's logs (regex on the file name)
     "log_archive_pattern": r"_logs\.tar\.gz$",
+    # builds of one site whose names share this regex's first group are configurations of one checkout
+    # (one CI job building several flavours): they ran the same source revision
     # files that only list tests; mentioning a grid or compset there is not evidence
     "test_list_pattern": r"(^|/)tests\.py$|(^|/)testlist[^/]*\.xml$",
     "compilers": ["intel", "gnu", "nvidia", "nvhpc", "oneapi", "oneapi-ifx", "cray", "crayclang", "craygnu",

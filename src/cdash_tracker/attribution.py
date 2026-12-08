@@ -79,6 +79,13 @@ def diff_evidence(change: dict, info: dict, missing: list[str], profile) -> tupl
         why.append(f"its diff mentions {', '.join(named + parts)}")
         tags.add("patch")
 
+    # the directory of a failing unit test's sources (standalone tests name their source files)
+    tdirs = [t for t in info.get("test_dirs") or [] if any(f"/{t}/" in f"/{f}" for f in files)]
+    if tdirs:
+        s += 2.5
+        why.append(f"edits {tdirs[0]}, the code this unit test checks")
+        tags.add("patch")
+
     # missing input files
     if missing:
         exact = [m for m in missing if m in text or m in paths]

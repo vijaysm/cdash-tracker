@@ -32,11 +32,32 @@ FIELDLIST_RE = re.compile(r"FIELDLIST field lists differ \(otherwise bit-for-bit
 NO_BASELINE_RE = re.compile(r"BFAIL baseline directory [^\n]* does not exist")
 RMS_RE = re.compile(r"^\s*RMS\s+(\S+)\s+([\d.Ee+-]+)\s+NORMALIZED\s+([\d.Ee+-]+)", re.M)
 NONZERO_RE = re.compile(r"of which\s+(\d+) had non-zero differences")
+# cprnc prints the global attributes that differ: the revision that wrote each file and when it was written.
+# File 1 is the test's output, file 2 the baseline, so this gives both the tested and the baseline revision.
+CPRNC_GIT_RE = re.compile(r"Attribute git_version from file1:\s*([0-9a-f]{7,40})\s+does not match that found on file2:\s*([0-9a-f]{7,40})")
+CPRNC_HIST_RE = re.compile(r"Attribute history from file1:[^\n]*?\s+does not match that found on file2:\s*created on (\w{3} \w{3} +\d+ [\d:]+ \d{4})")
 
 
 def model_version(text: str):
-    m = VERSION_RE.search(text or "")
+    m = VERSION_RE.search(text or "") or CPRNC_GIT_RE.search(text or "")
     return m.group(1) if m else None
+
+
+def _cprnc_bless(text: str):
+    """(sha, date, time) of the baseline file a standalone comparison used, or None."""
+    g = CPRNC_GIT_RE.search(text)
+    if not g:
+        return None
+    date = time = ""
+    h = CPRNC_HIST_RE.search(text)
+    if h:
+        import datetime as dt
+        try:
+            t = dt.datetime.strptime(" ".join(h.group(1).split()), "%a %b %d %H:%M:%S %Y")
+            date, time = t.strftime("%Y-%m-%d"), t.strftime("%H:%M:%S")
+        except ValueError:
+            pass
+    return g.group(2), date, time
 
 
 def namelist_diffs(text: str) -> dict:
@@ -65,6 +86,7 @@ def parse(text: str) -> dict:
     """Baseline facts in one test's CDash output; empty values when absent."""
     text = text or ""
     b = BLESS_RE.search(text)
+    cb = None if b else _cprnc_bless(text)
     rms = sorted(((float(n), v) for v, _a, n in RMS_RE.findall(text) if _num(n)), reverse=True)
     seen, worst = set(), []
     for n, v in rms:
@@ -74,9 +96,9 @@ def parse(text: str) -> dict:
     nonzero = [int(x) for x in NONZERO_RE.findall(text)]
     return {
         "model_version": model_version(text),
-        "bless_sha": b.group(1) if b else None,
-        "bless_date": b.group(2) if b else None,
-        "bless_time": (b.group(3) or "") if b else "",
+        "bless_sha": b.group(1) if b else cb[0] if cb else None,
+        "bless_date": b.group(2) if b else (cb[1] or None) if cb else None,
+        "bless_time": (b.group(3) or "") if b else cb[2] if cb else "",
         "namelists": namelist_diffs(text),
         "fieldlist_only": bool(FIELDLIST_RE.search(text)),
         "no_baseline": bool(NO_BASELINE_RE.search(text)),

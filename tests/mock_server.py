@@ -146,8 +146,8 @@ class H(BaseHTTPRequestHandler):
                 elif "tests(" in q:
                     data={"build":{"tests":{"pageInfo":{"hasNextPage":False,"endCursor":""},"edges":[{"node":{"id":str(test_id(t)),"name":t["name"],"status":"FAILED","details":t["details"]}} for t in TESTS.get(bid,[])]}}}
                 else:
-                    notes=[] if "scream" in b["buildname"] else [{"node":{"name":"notes.txt","text":"Commit %s\nTotal testing time 10 seconds\n"%REV[bid]}}]
-                    upd={"revision":REV[bid]} if "scream" in b["buildname"] else None
+                    notes=[] if "scream" in b["buildname"] or bid not in REV else [{"node":{"name":"notes.txt","text":"Commit %s\nTotal testing time 10 seconds\n"%REV[bid]}}]
+                    upd={"revision":REV[bid]} if "scream" in b["buildname"] and bid in REV else None  # CI suites record neither
                     data={"build":{"startTime":"%sT06:00:00+00:00"%day,"updateStep":upd,"notes":{"edges":notes}}}
         out=json.dumps({"data":data}).encode() if data is not None else b"{}"
         self.send_response(200 if data is not None else 404); self.send_header("Content-Type","application/json"); self.end_headers(); self.wfile.write(out)

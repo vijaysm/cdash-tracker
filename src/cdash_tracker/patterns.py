@@ -99,6 +99,17 @@ def signature(row: dict) -> str:
     cls, dg = row.get("class") or "unknown", row.get("digest") or ""
     head = dg.split("\n", 1)[0]
     phase = (re.search(r"failed phase: ([^;(]+)", head) or [None, "unknown"])[1].strip()
+    if "TEST (standalone)" in head:  # a unit test or file comparison run by ctest (see ctest.py)
+        if cls == "baseline-diff":
+            return "output file differs from its baseline"
+        if cls == "no-baseline":
+            m = re.search(r"no baseline for this test: (.+)", dg)
+            return "no baseline for " + (m[1].strip() if m else "this test")
+        first = next((l.split("] ", 1)[1] for l in dg.split("\n")[1:] if l.startswith("[test output] ")), "")
+        w = re.search(r"uncaught ((?:\w+::)*\w+)(?:: (.*))?", dg)
+        if w:  # the exception says more than the line that happened to be running
+            return normalize(f"uncaught {w[1]}" + (f": {w[2]}" if w[2] else "") + (f" (at {first.split(': ')[0]})" if first else ""))
+        return normalize(first) or "standalone test failed"
     if cls == "baseline-diff":
         m = re.search(r"baseline mismatch in: (.+)", dg)
         return "baseline mismatch in " + (", ".join(sorted(c.strip() for c in m[1].split(","))) if m else "?")

@@ -215,7 +215,9 @@ class CDash:
     def revision_from_tests(self, build) -> str | None:
         """The source revision CIME prints in every test's output, read from one of the build's tests."""
         from . import baseline
-        for t in list((build.get("tests") or {}).values())[:2] + list((build.get("nl_tests") or {}).values())[:1]:
+        tests = build.get("tests") or {}
+        first = sorted(tests, key=lambda n: not re.search(r"baseline|_cmp$", n))  # comparisons print both revisions
+        for t in [tests[n] for n in first[:3]] + list((build.get("nl_tests") or {}).values())[:1]:
             if t.get("btid"):
                 rv = baseline.model_version(self.test_output(t["btid"]))
                 if rv:
