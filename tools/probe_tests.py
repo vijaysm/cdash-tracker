@@ -32,6 +32,7 @@ def main():
     ap.add_argument("--project", default="E3SM")
     ap.add_argument("--date", required=True)
     ap.add_argument("--out", default="probe-out")
+    ap.add_argument("--ctest", default=r"scream_unit_tests|standalone", help="build names of standalone (ctest) builds")
     a = ap.parse_args()
     out = Path(a.out)
     (out / "outputs").mkdir(parents=True, exist_ok=True)
@@ -84,6 +85,59 @@ def main():
                     "seem to be DIFFERENT", "namelist"):
             if pat in text:
                 res.setdefault("patterns", collections.Counter())[pat] += 1
+    # standalone (ctest) builds: tests that fail with no CIME phase in their details.  What does the output
+    # hold, and where is the source revision of such a build?
+    ct = [t for t in rows.get("failed", []) if not re.search(r"\(\w*(DIFF|FAIL|BUILD|RUN|NLCOMP|TPUT|MEM)", str(t.get("details", "")))
+          or re.search(a.ctest, str(t.get("buildName", "")))]
+    res["ctest"] = {"n": len(ct), "details": collections.Counter(str(t.get("details")) for t in ct).most_common(10),
+                    "builds": collections.Counter(f"{t.get('site')} | {t.get('buildName')}" for t in ct).most_common(30),
+                    "names": collections.Counter(re.sub(r"\d+", "N", str(t.get("testname"))) for t in ct).most_common(60)}
+    (out / "ctest").mkdir(exist_ok=True)
+    picked, per_name = [], collections.Counter()
+    for t in ct:  # a few of each kind of test name, from different builds
+        kind = re.sub(r"\d+", "N", str(t.get("testname")))
+        if per_name[kind] < (3 if "baseline_cmp" in kind else 2) and len(picked) < 24:
+            per_name[kind] += 1
+            picked.append(t)
+    builds_seen = {}
+    for k, t in enumerate(picked):
+        m = re.search(r"tests?/(\d+)", str(t.get("testDetailsLink", "")))
+        mb = re.search(r"(\d+)", str(t.get("buildSummaryLink", "")))
+        if not m:
+            continue
+        text = cd.test_output(int(m.group(1)))
+        full = cd.gql('{ test(id: "%s") { name status details runningTime command startTime '
+                      'testMeasurements(first: 40) { edges { node { name type value } } } } }' % m.group(1))
+        head = json.dumps({**{k2: t.get(k2) for k2 in ("testname", "site", "buildName", "status", "details", "testDetailsLink",
+                                                         "buildSummaryLink", "time", "procTime")}, "gql": full}, default=str)
+        (out / "ctest" / f"{k:02d}-{re.sub(r'[^A-Za-z0-9_]', '', str(t.get('testname')))[:60]}.txt").write_text(
+            head + "\n\n" + (text if len(text) < 400000 else text[:200000] + "\n...[cut]...\n" + text[-200000:]))
+        if mb and mb.group(1) not in builds_seen and len(builds_seen) < 6:
+            bid = int(mb.group(1))
+            info = {"site": t.get("site"), "buildName": t.get("buildName")}
+            info["gql"] = cd.gql('{ build(id: "%d") { name stamp startTime endTime generator command sourceDirectory binaryDirectory '
+                                 'buildType osName compilerName compilerVersion configureErrorsCount buildErrorsCount '
+                                 'buildWarningsCount failedTestsCount notRunTestsCount passedTestsCount '
+                                 'updateStep { revision priorRevision command type status } '
+                                 'notes(first: 10) { edges { node { name text } } } '
+                                 'files(first: 20) { edges { node { id name size } } } '
+                                 'labels(first: 20) { edges { node { text } } } } }' % bid)
+            if info["gql"] is None:  # one unknown field fails the whole query: ask for the safe ones
+                info["gql"] = cd.gql('{ build(id: "%d") { name stamp startTime updateStep { revision } '
+                                     'notes(first: 10) { edges { node { name text } } } '
+                                     'files(first: 20) { edges { node { id name size } } } } }' % bid)
+            for page in ("buildSummary.php", "viewUpdate.php", "viewNotes.php", "viewConfigure.php"):
+                try:
+                    d = cd.http.get_json(cd.url(page, buildid=bid))
+                    info[page] = json.loads(json.dumps(d, default=str)[:6000]) if len(json.dumps(d, default=str)) <= 6000 \
+                        else json.dumps(d, default=str)[:6000]
+                except Exception as e:  # noqa: BLE001
+                    info[page] = f"error: {str(e)[:200]}"
+            for e in (((info.get("gql") or {}).get("build") or {}).get("notes") or {}).get("edges", []):
+                if e.get("node", {}).get("text"):
+                    e["node"]["text"] = e["node"]["text"][:3000]
+            builds_seen[mb.group(1)] = info
+    res["ctest"]["build_info"] = builds_seen
     (out / "probe.json").write_text(json.dumps(res, indent=1, default=str))
 
 
