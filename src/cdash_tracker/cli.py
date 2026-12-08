@@ -9,7 +9,7 @@ import sys
 import urllib.parse
 from pathlib import Path
 
-from . import __version__
+from . import __version__, ledger
 from .cdash import CDash, shape
 from .core import resolve_date, run
 from .github import github_token
@@ -81,6 +81,8 @@ def build_parser():
     ap.add_argument("--rerun-url", default="",
                     help="page that starts a new analysis (e.g. the GitHub workflow page); the site shows a "
                          "'Re-run analysis' button linking to it and the status of its latest run")
+    ap.add_argument("--rebuild-ledger", action="store_true",
+                    help="rebuild the failure history (ledger.json) from every report in --out instead of updating it")
     ap.add_argument("--summary", help="append the Markdown report to this file (e.g. $GITHUB_STEP_SUMMARY)")
     ap.add_argument("--cache-dir", default="~/.cache/cdash-tracker")
     ap.add_argument("--no-cache", action="store_true")
@@ -197,6 +199,11 @@ def main(argv=None) -> int:
     res["meta"]["rerun_url"] = args.rerun_url
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
+    # the record of every failure across reports: ages, time to fix, failures that came back
+    led = ledger.update(None if args.rebuild_ledger else ledger.load(out / "ledger.json"), res, out)
+    ledger.annotate(res, led)
+    ledger.save(out / "ledger.json", led)
+    res["meta"]["ledger"] = {"through": led["through"], "records": len(led["entries"])}
     stem = f"report-{res['meta']['date']}-vs-{res['meta']['ref']}"
     writers = {"json": lambda: json.dumps(res, indent=1), "md": lambda: to_markdown(res), "html": lambda: to_html(res)}
     formats = [f.strip() for f in args.format.split(",") if f.strip()]
@@ -215,6 +222,7 @@ def main(argv=None) -> int:
         if not {"html", "json"} <= set(formats):
             raise SystemExit("--site-dir needs both html and json in --format")
         write_site(Path(args.site_dir), out / f"{stem}.html", out, rerun_url=args.rerun_url)
+        ledger.write_history(Path(args.site_dir), led, res["changes"], rerun_url=args.rerun_url)
     if args.summary:
         with open(args.summary, "a") as fh:
             fh.write(to_markdown(res, max_list=25) + "\n")

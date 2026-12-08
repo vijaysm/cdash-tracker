@@ -18,6 +18,30 @@ def _md_review(v) -> str:
     return f"{t}: {v['cause']}{', ' + v['culprit'] if v.get('culprit') else ''} ({v['confidence']}). {v.get('summary', '')}"
 
 
+def _md_ledger(res: dict) -> list[str]:
+    """What the record across reports adds: failures older than the window, and ones that came back."""
+    fs = [f for f in res["failures"] if f.get("ledger") and f["category"] != "fixed"]
+    if not fs:
+        return []
+    window = len(res["meta"].get("days") or [])
+    old = [f for f in fs if f["ledger"]["age"] > window]
+    back = [f for f in fs if f["ledger"]["regressed"]]
+    flaky = [f for f in fs if f["ledger"]["flaky"]]
+    L = ["", "## Failure history", "",
+         f"{len(fs)} failures on record; {len(old)} have been open longer than the {window}-day window "
+         f"(oldest {max(f['ledger']['age'] for f in fs)} days), {len(back)} came back within a week of closing, "
+         f"{len(flaky)} are intermittent (three or more episodes in 30 days)."]
+    for title, rows in (("Came back", back), ("Intermittent", flaky)):
+        if rows:
+            L += ["", f"**{title}**", ""] + [
+                f"- `{f['test']}` on {f['site']} / {f['buildname']}: open since {f['ledger']['opened']}"
+                + (f", last closed {f['ledger']['prev_closed']}" if f["ledger"]["prev_closed"] else "")
+                + f" (episode {f['ledger']['episodes']})" for f in rows[:15]]
+            if len(rows) > 15:
+                L.append(f"- and {len(rows) - 15} more")
+    return L
+
+
 def _md_incidents(res: dict) -> list[str]:
     inc = res.get("incidents") or []
     if not inc:
@@ -126,6 +150,7 @@ def to_markdown(res: dict, max_list: int = 60) -> str:
             L.append(f"\n{len(gs) - 30} more cause groups are in the HTML and JSON reports.")
     L += _md_health(res)
     L += _md_incidents(res)
+    L += _md_ledger(res)
     L += _md_namelists(res)
     L += _md_release(res)
     if res["rollup"]:
@@ -203,7 +228,7 @@ const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&g
 const CT={code:'new',expected:'ok',suspected:'new',resource:'warn',machine:'warn',input:'warn',intermittent:'warn',preexisting:'',noref:'',unknown:''};
 const ORDER=['code','expected','input','resource','machine','suspected','intermittent','unknown','noref','preexisting'];
 $('h').textContent=`${S.project}: consolidated failure causes, ${S.days[0]} to ${S.days[S.days.length-1]}`;
-$('sub').innerHTML=`One row per cause, across the last ${S.days.length} daily reports. Day columns count failing tests with that cause; a dot means those builds did not report that day. Status follows each test to its build's latest report. <a href="index.html">Latest report</a> &middot; <a href="patterns.html">error patterns</a> &middot; <a href="archive.html">archive</a>`;
+$('sub').innerHTML=`One row per cause, across the last ${S.days.length} daily reports. Day columns count failing tests with that cause; a dot means those builds did not report that day. Status follows each test to its build's latest report. <a href="index.html">Latest report</a> &middot; <a href="patterns.html">error patterns</a> &middot; <a href="history.html">failure history</a> &middot; <a href="archive.html">archive</a>`;
 $('foot').textContent=`Generated ${S.generated}. Causes are inferences from CDash history, test output and the merged changes; open a day's report for the evidence behind each row.`;
 const ext=(u,t)=>u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`:esc(t);
 function whoId(i){const c=S.changes[i];return c?who({id:i,...c}):esc(i)}
@@ -337,7 +362,7 @@ def write_site(site: Path, latest_html: Path, reports_dir: Path, rerun_url: str 
         "<!DOCTYPE html><html lang=\"en\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">"
         f"<title>{name} archive</title><style>body{{font:15px/1.5 system-ui,sans-serif;max-width:720px;margin:24px auto;padding:0 14px}}"
         "table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid #8884}</style>"
-        f"<h1>Report archive</h1><p><a href=\"index.html\">Latest report</a> &middot; <a href=\"summary.html\">7-day summary</a> &middot; <a href=\"patterns.html\">error patterns</a></p>"
+        f"<h1>Report archive</h1><p><a href=\"index.html\">Latest report</a> &middot; <a href=\"summary.html\">7-day summary</a> &middot; <a href=\"patterns.html\">error patterns</a> &middot; <a href=\"history.html\">failure history</a></p>"
         "<table><tr><th>Comparison</th><th>New</th><th>Still failing</th><th>Fixed</th></tr>"
         + "".join(rows) + "</table></html>\n"
     )
