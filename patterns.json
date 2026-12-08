@@ -20,7 +20,7 @@
     "2026-12-04": 82,
     "2026-12-05": 106,
     "2026-12-06": 100,
-    "2026-12-07": 77,
+    "2026-12-07": 81,
     "2026-12-08": 81
    },
    "days_seen": 6,
@@ -28,13 +28,13 @@
    "last_seen": "2026-12-08",
    "in_latest": true,
    "new": false,
-   "occurrences": 505,
+   "occurrences": 509,
    "n_tests": 174,
    "n_builds": 16,
    "sites": {
     "chrysalis": 203,
     "pm-gpu": 152,
-    "pm-cpu": 129,
+    "pm-cpu": 133,
     "mappy": 21
    },
    "tests": [
@@ -460,27 +460,27 @@
     }
    ],
    "causes": {
-    "expected": 415,
-    "suspected": 49,
-    "preexisting": 28,
-    "machine": 10,
+    "expected": 373,
+    "suspected": 95,
+    "preexisting": 26,
+    "machine": 12,
     "code": 3
    },
    "named": {
-    "#9208": 108,
-    "#8814": 34,
-    "#9177": 7,
+    "#9208": 129,
+    "#8814": 36,
+    "#9177": 9,
     "#9143": 3,
     "#8047": 2
    },
    "candidates": {
-    "#8870": 188,
-    "#9106": 187,
-    "#8799": 169,
-    "#8814": 58,
+    "#8870": 128,
+    "#9106": 127,
+    "#8799": 118,
+    "#8814": 118,
     "#9177": 43
    },
-   "labelled": 154,
+   "labelled": 179,
    "example": "failed phase: BASELINE COMPARE; class: baseline-diff\nbaseline mismatch in: cpl",
    "example_of": "2026-12-08 pm-cpu :: SMS_Ld1.ne30pg2_r05_EC30to60E2r2.WCYCLXX1850NS-OMEGA.pm-cpu_intel"
   },
@@ -492,7 +492,7 @@
     "2026-12-04": 38,
     "2026-12-05": 37,
     "2026-12-06": 35,
-    "2026-12-07": 30,
+    "2026-12-07": 32,
     "2026-12-08": 32
    },
    "days_seen": 6,
@@ -500,13 +500,13 @@
    "last_seen": "2026-12-08",
    "in_latest": true,
    "new": false,
-   "occurrences": 180,
+   "occurrences": 182,
    "n_tests": 44,
    "n_builds": 11,
    "sites": {
     "pm-gpu": 78,
     "chrysalis": 73,
-    "pm-cpu": 25,
+    "pm-cpu": 27,
     "mappy": 4
    },
    "tests": [
@@ -820,18 +820,18 @@
     }
    ],
    "causes": {
-    "expected": 140,
-    "suspected": 26,
-    "preexisting": 14
+    "expected": 118,
+    "suspected": 52,
+    "preexisting": 12
    },
    "named": {
     "#8814": 4
    },
    "candidates": {
-    "#9106": 136,
-    "#8870": 136,
-    "#8799": 136,
-    "#8814": 26
+    "#9106": 106,
+    "#8870": 106,
+    "#8799": 106,
+    "#8814": 60
    },
    "labelled": 4,
    "example": "failed phase: BASELINE COMPARE; class: baseline-diff\nbaseline mismatch in: scream, cpl",
@@ -845,7 +845,7 @@
     "2026-12-04": 12,
     "2026-12-05": 8,
     "2026-12-06": 10,
-    "2026-12-07": 11,
+    "2026-12-07": 5,
     "2026-12-08": 5
    },
    "days_seen": 6,
@@ -853,11 +853,11 @@
    "last_seen": "2026-12-08",
    "in_latest": true,
    "new": false,
-   "occurrences": 58,
+   "occurrences": 52,
    "n_tests": 19,
    "n_builds": 4,
    "sites": {
-    "pm-cpu": 54,
+    "pm-cpu": 48,
     "pm-gpu": 4
    },
    "tests": [
@@ -921,22 +921,22 @@
      "site": "pm-cpu",
      "build": "e3sm_eamxx_v1_medres_master_gnu",
      "test": "ERS_Ln22.ne30_ne30.F2010-SCREAMv1.pm-cpu_gnu.eamxx-internal_diagnostics_level--eamxx-output-preset-3",
-     "last": "2026-12-07",
-     "url": "https://my.cdash.org/tests/632633112"
+     "last": "2026-12-06",
+     "url": "https://my.cdash.org/tests/631657157"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_eamxx_v1_medres_master_gnu",
      "test": "ERS_Ln22.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-preset-4",
-     "last": "2026-12-07",
-     "url": "https://my.cdash.org/tests/632633113"
+     "last": "2026-12-04",
+     "url": "https://my.cdash.org/tests/625771606"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_eamxx_v1_medres_master_gnu",
      "test": "ERS_Ln90.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-sl_nsubstep2",
-     "last": "2026-12-07",
-     "url": "https://my.cdash.org/tests/632633114"
+     "last": "2026-12-06",
+     "url": "https://my.cdash.org/tests/631657159"
     },
     {
      "site": "pm-cpu",
@@ -956,15 +956,15 @@
      "site": "pm-cpu",
      "build": "e3sm_eamxx_v1_medres_master_gnu",
      "test": "ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.pm-cpu_gnu.eamxx-dpxx-dycomsrf01",
-     "last": "2026-12-07",
-     "url": "https://my.cdash.org/tests/632633117"
+     "last": "2026-12-06",
+     "url": "https://my.cdash.org/tests/631657162"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_eamxx_v1_medres_master_gnu",
      "test": "ERS_P16_Ln22.ne30pg2_ne30pg2.FRCE-SCREAMv1-DP.pm-cpu_gnu",
-     "last": "2026-12-07",
-     "url": "https://my.cdash.org/tests/632633118"
+     "last": "2026-12-06",
+     "url": "https://my.cdash.org/tests/631657163"
     },
     {
      "site": "pm-cpu",
@@ -991,12 +991,12 @@
      "site": "pm-cpu",
      "build": "e3sm_eamxx_v1_medres_master_gnu",
      "test": "SMS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-hremap_nudged",
-     "last": "2026-12-07",
-     "url": "https://my.cdash.org/tests/632633123"
+     "last": "2026-12-06",
+     "url": "https://my.cdash.org/tests/631657168"
     }
    ],
    "causes": {
-    "preexisting": 52,
+    "preexisting": 46,
     "resource": 6
    },
    "named": {},
@@ -1270,20 +1270,18 @@
     }
    ],
    "causes": {
-    "expected": 17,
-    "preexisting": 10,
+    "expected": 21,
+    "preexisting": 6,
     "machine": 1
    },
    "named": {
-    "#9208": 7,
-    "#9149": 3
+    "#9208": 8,
+    "#9149": 7
    },
    "candidates": {
-    "#9210": 6,
-    "#8047": 1,
-    "#9208": 1
+    "#9210": 6
    },
-   "labelled": 10,
+   "labelled": 15,
    "example": "failed phase: BASELINE COMPARE; class: baseline-diff\nbaseline mismatch in: cpl, mali",
    "example_of": "2026-12-08 pm-cpu :: ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.BGWCYCL1850.pm-cpu_gnu.allactive-landiceBG"
   },
@@ -1404,7 +1402,7 @@
     "2026-12-04": 3,
     "2026-12-05": 5,
     "2026-12-06": 4,
-    "2026-12-07": 5,
+    "2026-12-07": 4,
     "2026-12-08": 4
    },
    "days_seen": 6,
@@ -1412,12 +1410,12 @@
    "last_seen": "2026-12-08",
    "in_latest": true,
    "new": false,
-   "occurrences": 25,
+   "occurrences": 24,
    "n_tests": 8,
    "n_builds": 5,
    "sites": {
     "mappy": 13,
-    "pm-cpu": 7,
+    "pm-cpu": 6,
     "chrysalis": 4,
     "pm-gpu": 1
    },
@@ -1468,8 +1466,8 @@
      "site": "pm-cpu",
      "build": "e3sm_eamxx_v1_medres_master_gnu",
      "test": "ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-prod",
-     "last": "2026-12-07",
-     "url": "https://my.cdash.org/tests/632633111"
+     "last": "2026-12-06",
+     "url": "https://my.cdash.org/tests/631657156"
     },
     {
      "site": "pm-gpu",
@@ -1480,7 +1478,7 @@
     }
    ],
    "causes": {
-    "preexisting": 19,
+    "preexisting": 18,
     "suspected": 4,
     "intermittent": 1,
     "expected": 1
@@ -1503,8 +1501,8 @@
    "per_day": {
     "2026-12-03": 6,
     "2026-12-04": 6,
-    "2026-12-05": 6,
-    "2026-12-06": 6,
+    "2026-12-05": 4,
+    "2026-12-06": 4,
     "2026-12-07": 4,
     "2026-12-08": 4
    },
@@ -1513,13 +1511,13 @@
    "last_seen": "2026-12-08",
    "in_latest": true,
    "new": false,
-   "occurrences": 32,
+   "occurrences": 28,
    "n_tests": 6,
    "n_builds": 3,
    "sites": {
     "aurora": 12,
     "polaris": 12,
-    "pm-cpu": 8
+    "pm-cpu": 4
    },
    "tests": [
     {
@@ -1554,19 +1552,19 @@
      "site": "pm-cpu",
      "build": "e3sm_integration_next_intel",
      "test": "ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.pm-cpu_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP",
-     "last": "2026-12-06",
-     "url": "https://my.cdash.org/tests/631638077"
+     "last": "2026-12-04",
+     "url": "https://my.cdash.org/tests/626153909"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_integration_next_intel",
      "test": "ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP",
-     "last": "2026-12-06",
-     "url": "https://my.cdash.org/tests/631638078"
+     "last": "2026-12-04",
+     "url": "https://my.cdash.org/tests/626153910"
     }
    ],
    "causes": {
-    "preexisting": 32
+    "preexisting": 28
    },
    "named": {},
    "candidates": {},
@@ -2371,7 +2369,7 @@
     "2026-12-04": 2,
     "2026-12-05": 2,
     "2026-12-06": 2,
-    "2026-12-07": 3,
+    "2026-12-07": 4,
     "2026-12-08": 4
    },
    "days_seen": 5,
@@ -2379,13 +2377,13 @@
    "last_seen": "2026-12-08",
    "in_latest": true,
    "new": false,
-   "occurrences": 13,
+   "occurrences": 14,
    "n_tests": 4,
    "n_builds": 4,
    "sites": {
     "pm-gpu": 7,
     "chrysalis": 5,
-    "pm-cpu": 1
+    "pm-cpu": 2
    },
    "tests": [
     {
@@ -2418,18 +2416,18 @@
     }
    ],
    "causes": {
-    "expected": 10,
-    "suspected": 2,
-    "preexisting": 1
+    "expected": 8,
+    "suspected": 4,
+    "preexisting": 2
    },
    "named": {
     "#9177": 2
    },
    "candidates": {
-    "#9106": 8,
-    "#8870": 8,
-    "#8799": 8,
-    "#8814": 2
+    "#9106": 6,
+    "#8870": 6,
+    "#8799": 6,
+    "#8814": 4
    },
    "labelled": 2,
    "example": "failed phase: BASELINE COMPARE; class: baseline-diff\nbaseline mismatch in: scream, elm, cpl",
@@ -2489,13 +2487,197 @@
    "candidates": {
     "#9177": 4,
     "#9269": 4,
-    "#8799": 3,
     "#9230": 2,
-    "#9270": 2
+    "#9270": 2,
+    "#9143": 2
    },
    "labelled": 0,
    "example": "failed phase: RUN; class: model-abort\n[TestStatus.log] ERROR: RUN FAIL: command 'mpiexec ...' failed\natmosphere reached: atmosphere step 528 (model time 0001-01-12 00:00:00)\nlast model date in cpl.log: 00010112",
    "example_of": "2026-12-08 aurora :: ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod"
+  },
+  {
+   "class": "missing-input",
+   "signature": "missing input ocean.QU.240wLI.20261118.nc (download failed: disk quota exceeded)",
+   "per_day": {
+    "2026-12-03": 0,
+    "2026-12-04": 0,
+    "2026-12-05": 9,
+    "2026-12-06": 9,
+    "2026-12-07": 9,
+    "2026-12-08": 9
+   },
+   "days_seen": 4,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-08",
+   "in_latest": true,
+   "new": false,
+   "occurrences": 36,
+   "n_tests": 9,
+   "n_builds": 1,
+   "sites": {
+    "aurora": 36
+   },
+   "tests": [
+    {
+     "site": "aurora",
+     "build": "e3sm_integration_next_intel",
+     "test": "ERS_Ld5.T62_oQU240wLI.GMPAS-DIB-IAF-DISMF.aurora_intel",
+     "last": "2026-12-08",
+     "url": "https://my.cdash.org/tests/630285869"
+    },
+    {
+     "site": "aurora",
+     "build": "e3sm_integration_next_intel",
+     "test": "ERS_Ld5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.aurora_intel",
+     "last": "2026-12-08",
+     "url": "https://my.cdash.org/tests/630285870"
+    },
+    {
+     "site": "aurora",
+     "build": "e3sm_integration_next_intel",
+     "test": "ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.GMPAS-JRA1p5-DIB-PISMF-DIS.aurora_intel.mpaso-ocn_glcshelf",
+     "last": "2026-12-08",
+     "url": "https://my.cdash.org/tests/630285882"
+    },
+    {
+     "site": "aurora",
+     "build": "e3sm_integration_next_intel",
+     "test": "ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.GMPAS-JRA1p5-DIB-PISMF-SIS.aurora_intel.mpaso-ocn_glcshelf",
+     "last": "2026-12-08",
+     "url": "https://my.cdash.org/tests/630285883"
+    },
+    {
+     "site": "aurora",
+     "build": "e3sm_integration_next_intel",
+     "test": "ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.MPAS_LISIO_JRA1p5.aurora_intel.mpaso-ocn_glcshelf",
+     "last": "2026-12-08",
+     "url": "https://my.cdash.org/tests/630285884"
+    },
+    {
+     "site": "aurora",
+     "build": "e3sm_integration_next_intel",
+     "test": "PEM_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-DISMF.aurora_intel",
+     "last": "2026-12-08",
+     "url": "https://my.cdash.org/tests/630285893"
+    },
+    {
+     "site": "aurora",
+     "build": "e3sm_integration_next_intel",
+     "test": "PEM_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.aurora_intel",
+     "last": "2026-12-08",
+     "url": "https://my.cdash.org/tests/630285894"
+    },
+    {
+     "site": "aurora",
+     "build": "e3sm_integration_next_intel",
+     "test": "PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-DISMF.aurora_intel",
+     "last": "2026-12-08",
+     "url": "https://my.cdash.org/tests/630285901"
+    },
+    {
+     "site": "aurora",
+     "build": "e3sm_integration_next_intel",
+     "test": "PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.aurora_intel",
+     "last": "2026-12-08",
+     "url": "https://my.cdash.org/tests/630285902"
+    }
+   ],
+   "causes": {
+    "input": 36
+   },
+   "named": {
+    "#9208": 33
+   },
+   "candidates": {
+    "#9208": 3
+   },
+   "labelled": 33,
+   "example": "failed phase: RUN; class: missing-input\n[TestStatus.log] Model mpaso missing file mesh = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc' | Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc'\n[TestStatus.log] Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc' | Loading input file list: 'Buildconf/drof.input_data_list'\n[TestStatus.log] Cannot write to \u2018/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc.tmp.44611db08a074163ab391fd7e5501dd4\u2019 (Disk quota exceeded).",
+   "example_of": "2026-12-08 aurora :: PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.aurora_intel"
+  },
+  {
+   "class": "missing-input",
+   "signature": "missing input mpaso.IcoswISC30E3r5.rstFromG-chrysalis.20261118.nc (download failed: disk quota exceeded)",
+   "per_day": {
+    "2026-12-03": 0,
+    "2026-12-04": 0,
+    "2026-12-05": 7,
+    "2026-12-06": 7,
+    "2026-12-07": 7,
+    "2026-12-08": 7
+   },
+   "days_seen": 4,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-08",
+   "in_latest": true,
+   "new": false,
+   "occurrences": 28,
+   "n_tests": 7,
+   "n_builds": 1,
+   "sites": {
+    "aurora": 28
+   },
+   "tests": [
+    {
+     "site": "aurora",
+     "build": "e3sm_integration_next_intel",
+     "test": "ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.aurora_intel.allactive-pioroot1",
+     "last": "2026-12-08",
+     "url": "https://my.cdash.org/tests/630285804"
+    },
+    {
+     "site": "aurora",
+     "build": "e3sm_integration_next_intel",
+     "test": "ERS_Vmct_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.aurora_intel.allactive-nlmaps",
+     "last": "2026-12-08",
+     "url": "https://my.cdash.org/tests/630285881"
+    },
+    {
+     "site": "aurora",
+     "build": "e3sm_integration_next_intel",
+     "test": "PEM_Ln9.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.aurora_intel",
+     "last": "2026-12-08",
+     "url": "https://my.cdash.org/tests/630285897"
+    },
+    {
+     "site": "aurora",
+     "build": "e3sm_integration_next_intel",
+     "test": "PET_Ln9_PS.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.aurora_intel.allactive-mach-pet",
+     "last": "2026-12-08",
+     "url": "https://my.cdash.org/tests/630285904"
+    },
+    {
+     "site": "aurora",
+     "build": "e3sm_integration_next_intel",
+     "test": "SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-DISMF.aurora_intel",
+     "last": "2026-12-08",
+     "url": "https://my.cdash.org/tests/630285930"
+    },
+    {
+     "site": "aurora",
+     "build": "e3sm_integration_next_intel",
+     "test": "SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.aurora_intel.allactive-wcprod",
+     "last": "2026-12-08",
+     "url": "https://my.cdash.org/tests/630285931"
+    },
+    {
+     "site": "aurora",
+     "build": "e3sm_integration_next_intel",
+     "test": "SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.aurora_intel.allactive-wcprodssp",
+     "last": "2026-12-08",
+     "url": "https://my.cdash.org/tests/630285932"
+    }
+   ],
+   "causes": {
+    "input": 28
+   },
+   "named": {
+    "#9208": 28
+   },
+   "candidates": {},
+   "labelled": 28,
+   "example": "failed phase: RUN; class: missing-input\n[TestStatus.log] Model mpaso missing file mesh = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.rstFromG-chrysalis.20261118.nc' | Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.rstFromG-chrysalis.20261118.nc'\n[TestStatus.log] Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.rstFromG-chrysalis.20261118.nc' | Loading input file list: 'Buildconf/mosart.input_data_list'\n[TestStatus.log] Cannot write to \u2018/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.rstFromG-chrysalis.20261118.nc.tmp.284b0e6b44d545e7a0b2fa0bda64aee2\u2019 (Disk quota exceeded).",
+   "example_of": "2026-12-08 aurora :: SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.aurora_intel.allactive-wcprodssp"
   },
   {
    "class": "compiler-killed",
@@ -2622,6 +2804,247 @@
    "example_of": "2026-12-08 pm-cpu :: SMS_Lh4.ne4_ne4.F2010-SCREAMv1.pm-cpu_nvidia.eamxx-output-preset-1--eamxx-fixer_debug_output"
   },
   {
+   "class": "missing-input",
+   "signature": "missing input mpaso.IcoswISC30E3r5.20261118.nc (download failed: disk quota exceeded)",
+   "per_day": {
+    "2026-12-03": 0,
+    "2026-12-04": 0,
+    "2026-12-05": 2,
+    "2026-12-06": 2,
+    "2026-12-07": 2,
+    "2026-12-08": 2
+   },
+   "days_seen": 4,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-08",
+   "in_latest": true,
+   "new": false,
+   "occurrences": 8,
+   "n_tests": 2,
+   "n_builds": 1,
+   "sites": {
+    "aurora": 8
+   },
+   "tests": [
+    {
+     "site": "aurora",
+     "build": "e3sm_integration_next_intel",
+     "test": "ERS.ne30pg2_r05_IcoswISC30E3r5.GPMPAS-JRA.aurora_intel.mosart-rof_ocn_2way",
+     "last": "2026-12-08",
+     "url": "https://my.cdash.org/tests/630285837"
+    },
+    {
+     "site": "aurora",
+     "build": "e3sm_integration_next_intel",
+     "test": "SMS_D_Ld1.TL319_IcoswISC30E3r5.GMPAS-JRA1p5-DIB-PISMF.aurora_intel.mpaso-jra_1958",
+     "last": "2026-12-08",
+     "url": "https://my.cdash.org/tests/630285929"
+    }
+   ],
+   "causes": {
+    "input": 8
+   },
+   "named": {
+    "#9208": 8
+   },
+   "candidates": {},
+   "labelled": 8,
+   "example": "failed phase: RUN; class: missing-input\n[TestStatus.log] Model mpaso missing file mesh = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.20261118.nc' | Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.20261118.nc'\n[TestStatus.log] Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.20261118.nc' | Loading input file list: 'Buildconf/drof.input_data_list'\n[TestStatus.log] Cannot write to \u2018/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.20261118.nc.tmp.8af41a3388264967b6f5f05c7250eb5a\u2019 (Disk quota exceeded).",
+   "example_of": "2026-12-08 aurora :: SMS_D_Ld1.TL319_IcoswISC30E3r5.GMPAS-JRA1p5-DIB-PISMF.aurora_intel.mpaso-jra_1958"
+  },
+  {
+   "class": "missing-input",
+   "signature": "missing input ocean.QU.120km.20261118.nc (download failed: disk quota exceeded)",
+   "per_day": {
+    "2026-12-03": 0,
+    "2026-12-04": 0,
+    "2026-12-05": 2,
+    "2026-12-06": 2,
+    "2026-12-07": 2,
+    "2026-12-08": 2
+   },
+   "days_seen": 4,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-08",
+   "in_latest": true,
+   "new": false,
+   "occurrences": 8,
+   "n_tests": 2,
+   "n_builds": 1,
+   "sites": {
+    "aurora": 8
+   },
+   "tests": [
+    {
+     "site": "aurora",
+     "build": "e3sm_integration_next_intel",
+     "test": "ERS_Ld5.T62_oQU120.CMPASO-NYF.aurora_intel",
+     "last": "2026-12-08",
+     "url": "https://my.cdash.org/tests/630285867"
+    },
+    {
+     "site": "aurora",
+     "build": "e3sm_integration_next_intel",
+     "test": "SMS_D_Ld3.T62_oQU120.CMPASO-IAF.aurora_intel",
+     "last": "2026-12-08",
+     "url": "https://my.cdash.org/tests/630285935"
+    }
+   ],
+   "causes": {
+    "input": 8
+   },
+   "named": {
+    "#9208": 4
+   },
+   "candidates": {
+    "#9208": 4,
+    "#8047": 4
+   },
+   "labelled": 4,
+   "example": "failed phase: RUN; class: missing-input\n[TestStatus.log] Model mpaso missing file mesh = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU120/ocean.QU.120km.20261118.nc' | Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU120/ocean.QU.120km.20261118.nc'\n[TestStatus.log] Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU120/ocean.QU.120km.20261118.nc' | Loading input file list: 'Buildconf/drof.input_data_list'\n[TestStatus.log] Cannot write to \u2018/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU120/ocean.QU.120km.20261118.nc.tmp.d4c065de75b147bb9c3b9a2e0d138a15\u2019 (Disk quota exceeded).",
+   "example_of": "2026-12-08 aurora :: SMS_D_Ld3.T62_oQU120.CMPASO-IAF.aurora_intel"
+  },
+  {
+   "class": "missing-input",
+   "signature": "missing input mpaso.IcoswISC30E3r5.20231120+MARBL_ICfromOMIP_64levels.20261118.nc (download failed: disk quota exceeded)",
+   "per_day": {
+    "2026-12-03": 0,
+    "2026-12-04": 0,
+    "2026-12-05": 2,
+    "2026-12-06": 2,
+    "2026-12-07": 2,
+    "2026-12-08": 2
+   },
+   "days_seen": 4,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-08",
+   "in_latest": true,
+   "new": false,
+   "occurrences": 8,
+   "n_tests": 2,
+   "n_builds": 1,
+   "sites": {
+    "aurora": 8
+   },
+   "tests": [
+    {
+     "site": "aurora",
+     "build": "e3sm_integration_next_intel",
+     "test": "SMS_Ld2.ne30pg2_r05_IcoswISC30E3r5.BGCEXP_CNTL_CNPECACNT_1850.aurora_intel.elm-bgcexp",
+     "last": "2026-12-08",
+     "url": "https://my.cdash.org/tests/630285942"
+    },
+    {
+     "site": "aurora",
+     "build": "e3sm_integration_next_intel",
+     "test": "SMS_Ld2.ne30pg2_r05_IcoswISC30E3r5.BGCEXP_CNTL_CNPRDCTC_1850.aurora_intel.elm-bgcexp",
+     "last": "2026-12-08",
+     "url": "https://my.cdash.org/tests/630285943"
+    }
+   ],
+   "causes": {
+    "input": 8
+   },
+   "named": {
+    "#9208": 8
+   },
+   "candidates": {},
+   "labelled": 8,
+   "example": "failed phase: RUN; class: missing-input\n[TestStatus.log] Model mpaso missing file mesh = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.20231120+MARBL_ICfromOMIP_64levels.20261118.nc' | Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.20231120+MARBL_ICfromOMIP_64levels.20261118.nc'\n[TestStatus.log] Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.20231120+MARBL_ICfromOMIP_64levels.20261118.nc' | Loading input file list: 'Buildconf/mosart.input_data_list'\n[TestStatus.log] Cannot write to \u2018/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.20231120+MARBL_ICfromOMIP_64levels.20261118.nc.tmp.3b4520dda35d42e485ca199be80092d7\u2019 (Disk quota exceeded).",
+   "example_of": "2026-12-08 aurora :: SMS_Ld2.ne30pg2_r05_IcoswISC30E3r5.BGCEXP_CNTL_CNPRDCTC_1850.aurora_intel.elm-bgcexp"
+  },
+  {
+   "class": "mpi-network",
+   "signature": "mpi network: ERROR in BalanceCheckMod.F90 at line 794",
+   "per_day": {
+    "2026-12-03": 0,
+    "2026-12-04": 0,
+    "2026-12-05": 2,
+    "2026-12-06": 2,
+    "2026-12-07": 2,
+    "2026-12-08": 2
+   },
+   "days_seen": 4,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-08",
+   "in_latest": true,
+   "new": false,
+   "occurrences": 8,
+   "n_tests": 2,
+   "n_builds": 1,
+   "sites": {
+    "pm-cpu": 8
+   },
+   "tests": [
+    {
+     "site": "pm-cpu",
+     "build": "e3sm_integration_next_intel",
+     "test": "ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.pm-cpu_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP",
+     "last": "2026-12-08",
+     "url": "https://my.cdash.org/tests/634585663"
+    },
+    {
+     "site": "pm-cpu",
+     "build": "e3sm_integration_next_intel",
+     "test": "ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP",
+     "last": "2026-12-08",
+     "url": "https://my.cdash.org/tests/634585664"
+    }
+   ],
+   "causes": {
+    "machine": 8
+   },
+   "named": {},
+   "candidates": {},
+   "labelled": 0,
+   "example": "failed phase: RUN; class: mpi-network\n[TestStatus.log] ERROR: RUN FAIL: command 'srun ...' failed\n[e3sm.log.62787670.261207-092851:16902] ENDRUN: | ERROR in BalanceCheckMod.F90 at line 794\n[e3sm.log.62787670.261207-092851:16910] ERROR: Unknown error submitted to shr_abort_abort. | Image PC Routine Line Source\n[e3sm.log.62787670.261207-092851:16929] (x225) MPICH ERROR [Rank 458] [job id 62787670.0] [Mon Dec 7 09:31:14 2026] [nid006025] - Abort(136458639) (rank 458 in comm 0): Fatal error in internal_Recv: Other MPI error, error stack: | internal_Recv(127)............: MPI_Recv(buf=0x140d0a90, count=268, MPI_UNSIGNED_CHAR, 13, 19, comm=0xc400000b, status=0x7ffe71e87574) failed\n[e3sm.log.62787670.261207-092851:16934] (x450) MPIDI_OFI_handle_cq_error(979): OFI poll failed (ofi_events.c:981:MPIDI_OFI_handle_cq_error:Input/output error - PTLTE_NOT_FOUND) | \n  traceback (same on 2 ranks):\n    Image PC Routine Line Source\n    e3sm.exe 00000000042842C5 shr_abort_backtra 114 shr_abort_mod.F90\n    e3sm.exe 000000000428417D shr_abort_abort 61 shr_abort_mod.F90\n    e3sm.exe 0000000000914DB3 endrun_globalinde 77 abortutils.F90\n    e3sm.exe 00000000015F3012 colwaterbalancech 794 BalanceCheckMod.F90\n    e3sm.exe 00000000009562D8 elm_drv 1241 elm_driver.F90\n    e3sm.exe 00000000008B5CA0 lnd_run_mct 634 lnd_comp_mct.F90\n    e3sm.exe 00000000004C64B7 component_run 832 component_mod.F90\n    e3sm.exe 000000000048AB27 cime_run 3248 cime_comp_mod.F90\n    e3sm.exe 00000000004B21CD cime_driver 153 cime_driver.F90\n    e3sm.exe 00000000004521CD Unknown Unknown Unknown\n    libc.so.6 00001553EACDBEEC Unknown Unknown Unknown\n    libc.so.6 00001553EACDBFB5 __libc_start_main Unknown Unknown\n    e3sm.exe 00000000004520D1 Unknown Unknown Unknown\n  (696 follow-on abort/kill lines from other ranks omitted)\nlast model date in cpl.log: 00010101",
+   "example_of": "2026-12-08 pm-cpu :: ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP"
+  },
+  {
+   "class": "missing-input",
+   "signature": "missing input ocean.EC30to60E2r2.20261118.nc (download failed: disk quota exceeded)",
+   "per_day": {
+    "2026-12-03": 0,
+    "2026-12-04": 0,
+    "2026-12-05": 1,
+    "2026-12-06": 1,
+    "2026-12-07": 1,
+    "2026-12-08": 1
+   },
+   "days_seen": 4,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-08",
+   "in_latest": true,
+   "new": false,
+   "occurrences": 4,
+   "n_tests": 1,
+   "n_builds": 1,
+   "sites": {
+    "aurora": 4
+   },
+   "tests": [
+    {
+     "site": "aurora",
+     "build": "e3sm_eamxx_v1_release_next_intelgpu",
+     "test": "SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.aurora_intelgpu",
+     "last": "2026-12-08",
+     "url": "https://my.cdash.org/tests/633556855"
+    }
+   ],
+   "causes": {
+    "input": 4
+   },
+   "named": {
+    "#9208": 1
+   },
+   "candidates": {
+    "#9208": 3
+   },
+   "labelled": 1,
+   "example": "failed phase: RUN; class: missing-input\n[TestStatus.log] Model mpaso missing file mesh = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/EC30to60E2r2/ocean.EC30to60E2r2.20261118.nc' | Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/EC30to60E2r2/ocean.EC30to60E2r2.20261118.nc'\n[TestStatus.log] Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/EC30to60E2r2/ocean.EC30to60E2r2.20261118.nc' | Loading input file list: 'Buildconf/mosart.input_data_list'\n[TestStatus.log] Cannot write to \u2018/lus/flare/projects/E3SMinput/data/ocn/mpas-o/EC30to60E2r2/ocean.EC30to60E2r2.20261118.nc.tmp.0f581ff6cf434bda9140fa9f98f00436\u2019 (Disk quota exceeded).",
+   "example_of": "2026-12-08 aurora :: SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.aurora_intelgpu"
+  },
+  {
    "class": "statistical-diff",
    "signature": "ensemble statistical test (Kolmogorov-Smirnov) failed: distributions differ from the baseline",
    "per_day": {
@@ -2703,8 +3126,8 @@
    "candidates": {
     "#9269": 4,
     "#9143": 4,
-    "#8799": 3,
-    "#9208": 1
+    "#9208": 2,
+    "#8799": 2
    },
    "labelled": 0,
    "example": "failed phase: RUN; class: silent-failure\n[TestStatus.log] ERROR: RUN FAIL: command 'mpiexec ...' failed\n[e3sm.log.9159781.261204-094111:490] no rank reported an error: 39 ranks were killed (SIGTERM) while in component_exch_mo (cplcomp_exchange_mod.F90:1489) < cime_run_atm_recv (cime_comp_mod.F90:4223); ranks 0-11 stopped without a message\n  traceback:\n    Image PC Routine Line Source\n    libc.so.6 000014CF8350D920 Unknown Unknown Unknown\n    libc.so.6 000014CF835C9A57 __sched_yield Unknown Unknown\n    libmpi.so.12.5.0 000014CF85A5AE18 Unknown Unknown Unknown\n    libmpi.so.12.5.0 000014CF85A7FAE8 Unknown Unknown Unknown\n    libmpi.so.12.5.0 000014CF839B6AA3 Unknown Unknown Unknown\n    e3sm.exe 00000000055FBC70 Unknown Unknown Unknown\n    e3sm.exe 000000000552474B Unknown Unknown Unknown\n    e3sm.exe 00000000004F9FDE component_exch_mo 1489 cplcomp_exchange_mod.F90\n    e3sm.exe 00000000004BAF7C cime_run_atm_recv 4223 cime_comp_mod.F90\n    e3sm.exe 00000000004A620E cime_run 3488 cime_comp_mod.F90\n    e3sm.exe 00000000004CBD97 cime_driver 153 cime_driver.F90\n    e3sm.exe 000000000046BFBD Unknown Unknown Unknown\n    libc.so.6 000014CF834F6EEC Unknown Unknown Unknown\n  (39 follow-on abort/kill lines from other ranks omitted)\natmosphere reached: atmosphere step 34 (model time 0001-01-02 10:00:00)\nlast model date in cpl.log: 00010102",
@@ -2854,190 +3277,6 @@
    "example_of": "2026-12-08 pm-cpu :: ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.MPAS_LISIO_JRA1p5.pm-cpu_gnu.mpaso-ocn_glcshelf"
   },
   {
-   "class": "missing-input",
-   "signature": "missing input ocean.QU.240wLI.20261118.nc (download failed: disk quota exceeded)",
-   "per_day": {
-    "2026-12-03": 0,
-    "2026-12-04": 0,
-    "2026-12-05": 0,
-    "2026-12-06": 0,
-    "2026-12-07": 9,
-    "2026-12-08": 9
-   },
-   "days_seen": 2,
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-08",
-   "in_latest": true,
-   "new": false,
-   "occurrences": 18,
-   "n_tests": 9,
-   "n_builds": 1,
-   "sites": {
-    "aurora": 18
-   },
-   "tests": [
-    {
-     "site": "aurora",
-     "build": "e3sm_integration_next_intel",
-     "test": "ERS_Ld5.T62_oQU240wLI.GMPAS-DIB-IAF-DISMF.aurora_intel",
-     "last": "2026-12-08",
-     "url": "https://my.cdash.org/tests/630285869"
-    },
-    {
-     "site": "aurora",
-     "build": "e3sm_integration_next_intel",
-     "test": "ERS_Ld5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.aurora_intel",
-     "last": "2026-12-08",
-     "url": "https://my.cdash.org/tests/630285870"
-    },
-    {
-     "site": "aurora",
-     "build": "e3sm_integration_next_intel",
-     "test": "ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.GMPAS-JRA1p5-DIB-PISMF-DIS.aurora_intel.mpaso-ocn_glcshelf",
-     "last": "2026-12-08",
-     "url": "https://my.cdash.org/tests/630285882"
-    },
-    {
-     "site": "aurora",
-     "build": "e3sm_integration_next_intel",
-     "test": "ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.GMPAS-JRA1p5-DIB-PISMF-SIS.aurora_intel.mpaso-ocn_glcshelf",
-     "last": "2026-12-08",
-     "url": "https://my.cdash.org/tests/630285883"
-    },
-    {
-     "site": "aurora",
-     "build": "e3sm_integration_next_intel",
-     "test": "ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.MPAS_LISIO_JRA1p5.aurora_intel.mpaso-ocn_glcshelf",
-     "last": "2026-12-08",
-     "url": "https://my.cdash.org/tests/630285884"
-    },
-    {
-     "site": "aurora",
-     "build": "e3sm_integration_next_intel",
-     "test": "PEM_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-DISMF.aurora_intel",
-     "last": "2026-12-08",
-     "url": "https://my.cdash.org/tests/630285893"
-    },
-    {
-     "site": "aurora",
-     "build": "e3sm_integration_next_intel",
-     "test": "PEM_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.aurora_intel",
-     "last": "2026-12-08",
-     "url": "https://my.cdash.org/tests/630285894"
-    },
-    {
-     "site": "aurora",
-     "build": "e3sm_integration_next_intel",
-     "test": "PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-DISMF.aurora_intel",
-     "last": "2026-12-08",
-     "url": "https://my.cdash.org/tests/630285901"
-    },
-    {
-     "site": "aurora",
-     "build": "e3sm_integration_next_intel",
-     "test": "PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.aurora_intel",
-     "last": "2026-12-08",
-     "url": "https://my.cdash.org/tests/630285902"
-    }
-   ],
-   "causes": {
-    "input": 18
-   },
-   "named": {
-    "#9208": 16
-   },
-   "candidates": {
-    "#9208": 2
-   },
-   "labelled": 16,
-   "example": "failed phase: RUN; class: missing-input\n[TestStatus.log] Model mpaso missing file mesh = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc' | Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc'\n[TestStatus.log] Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc' | Loading input file list: 'Buildconf/drof.input_data_list'\n[TestStatus.log] Cannot write to \u2018/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc.tmp.44611db08a074163ab391fd7e5501dd4\u2019 (Disk quota exceeded).",
-   "example_of": "2026-12-08 aurora :: PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.aurora_intel"
-  },
-  {
-   "class": "missing-input",
-   "signature": "missing input mpaso.IcoswISC30E3r5.rstFromG-chrysalis.20261118.nc (download failed: disk quota exceeded)",
-   "per_day": {
-    "2026-12-03": 0,
-    "2026-12-04": 0,
-    "2026-12-05": 0,
-    "2026-12-06": 0,
-    "2026-12-07": 7,
-    "2026-12-08": 7
-   },
-   "days_seen": 2,
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-08",
-   "in_latest": true,
-   "new": false,
-   "occurrences": 14,
-   "n_tests": 7,
-   "n_builds": 1,
-   "sites": {
-    "aurora": 14
-   },
-   "tests": [
-    {
-     "site": "aurora",
-     "build": "e3sm_integration_next_intel",
-     "test": "ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.aurora_intel.allactive-pioroot1",
-     "last": "2026-12-08",
-     "url": "https://my.cdash.org/tests/630285804"
-    },
-    {
-     "site": "aurora",
-     "build": "e3sm_integration_next_intel",
-     "test": "ERS_Vmct_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.aurora_intel.allactive-nlmaps",
-     "last": "2026-12-08",
-     "url": "https://my.cdash.org/tests/630285881"
-    },
-    {
-     "site": "aurora",
-     "build": "e3sm_integration_next_intel",
-     "test": "PEM_Ln9.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.aurora_intel",
-     "last": "2026-12-08",
-     "url": "https://my.cdash.org/tests/630285897"
-    },
-    {
-     "site": "aurora",
-     "build": "e3sm_integration_next_intel",
-     "test": "PET_Ln9_PS.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.aurora_intel.allactive-mach-pet",
-     "last": "2026-12-08",
-     "url": "https://my.cdash.org/tests/630285904"
-    },
-    {
-     "site": "aurora",
-     "build": "e3sm_integration_next_intel",
-     "test": "SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-DISMF.aurora_intel",
-     "last": "2026-12-08",
-     "url": "https://my.cdash.org/tests/630285930"
-    },
-    {
-     "site": "aurora",
-     "build": "e3sm_integration_next_intel",
-     "test": "SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.aurora_intel.allactive-wcprod",
-     "last": "2026-12-08",
-     "url": "https://my.cdash.org/tests/630285931"
-    },
-    {
-     "site": "aurora",
-     "build": "e3sm_integration_next_intel",
-     "test": "SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.aurora_intel.allactive-wcprodssp",
-     "last": "2026-12-08",
-     "url": "https://my.cdash.org/tests/630285932"
-    }
-   ],
-   "causes": {
-    "input": 14
-   },
-   "named": {
-    "#9208": 14
-   },
-   "candidates": {},
-   "labelled": 14,
-   "example": "failed phase: RUN; class: missing-input\n[TestStatus.log] Model mpaso missing file mesh = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.rstFromG-chrysalis.20261118.nc' | Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.rstFromG-chrysalis.20261118.nc'\n[TestStatus.log] Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.rstFromG-chrysalis.20261118.nc' | Loading input file list: 'Buildconf/mosart.input_data_list'\n[TestStatus.log] Cannot write to \u2018/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.rstFromG-chrysalis.20261118.nc.tmp.284b0e6b44d545e7a0b2fa0bda64aee2\u2019 (Disk quota exceeded).",
-   "example_of": "2026-12-08 aurora :: SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.aurora_intel.allactive-wcprodssp"
-  },
-  {
    "class": "compiler-killed",
    "signature": "compiler killed building library atm",
    "per_day": {
@@ -3179,156 +3418,6 @@
    "labelled": 0,
    "example": "failed phase: MODEL_BUILD; class: compiler-killed\n[csm_share.bldlog.261206-221201] FAILED [code=1] CMakeFiles/csm_share.dir/shr_assert_mod.F90.o shr_assert_mod.mod\n    gfortran-14: fatal error: Killed signal terminated program f951\n    compilation terminated.",
    "example_of": "2026-12-08 pm-cpu :: SMS_Ln5.ne4pg2_oQU480.F2010.pm-cpu_gnu.eam-thetahy_sl_pg2_ftype0"
-  },
-  {
-   "class": "missing-input",
-   "signature": "missing input mpaso.IcoswISC30E3r5.20261118.nc (download failed: disk quota exceeded)",
-   "per_day": {
-    "2026-12-03": 0,
-    "2026-12-04": 0,
-    "2026-12-05": 0,
-    "2026-12-06": 0,
-    "2026-12-07": 2,
-    "2026-12-08": 2
-   },
-   "days_seen": 2,
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-08",
-   "in_latest": true,
-   "new": false,
-   "occurrences": 4,
-   "n_tests": 2,
-   "n_builds": 1,
-   "sites": {
-    "aurora": 4
-   },
-   "tests": [
-    {
-     "site": "aurora",
-     "build": "e3sm_integration_next_intel",
-     "test": "ERS.ne30pg2_r05_IcoswISC30E3r5.GPMPAS-JRA.aurora_intel.mosart-rof_ocn_2way",
-     "last": "2026-12-08",
-     "url": "https://my.cdash.org/tests/630285837"
-    },
-    {
-     "site": "aurora",
-     "build": "e3sm_integration_next_intel",
-     "test": "SMS_D_Ld1.TL319_IcoswISC30E3r5.GMPAS-JRA1p5-DIB-PISMF.aurora_intel.mpaso-jra_1958",
-     "last": "2026-12-08",
-     "url": "https://my.cdash.org/tests/630285929"
-    }
-   ],
-   "causes": {
-    "input": 4
-   },
-   "named": {
-    "#9208": 4
-   },
-   "candidates": {},
-   "labelled": 4,
-   "example": "failed phase: RUN; class: missing-input\n[TestStatus.log] Model mpaso missing file mesh = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.20261118.nc' | Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.20261118.nc'\n[TestStatus.log] Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.20261118.nc' | Loading input file list: 'Buildconf/drof.input_data_list'\n[TestStatus.log] Cannot write to \u2018/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.20261118.nc.tmp.8af41a3388264967b6f5f05c7250eb5a\u2019 (Disk quota exceeded).",
-   "example_of": "2026-12-08 aurora :: SMS_D_Ld1.TL319_IcoswISC30E3r5.GMPAS-JRA1p5-DIB-PISMF.aurora_intel.mpaso-jra_1958"
-  },
-  {
-   "class": "missing-input",
-   "signature": "missing input ocean.QU.120km.20261118.nc (download failed: disk quota exceeded)",
-   "per_day": {
-    "2026-12-03": 0,
-    "2026-12-04": 0,
-    "2026-12-05": 0,
-    "2026-12-06": 0,
-    "2026-12-07": 2,
-    "2026-12-08": 2
-   },
-   "days_seen": 2,
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-08",
-   "in_latest": true,
-   "new": false,
-   "occurrences": 4,
-   "n_tests": 2,
-   "n_builds": 1,
-   "sites": {
-    "aurora": 4
-   },
-   "tests": [
-    {
-     "site": "aurora",
-     "build": "e3sm_integration_next_intel",
-     "test": "ERS_Ld5.T62_oQU120.CMPASO-NYF.aurora_intel",
-     "last": "2026-12-08",
-     "url": "https://my.cdash.org/tests/630285867"
-    },
-    {
-     "site": "aurora",
-     "build": "e3sm_integration_next_intel",
-     "test": "SMS_D_Ld3.T62_oQU120.CMPASO-IAF.aurora_intel",
-     "last": "2026-12-08",
-     "url": "https://my.cdash.org/tests/630285935"
-    }
-   ],
-   "causes": {
-    "input": 4
-   },
-   "named": {
-    "#9208": 2
-   },
-   "candidates": {
-    "#9208": 2,
-    "#8047": 2
-   },
-   "labelled": 2,
-   "example": "failed phase: RUN; class: missing-input\n[TestStatus.log] Model mpaso missing file mesh = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU120/ocean.QU.120km.20261118.nc' | Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU120/ocean.QU.120km.20261118.nc'\n[TestStatus.log] Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU120/ocean.QU.120km.20261118.nc' | Loading input file list: 'Buildconf/drof.input_data_list'\n[TestStatus.log] Cannot write to \u2018/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU120/ocean.QU.120km.20261118.nc.tmp.d4c065de75b147bb9c3b9a2e0d138a15\u2019 (Disk quota exceeded).",
-   "example_of": "2026-12-08 aurora :: SMS_D_Ld3.T62_oQU120.CMPASO-IAF.aurora_intel"
-  },
-  {
-   "class": "missing-input",
-   "signature": "missing input mpaso.IcoswISC30E3r5.20231120+MARBL_ICfromOMIP_64levels.20261118.nc (download failed: disk quota exceeded)",
-   "per_day": {
-    "2026-12-03": 0,
-    "2026-12-04": 0,
-    "2026-12-05": 0,
-    "2026-12-06": 0,
-    "2026-12-07": 2,
-    "2026-12-08": 2
-   },
-   "days_seen": 2,
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-08",
-   "in_latest": true,
-   "new": false,
-   "occurrences": 4,
-   "n_tests": 2,
-   "n_builds": 1,
-   "sites": {
-    "aurora": 4
-   },
-   "tests": [
-    {
-     "site": "aurora",
-     "build": "e3sm_integration_next_intel",
-     "test": "SMS_Ld2.ne30pg2_r05_IcoswISC30E3r5.BGCEXP_CNTL_CNPECACNT_1850.aurora_intel.elm-bgcexp",
-     "last": "2026-12-08",
-     "url": "https://my.cdash.org/tests/630285942"
-    },
-    {
-     "site": "aurora",
-     "build": "e3sm_integration_next_intel",
-     "test": "SMS_Ld2.ne30pg2_r05_IcoswISC30E3r5.BGCEXP_CNTL_CNPRDCTC_1850.aurora_intel.elm-bgcexp",
-     "last": "2026-12-08",
-     "url": "https://my.cdash.org/tests/630285943"
-    }
-   ],
-   "causes": {
-    "input": 4
-   },
-   "named": {
-    "#9208": 4
-   },
-   "candidates": {},
-   "labelled": 4,
-   "example": "failed phase: RUN; class: missing-input\n[TestStatus.log] Model mpaso missing file mesh = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.20231120+MARBL_ICfromOMIP_64levels.20261118.nc' | Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.20231120+MARBL_ICfromOMIP_64levels.20261118.nc'\n[TestStatus.log] Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.20231120+MARBL_ICfromOMIP_64levels.20261118.nc' | Loading input file list: 'Buildconf/mosart.input_data_list'\n[TestStatus.log] Cannot write to \u2018/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.20231120+MARBL_ICfromOMIP_64levels.20261118.nc.tmp.3b4520dda35d42e485ca199be80092d7\u2019 (Disk quota exceeded).",
-   "example_of": "2026-12-08 aurora :: SMS_Ld2.ne30pg2_r05_IcoswISC30E3r5.BGCEXP_CNTL_CNPRDCTC_1850.aurora_intel.elm-bgcexp"
   },
   {
    "class": "compile-error",
@@ -3476,95 +3565,6 @@
    "labelled": 0,
    "example": "failed phase: SHAREDLIB_BUILD; class: compile-error\n[TestStatus.log] ERROR: /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next/E3SM/share/build/buildlib.spio FAILED, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_R_Ld5.ne4_ne4.FSCM-ARM97.pm-cpu_gnu.eam-scm.C.JNextDeveloper20261206_220913/bld/spio.bldlog.261206-221316\n[spio.bldlog.261206-221316] FAILED [code=1] tools/spio_finfo/spio_finfo.exe\n    collect2: fatal error: ld terminated with signal 9 [Killed]\n    compilation terminated.",
    "example_of": "2026-12-08 pm-cpu :: SMS_R_Ld5.ne4_ne4.FSCM-ARM97.pm-cpu_gnu.eam-scm"
-  },
-  {
-   "class": "mpi-network",
-   "signature": "mpi network: ERROR in BalanceCheckMod.F90 at line 794",
-   "per_day": {
-    "2026-12-03": 0,
-    "2026-12-04": 0,
-    "2026-12-05": 0,
-    "2026-12-06": 0,
-    "2026-12-07": 2,
-    "2026-12-08": 2
-   },
-   "days_seen": 2,
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-08",
-   "in_latest": true,
-   "new": false,
-   "occurrences": 4,
-   "n_tests": 2,
-   "n_builds": 1,
-   "sites": {
-    "pm-cpu": 4
-   },
-   "tests": [
-    {
-     "site": "pm-cpu",
-     "build": "e3sm_integration_next_intel",
-     "test": "ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.pm-cpu_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP",
-     "last": "2026-12-08",
-     "url": "https://my.cdash.org/tests/634585663"
-    },
-    {
-     "site": "pm-cpu",
-     "build": "e3sm_integration_next_intel",
-     "test": "ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP",
-     "last": "2026-12-08",
-     "url": "https://my.cdash.org/tests/634585664"
-    }
-   ],
-   "causes": {
-    "machine": 4
-   },
-   "named": {},
-   "candidates": {},
-   "labelled": 0,
-   "example": "failed phase: RUN; class: mpi-network\n[TestStatus.log] ERROR: RUN FAIL: command 'srun ...' failed\n[e3sm.log.62787670.261207-092851:16902] ENDRUN: | ERROR in BalanceCheckMod.F90 at line 794\n[e3sm.log.62787670.261207-092851:16910] ERROR: Unknown error submitted to shr_abort_abort. | Image PC Routine Line Source\n[e3sm.log.62787670.261207-092851:16929] (x225) MPICH ERROR [Rank 458] [job id 62787670.0] [Mon Dec 7 09:31:14 2026] [nid006025] - Abort(136458639) (rank 458 in comm 0): Fatal error in internal_Recv: Other MPI error, error stack: | internal_Recv(127)............: MPI_Recv(buf=0x140d0a90, count=268, MPI_UNSIGNED_CHAR, 13, 19, comm=0xc400000b, status=0x7ffe71e87574) failed\n[e3sm.log.62787670.261207-092851:16934] (x450) MPIDI_OFI_handle_cq_error(979): OFI poll failed (ofi_events.c:981:MPIDI_OFI_handle_cq_error:Input/output error - PTLTE_NOT_FOUND) | \n  traceback (same on 2 ranks):\n    Image PC Routine Line Source\n    e3sm.exe 00000000042842C5 shr_abort_backtra 114 shr_abort_mod.F90\n    e3sm.exe 000000000428417D shr_abort_abort 61 shr_abort_mod.F90\n    e3sm.exe 0000000000914DB3 endrun_globalinde 77 abortutils.F90\n    e3sm.exe 00000000015F3012 colwaterbalancech 794 BalanceCheckMod.F90\n    e3sm.exe 00000000009562D8 elm_drv 1241 elm_driver.F90\n    e3sm.exe 00000000008B5CA0 lnd_run_mct 634 lnd_comp_mct.F90\n    e3sm.exe 00000000004C64B7 component_run 832 component_mod.F90\n    e3sm.exe 000000000048AB27 cime_run 3248 cime_comp_mod.F90\n    e3sm.exe 00000000004B21CD cime_driver 153 cime_driver.F90\n    e3sm.exe 00000000004521CD Unknown Unknown Unknown\n    libc.so.6 00001553EACDBEEC Unknown Unknown Unknown\n    libc.so.6 00001553EACDBFB5 __libc_start_main Unknown Unknown\n    e3sm.exe 00000000004520D1 Unknown Unknown Unknown\n  (696 follow-on abort/kill lines from other ranks omitted)\nlast model date in cpl.log: 00010101",
-   "example_of": "2026-12-08 pm-cpu :: ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP"
-  },
-  {
-   "class": "missing-input",
-   "signature": "missing input ocean.EC30to60E2r2.20261118.nc (download failed: disk quota exceeded)",
-   "per_day": {
-    "2026-12-03": 0,
-    "2026-12-04": 0,
-    "2026-12-05": 0,
-    "2026-12-06": 0,
-    "2026-12-07": 1,
-    "2026-12-08": 1
-   },
-   "days_seen": 2,
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-08",
-   "in_latest": true,
-   "new": false,
-   "occurrences": 2,
-   "n_tests": 1,
-   "n_builds": 1,
-   "sites": {
-    "aurora": 2
-   },
-   "tests": [
-    {
-     "site": "aurora",
-     "build": "e3sm_eamxx_v1_release_next_intelgpu",
-     "test": "SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.aurora_intelgpu",
-     "last": "2026-12-08",
-     "url": "https://my.cdash.org/tests/633556855"
-    }
-   ],
-   "causes": {
-    "input": 2
-   },
-   "named": {},
-   "candidates": {
-    "#9208": 2
-   },
-   "labelled": 0,
-   "example": "failed phase: RUN; class: missing-input\n[TestStatus.log] Model mpaso missing file mesh = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/EC30to60E2r2/ocean.EC30to60E2r2.20261118.nc' | Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/EC30to60E2r2/ocean.EC30to60E2r2.20261118.nc'\n[TestStatus.log] Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/EC30to60E2r2/ocean.EC30to60E2r2.20261118.nc' | Loading input file list: 'Buildconf/mosart.input_data_list'\n[TestStatus.log] Cannot write to \u2018/lus/flare/projects/E3SMinput/data/ocn/mpas-o/EC30to60E2r2/ocean.EC30to60E2r2.20261118.nc.tmp.0f581ff6cf434bda9140fa9f98f00436\u2019 (Disk quota exceeded).",
-   "example_of": "2026-12-08 aurora :: SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.aurora_intelgpu"
   },
   {
    "class": "compiler-killed",
@@ -3813,59 +3813,15 @@
     "expected": 20
    },
    "named": {
-    "#9208": 13
+    "#9208": 14
    },
    "candidates": {
-    "#8047": 7,
-    "#9208": 7
+    "#8047": 6,
+    "#9208": 6
    },
-   "labelled": 13,
+   "labelled": 14,
    "example": "failed phase: BASELINE COMPARE; class: baseline-diff\nbaseline mismatch in: eam, elm, cpl",
    "example_of": "2026-12-06 pm-cpu :: SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.allactive-wcprod"
-  },
-  {
-   "class": "missing-input",
-   "signature": "missing input ocean.EC30to60E2r2.20261118.nc",
-   "per_day": {
-    "2026-12-03": 1,
-    "2026-12-04": 1,
-    "2026-12-05": 1,
-    "2026-12-06": 1,
-    "2026-12-07": 0,
-    "2026-12-08": 0
-   },
-   "days_seen": 4,
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-06",
-   "in_latest": false,
-   "new": false,
-   "occurrences": 4,
-   "n_tests": 1,
-   "n_builds": 1,
-   "sites": {
-    "aurora": 4
-   },
-   "tests": [
-    {
-     "site": "aurora",
-     "build": "e3sm_eamxx_v1_release_next_intelgpu",
-     "test": "SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.aurora_intelgpu",
-     "last": "2026-12-06",
-     "url": "https://my.cdash.org/tests/632157831"
-    }
-   ],
-   "causes": {
-    "input": 4
-   },
-   "named": {
-    "#9208": 3
-   },
-   "candidates": {
-    "#9208": 1
-   },
-   "labelled": 3,
-   "example": "failed phase: RUN; class: missing-input\n[TestStatus.log] Model mpaso missing file mesh = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/EC30to60E2r2/ocean.EC30to60E2r2.20261118.nc' | Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/EC30to60E2r2/ocean.EC30to60E2r2.20261118.nc'\n[TestStatus.log] Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/EC30to60E2r2/ocean.EC30to60E2r2.20261118.nc' | Loading input file list: 'Buildconf/mosart.input_data_list'\n[TestStatus.log] ERROR: Could not find all inputdata on any server",
-   "example_of": "2026-12-06 aurora :: SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.aurora_intelgpu"
   },
   {
    "class": "time-limit",
@@ -3908,193 +3864,6 @@
    "labelled": 3,
    "example": "failed phase: RUN; class: time-limit\n[TestStatus.log] job killed by SIGTERM (signal 15), usually the batch system's time limit\nwhen the log ends: 147 of 179 ctest tests finished",
    "example_of": "2026-12-05 pm-cpu :: HOMMEBFB.f19_g16_rx1.A.pm-cpu_gnu"
-  },
-  {
-   "class": "missing-input",
-   "signature": "missing input ocean.QU.240wLI.20261118.nc",
-   "per_day": {
-    "2026-12-03": 0,
-    "2026-12-04": 0,
-    "2026-12-05": 9,
-    "2026-12-06": 9,
-    "2026-12-07": 0,
-    "2026-12-08": 0
-   },
-   "days_seen": 2,
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-06",
-   "in_latest": false,
-   "new": false,
-   "occurrences": 18,
-   "n_tests": 9,
-   "n_builds": 1,
-   "sites": {
-    "aurora": 18
-   },
-   "tests": [
-    {
-     "site": "aurora",
-     "build": "e3sm_integration_next_intel",
-     "test": "ERS_Ld5.T62_oQU240wLI.GMPAS-DIB-IAF-DISMF.aurora_intel",
-     "last": "2026-12-06",
-     "url": "https://my.cdash.org/tests/630285869"
-    },
-    {
-     "site": "aurora",
-     "build": "e3sm_integration_next_intel",
-     "test": "ERS_Ld5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.aurora_intel",
-     "last": "2026-12-06",
-     "url": "https://my.cdash.org/tests/630285870"
-    },
-    {
-     "site": "aurora",
-     "build": "e3sm_integration_next_intel",
-     "test": "ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.GMPAS-JRA1p5-DIB-PISMF-DIS.aurora_intel.mpaso-ocn_glcshelf",
-     "last": "2026-12-06",
-     "url": "https://my.cdash.org/tests/630285882"
-    },
-    {
-     "site": "aurora",
-     "build": "e3sm_integration_next_intel",
-     "test": "ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.GMPAS-JRA1p5-DIB-PISMF-SIS.aurora_intel.mpaso-ocn_glcshelf",
-     "last": "2026-12-06",
-     "url": "https://my.cdash.org/tests/630285883"
-    },
-    {
-     "site": "aurora",
-     "build": "e3sm_integration_next_intel",
-     "test": "ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.MPAS_LISIO_JRA1p5.aurora_intel.mpaso-ocn_glcshelf",
-     "last": "2026-12-06",
-     "url": "https://my.cdash.org/tests/630285884"
-    },
-    {
-     "site": "aurora",
-     "build": "e3sm_integration_next_intel",
-     "test": "PEM_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-DISMF.aurora_intel",
-     "last": "2026-12-06",
-     "url": "https://my.cdash.org/tests/630285893"
-    },
-    {
-     "site": "aurora",
-     "build": "e3sm_integration_next_intel",
-     "test": "PEM_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.aurora_intel",
-     "last": "2026-12-06",
-     "url": "https://my.cdash.org/tests/630285894"
-    },
-    {
-     "site": "aurora",
-     "build": "e3sm_integration_next_intel",
-     "test": "PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-DISMF.aurora_intel",
-     "last": "2026-12-06",
-     "url": "https://my.cdash.org/tests/630285901"
-    },
-    {
-     "site": "aurora",
-     "build": "e3sm_integration_next_intel",
-     "test": "PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.aurora_intel",
-     "last": "2026-12-06",
-     "url": "https://my.cdash.org/tests/630285902"
-    }
-   ],
-   "causes": {
-    "input": 18
-   },
-   "named": {
-    "#9208": 17
-   },
-   "candidates": {
-    "#9208": 1
-   },
-   "labelled": 17,
-   "example": "failed phase: RUN; class: missing-input\n[TestStatus.log] Model mpaso missing file mesh = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc' | Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc'\n[TestStatus.log] Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc' | Loading input file list: 'Buildconf/drof.input_data_list'\n[TestStatus.log] ERROR: Could not find all inputdata on any server",
-   "example_of": "2026-12-06 aurora :: PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.aurora_intel"
-  },
-  {
-   "class": "missing-input",
-   "signature": "missing input mpaso.IcoswISC30E3r5.rstFromG-chrysalis.20261118.nc",
-   "per_day": {
-    "2026-12-03": 0,
-    "2026-12-04": 0,
-    "2026-12-05": 7,
-    "2026-12-06": 7,
-    "2026-12-07": 0,
-    "2026-12-08": 0
-   },
-   "days_seen": 2,
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-06",
-   "in_latest": false,
-   "new": false,
-   "occurrences": 14,
-   "n_tests": 7,
-   "n_builds": 1,
-   "sites": {
-    "aurora": 14
-   },
-   "tests": [
-    {
-     "site": "aurora",
-     "build": "e3sm_integration_next_intel",
-     "test": "ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.aurora_intel.allactive-pioroot1",
-     "last": "2026-12-06",
-     "url": "https://my.cdash.org/tests/630285804"
-    },
-    {
-     "site": "aurora",
-     "build": "e3sm_integration_next_intel",
-     "test": "ERS_Vmct_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.aurora_intel.allactive-nlmaps",
-     "last": "2026-12-06",
-     "url": "https://my.cdash.org/tests/630285881"
-    },
-    {
-     "site": "aurora",
-     "build": "e3sm_integration_next_intel",
-     "test": "PEM_Ln9.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.aurora_intel",
-     "last": "2026-12-06",
-     "url": "https://my.cdash.org/tests/630285897"
-    },
-    {
-     "site": "aurora",
-     "build": "e3sm_integration_next_intel",
-     "test": "PET_Ln9_PS.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.aurora_intel.allactive-mach-pet",
-     "last": "2026-12-06",
-     "url": "https://my.cdash.org/tests/630285904"
-    },
-    {
-     "site": "aurora",
-     "build": "e3sm_integration_next_intel",
-     "test": "SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-DISMF.aurora_intel",
-     "last": "2026-12-06",
-     "url": "https://my.cdash.org/tests/630285930"
-    },
-    {
-     "site": "aurora",
-     "build": "e3sm_integration_next_intel",
-     "test": "SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.aurora_intel.allactive-wcprod",
-     "last": "2026-12-06",
-     "url": "https://my.cdash.org/tests/630285931"
-    },
-    {
-     "site": "aurora",
-     "build": "e3sm_integration_next_intel",
-     "test": "SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.aurora_intel.allactive-wcprodssp",
-     "last": "2026-12-06",
-     "url": "https://my.cdash.org/tests/630285932"
-    }
-   ],
-   "causes": {
-    "input": 14
-   },
-   "named": {
-    "#9208": 13
-   },
-   "candidates": {
-    "#9208": 1,
-    "#9271": 1
-   },
-   "labelled": 13,
-   "example": "failed phase: RUN; class: missing-input\n[TestStatus.log] Model mpaso missing file mesh = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.rstFromG-chrysalis.20261118.nc' | Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.rstFromG-chrysalis.20261118.nc'\n[TestStatus.log] Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.rstFromG-chrysalis.20261118.nc' | Loading input file list: 'Buildconf/mosart.input_data_list'\n[TestStatus.log] ERROR: Could not find all inputdata on any server",
-   "example_of": "2026-12-06 aurora :: SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.aurora_intel.allactive-wcprodssp"
   },
   {
    "class": "no-baseline",
@@ -4331,153 +4100,45 @@
   },
   {
    "class": "missing-input",
-   "signature": "missing input mpaso.IcoswISC30E3r5.20261118.nc",
+   "signature": "missing input ocean.EC30to60E2r2.20261118.nc",
    "per_day": {
-    "2026-12-03": 0,
-    "2026-12-04": 0,
-    "2026-12-05": 2,
-    "2026-12-06": 2,
+    "2026-12-03": 1,
+    "2026-12-04": 1,
+    "2026-12-05": 0,
+    "2026-12-06": 0,
     "2026-12-07": 0,
     "2026-12-08": 0
    },
    "days_seen": 2,
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "in_latest": false,
    "new": false,
-   "occurrences": 4,
-   "n_tests": 2,
+   "occurrences": 2,
+   "n_tests": 1,
    "n_builds": 1,
    "sites": {
-    "aurora": 4
+    "aurora": 2
    },
    "tests": [
     {
      "site": "aurora",
-     "build": "e3sm_integration_next_intel",
-     "test": "ERS.ne30pg2_r05_IcoswISC30E3r5.GPMPAS-JRA.aurora_intel.mosart-rof_ocn_2way",
-     "last": "2026-12-06",
-     "url": "https://my.cdash.org/tests/630285837"
-    },
-    {
-     "site": "aurora",
-     "build": "e3sm_integration_next_intel",
-     "test": "SMS_D_Ld1.TL319_IcoswISC30E3r5.GMPAS-JRA1p5-DIB-PISMF.aurora_intel.mpaso-jra_1958",
-     "last": "2026-12-06",
-     "url": "https://my.cdash.org/tests/630285929"
+     "build": "e3sm_eamxx_v1_release_next_intelgpu",
+     "test": "SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.aurora_intelgpu",
+     "last": "2026-12-04",
+     "url": "https://my.cdash.org/tests/625968959"
     }
    ],
    "causes": {
-    "input": 4
-   },
-   "named": {
-    "#9208": 4
-   },
-   "candidates": {},
-   "labelled": 4,
-   "example": "failed phase: RUN; class: missing-input\n[TestStatus.log] Model mpaso missing file mesh = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.20261118.nc' | Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.20261118.nc'\n[TestStatus.log] Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.20261118.nc' | Loading input file list: 'Buildconf/drof.input_data_list'\n[TestStatus.log] ERROR: Could not find all inputdata on any server",
-   "example_of": "2026-12-06 aurora :: SMS_D_Ld1.TL319_IcoswISC30E3r5.GMPAS-JRA1p5-DIB-PISMF.aurora_intel.mpaso-jra_1958"
-  },
-  {
-   "class": "missing-input",
-   "signature": "missing input ocean.QU.120km.20261118.nc",
-   "per_day": {
-    "2026-12-03": 0,
-    "2026-12-04": 0,
-    "2026-12-05": 2,
-    "2026-12-06": 2,
-    "2026-12-07": 0,
-    "2026-12-08": 0
-   },
-   "days_seen": 2,
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-06",
-   "in_latest": false,
-   "new": false,
-   "occurrences": 4,
-   "n_tests": 2,
-   "n_builds": 1,
-   "sites": {
-    "aurora": 4
-   },
-   "tests": [
-    {
-     "site": "aurora",
-     "build": "e3sm_integration_next_intel",
-     "test": "ERS_Ld5.T62_oQU120.CMPASO-NYF.aurora_intel",
-     "last": "2026-12-06",
-     "url": "https://my.cdash.org/tests/630285867"
-    },
-    {
-     "site": "aurora",
-     "build": "e3sm_integration_next_intel",
-     "test": "SMS_D_Ld3.T62_oQU120.CMPASO-IAF.aurora_intel",
-     "last": "2026-12-06",
-     "url": "https://my.cdash.org/tests/630285935"
-    }
-   ],
-   "causes": {
-    "input": 4
+    "input": 2
    },
    "named": {
     "#9208": 2
    },
-   "candidates": {
-    "#9208": 2,
-    "#8047": 2
-   },
-   "labelled": 2,
-   "example": "failed phase: RUN; class: missing-input\n[TestStatus.log] Model mpaso missing file mesh = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU120/ocean.QU.120km.20261118.nc' | Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU120/ocean.QU.120km.20261118.nc'\n[TestStatus.log] Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU120/ocean.QU.120km.20261118.nc' | Loading input file list: 'Buildconf/drof.input_data_list'\n[TestStatus.log] ERROR: Could not find all inputdata on any server",
-   "example_of": "2026-12-06 aurora :: SMS_D_Ld3.T62_oQU120.CMPASO-IAF.aurora_intel"
-  },
-  {
-   "class": "missing-input",
-   "signature": "missing input mpaso.IcoswISC30E3r5.20231120+MARBL_ICfromOMIP_64levels.20261118.nc",
-   "per_day": {
-    "2026-12-03": 0,
-    "2026-12-04": 0,
-    "2026-12-05": 2,
-    "2026-12-06": 2,
-    "2026-12-07": 0,
-    "2026-12-08": 0
-   },
-   "days_seen": 2,
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-06",
-   "in_latest": false,
-   "new": false,
-   "occurrences": 4,
-   "n_tests": 2,
-   "n_builds": 1,
-   "sites": {
-    "aurora": 4
-   },
-   "tests": [
-    {
-     "site": "aurora",
-     "build": "e3sm_integration_next_intel",
-     "test": "SMS_Ld2.ne30pg2_r05_IcoswISC30E3r5.BGCEXP_CNTL_CNPECACNT_1850.aurora_intel.elm-bgcexp",
-     "last": "2026-12-06",
-     "url": "https://my.cdash.org/tests/630285942"
-    },
-    {
-     "site": "aurora",
-     "build": "e3sm_integration_next_intel",
-     "test": "SMS_Ld2.ne30pg2_r05_IcoswISC30E3r5.BGCEXP_CNTL_CNPRDCTC_1850.aurora_intel.elm-bgcexp",
-     "last": "2026-12-06",
-     "url": "https://my.cdash.org/tests/630285943"
-    }
-   ],
-   "causes": {
-    "input": 4
-   },
-   "named": {
-    "#9208": 4
-   },
    "candidates": {},
-   "labelled": 4,
-   "example": "failed phase: RUN; class: missing-input\n[TestStatus.log] Model mpaso missing file mesh = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.20231120+MARBL_ICfromOMIP_64levels.20261118.nc' | Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.20231120+MARBL_ICfromOMIP_64levels.20261118.nc'\n[TestStatus.log] Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.20231120+MARBL_ICfromOMIP_64levels.20261118.nc' | Loading input file list: 'Buildconf/mosart.input_data_list'\n[TestStatus.log] ERROR: Could not find all inputdata on any server",
-   "example_of": "2026-12-06 aurora :: SMS_Ld2.ne30pg2_r05_IcoswISC30E3r5.BGCEXP_CNTL_CNPRDCTC_1850.aurora_intel.elm-bgcexp"
+   "labelled": 2,
+   "example": "failed phase: RUN; class: missing-input\n[TestStatus.log] Model mpaso missing file mesh = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/EC30to60E2r2/ocean.EC30to60E2r2.20261118.nc' | Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/EC30to60E2r2/ocean.EC30to60E2r2.20261118.nc'\n[TestStatus.log] Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/EC30to60E2r2/ocean.EC30to60E2r2.20261118.nc' | Loading input file list: 'Buildconf/mosart.input_data_list'\n[TestStatus.log] ERROR: Could not find all inputdata on any server",
+   "example_of": "2026-12-04 aurora :: SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.aurora_intelgpu"
   },
   {
    "class": "compile-error",
@@ -5008,5 +4669,5 @@
    "author": "mperego"
   }
  },
- "generated": "2026-12-08T04:01:52+00:00"
+ "generated": "2026-12-08T04:45:59+00:00"
 }

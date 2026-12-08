@@ -7,10 +7,10 @@
   "cdash_url": "https://my.cdash.org",
   "cdash_project": "E3SM",
   "profile": "builtin:e3sm",
-  "generated": "2026-12-07T23:30:05+00:00",
+  "generated": "2026-12-08T04:45:01+00:00",
   "version": "0.17.0",
   "notes": [],
-  "api_calls": 1058,
+  "api_calls": 1071,
   "days": [
    "2026-11-30",
    "2026-12-01",
@@ -26,10 +26,10 @@
    "new": 28,
    "persist": 357,
    "fixed": 33,
-   "noref": 31
+   "noref": 45
   },
   "builds": {
-   "today": 91,
+   "today": 92,
    "ref": 78,
    "missing_today": 1
   },
@@ -38,7 +38,7 @@
    "input": 23,
    "suspected": 176,
    "expected": 71,
-   "preexisting": 63,
+   "preexisting": 77,
    "machine": 36,
    "resource": 46,
    "unknown": 1
@@ -46,22 +46,22 @@
   "attribution_counts": {
    "candidates": 247,
    "named": 46,
-   "none": 123
+   "none": 137
   },
   "review": {
    "model": "claude-sonnet-5-5",
    "name": "Claude",
    "api": "anthropic",
    "groups": 49,
-   "reviewed": 5,
-   "cached": 44,
+   "reviewed": 1,
+   "cached": 48,
    "failed": 0,
    "skipped": 0,
-   "input_tokens": 72728,
-   "output_tokens": 2534,
+   "input_tokens": 3028,
+   "output_tokens": 378,
    "efforts": {
-    "low": 1,
-    "medium": 4
+    "low": 0,
+    "medium": 1
    }
   },
   "rerun_url": "https://github.com/vijaysm/cdash-tracker/actions/workflows/daily.yml"
@@ -80,7 +80,7 @@
     "notrun": 0,
     "pass": 33,
     "revision": "11f0a8b835",
-    "builddate": "10 hours ago",
+    "builddate": "15 hours ago",
     "start": 1796649750
    },
    "ref": {
@@ -109,7 +109,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": "3c87c4fa99",
-    "builddate": "7 hours ago",
+    "builddate": "12 hours ago",
     "start": 1796658193
    },
    "ref": {
@@ -138,7 +138,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": "3c87c4fa99",
-    "builddate": "14 hours ago",
+    "builddate": "19 hours ago",
     "start": 1796633479
    },
    "ref": {
@@ -167,7 +167,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": "3c87c4fa99",
-    "builddate": "16 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796626771
    },
    "ref": {
@@ -196,7 +196,7 @@
     "notrun": 0,
     "pass": 15,
     "revision": null,
-    "builddate": "11 hours ago",
+    "builddate": "17 hours ago",
     "start": 1796643479
    },
    "ref": {
@@ -225,7 +225,7 @@
     "notrun": 0,
     "pass": 1,
     "revision": null,
-    "builddate": "9 hours ago",
+    "builddate": "15 hours ago",
     "start": 1796650020
    },
    "ref": {
@@ -254,7 +254,7 @@
     "notrun": 0,
     "pass": 14,
     "revision": null,
-    "builddate": "15 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796628473
    },
    "ref": {
@@ -283,7 +283,7 @@
     "notrun": 0,
     "pass": 229,
     "revision": null,
-    "builddate": "16 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796627508
    },
    "ref": {
@@ -312,7 +312,7 @@
     "notrun": 0,
     "pass": 229,
     "revision": null,
-    "builddate": "15 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796628586
    },
    "ref": {
@@ -341,7 +341,7 @@
     "notrun": 0,
     "pass": 229,
     "revision": null,
-    "builddate": "16 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796627839
    },
    "ref": {
@@ -370,7 +370,7 @@
     "notrun": 0,
     "pass": 229,
     "revision": null,
-    "builddate": "15 hours ago",
+    "builddate": "20 hours ago",
     "start": 1796629460
    },
    "ref": {
@@ -399,7 +399,7 @@
     "notrun": 0,
     "pass": 265,
     "revision": null,
-    "builddate": "16 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796627752
    },
    "ref": {
@@ -428,7 +428,7 @@
     "notrun": 0,
     "pass": 398,
     "revision": null,
-    "builddate": "11 hours ago",
+    "builddate": "16 hours ago",
     "start": 1796645481
    },
    "ref": {
@@ -457,7 +457,7 @@
     "notrun": 0,
     "pass": 309,
     "revision": null,
-    "builddate": "11 hours ago",
+    "builddate": "16 hours ago",
     "start": 1796645482
    },
    "ref": {
@@ -486,7 +486,7 @@
     "notrun": 0,
     "pass": 393,
     "revision": null,
-    "builddate": "11 hours ago",
+    "builddate": "16 hours ago",
     "start": 1796645554
    },
    "ref": {
@@ -515,7 +515,7 @@
     "notrun": 0,
     "pass": 530,
     "revision": null,
-    "builddate": "15 hours ago",
+    "builddate": "20 hours ago",
     "start": 1796630402
    },
    "ref": {
@@ -544,7 +544,7 @@
     "notrun": 0,
     "pass": 849,
     "revision": null,
-    "builddate": "11 hours ago",
+    "builddate": "16 hours ago",
     "start": 1796646403
    },
    "ref": {
@@ -573,7 +573,7 @@
     "notrun": 0,
     "pass": 852,
     "revision": null,
-    "builddate": "11 hours ago",
+    "builddate": "16 hours ago",
     "start": 1796645539
    },
    "ref": {
@@ -602,7 +602,7 @@
     "notrun": 0,
     "pass": 631,
     "revision": null,
-    "builddate": "11 hours ago",
+    "builddate": "16 hours ago",
     "start": 1796645540
    },
    "ref": {
@@ -631,7 +631,7 @@
     "notrun": 0,
     "pass": 840,
     "revision": null,
-    "builddate": "11 hours ago",
+    "builddate": "16 hours ago",
     "start": 1796646230
    },
    "ref": {
@@ -660,7 +660,7 @@
     "notrun": 0,
     "pass": 391,
     "revision": null,
-    "builddate": "15 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796628550
    },
    "ref": {
@@ -689,7 +689,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": null,
-    "builddate": "15 hours ago",
+    "builddate": "20 hours ago",
     "start": 1796630368
    },
    "ref": {
@@ -718,7 +718,7 @@
     "notrun": 0,
     "pass": 696,
     "revision": null,
-    "builddate": "11 hours ago",
+    "builddate": "16 hours ago",
     "start": 1796645480
    },
    "ref": {
@@ -741,14 +741,14 @@
    "buildname": "e3sm_eamxx_v1_medres_master_gnu",
    "branch": "master",
    "cur": {
-    "id": 4730486,
-    "url": "https://my.cdash.org/viewTest.php?buildid=4730486",
+    "id": 4741024,
+    "url": "https://my.cdash.org/viewTest.php?buildid=4741024",
     "fail": 14,
     "notrun": 0,
     "pass": 0,
     "revision": "3c87c4fa99",
-    "builddate": "22 hours ago",
-    "start": 1796605200
+    "builddate": "4 hours ago",
+    "start": 1796688733
    },
    "ref": {
     "id": 4724473,
@@ -776,7 +776,7 @@
     "notrun": 2,
     "pass": 0,
     "revision": "3c87c4fa992e43c14e8c3e7bde649fc099091383",
-    "builddate": "16 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796628159
    },
    "ref": {
@@ -805,7 +805,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": "3c87c4fa99",
-    "builddate": "13 hours ago",
+    "builddate": "19 hours ago",
     "start": 1796635714
    },
    "ref": {
@@ -834,7 +834,7 @@
     "notrun": 6,
     "pass": 0,
     "revision": "3c87c4fa99",
-    "builddate": "14 hours ago",
+    "builddate": "19 hours ago",
     "start": 1796633827
    },
    "ref": {
@@ -892,7 +892,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": "3c87c4fa99",
-    "builddate": "5 hours ago",
+    "builddate": "10 hours ago",
     "start": 1796665620
    },
    "ref": {
@@ -1037,7 +1037,7 @@
     "notrun": 63,
     "pass": 22,
     "revision": "11f0a8b83585cf87f0d655229a3075d9d6c6d7c1",
-    "builddate": "22 hours ago",
+    "builddate": "Dec 06, 2026 - 20:00 EST",
     "start": 1796605200
    },
    "ref": {
@@ -1066,7 +1066,7 @@
     "notrun": 2,
     "pass": 0,
     "revision": null,
-    "builddate": "22 hours ago",
+    "builddate": "Dec 06, 2026 - 20:00 EST",
     "start": 1796605200
    },
    "ref": {
@@ -1095,7 +1095,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": null,
-    "builddate": "15 hours ago",
+    "builddate": "20 hours ago",
     "start": 1796630159
    },
    "ref": {
@@ -1124,7 +1124,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": null,
-    "builddate": "15 hours ago",
+    "builddate": "20 hours ago",
     "start": 1796629778
    },
    "ref": {
@@ -1153,7 +1153,7 @@
     "notrun": 0,
     "pass": 3,
     "revision": null,
-    "builddate": "13 hours ago",
+    "builddate": "19 hours ago",
     "start": 1796636489
    },
    "ref": {
@@ -1211,7 +1211,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": "3c87c4fa992e43c14e8c3e7bde649fc099091383",
-    "builddate": "15 hours ago",
+    "builddate": "20 hours ago",
     "start": 1796630508
    },
    "ref": {
@@ -1240,7 +1240,7 @@
     "notrun": 0,
     "pass": 3,
     "revision": null,
-    "builddate": "14 hours ago",
+    "builddate": "19 hours ago",
     "start": 1796633862
    },
    "ref": {
@@ -1298,7 +1298,7 @@
     "notrun": 0,
     "pass": 47,
     "revision": "11f0a8b835",
-    "builddate": "14 hours ago",
+    "builddate": "19 hours ago",
     "start": 1796634838
    },
    "ref": {
@@ -1327,7 +1327,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": null,
-    "builddate": "2 hours ago",
+    "builddate": "7 hours ago",
     "start": 1796677931
    },
    "ref": {
@@ -1356,7 +1356,7 @@
     "notrun": 0,
     "pass": 3,
     "revision": null,
-    "builddate": "14 hours ago",
+    "builddate": "19 hours ago",
     "start": 1796635172
    },
    "ref": {
@@ -1385,7 +1385,7 @@
     "notrun": 0,
     "pass": 162,
     "revision": "3c87c4fa99",
-    "builddate": "9 hours ago",
+    "builddate": "15 hours ago",
     "start": 1796650331
    },
    "ref": {
@@ -1414,7 +1414,7 @@
     "notrun": 0,
     "pass": 162,
     "revision": "11f0a8b835",
-    "builddate": "13 hours ago",
+    "builddate": "18 hours ago",
     "start": 1796638479
    },
    "ref": {
@@ -1443,7 +1443,7 @@
     "notrun": 0,
     "pass": 6,
     "revision": "11f0a8b835",
-    "builddate": "14 hours ago",
+    "builddate": "20 hours ago",
     "start": 1796632615
    },
    "ref": {
@@ -1472,7 +1472,7 @@
     "notrun": 0,
     "pass": 4,
     "revision": "11f0a8b835",
-    "builddate": "13 hours ago",
+    "builddate": "18 hours ago",
     "start": 1796637255
    },
    "ref": {
@@ -1501,7 +1501,7 @@
     "notrun": 0,
     "pass": 11,
     "revision": null,
-    "builddate": "13 hours ago",
+    "builddate": "18 hours ago",
     "start": 1796637809
    },
    "ref": {
@@ -1530,7 +1530,7 @@
     "notrun": 0,
     "pass": 13,
     "revision": null,
-    "builddate": "17 hours ago",
+    "builddate": "22 hours ago",
     "start": 1796623127
    },
    "ref": {
@@ -1559,7 +1559,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": null,
-    "builddate": "16 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796625778
    },
    "ref": {
@@ -1588,7 +1588,7 @@
     "notrun": 1,
     "pass": 8,
     "revision": null,
-    "builddate": "16 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796628366
    },
    "ref": {
@@ -1617,7 +1617,7 @@
     "notrun": 0,
     "pass": 9,
     "revision": null,
-    "builddate": "14 hours ago",
+    "builddate": "19 hours ago",
     "start": 1796635441
    },
    "ref": {
@@ -1646,7 +1646,7 @@
     "notrun": 0,
     "pass": 105,
     "revision": "3c87c4fa99",
-    "builddate": "15 hours ago",
+    "builddate": "20 hours ago",
     "start": 1796630280
    },
    "ref": {
@@ -1675,7 +1675,7 @@
     "notrun": 0,
     "pass": 105,
     "revision": "11f0a8b835",
-    "builddate": "11 hours ago",
+    "builddate": "16 hours ago",
     "start": 1796645409
    },
    "ref": {
@@ -1733,7 +1733,7 @@
     "notrun": 0,
     "pass": 45,
     "revision": "11f0a8b83585cf87f0d655229a3075d9d6c6d7c1",
-    "builddate": "2 hours ago",
+    "builddate": "7 hours ago",
     "start": 1796676436
    },
    "ref": {
@@ -1762,7 +1762,7 @@
     "notrun": 0,
     "pass": 153,
     "revision": "11f0a8b835",
-    "builddate": "1 hour ago",
+    "builddate": "6 hours ago",
     "start": 1796680871
    },
    "ref": {
@@ -1791,7 +1791,7 @@
     "notrun": 0,
     "pass": 6,
     "revision": "11f0a8b83585cf87f0d655229a3075d9d6c6d7c1",
-    "builddate": "22 hours ago",
+    "builddate": "Dec 06, 2026 - 20:00 EST",
     "start": 1796605200
    },
    "ref": {
@@ -1814,14 +1814,14 @@
    "buildname": "e3sm_nbfb_next_intel",
    "branch": "next",
    "cur": {
-    "id": 4728639,
-    "url": "https://my.cdash.org/viewTest.php?buildid=4728639",
+    "id": 4740739,
+    "url": "https://my.cdash.org/viewTest.php?buildid=4740739",
     "fail": 0,
     "notrun": 4,
     "pass": 0,
     "revision": null,
-    "builddate": "Dec 06, 2026 - 18:19 EST",
-    "start": 1796599147
+    "builddate": "4 hours ago",
+    "start": 1796687342
    },
    "ref": {
     "id": 4728639,
@@ -1878,7 +1878,7 @@
     "notrun": 0,
     "pass": 11,
     "revision": "11f0a8b835",
-    "builddate": "8 hours ago",
+    "builddate": "13 hours ago",
     "start": 1796656247
    },
    "ref": {
@@ -1907,7 +1907,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": null,
-    "builddate": "17 hours ago",
+    "builddate": "23 hours ago",
     "start": 1796621344
    },
    "ref": {
@@ -1994,7 +1994,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "16 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796627398
    },
    "ref": null,
@@ -2014,7 +2014,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "16 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796627498
    },
    "ref": null,
@@ -2034,7 +2034,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "16 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796627382
    },
    "ref": null,
@@ -2054,7 +2054,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "15 hours ago",
+    "builddate": "20 hours ago",
     "start": 1796630412
    },
    "ref": null,
@@ -2074,7 +2074,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "15 hours ago",
+    "builddate": "20 hours ago",
     "start": 1796630589
    },
    "ref": null,
@@ -2094,7 +2094,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "14 hours ago",
+    "builddate": "20 hours ago",
     "start": 1796632655
    },
    "ref": null,
@@ -2114,7 +2114,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "11 hours ago",
+    "builddate": "16 hours ago",
     "start": 1796645229
    },
    "ref": null,
@@ -2134,7 +2134,7 @@
     "notrun": 0,
     "pass": 260,
     "revision": null,
-    "builddate": "11 hours ago",
+    "builddate": "16 hours ago",
     "start": 1796645814
    },
    "ref": {
@@ -2163,7 +2163,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "15 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796628413
    },
    "ref": null,
@@ -2183,7 +2183,7 @@
     "notrun": 0,
     "pass": 221,
     "revision": null,
-    "builddate": "11 hours ago",
+    "builddate": "16 hours ago",
     "start": 1796645480
    },
    "ref": {
@@ -2212,7 +2212,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "16 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796627636
    },
    "ref": null,
@@ -2232,7 +2232,7 @@
     "notrun": 0,
     "pass": 257,
     "revision": null,
-    "builddate": "11 hours ago",
+    "builddate": "16 hours ago",
     "start": 1796646351
    },
    "ref": {
@@ -2261,7 +2261,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "16 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796627902
    },
    "ref": null,
@@ -2281,7 +2281,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "16 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796627386
    },
    "ref": null,
@@ -2301,7 +2301,7 @@
     "notrun": 0,
     "pass": 48,
     "revision": null,
-    "builddate": "16 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796627172
    },
    "ref": {
@@ -2330,7 +2330,7 @@
     "notrun": 0,
     "pass": 42,
     "revision": null,
-    "builddate": "16 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796627172
    },
    "ref": {
@@ -2359,7 +2359,7 @@
     "notrun": 0,
     "pass": 86,
     "revision": null,
-    "builddate": "15 hours ago",
+    "builddate": "20 hours ago",
     "start": 1796630105
    },
    "ref": {
@@ -2388,7 +2388,7 @@
     "notrun": 0,
     "pass": 74,
     "revision": null,
-    "builddate": "15 hours ago",
+    "builddate": "20 hours ago",
     "start": 1796630315
    },
    "ref": {
@@ -2417,7 +2417,7 @@
     "notrun": 0,
     "pass": 48,
     "revision": null,
-    "builddate": "16 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796627173
    },
    "ref": {
@@ -2446,7 +2446,7 @@
     "notrun": 0,
     "pass": 42,
     "revision": null,
-    "builddate": "16 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796627352
    },
    "ref": {
@@ -2475,7 +2475,7 @@
     "notrun": 0,
     "pass": 86,
     "revision": null,
-    "builddate": "16 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796627172
    },
    "ref": {
@@ -2504,7 +2504,7 @@
     "notrun": 0,
     "pass": 74,
     "revision": null,
-    "builddate": "16 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796627281
    },
    "ref": {
@@ -2533,8 +2533,28 @@
     "notrun": 18,
     "pass": 64,
     "revision": "11f0a8b83585cf87f0d655229a3075d9d6c6d7c1",
-    "builddate": "18 hours ago",
+    "builddate": "23 hours ago",
     "start": 1796620255
+   },
+   "ref": null,
+   "status": "no-reference",
+   "range": null
+  },
+  {
+   "key": "Experimental | pm-cpu | e3sm_eamxx_v1_medres_master_gnu",
+   "group": "Experimental",
+   "site": "pm-cpu",
+   "buildname": "e3sm_eamxx_v1_medres_master_gnu",
+   "branch": "master",
+   "cur": {
+    "id": 4730486,
+    "url": "https://my.cdash.org/viewTest.php?buildid=4730486",
+    "fail": 14,
+    "notrun": 0,
+    "pass": 0,
+    "revision": "3c87c4fa99",
+    "builddate": "Dec 06, 2026 - 20:00 EST",
+    "start": 1796605200
    },
    "ref": null,
    "status": "no-reference",
@@ -2553,7 +2573,7 @@
     "notrun": 11,
     "pass": 146,
     "revision": "11f0a8b83585cf87f0d655229a3075d9d6c6d7c1",
-    "builddate": "22 hours ago",
+    "builddate": "Dec 06, 2026 - 20:00 EST",
     "start": 1796605200
    },
    "ref": null,
@@ -2593,7 +2613,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": null,
-    "builddate": "20 hours ago",
+    "builddate": "Dec 06, 2026 - 22:09 EST",
     "start": 1796612963
    },
    "ref": null,
@@ -3294,14 +3314,14 @@
    "onset_build": 4719000,
    "already_present": 4
   },
-  "next@Dec 04, 2026 - 20:00 EST..22 hours ago": {
-   "id": "next@Dec 04, 2026 - 20:00 EST..22 hours ago",
+  "next@Dec 04, 2026 - 20:00 EST..Dec 06, 2026 - 20:00 EST": {
+   "id": "next@Dec 04, 2026 - 20:00 EST..Dec 06, 2026 - 20:00 EST",
    "branch": "next",
    "base": null,
    "head": "11f0a8b83585cf87f0d655229a3075d9d6c6d7c1",
    "method": "time-window",
    "approximate": true,
-   "n_commits": 11,
+   "n_commits": 47,
    "changes": [
     "#9235",
     "#8814",
@@ -4020,8 +4040,8 @@
    "n_files": 41,
    "areas": [
     "mpas-ocean",
-    "mpas-seaice",
-    "mpas-albany-landice"
+    "mpas-albany-landice",
+    "mpas-seaice"
    ],
    "sample_files": [
     "components/mpas-framework/src/framework/Makefile",
@@ -4145,8 +4165,8 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9271",
    "n_files": 1,
    "areas": [
-    "homme",
     "eam",
+    "homme",
     "eamxx"
    ],
    "sample_files": [
@@ -4532,8 +4552,8 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9262",
    "n_files": 1,
    "areas": [
-    "homme",
     "eam",
+    "homme",
     "eamxx"
    ],
    "sample_files": [
@@ -4765,8 +4785,8 @@
    "n_files": 12,
    "areas": [
     "eamxx",
-    "homme",
-    "eam"
+    "eam",
+    "homme"
    ],
    "sample_files": [
     "components/eamxx/cime_config/eamxx_buildnml.py",
@@ -4891,8 +4911,8 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9258",
    "n_files": 1,
    "areas": [
-    "homme",
     "eam",
+    "homme",
     "eamxx"
    ],
    "sample_files": [
@@ -4944,8 +4964,8 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9154",
    "n_files": 8,
    "areas": [
-    "homme",
     "eam",
+    "homme",
     "eamxx"
    ],
    "sample_files": [
@@ -4979,8 +4999,8 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9227",
    "n_files": 7,
    "areas": [
-    "homme",
     "eam",
+    "homme",
     "eamxx"
    ],
    "sample_files": [
@@ -5016,8 +5036,8 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9269",
    "n_files": 6,
    "areas": [
-    "homme",
     "eam",
+    "homme",
     "eamxx"
    ],
    "sample_files": [
@@ -5050,8 +5070,8 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9267",
    "n_files": 5,
    "areas": [
-    "homme",
     "eam",
+    "homme",
     "eamxx"
    ],
    "sample_files": [
@@ -5083,8 +5103,8 @@
    "n_files": 16,
    "areas": [
     "eamxx",
-    "homme",
     "eam",
+    "homme",
     "shared infrastructure"
    ],
    "sample_files": [
@@ -5182,8 +5202,8 @@
    "n_files": 38,
    "areas": [
     "mpas-albany-landice",
-    "mpas-seaice",
     "mpas-ocean",
+    "mpas-seaice",
     "shared infrastructure"
    ],
    "sample_files": [
@@ -5711,8 +5731,8 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9168",
    "n_files": 16,
    "areas": [
-    "homme",
     "eam",
+    "homme",
     "eamxx"
    ],
    "sample_files": [
@@ -29080,7 +29100,7 @@
    "category": "persist",
    "status": "Failed",
    "details": "Completed (DIFF)",
-   "url": "https://my.cdash.org/tests/632633110",
+   "url": "https://my.cdash.org/tests/634790227",
    "kind": "diff",
    "kind0": "diff",
    "build": 23,
@@ -29097,7 +29117,7 @@
    "suspects": [],
    "hint": "",
    "norm": "ERP_Ln22.conusx4v1pg2_r05_oECv3.F2010-SCREAMv1-noAero.eamxx-bfbhash--eamxx-L72",
-   "btid": 632633110,
+   "btid": 634790227,
    "error": {
     "class": "diff",
     "line": "",
@@ -29154,10 +29174,10 @@
    "test": "ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-prod",
    "category": "persist",
    "status": "Failed",
-   "details": "Completed (FAIL)",
-   "url": "https://my.cdash.org/tests/632633111",
-   "kind": "timeout",
-   "kind0": "unknown",
+   "details": "Completed (DIFF)",
+   "url": "https://my.cdash.org/tests/634790229",
+   "kind": "diff",
+   "kind0": "diff",
    "build": 23,
    "group": "E3SM_EAMXX",
    "site": "pm-cpu",
@@ -29172,14 +29192,12 @@
    "suspects": [],
    "hint": "",
    "norm": "ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.eamxx-output-prod",
-   "btid": 632633111,
+   "btid": 634790229,
    "error": {
-    "class": "timeout",
-    "line": "[2026-12-07T04:06:04.226] error: *** STEP 62736181.1 ON nid005358 CANCELLED AT 2026-12-07T04:06:04 DUE TO TIME LIMIT *** | srun: Job step aborted: Waiting up to 32 seconds for job step to finish.",
-    "phase": "RUN",
-    "others": {
-     "run": "2026-12-06 20:06:04: ERROR: RUN FAIL: Command 'srun --label -n 256 -N 2 --kill-on-bad-exit -c 2 --cpu-bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-prod.C.JMasterEamxx_v1_medres20"
-    },
+    "class": "diff",
+    "line": "",
+    "phase": "BASELINE COMPARE",
+    "others": {},
     "from": "log archive"
    },
    "timeline": "FFFFFFFF",
@@ -29192,22 +29210,62 @@
    },
    "range": null,
    "attribution": null,
-   "log_path": "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-prod.C.JMasterEamxx_v1_medres20261205_214824/run/e3sm.log.62736181.261206-195534",
+   "log_path": "",
    "missing": [],
-   "baseline": {},
-   "baseline_notes": [],
-   "digest": "failed phase: RUN; class: time-limit\n[TestStatus.log] ERROR: RUN FAIL: command 'srun ...' failed\n[e3sm.log.62736181.261206-195534:505] [2026-12-07T04:06:04.226] error: *** STEP 62736181.1 ON nid005358 CANCELLED AT 2026-12-07T04:06:04 DUE TO TIME LIMIT *** | srun: Job step aborted: Waiting up to 32 seconds for job step to finish.\n  (1 follow-on abort/kill lines from other ranks omitted)\natmosphere reached: atmosphere step 400 (model time 0001-01-09 08:00:00)\nlast model date in cpl.log: 00010109",
-   "digest_class": "time-limit",
-   "diff_models": [],
+   "baseline": {
+    "bless_sha": "e66c1cd58a6d0f00795d1b941ebb8e114e8126d6",
+    "bless_date": "2026-11-11",
+    "bless_time": "15:48:07",
+    "fields_differing": 610,
+    "files_differing": 15,
+    "worst_fields": [
+     {
+      "var": "precip_total_surf_mass_flux",
+      "normalized_rms": 7.6147
+     },
+     {
+      "var": "omega_at_850hPa",
+      "normalized_rms": 2.0021
+     },
+     {
+      "var": "V",
+      "normalized_rms": 1.1534
+     },
+     {
+      "var": "ShortwaveCloudForcing",
+      "normalized_rms": 0.80676
+     },
+     {
+      "var": "ZWT_PERCH",
+      "normalized_rms": 0.16543
+     }
+    ]
+   },
+   "baseline_notes": [
+    "610 fields differ from the baseline in 15 files; largest normalized RMS: precip_total_surf_mass_flux (7.6e+00), omega_at_850hPa (2.0e+00), V (1.2e+00), ShortwaveCloudForcing (8.1e-01), ZWT_PERCH (1.7e-01)",
+    "baselines last blessed 2026-11-11 at e66c1cd58a"
+   ],
+   "digest": "failed phase: BASELINE COMPARE; class: baseline-diff\nbaseline mismatch in: scream, elm, cpl",
+   "digest_class": "baseline-diff",
+   "diff_models": [
+    "scream",
+    "elm",
+    "cpl"
+   ],
    "streak": 8,
    "open": true,
    "seen": 7,
    "of": 7,
+   "bless_state": {
+    "state": "overdue",
+    "date": "2026-11-11",
+    "age": 7
+   },
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_eamxx_v1_medres_master_gnu",
-    "why": "Failing on every report of this build since 2026-11-30 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"[2026-12-07T04:06:04.226] error: *** STEP 62736181.1 ON nid005358 CANCELLED AT 2026-12-07T04:06:04 DUE TO TIME LIMIT *** | srun: Job step aborted: Waiting up to 32 seconds for job step to finish.\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-prod.C.JMasterEamxx_v1_medres20261205_214824/run/e3sm.log.62736181.261206-195534 on pm-cpu.",
+    "why": "Failing on every report of this build since 2026-11-30 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. CDash output: 610 fields differ from the baseline in 15 files; largest normalized RMS: precip_total_surf_mass_flux (7.6e+00), omega_at_850hPa (2.0e+00), V (1.2e+00), ShortwaveCloudForcing (8.1e-01), ZWT_PERCH (1.7e-01).",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -29215,10 +29273,10 @@
    "test": "ERS_Ln22.ne30_ne30.F2010-SCREAMv1.pm-cpu_gnu.eamxx-internal_diagnostics_level--eamxx-output-preset-3",
    "category": "persist",
    "status": "Failed",
-   "details": "Completed (FAIL)",
-   "url": "https://my.cdash.org/tests/632633112",
-   "kind": "build",
-   "kind0": "unknown",
+   "details": "Completed (DIFF)",
+   "url": "https://my.cdash.org/tests/634790231",
+   "kind": "diff",
+   "kind0": "diff",
    "build": 23,
    "group": "E3SM_EAMXX",
    "site": "pm-cpu",
@@ -29233,14 +29291,12 @@
    "suspects": [],
    "hint": "",
    "norm": "ERS_Ln22.ne30_ne30.F2010-SCREAMv1.eamxx-internal_diagnostics_level--eamxx-output-preset-3",
-   "btid": 632633112,
+   "btid": 634790231,
    "error": {
-    "class": "resource",
-    "line": "g++-14: fatal error: Killed signal terminated program cc1plus",
-    "phase": "MODEL_BUILD",
-    "others": {
-     "run": "2026-12-05 22:05:36: ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ln22.ne30_ne30.F2010-SCREAMv1.pm-cpu_gnu.eamxx-internal_diagnostics_level--eamxx-output-preset-3.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bld"
-    },
+    "class": "diff",
+    "line": "",
+    "phase": "BASELINE COMPARE",
+    "others": {},
     "from": "log archive"
    },
    "timeline": "FFFFFFFF",
@@ -29253,22 +29309,49 @@
    },
    "range": null,
    "attribution": null,
-   "log_path": "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ln22.ne30_ne30.F2010-SCREAMv1.pm-cpu_gnu.eamxx-internal_diagnostics_level--eamxx-output-preset-3.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215316",
+   "log_path": "",
    "missing": [],
-   "baseline": {},
-   "baseline_notes": [],
-   "digest": "failed phase: MODEL_BUILD; class: compiler-killed\n[TestStatus.log] ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ln22.ne30_ne30.F2010-SCREAMv1.pm-cpu_gnu.eamxx-internal_diagnostics_level--eamxx-output-preset-3.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215316\n[e3sm.bldlog.261205-215316] FAILED [code=1] eamxx/src/share/field/CMakeFiles/eamxx_field.dir/field_sync.cpp.o\n    g++-14: fatal error: Killed signal terminated program cc1plus\n    compilation terminated.",
-   "digest_class": "compiler-killed",
-   "diff_models": [],
+   "baseline": {
+    "bless_sha": "d490921906384a82c0c9e17272c91044eb7e2e1a",
+    "bless_date": "2026-10-22",
+    "bless_time": "14:03:53",
+    "fields_differing": 175,
+    "files_differing": 3,
+    "worst_fields": [
+     {
+      "var": "dz",
+      "normalized_rms": 0.0059723
+     },
+     {
+      "var": "T_mid",
+      "normalized_rms": 0.0012504
+     }
+    ]
+   },
+   "baseline_notes": [
+    "175 fields differ from the baseline in 3 files; largest normalized RMS: dz (6.0e-03), T_mid (1.3e-03)",
+    "baselines last blessed 2026-10-22 at d490921906"
+   ],
+   "digest": "failed phase: BASELINE COMPARE; class: baseline-diff\nbaseline mismatch in: scream, cpl",
+   "digest_class": "baseline-diff",
+   "diff_models": [
+    "scream",
+    "cpl"
+   ],
    "streak": 8,
    "open": true,
    "seen": 7,
    "of": 7,
+   "bless_state": {
+    "state": "overdue",
+    "date": "2026-10-22",
+    "age": 7
+   },
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_eamxx_v1_medres_master_gnu",
-    "why": "Failing on every report of this build since 2026-11-30 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"g++-14: fatal error: Killed signal terminated program cc1plus\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ln22.ne30_ne30.F2010-SCREAMv1.pm-cpu_gnu.eamxx-internal_diagnostics_level--eamxx-output-preset-3.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215316 on pm-cpu.",
+    "why": "Failing on every report of this build since 2026-11-30 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. CDash output: 175 fields differ from the baseline in 3 files; largest normalized RMS: dz (6.0e-03), T_mid (1.3e-03).",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -29276,10 +29359,10 @@
    "test": "ERS_Ln22.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-preset-4",
    "category": "persist",
    "status": "Failed",
-   "details": "Completed (FAIL)",
-   "url": "https://my.cdash.org/tests/632633113",
-   "kind": "build",
-   "kind0": "unknown",
+   "details": "Completed (DIFF)",
+   "url": "https://my.cdash.org/tests/634790233",
+   "kind": "diff",
+   "kind0": "diff",
    "build": 23,
    "group": "E3SM_EAMXX",
    "site": "pm-cpu",
@@ -29294,14 +29377,12 @@
    "suspects": [],
    "hint": "",
    "norm": "ERS_Ln22.ne30pg2_ne30pg2.F2010-SCREAMv1.eamxx-output-preset-4",
-   "btid": 632633113,
+   "btid": 634790233,
    "error": {
-    "class": "resource",
-    "line": "g++-14: fatal error: Killed signal terminated program cc1plus",
-    "phase": "MODEL_BUILD",
-    "others": {
-     "run": "2026-12-05 22:05:37: ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ln22.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-preset-4.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215317"
-    },
+    "class": "diff",
+    "line": "",
+    "phase": "BASELINE COMPARE",
+    "others": {},
     "from": "log archive"
    },
    "timeline": "FFFFFFFF",
@@ -29314,22 +29395,45 @@
    },
    "range": null,
    "attribution": null,
-   "log_path": "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ln22.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-preset-4.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215317",
+   "log_path": "",
    "missing": [],
-   "baseline": {},
-   "baseline_notes": [],
-   "digest": "failed phase: MODEL_BUILD; class: compiler-killed\n[TestStatus.log] ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ln22.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-preset-4.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215317\n[e3sm.bldlog.261205-215317] FAILED [code=1] eamxx/src/share/field/CMakeFiles/eamxx_field.dir/field_sync.cpp.o\n    g++-14: fatal error: Killed signal terminated program cc1plus\n    compilation terminated.",
-   "digest_class": "compiler-killed",
-   "diff_models": [],
+   "baseline": {
+    "bless_sha": "0f3298812afb5761a3fb24a4bfe4eebdd28bec93",
+    "bless_date": "2026-10-27",
+    "bless_time": "09:38:13",
+    "fields_differing": 173,
+    "files_differing": 3,
+    "worst_fields": [
+     {
+      "var": "T_mid",
+      "normalized_rms": 0.00052338
+     }
+    ]
+   },
+   "baseline_notes": [
+    "173 fields differ from the baseline in 3 files; largest normalized RMS: T_mid (5.2e-04)",
+    "baselines last blessed 2026-10-27 at 0f3298812a"
+   ],
+   "digest": "failed phase: BASELINE COMPARE; class: baseline-diff\nbaseline mismatch in: scream, cpl",
+   "digest_class": "baseline-diff",
+   "diff_models": [
+    "scream",
+    "cpl"
+   ],
    "streak": 8,
    "open": true,
    "seen": 7,
    "of": 7,
+   "bless_state": {
+    "state": "overdue",
+    "date": "2026-10-27",
+    "age": 7
+   },
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_eamxx_v1_medres_master_gnu",
-    "why": "Failing on every report of this build since 2026-11-30 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"g++-14: fatal error: Killed signal terminated program cc1plus\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ln22.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-preset-4.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215317 on pm-cpu.",
+    "why": "Failing on every report of this build since 2026-11-30 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. CDash output: 173 fields differ from the baseline in 3 files; largest normalized RMS: T_mid (5.2e-04).",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -29337,10 +29441,10 @@
    "test": "ERS_Ln90.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-sl_nsubstep2",
    "category": "persist",
    "status": "Failed",
-   "details": "Completed (FAIL)",
-   "url": "https://my.cdash.org/tests/632633114",
-   "kind": "build",
-   "kind0": "unknown",
+   "details": "Completed (DIFF)",
+   "url": "https://my.cdash.org/tests/634790235",
+   "kind": "diff",
+   "kind0": "diff",
    "build": 23,
    "group": "E3SM_EAMXX",
    "site": "pm-cpu",
@@ -29355,14 +29459,12 @@
    "suspects": [],
    "hint": "",
    "norm": "ERS_Ln90.ne30pg2_ne30pg2.F2010-SCREAMv1.eamxx-sl_nsubstep2",
-   "btid": 632633114,
+   "btid": 634790235,
    "error": {
-    "class": "resource",
-    "line": "g++-14: fatal error: Killed signal terminated program cc1plus",
-    "phase": "MODEL_BUILD",
-    "others": {
-     "run": "2026-12-05 22:05:36: ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ln90.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-sl_nsubstep2.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215317"
-    },
+    "class": "diff",
+    "line": "",
+    "phase": "BASELINE COMPARE",
+    "others": {},
     "from": "log archive"
    },
    "timeline": "FFFFFFFF",
@@ -29375,22 +29477,38 @@
    },
    "range": null,
    "attribution": null,
-   "log_path": "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ln90.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-sl_nsubstep2.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215317",
+   "log_path": "",
    "missing": [],
-   "baseline": {},
-   "baseline_notes": [],
-   "digest": "failed phase: MODEL_BUILD; class: compiler-killed\n[TestStatus.log] ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ln90.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-sl_nsubstep2.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215317\n[e3sm.bldlog.261205-215317] FAILED [code=1] eamxx/src/share/field/CMakeFiles/eamxx_field.dir/field_sync.cpp.o\n    g++-14: fatal error: Killed signal terminated program cc1plus\n    compilation terminated.",
-   "digest_class": "compiler-killed",
-   "diff_models": [],
+   "baseline": {
+    "bless_sha": "d490921906384a82c0c9e17272c91044eb7e2e1a",
+    "bless_date": "2026-10-22",
+    "bless_time": "14:03:38",
+    "fields_differing": 155,
+    "files_differing": 1
+   },
+   "baseline_notes": [
+    "155 fields differ from the baseline in 1 files",
+    "baselines last blessed 2026-10-22 at d490921906"
+   ],
+   "digest": "failed phase: BASELINE COMPARE; class: baseline-diff\nbaseline mismatch in: cpl",
+   "digest_class": "baseline-diff",
+   "diff_models": [
+    "cpl"
+   ],
    "streak": 8,
    "open": true,
    "seen": 7,
    "of": 7,
+   "bless_state": {
+    "state": "overdue",
+    "date": "2026-10-22",
+    "age": 7
+   },
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_eamxx_v1_medres_master_gnu",
-    "why": "Failing on every report of this build since 2026-11-30 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"g++-14: fatal error: Killed signal terminated program cc1plus\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ln90.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-sl_nsubstep2.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215317 on pm-cpu.",
+    "why": "Failing on every report of this build since 2026-11-30 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. CDash output: 155 fields differ from the baseline in 1 files.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -29399,7 +29517,7 @@
    "category": "persist",
    "status": "Failed",
    "details": "Completed (DIFF)",
-   "url": "https://my.cdash.org/tests/632633115",
+   "url": "https://my.cdash.org/tests/634790236",
    "kind": "diff",
    "kind0": "diff",
    "build": 23,
@@ -29416,7 +29534,7 @@
    "suspects": [],
    "hint": "",
    "norm": "ERS_Ln90.ne30pg2_ne30pg2.F2010-SCREAMv1.eamxx-small_kernels--eamxx-output-preset-5",
-   "btid": 632633115,
+   "btid": 634790236,
    "error": {
     "class": "diff",
     "line": "",
@@ -29475,7 +29593,7 @@
    "category": "persist",
    "status": "Failed",
    "details": "Completed (DIFF)",
-   "url": "https://my.cdash.org/tests/632633116",
+   "url": "https://my.cdash.org/tests/634790238",
    "kind": "diff",
    "kind0": "diff",
    "build": 23,
@@ -29492,7 +29610,7 @@
    "suspects": [],
    "hint": "",
    "norm": "ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.eamxx-dpxx-comble",
-   "btid": 632633116,
+   "btid": 634790238,
    "error": {
     "class": "diff",
     "line": "",
@@ -29549,10 +29667,10 @@
    "test": "ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.pm-cpu_gnu.eamxx-dpxx-dycomsrf01",
    "category": "persist",
    "status": "Failed",
-   "details": "Completed (FAIL)",
-   "url": "https://my.cdash.org/tests/632633117",
-   "kind": "build",
-   "kind0": "unknown",
+   "details": "Completed (DIFF)",
+   "url": "https://my.cdash.org/tests/634790239",
+   "kind": "diff",
+   "kind0": "diff",
    "build": 23,
    "group": "E3SM_EAMXX",
    "site": "pm-cpu",
@@ -29567,14 +29685,12 @@
    "suspects": [],
    "hint": "",
    "norm": "ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.eamxx-dpxx-dycomsrf01",
-   "btid": 632633117,
+   "btid": 634790239,
    "error": {
-    "class": "resource",
-    "line": "g++-14: fatal error: Killed signal terminated program cc1plus",
-    "phase": "MODEL_BUILD",
-    "others": {
-     "run": "2026-12-05 22:05:38: ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.pm-cpu_gnu.eamxx-dpxx-dycomsrf01.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215317"
-    },
+    "class": "diff",
+    "line": "",
+    "phase": "BASELINE COMPARE",
+    "others": {},
     "from": "log archive"
    },
    "timeline": "FFFFFFFF",
@@ -29587,22 +29703,38 @@
    },
    "range": null,
    "attribution": null,
-   "log_path": "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.pm-cpu_gnu.eamxx-dpxx-dycomsrf01.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215317",
+   "log_path": "",
    "missing": [],
-   "baseline": {},
-   "baseline_notes": [],
-   "digest": "failed phase: MODEL_BUILD; class: compiler-killed\n[TestStatus.log] ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.pm-cpu_gnu.eamxx-dpxx-dycomsrf01.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215317\n[e3sm.bldlog.261205-215317] FAILED [code=1] eamxx/src/share/field/CMakeFiles/eamxx_field.dir/field_sync.cpp.o\n    g++-14: fatal error: Killed signal terminated program cc1plus\n    compilation terminated.",
-   "digest_class": "compiler-killed",
-   "diff_models": [],
+   "baseline": {
+    "bless_sha": "d490921906384a82c0c9e17272c91044eb7e2e1a",
+    "bless_date": "2026-10-22",
+    "bless_time": "14:03:39",
+    "fields_differing": 84,
+    "files_differing": 1
+   },
+   "baseline_notes": [
+    "84 fields differ from the baseline in 1 files",
+    "baselines last blessed 2026-10-22 at d490921906"
+   ],
+   "digest": "failed phase: BASELINE COMPARE; class: baseline-diff\nbaseline mismatch in: cpl",
+   "digest_class": "baseline-diff",
+   "diff_models": [
+    "cpl"
+   ],
    "streak": 8,
    "open": true,
    "seen": 7,
    "of": 7,
+   "bless_state": {
+    "state": "overdue",
+    "date": "2026-10-22",
+    "age": 7
+   },
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_eamxx_v1_medres_master_gnu",
-    "why": "Failing on every report of this build since 2026-11-30 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"g++-14: fatal error: Killed signal terminated program cc1plus\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.pm-cpu_gnu.eamxx-dpxx-dycomsrf01.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215317 on pm-cpu.",
+    "why": "Failing on every report of this build since 2026-11-30 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. CDash output: 84 fields differ from the baseline in 1 files.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -29610,10 +29742,10 @@
    "test": "ERS_P16_Ln22.ne30pg2_ne30pg2.FRCE-SCREAMv1-DP.pm-cpu_gnu",
    "category": "persist",
    "status": "Failed",
-   "details": "Completed (FAIL)",
-   "url": "https://my.cdash.org/tests/632633118",
-   "kind": "build",
-   "kind0": "unknown",
+   "details": "Completed (DIFF)",
+   "url": "https://my.cdash.org/tests/634790241",
+   "kind": "diff",
+   "kind0": "diff",
    "build": 23,
    "group": "E3SM_EAMXX",
    "site": "pm-cpu",
@@ -29628,14 +29760,12 @@
    "suspects": [],
    "hint": "",
    "norm": "ERS_P16_Ln22.ne30pg2_ne30pg2.FRCE-SCREAMv1-DP",
-   "btid": 632633118,
+   "btid": 634790241,
    "error": {
-    "class": "resource",
-    "line": "g++-14: fatal error: Killed signal terminated program cc1plus",
-    "phase": "MODEL_BUILD",
-    "others": {
-     "run": "2026-12-05 22:05:37: ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_P16_Ln22.ne30pg2_ne30pg2.FRCE-SCREAMv1-DP.pm-cpu_gnu.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215318"
-    },
+    "class": "diff",
+    "line": "",
+    "phase": "BASELINE COMPARE",
+    "others": {},
     "from": "log archive"
    },
    "timeline": "FFFFFFFF",
@@ -29648,22 +29778,38 @@
    },
    "range": null,
    "attribution": null,
-   "log_path": "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_P16_Ln22.ne30pg2_ne30pg2.FRCE-SCREAMv1-DP.pm-cpu_gnu.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215318",
+   "log_path": "",
    "missing": [],
-   "baseline": {},
-   "baseline_notes": [],
-   "digest": "failed phase: MODEL_BUILD; class: compiler-killed\n[TestStatus.log] ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_P16_Ln22.ne30pg2_ne30pg2.FRCE-SCREAMv1-DP.pm-cpu_gnu.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215318\n[e3sm.bldlog.261205-215318] FAILED [code=1] eamxx/src/share/field/CMakeFiles/eamxx_field.dir/eti/field_get_strided_view_double_device.cpp.o\n    g++-14: fatal error: Killed signal terminated program cc1plus\n    compilation terminated.\n[e3sm.bldlog.261205-215318] FAILED [code=1] eamxx/src/share/field/CMakeFiles/eamxx_field.dir/field_sync.cpp.o\n    g++-14: fatal error: Killed signal terminated program cc1plus\n    compilation terminated.",
-   "digest_class": "compiler-killed",
-   "diff_models": [],
+   "baseline": {
+    "bless_sha": "d490921906384a82c0c9e17272c91044eb7e2e1a",
+    "bless_date": "2026-10-22",
+    "bless_time": "14:03:39",
+    "fields_differing": 69,
+    "files_differing": 1
+   },
+   "baseline_notes": [
+    "69 fields differ from the baseline in 1 files",
+    "baselines last blessed 2026-10-22 at d490921906"
+   ],
+   "digest": "failed phase: BASELINE COMPARE; class: baseline-diff\nbaseline mismatch in: cpl",
+   "digest_class": "baseline-diff",
+   "diff_models": [
+    "cpl"
+   ],
    "streak": 8,
    "open": true,
    "seen": 7,
    "of": 7,
+   "bless_state": {
+    "state": "overdue",
+    "date": "2026-10-22",
+    "age": 7
+   },
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_eamxx_v1_medres_master_gnu",
-    "why": "Failing on every report of this build since 2026-11-30 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"g++-14: fatal error: Killed signal terminated program cc1plus\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_P16_Ln22.ne30pg2_ne30pg2.FRCE-SCREAMv1-DP.pm-cpu_gnu.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215318 on pm-cpu.",
+    "why": "Failing on every report of this build since 2026-11-30 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. CDash output: 69 fields differ from the baseline in 1 files.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -29672,7 +29818,7 @@
    "category": "persist",
    "status": "Failed",
    "details": "Completed (DIFF)",
-   "url": "https://my.cdash.org/tests/632633119",
+   "url": "https://my.cdash.org/tests/634790242",
    "kind": "diff",
    "kind0": "diff",
    "build": 23,
@@ -29689,7 +29835,7 @@
    "suspects": [],
    "hint": "",
    "norm": "ERS_P16x1_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.eamxx-dpxx-arm97",
-   "btid": 632633119,
+   "btid": 634790242,
    "error": {
     "class": "diff",
     "line": "",
@@ -29747,7 +29893,7 @@
    "category": "persist",
    "status": "Failed",
    "details": "Completed (DIFF)",
-   "url": "https://my.cdash.org/tests/632633120",
+   "url": "https://my.cdash.org/tests/634790243",
    "kind": "diff",
    "kind0": "diff",
    "build": 23,
@@ -29764,7 +29910,7 @@
    "suspects": [],
    "hint": "",
    "norm": "PEM_Ln90.ne30pg2_ne30pg2.F2010-SCREAMv1.eamxx-spa_remap",
-   "btid": 632633120,
+   "btid": 634790243,
    "error": {
     "class": "diff",
     "line": "",
@@ -29822,7 +29968,7 @@
    "category": "persist",
    "status": "Failed",
    "details": "Completed (FAIL)",
-   "url": "https://my.cdash.org/tests/632633121",
+   "url": "https://my.cdash.org/tests/634790245",
    "kind": "timeout",
    "kind0": "unknown",
    "build": 23,
@@ -29839,13 +29985,13 @@
    "suspects": [],
    "hint": "",
    "norm": "REP_Ld5.ne30pg2_ne30pg2.F2010-SCREAMv1.eamxx-output-preset-6",
-   "btid": 632633121,
+   "btid": 634790245,
    "error": {
     "class": "timeout",
-    "line": "[2026-12-07T02:04:21.015] error: *** STEP 62736179.1 ON nid004474 CANCELLED AT 2026-12-07T02:04:21 DUE TO TIME LIMIT *** | srun: Job step aborted: Waiting up to 32 seconds for job step to finish.",
+    "line": "[2026-12-07T18:07:03.760] error: *** STEP 62797290.1 ON nid004399 CANCELLED AT 2026-12-07T18:07:03 DUE TO TIME LIMIT ***",
     "phase": "RUN",
     "others": {
-     "run": "2026-12-06 18:04:21: ERROR: RUN FAIL: Command 'srun --label -n 256 -N 2 --kill-on-bad-exit -c 2 --cpu-bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/REP_Ld5.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-preset-6.C.JMasterEamxx_v1_"
+     "run": "2026-12-07 10:07:04: ERROR: RUN FAIL: Command 'srun --label -n 256 -N 2 --kill-on-bad-exit -c 2 --cpu-bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/REP_Ld5.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-preset-6.C.JMasterEamxx_v1_"
     },
     "from": "log archive"
    },
@@ -29859,11 +30005,11 @@
    },
    "range": null,
    "attribution": null,
-   "log_path": "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/REP_Ld5.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-preset-6.C.JMasterEamxx_v1_medres20261205_214824/run/case2run/e3sm.log.62736179.261206-175540",
+   "log_path": "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/REP_Ld5.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-preset-6.C.JMasterEamxx_v1_medres20261206_224630/run/case2run/e3sm.log.62797290.261207-095741",
    "missing": [],
    "baseline": {},
    "baseline_notes": [],
-   "digest": "failed phase: RUN; class: time-limit\n[TestStatus.log] ERROR: RUN FAIL: command 'srun ...' failed\n[e3sm.log.62736179.261206-175540:478] [2026-12-07T02:04:21.015] error: *** STEP 62736179.1 ON nid004474 CANCELLED AT 2026-12-07T02:04:21 DUE TO TIME LIMIT *** | srun: Job step aborted: Waiting up to 32 seconds for job step to finish.\n  (1 follow-on abort/kill lines from other ranks omitted)\natmosphere reached: atmosphere step 99 (model time 0001-01-03 01:30:00)\nlast model date in cpl.log: 00010103",
+   "digest": "failed phase: RUN; class: time-limit\n[TestStatus.log] ERROR: RUN FAIL: command 'srun ...' failed\n[e3sm.log.62797290.261207-095741:478] [2026-12-07T18:07:03.760] error: *** STEP 62797290.1 ON nid004399 CANCELLED AT 2026-12-07T18:07:03 DUE TO TIME LIMIT ***\natmosphere reached: atmosphere step 97 (model time 0001-01-03 00:30:00)\nlast model date in cpl.log: 00010103",
    "digest_class": "time-limit",
    "diff_models": [],
    "streak": 8,
@@ -29874,7 +30020,7 @@
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_eamxx_v1_medres_master_gnu",
-    "why": "Failing on every report of this build since 2026-11-30 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"[2026-12-07T02:04:21.015] error: *** STEP 62736179.1 ON nid004474 CANCELLED AT 2026-12-07T02:04:21 DUE TO TIME LIMIT *** | srun: Job step aborted: Waiting up to 32 seconds for job step to finish.\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/REP_Ld5.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-preset-6.C.JMasterEamxx_v1_medres20261205_214824/run/case2run/e3sm.log.62736179.261206-175540 on pm-cpu.",
+    "why": "Failing on every report of this build since 2026-11-30 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"[2026-12-07T18:07:03.760] error: *** STEP 62797290.1 ON nid004399 CANCELLED AT 2026-12-07T18:07:03 DUE TO TIME LIMIT ***\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/REP_Ld5.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-preset-6.C.JMasterEamxx_v1_medres20261206_224630/run/case2run/e3sm.log.62797290.261207-095741 on pm-cpu.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -29883,7 +30029,7 @@
    "category": "persist",
    "status": "Failed",
    "details": "Completed (DIFF)",
-   "url": "https://my.cdash.org/tests/632633122",
+   "url": "https://my.cdash.org/tests/634790247",
    "kind": "diff",
    "kind0": "diff",
    "build": 23,
@@ -29905,7 +30051,7 @@
    "suspects": [],
    "hint": "",
    "norm": "SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010",
-   "btid": 632633122,
+   "btid": 634790247,
    "error": {
     "class": "diff",
     "line": "",
@@ -30003,10 +30149,10 @@
    "test": "SMS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-hremap_nudged",
    "category": "persist",
    "status": "Failed",
-   "details": "Completed (FAIL)",
-   "url": "https://my.cdash.org/tests/632633123",
-   "kind": "build",
-   "kind0": "unknown",
+   "details": "Completed (DIFF)",
+   "url": "https://my.cdash.org/tests/634790248",
+   "kind": "diff",
+   "kind0": "diff",
    "build": 23,
    "group": "E3SM_EAMXX",
    "site": "pm-cpu",
@@ -30021,14 +30167,12 @@
    "suspects": [],
    "hint": "",
    "norm": "SMS.ne30pg2_ne30pg2.F2010-SCREAMv1.eamxx-hremap_nudged",
-   "btid": 632633123,
+   "btid": 634790248,
    "error": {
-    "class": "resource",
-    "line": "g++-14: fatal error: Killed signal terminated program cc1plus",
-    "phase": "MODEL_BUILD",
-    "others": {
-     "run": "2026-12-05 22:05:35: ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-hremap_nudged.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215316"
-    },
+    "class": "diff",
+    "line": "",
+    "phase": "BASELINE COMPARE",
+    "others": {},
     "from": "log archive"
    },
    "timeline": "FFFFFFFF",
@@ -30041,22 +30185,38 @@
    },
    "range": null,
    "attribution": null,
-   "log_path": "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-hremap_nudged.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215316",
+   "log_path": "",
    "missing": [],
-   "baseline": {},
-   "baseline_notes": [],
-   "digest": "failed phase: MODEL_BUILD; class: compiler-killed\n[TestStatus.log] ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-hremap_nudged.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215316\n[e3sm.bldlog.261205-215316] FAILED [code=1] eamxx/src/share/field/CMakeFiles/eamxx_field.dir/field_sync.cpp.o\n    g++-14: fatal error: Killed signal terminated program cc1plus\n    compilation terminated.",
-   "digest_class": "compiler-killed",
-   "diff_models": [],
+   "baseline": {
+    "bless_sha": "d490921906384a82c0c9e17272c91044eb7e2e1a",
+    "bless_date": "2026-10-22",
+    "bless_time": "14:03:53",
+    "fields_differing": 155,
+    "files_differing": 1
+   },
+   "baseline_notes": [
+    "155 fields differ from the baseline in 1 files",
+    "baselines last blessed 2026-10-22 at d490921906"
+   ],
+   "digest": "failed phase: BASELINE COMPARE; class: baseline-diff\nbaseline mismatch in: cpl",
+   "digest_class": "baseline-diff",
+   "diff_models": [
+    "cpl"
+   ],
    "streak": 8,
    "open": true,
    "seen": 7,
    "of": 7,
+   "bless_state": {
+    "state": "overdue",
+    "date": "2026-10-22",
+    "age": 7
+   },
    "cause": {
     "type": "preexisting",
     "label": "Started before the history window",
     "group": "pm-cpu / e3sm_eamxx_v1_medres_master_gnu",
-    "why": "Failing on every report of this build since 2026-11-30 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"g++-14: fatal error: Killed signal terminated program cc1plus\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-hremap_nudged.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215316 on pm-cpu.",
+    "why": "Failing on every report of this build since 2026-11-30 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. CDash output: 155 fields differ from the baseline in 1 files.",
     "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
    }
   },
@@ -43178,7 +43338,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "next@Dec 04, 2026 - 20:00 EST..22 hours ago",
+   "range": "next@Dec 04, 2026 - 20:00 EST..Dec 06, 2026 - 20:00 EST",
    "attribution": {
     "status": "none",
     "ids": [],
@@ -43293,7 +43453,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "next@Dec 04, 2026 - 20:00 EST..22 hours ago",
+   "range": "next@Dec 04, 2026 - 20:00 EST..Dec 06, 2026 - 20:00 EST",
    "attribution": {
     "status": "none",
     "ids": [],
@@ -43441,7 +43601,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "next@Dec 04, 2026 - 20:00 EST..22 hours ago",
+   "range": "next@Dec 04, 2026 - 20:00 EST..Dec 06, 2026 - 20:00 EST",
    "attribution": {
     "status": "none",
     "ids": [],
@@ -43522,7 +43682,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "next@Dec 04, 2026 - 20:00 EST..22 hours ago",
+   "range": "next@Dec 04, 2026 - 20:00 EST..Dec 06, 2026 - 20:00 EST",
    "attribution": {
     "status": "none",
     "ids": [],
@@ -43847,7 +44007,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "next@Dec 04, 2026 - 20:00 EST..22 hours ago",
+   "range": "next@Dec 04, 2026 - 20:00 EST..Dec 06, 2026 - 20:00 EST",
    "attribution": {
     "status": "candidates",
     "ids": [
@@ -43990,7 +44150,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "next@Dec 04, 2026 - 20:00 EST..22 hours ago",
+   "range": "next@Dec 04, 2026 - 20:00 EST..Dec 06, 2026 - 20:00 EST",
    "attribution": {
     "status": "none",
     "ids": [],
@@ -44376,7 +44536,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "next@Dec 04, 2026 - 20:00 EST..22 hours ago",
+   "range": "next@Dec 04, 2026 - 20:00 EST..Dec 06, 2026 - 20:00 EST",
    "attribution": {
     "status": "none",
     "ids": [],
@@ -44457,7 +44617,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "next@Dec 04, 2026 - 20:00 EST..22 hours ago",
+   "range": "next@Dec 04, 2026 - 20:00 EST..Dec 06, 2026 - 20:00 EST",
    "attribution": {
     "status": "none",
     "ids": [],
@@ -44538,7 +44698,7 @@
     "recurrences": 0,
     "reported_before": true
    },
-   "range": "next@Dec 04, 2026 - 20:00 EST..22 hours ago",
+   "range": "next@Dec 04, 2026 - 20:00 EST..Dec 06, 2026 - 20:00 EST",
    "attribution": {
     "status": "none",
     "ids": [],
@@ -46882,12 +47042,12 @@
    ],
    "peers": [
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
@@ -49504,13 +49664,13 @@
    "peers": [
     {
      "site": "chrysalis",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
+     "day": "2026-12-02",
+     "range": "29181720712f..f2708b1eead2"
     },
     {
      "site": "chrysalis",
-     "day": "2026-12-02",
-     "range": "29181720712f..f2708b1eead2"
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
     }
    ],
    "streak": 5,
@@ -50761,12 +50921,12 @@
    ],
    "peers": [
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -51721,13 +51881,13 @@
    "peers": [
     {
      "site": "chrysalis",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
+     "day": "2026-12-02",
+     "range": "29181720712f..f2708b1eead2"
     },
     {
      "site": "chrysalis",
-     "day": "2026-12-02",
-     "range": "29181720712f..f2708b1eead2"
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
     }
    ],
    "streak": 5,
@@ -52386,6 +52546,11 @@
    ],
    "peers": [
     {
+     "site": "chrysalis",
+     "day": "2026-12-02",
+     "range": "29181720712f..f2708b1eead2"
+    },
+    {
      "site": "pm-cpu",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
@@ -52394,11 +52559,6 @@
      "site": "chrysalis",
      "day": "2026-12-04",
      "range": "fb1596f32c70..87a98836ef6c"
-    },
-    {
-     "site": "chrysalis",
-     "day": "2026-12-02",
-     "range": "29181720712f..f2708b1eead2"
     }
    ],
    "streak": 5,
@@ -58788,13 +58948,13 @@
    "peers": [
     {
      "site": "chrysalis",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
+     "day": "2026-12-01",
+     "range": "36e461d67c1d..29181720712f"
     },
     {
      "site": "chrysalis",
-     "day": "2026-12-01",
-     "range": "36e461d67c1d..29181720712f"
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
     }
    ],
    "streak": 5,
@@ -60544,6 +60704,991 @@
    }
   },
   {
+   "test": "ERP_Ln22.conusx4v1pg2_r05_oECv3.F2010-SCREAMv1-noAero.pm-cpu_gnu.eamxx-bfbhash--eamxx-L72",
+   "category": "noref",
+   "status": "Failed",
+   "details": "Completed (DIFF)",
+   "url": "https://my.cdash.org/tests/632633110",
+   "kind": "diff",
+   "kind0": "diff",
+   "build": 89,
+   "group": "Experimental",
+   "site": "pm-cpu",
+   "buildname": "e3sm_eamxx_v1_medres_master_gnu",
+   "ident": "pm-cpu | e3sm_eamxx_v1_medres_master_gnu",
+   "comps": [
+    "eamxx",
+    "elm"
+   ],
+   "machine": "pm-cpu",
+   "compiler": "gnu",
+   "suspects": [],
+   "hint": "",
+   "norm": "ERP_Ln22.conusx4v1pg2_r05_oECv3.F2010-SCREAMv1-noAero.eamxx-bfbhash--eamxx-L72",
+   "btid": 632633110,
+   "error": {
+    "class": "diff",
+    "line": "",
+    "phase": "BASELINE COMPARE",
+    "others": {},
+    "from": "log archive"
+   },
+   "timeline": "FFFFFFFF",
+   "onset": {
+    "known": false,
+    "day": "2026-11-30",
+    "good_day": "",
+    "recurrences": 0,
+    "reported_before": true
+   },
+   "range": null,
+   "attribution": null,
+   "log_path": "",
+   "missing": [],
+   "baseline": {
+    "bless_sha": "e66c1cd58a6d0f00795d1b941ebb8e114e8126d6",
+    "bless_date": "2026-11-11",
+    "bless_time": "15:48:07",
+    "fields_differing": 153,
+    "files_differing": 1
+   },
+   "baseline_notes": [
+    "153 fields differ from the baseline in 1 files",
+    "baselines last blessed 2026-11-11 at e66c1cd58a"
+   ],
+   "digest": "failed phase: BASELINE COMPARE; class: baseline-diff\nbaseline mismatch in: cpl",
+   "digest_class": "baseline-diff",
+   "diff_models": [
+    "cpl"
+   ],
+   "streak": 8,
+   "open": true,
+   "seen": 7,
+   "of": 7,
+   "bless_state": {
+    "state": "overdue",
+    "date": "2026-11-11",
+    "age": 7
+   },
+   "cause": {
+    "type": "preexisting",
+    "label": "Started before the history window",
+    "group": "pm-cpu / e3sm_eamxx_v1_medres_master_gnu",
+    "why": "Failing on every report of this build since 2026-11-30 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. CDash output: 153 fields differ from the baseline in 1 files.",
+    "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
+   }
+  },
+  {
+   "test": "ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-prod",
+   "category": "noref",
+   "status": "Failed",
+   "details": "Completed (FAIL)",
+   "url": "https://my.cdash.org/tests/632633111",
+   "kind": "timeout",
+   "kind0": "unknown",
+   "build": 89,
+   "group": "Experimental",
+   "site": "pm-cpu",
+   "buildname": "e3sm_eamxx_v1_medres_master_gnu",
+   "ident": "pm-cpu | e3sm_eamxx_v1_medres_master_gnu",
+   "comps": [
+    "eamxx",
+    "elm"
+   ],
+   "machine": "pm-cpu",
+   "compiler": "gnu",
+   "suspects": [],
+   "hint": "",
+   "norm": "ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.eamxx-output-prod",
+   "btid": 632633111,
+   "error": {
+    "class": "timeout",
+    "line": "[2026-12-07T04:06:04.226] error: *** STEP 62736181.1 ON nid005358 CANCELLED AT 2026-12-07T04:06:04 DUE TO TIME LIMIT *** | srun: Job step aborted: Waiting up to 32 seconds for job step to finish.",
+    "phase": "RUN",
+    "others": {
+     "run": "2026-12-06 20:06:04: ERROR: RUN FAIL: Command 'srun --label -n 256 -N 2 --kill-on-bad-exit -c 2 --cpu-bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-prod.C.JMasterEamxx_v1_medres20"
+    },
+    "from": "log archive"
+   },
+   "timeline": "FFFFFFFF",
+   "onset": {
+    "known": false,
+    "day": "2026-11-30",
+    "good_day": "",
+    "recurrences": 0,
+    "reported_before": true
+   },
+   "range": null,
+   "attribution": null,
+   "log_path": "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-prod.C.JMasterEamxx_v1_medres20261205_214824/run/e3sm.log.62736181.261206-195534",
+   "missing": [],
+   "baseline": {},
+   "baseline_notes": [],
+   "digest": "failed phase: RUN; class: time-limit\n[TestStatus.log] ERROR: RUN FAIL: command 'srun ...' failed\n[e3sm.log.62736181.261206-195534:505] [2026-12-07T04:06:04.226] error: *** STEP 62736181.1 ON nid005358 CANCELLED AT 2026-12-07T04:06:04 DUE TO TIME LIMIT *** | srun: Job step aborted: Waiting up to 32 seconds for job step to finish.\n  (1 follow-on abort/kill lines from other ranks omitted)\natmosphere reached: atmosphere step 400 (model time 0001-01-09 08:00:00)\nlast model date in cpl.log: 00010109",
+   "digest_class": "time-limit",
+   "diff_models": [],
+   "streak": 8,
+   "open": true,
+   "seen": 7,
+   "of": 7,
+   "cause": {
+    "type": "preexisting",
+    "label": "Started before the history window",
+    "group": "pm-cpu / e3sm_eamxx_v1_medres_master_gnu",
+    "why": "Failing on every report of this build since 2026-11-30 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"[2026-12-07T04:06:04.226] error: *** STEP 62736181.1 ON nid005358 CANCELLED AT 2026-12-07T04:06:04 DUE TO TIME LIMIT *** | srun: Job step aborted: Waiting up to 32 seconds for job step to finish.\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-prod.C.JMasterEamxx_v1_medres20261205_214824/run/e3sm.log.62736181.261206-195534 on pm-cpu.",
+    "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
+   }
+  },
+  {
+   "test": "ERS_Ln22.ne30_ne30.F2010-SCREAMv1.pm-cpu_gnu.eamxx-internal_diagnostics_level--eamxx-output-preset-3",
+   "category": "noref",
+   "status": "Failed",
+   "details": "Completed (FAIL)",
+   "url": "https://my.cdash.org/tests/632633112",
+   "kind": "build",
+   "kind0": "unknown",
+   "build": 89,
+   "group": "Experimental",
+   "site": "pm-cpu",
+   "buildname": "e3sm_eamxx_v1_medres_master_gnu",
+   "ident": "pm-cpu | e3sm_eamxx_v1_medres_master_gnu",
+   "comps": [
+    "eamxx",
+    "elm"
+   ],
+   "machine": "pm-cpu",
+   "compiler": "gnu",
+   "suspects": [],
+   "hint": "",
+   "norm": "ERS_Ln22.ne30_ne30.F2010-SCREAMv1.eamxx-internal_diagnostics_level--eamxx-output-preset-3",
+   "btid": 632633112,
+   "error": {
+    "class": "resource",
+    "line": "g++-14: fatal error: Killed signal terminated program cc1plus",
+    "phase": "MODEL_BUILD",
+    "others": {
+     "run": "2026-12-05 22:05:36: ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ln22.ne30_ne30.F2010-SCREAMv1.pm-cpu_gnu.eamxx-internal_diagnostics_level--eamxx-output-preset-3.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bld"
+    },
+    "from": "log archive"
+   },
+   "timeline": "FFFFFFFF",
+   "onset": {
+    "known": false,
+    "day": "2026-11-30",
+    "good_day": "",
+    "recurrences": 0,
+    "reported_before": true
+   },
+   "range": null,
+   "attribution": null,
+   "log_path": "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ln22.ne30_ne30.F2010-SCREAMv1.pm-cpu_gnu.eamxx-internal_diagnostics_level--eamxx-output-preset-3.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215316",
+   "missing": [],
+   "baseline": {},
+   "baseline_notes": [],
+   "digest": "failed phase: MODEL_BUILD; class: compiler-killed\n[TestStatus.log] ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ln22.ne30_ne30.F2010-SCREAMv1.pm-cpu_gnu.eamxx-internal_diagnostics_level--eamxx-output-preset-3.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215316\n[e3sm.bldlog.261205-215316] FAILED [code=1] eamxx/src/share/field/CMakeFiles/eamxx_field.dir/field_sync.cpp.o\n    g++-14: fatal error: Killed signal terminated program cc1plus\n    compilation terminated.",
+   "digest_class": "compiler-killed",
+   "diff_models": [],
+   "streak": 8,
+   "open": true,
+   "seen": 7,
+   "of": 7,
+   "cause": {
+    "type": "preexisting",
+    "label": "Started before the history window",
+    "group": "pm-cpu / e3sm_eamxx_v1_medres_master_gnu",
+    "why": "Failing on every report of this build since 2026-11-30 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"g++-14: fatal error: Killed signal terminated program cc1plus\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ln22.ne30_ne30.F2010-SCREAMv1.pm-cpu_gnu.eamxx-internal_diagnostics_level--eamxx-output-preset-3.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215316 on pm-cpu.",
+    "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
+   }
+  },
+  {
+   "test": "ERS_Ln22.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-preset-4",
+   "category": "noref",
+   "status": "Failed",
+   "details": "Completed (FAIL)",
+   "url": "https://my.cdash.org/tests/632633113",
+   "kind": "build",
+   "kind0": "unknown",
+   "build": 89,
+   "group": "Experimental",
+   "site": "pm-cpu",
+   "buildname": "e3sm_eamxx_v1_medres_master_gnu",
+   "ident": "pm-cpu | e3sm_eamxx_v1_medres_master_gnu",
+   "comps": [
+    "eamxx",
+    "elm"
+   ],
+   "machine": "pm-cpu",
+   "compiler": "gnu",
+   "suspects": [],
+   "hint": "",
+   "norm": "ERS_Ln22.ne30pg2_ne30pg2.F2010-SCREAMv1.eamxx-output-preset-4",
+   "btid": 632633113,
+   "error": {
+    "class": "resource",
+    "line": "g++-14: fatal error: Killed signal terminated program cc1plus",
+    "phase": "MODEL_BUILD",
+    "others": {
+     "run": "2026-12-05 22:05:37: ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ln22.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-preset-4.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215317"
+    },
+    "from": "log archive"
+   },
+   "timeline": "FFFFFFFF",
+   "onset": {
+    "known": false,
+    "day": "2026-11-30",
+    "good_day": "",
+    "recurrences": 0,
+    "reported_before": true
+   },
+   "range": null,
+   "attribution": null,
+   "log_path": "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ln22.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-preset-4.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215317",
+   "missing": [],
+   "baseline": {},
+   "baseline_notes": [],
+   "digest": "failed phase: MODEL_BUILD; class: compiler-killed\n[TestStatus.log] ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ln22.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-preset-4.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215317\n[e3sm.bldlog.261205-215317] FAILED [code=1] eamxx/src/share/field/CMakeFiles/eamxx_field.dir/field_sync.cpp.o\n    g++-14: fatal error: Killed signal terminated program cc1plus\n    compilation terminated.",
+   "digest_class": "compiler-killed",
+   "diff_models": [],
+   "streak": 8,
+   "open": true,
+   "seen": 7,
+   "of": 7,
+   "cause": {
+    "type": "preexisting",
+    "label": "Started before the history window",
+    "group": "pm-cpu / e3sm_eamxx_v1_medres_master_gnu",
+    "why": "Failing on every report of this build since 2026-11-30 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"g++-14: fatal error: Killed signal terminated program cc1plus\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ln22.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-preset-4.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215317 on pm-cpu.",
+    "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
+   }
+  },
+  {
+   "test": "ERS_Ln90.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-sl_nsubstep2",
+   "category": "noref",
+   "status": "Failed",
+   "details": "Completed (FAIL)",
+   "url": "https://my.cdash.org/tests/632633114",
+   "kind": "build",
+   "kind0": "unknown",
+   "build": 89,
+   "group": "Experimental",
+   "site": "pm-cpu",
+   "buildname": "e3sm_eamxx_v1_medres_master_gnu",
+   "ident": "pm-cpu | e3sm_eamxx_v1_medres_master_gnu",
+   "comps": [
+    "eamxx",
+    "elm"
+   ],
+   "machine": "pm-cpu",
+   "compiler": "gnu",
+   "suspects": [],
+   "hint": "",
+   "norm": "ERS_Ln90.ne30pg2_ne30pg2.F2010-SCREAMv1.eamxx-sl_nsubstep2",
+   "btid": 632633114,
+   "error": {
+    "class": "resource",
+    "line": "g++-14: fatal error: Killed signal terminated program cc1plus",
+    "phase": "MODEL_BUILD",
+    "others": {
+     "run": "2026-12-05 22:05:36: ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ln90.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-sl_nsubstep2.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215317"
+    },
+    "from": "log archive"
+   },
+   "timeline": "FFFFFFFF",
+   "onset": {
+    "known": false,
+    "day": "2026-11-30",
+    "good_day": "",
+    "recurrences": 0,
+    "reported_before": true
+   },
+   "range": null,
+   "attribution": null,
+   "log_path": "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ln90.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-sl_nsubstep2.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215317",
+   "missing": [],
+   "baseline": {},
+   "baseline_notes": [],
+   "digest": "failed phase: MODEL_BUILD; class: compiler-killed\n[TestStatus.log] ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ln90.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-sl_nsubstep2.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215317\n[e3sm.bldlog.261205-215317] FAILED [code=1] eamxx/src/share/field/CMakeFiles/eamxx_field.dir/field_sync.cpp.o\n    g++-14: fatal error: Killed signal terminated program cc1plus\n    compilation terminated.",
+   "digest_class": "compiler-killed",
+   "diff_models": [],
+   "streak": 8,
+   "open": true,
+   "seen": 7,
+   "of": 7,
+   "cause": {
+    "type": "preexisting",
+    "label": "Started before the history window",
+    "group": "pm-cpu / e3sm_eamxx_v1_medres_master_gnu",
+    "why": "Failing on every report of this build since 2026-11-30 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"g++-14: fatal error: Killed signal terminated program cc1plus\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ln90.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-sl_nsubstep2.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215317 on pm-cpu.",
+    "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
+   }
+  },
+  {
+   "test": "ERS_Ln90.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-small_kernels--eamxx-output-preset-5",
+   "category": "noref",
+   "status": "Failed",
+   "details": "Completed (DIFF)",
+   "url": "https://my.cdash.org/tests/632633115",
+   "kind": "diff",
+   "kind0": "diff",
+   "build": 89,
+   "group": "Experimental",
+   "site": "pm-cpu",
+   "buildname": "e3sm_eamxx_v1_medres_master_gnu",
+   "ident": "pm-cpu | e3sm_eamxx_v1_medres_master_gnu",
+   "comps": [
+    "eamxx",
+    "elm"
+   ],
+   "machine": "pm-cpu",
+   "compiler": "gnu",
+   "suspects": [],
+   "hint": "",
+   "norm": "ERS_Ln90.ne30pg2_ne30pg2.F2010-SCREAMv1.eamxx-small_kernels--eamxx-output-preset-5",
+   "btid": 632633115,
+   "error": {
+    "class": "diff",
+    "line": "",
+    "phase": "BASELINE COMPARE",
+    "others": {},
+    "from": "log archive"
+   },
+   "timeline": "FFFFFFFF",
+   "onset": {
+    "known": false,
+    "day": "2026-11-30",
+    "good_day": "",
+    "recurrences": 0,
+    "reported_before": true
+   },
+   "range": null,
+   "attribution": null,
+   "log_path": "",
+   "missing": [],
+   "baseline": {
+    "bless_sha": "0f3298812afb5761a3fb24a4bfe4eebdd28bec93",
+    "bless_date": "2026-10-27",
+    "bless_time": "09:38:12",
+    "fields_differing": 172,
+    "files_differing": 3
+   },
+   "baseline_notes": [
+    "172 fields differ from the baseline in 3 files",
+    "baselines last blessed 2026-10-27 at 0f3298812a"
+   ],
+   "digest": "failed phase: BASELINE COMPARE; class: baseline-diff\nbaseline mismatch in: scream, cpl",
+   "digest_class": "baseline-diff",
+   "diff_models": [
+    "scream",
+    "cpl"
+   ],
+   "streak": 8,
+   "open": true,
+   "seen": 7,
+   "of": 7,
+   "bless_state": {
+    "state": "overdue",
+    "date": "2026-10-27",
+    "age": 7
+   },
+   "cause": {
+    "type": "preexisting",
+    "label": "Started before the history window",
+    "group": "pm-cpu / e3sm_eamxx_v1_medres_master_gnu",
+    "why": "Failing on every report of this build since 2026-11-30 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. CDash output: 172 fields differ from the baseline in 3 files.",
+    "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
+   }
+  },
+  {
+   "test": "ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.pm-cpu_gnu.eamxx-dpxx-comble",
+   "category": "noref",
+   "status": "Failed",
+   "details": "Completed (DIFF)",
+   "url": "https://my.cdash.org/tests/632633116",
+   "kind": "diff",
+   "kind0": "diff",
+   "build": 89,
+   "group": "Experimental",
+   "site": "pm-cpu",
+   "buildname": "e3sm_eamxx_v1_medres_master_gnu",
+   "ident": "pm-cpu | e3sm_eamxx_v1_medres_master_gnu",
+   "comps": [
+    "eamxx",
+    "elm"
+   ],
+   "machine": "pm-cpu",
+   "compiler": "gnu",
+   "suspects": [],
+   "hint": "",
+   "norm": "ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.eamxx-dpxx-comble",
+   "btid": 632633116,
+   "error": {
+    "class": "diff",
+    "line": "",
+    "phase": "BASELINE COMPARE",
+    "others": {},
+    "from": "log archive"
+   },
+   "timeline": "FFFFFFFF",
+   "onset": {
+    "known": false,
+    "day": "2026-11-30",
+    "good_day": "",
+    "recurrences": 0,
+    "reported_before": true
+   },
+   "range": null,
+   "attribution": null,
+   "log_path": "",
+   "missing": [],
+   "baseline": {
+    "bless_sha": "d490921906384a82c0c9e17272c91044eb7e2e1a",
+    "bless_date": "2026-10-22",
+    "bless_time": "14:03:53",
+    "fields_differing": 71,
+    "files_differing": 1
+   },
+   "baseline_notes": [
+    "71 fields differ from the baseline in 1 files",
+    "baselines last blessed 2026-10-22 at d490921906"
+   ],
+   "digest": "failed phase: BASELINE COMPARE; class: baseline-diff\nbaseline mismatch in: cpl",
+   "digest_class": "baseline-diff",
+   "diff_models": [
+    "cpl"
+   ],
+   "streak": 8,
+   "open": true,
+   "seen": 7,
+   "of": 7,
+   "bless_state": {
+    "state": "overdue",
+    "date": "2026-10-22",
+    "age": 7
+   },
+   "cause": {
+    "type": "preexisting",
+    "label": "Started before the history window",
+    "group": "pm-cpu / e3sm_eamxx_v1_medres_master_gnu",
+    "why": "Failing on every report of this build since 2026-11-30 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. CDash output: 71 fields differ from the baseline in 1 files.",
+    "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
+   }
+  },
+  {
+   "test": "ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.pm-cpu_gnu.eamxx-dpxx-dycomsrf01",
+   "category": "noref",
+   "status": "Failed",
+   "details": "Completed (FAIL)",
+   "url": "https://my.cdash.org/tests/632633117",
+   "kind": "build",
+   "kind0": "unknown",
+   "build": 89,
+   "group": "Experimental",
+   "site": "pm-cpu",
+   "buildname": "e3sm_eamxx_v1_medres_master_gnu",
+   "ident": "pm-cpu | e3sm_eamxx_v1_medres_master_gnu",
+   "comps": [
+    "eamxx",
+    "elm"
+   ],
+   "machine": "pm-cpu",
+   "compiler": "gnu",
+   "suspects": [],
+   "hint": "",
+   "norm": "ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.eamxx-dpxx-dycomsrf01",
+   "btid": 632633117,
+   "error": {
+    "class": "resource",
+    "line": "g++-14: fatal error: Killed signal terminated program cc1plus",
+    "phase": "MODEL_BUILD",
+    "others": {
+     "run": "2026-12-05 22:05:38: ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.pm-cpu_gnu.eamxx-dpxx-dycomsrf01.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215317"
+    },
+    "from": "log archive"
+   },
+   "timeline": "FFFFFFFF",
+   "onset": {
+    "known": false,
+    "day": "2026-11-30",
+    "good_day": "",
+    "recurrences": 0,
+    "reported_before": true
+   },
+   "range": null,
+   "attribution": null,
+   "log_path": "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.pm-cpu_gnu.eamxx-dpxx-dycomsrf01.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215317",
+   "missing": [],
+   "baseline": {},
+   "baseline_notes": [],
+   "digest": "failed phase: MODEL_BUILD; class: compiler-killed\n[TestStatus.log] ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.pm-cpu_gnu.eamxx-dpxx-dycomsrf01.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215317\n[e3sm.bldlog.261205-215317] FAILED [code=1] eamxx/src/share/field/CMakeFiles/eamxx_field.dir/field_sync.cpp.o\n    g++-14: fatal error: Killed signal terminated program cc1plus\n    compilation terminated.",
+   "digest_class": "compiler-killed",
+   "diff_models": [],
+   "streak": 8,
+   "open": true,
+   "seen": 7,
+   "of": 7,
+   "cause": {
+    "type": "preexisting",
+    "label": "Started before the history window",
+    "group": "pm-cpu / e3sm_eamxx_v1_medres_master_gnu",
+    "why": "Failing on every report of this build since 2026-11-30 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"g++-14: fatal error: Killed signal terminated program cc1plus\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.pm-cpu_gnu.eamxx-dpxx-dycomsrf01.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215317 on pm-cpu.",
+    "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
+   }
+  },
+  {
+   "test": "ERS_P16_Ln22.ne30pg2_ne30pg2.FRCE-SCREAMv1-DP.pm-cpu_gnu",
+   "category": "noref",
+   "status": "Failed",
+   "details": "Completed (FAIL)",
+   "url": "https://my.cdash.org/tests/632633118",
+   "kind": "build",
+   "kind0": "unknown",
+   "build": 89,
+   "group": "Experimental",
+   "site": "pm-cpu",
+   "buildname": "e3sm_eamxx_v1_medres_master_gnu",
+   "ident": "pm-cpu | e3sm_eamxx_v1_medres_master_gnu",
+   "comps": [
+    "eamxx",
+    "elm"
+   ],
+   "machine": "pm-cpu",
+   "compiler": "gnu",
+   "suspects": [],
+   "hint": "",
+   "norm": "ERS_P16_Ln22.ne30pg2_ne30pg2.FRCE-SCREAMv1-DP",
+   "btid": 632633118,
+   "error": {
+    "class": "resource",
+    "line": "g++-14: fatal error: Killed signal terminated program cc1plus",
+    "phase": "MODEL_BUILD",
+    "others": {
+     "run": "2026-12-05 22:05:37: ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_P16_Ln22.ne30pg2_ne30pg2.FRCE-SCREAMv1-DP.pm-cpu_gnu.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215318"
+    },
+    "from": "log archive"
+   },
+   "timeline": "FFFFFFFF",
+   "onset": {
+    "known": false,
+    "day": "2026-11-30",
+    "good_day": "",
+    "recurrences": 0,
+    "reported_before": true
+   },
+   "range": null,
+   "attribution": null,
+   "log_path": "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_P16_Ln22.ne30pg2_ne30pg2.FRCE-SCREAMv1-DP.pm-cpu_gnu.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215318",
+   "missing": [],
+   "baseline": {},
+   "baseline_notes": [],
+   "digest": "failed phase: MODEL_BUILD; class: compiler-killed\n[TestStatus.log] ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_P16_Ln22.ne30pg2_ne30pg2.FRCE-SCREAMv1-DP.pm-cpu_gnu.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215318\n[e3sm.bldlog.261205-215318] FAILED [code=1] eamxx/src/share/field/CMakeFiles/eamxx_field.dir/eti/field_get_strided_view_double_device.cpp.o\n    g++-14: fatal error: Killed signal terminated program cc1plus\n    compilation terminated.\n[e3sm.bldlog.261205-215318] FAILED [code=1] eamxx/src/share/field/CMakeFiles/eamxx_field.dir/field_sync.cpp.o\n    g++-14: fatal error: Killed signal terminated program cc1plus\n    compilation terminated.",
+   "digest_class": "compiler-killed",
+   "diff_models": [],
+   "streak": 8,
+   "open": true,
+   "seen": 7,
+   "of": 7,
+   "cause": {
+    "type": "preexisting",
+    "label": "Started before the history window",
+    "group": "pm-cpu / e3sm_eamxx_v1_medres_master_gnu",
+    "why": "Failing on every report of this build since 2026-11-30 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"g++-14: fatal error: Killed signal terminated program cc1plus\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_P16_Ln22.ne30pg2_ne30pg2.FRCE-SCREAMv1-DP.pm-cpu_gnu.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215318 on pm-cpu.",
+    "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
+   }
+  },
+  {
+   "test": "ERS_P16x1_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.pm-cpu_gnu.eamxx-dpxx-arm97",
+   "category": "noref",
+   "status": "Failed",
+   "details": "Completed (DIFF)",
+   "url": "https://my.cdash.org/tests/632633119",
+   "kind": "diff",
+   "kind0": "diff",
+   "build": 89,
+   "group": "Experimental",
+   "site": "pm-cpu",
+   "buildname": "e3sm_eamxx_v1_medres_master_gnu",
+   "ident": "pm-cpu | e3sm_eamxx_v1_medres_master_gnu",
+   "comps": [
+    "eamxx",
+    "elm"
+   ],
+   "machine": "pm-cpu",
+   "compiler": "gnu",
+   "suspects": [],
+   "hint": "",
+   "norm": "ERS_P16x1_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.eamxx-dpxx-arm97",
+   "btid": 632633119,
+   "error": {
+    "class": "diff",
+    "line": "",
+    "phase": "BASELINE COMPARE",
+    "others": {},
+    "from": "log archive"
+   },
+   "timeline": "FFFFFFFF",
+   "onset": {
+    "known": false,
+    "day": "2026-11-30",
+    "good_day": "",
+    "recurrences": 0,
+    "reported_before": true
+   },
+   "range": null,
+   "attribution": null,
+   "log_path": "",
+   "missing": [],
+   "baseline": {
+    "bless_sha": "d490921906384a82c0c9e17272c91044eb7e2e1a",
+    "bless_date": "2026-10-22",
+    "bless_time": "14:03:54",
+    "fields_differing": 75,
+    "files_differing": 1
+   },
+   "baseline_notes": [
+    "75 fields differ from the baseline in 1 files",
+    "baselines last blessed 2026-10-22 at d490921906"
+   ],
+   "digest": "failed phase: BASELINE COMPARE; class: baseline-diff\nbaseline mismatch in: cpl",
+   "digest_class": "baseline-diff",
+   "diff_models": [
+    "cpl"
+   ],
+   "streak": 8,
+   "open": true,
+   "seen": 7,
+   "of": 7,
+   "bless_state": {
+    "state": "overdue",
+    "date": "2026-10-22",
+    "age": 7
+   },
+   "cause": {
+    "type": "preexisting",
+    "label": "Started before the history window",
+    "group": "pm-cpu / e3sm_eamxx_v1_medres_master_gnu",
+    "why": "Failing on every report of this build since 2026-11-30 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. CDash output: 75 fields differ from the baseline in 1 files.",
+    "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
+   }
+  },
+  {
+   "test": "PEM_Ln90.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-spa_remap",
+   "category": "noref",
+   "status": "Failed",
+   "details": "Completed (DIFF)",
+   "url": "https://my.cdash.org/tests/632633120",
+   "kind": "diff",
+   "kind0": "diff",
+   "build": 89,
+   "group": "Experimental",
+   "site": "pm-cpu",
+   "buildname": "e3sm_eamxx_v1_medres_master_gnu",
+   "ident": "pm-cpu | e3sm_eamxx_v1_medres_master_gnu",
+   "comps": [
+    "eamxx",
+    "elm"
+   ],
+   "machine": "pm-cpu",
+   "compiler": "gnu",
+   "suspects": [],
+   "hint": "",
+   "norm": "PEM_Ln90.ne30pg2_ne30pg2.F2010-SCREAMv1.eamxx-spa_remap",
+   "btid": 632633120,
+   "error": {
+    "class": "diff",
+    "line": "",
+    "phase": "BASELINE COMPARE",
+    "others": {},
+    "from": "log archive"
+   },
+   "timeline": "FFFFFFFF",
+   "onset": {
+    "known": false,
+    "day": "2026-11-30",
+    "good_day": "",
+    "recurrences": 0,
+    "reported_before": true
+   },
+   "range": null,
+   "attribution": null,
+   "log_path": "",
+   "missing": [],
+   "baseline": {
+    "bless_sha": "e66c1cd58a6d0f00795d1b941ebb8e114e8126d6",
+    "bless_date": "2026-11-11",
+    "bless_time": "15:48:08",
+    "fields_differing": 155,
+    "files_differing": 1
+   },
+   "baseline_notes": [
+    "155 fields differ from the baseline in 1 files",
+    "baselines last blessed 2026-11-11 at e66c1cd58a"
+   ],
+   "digest": "failed phase: BASELINE COMPARE; class: baseline-diff\nbaseline mismatch in: cpl",
+   "digest_class": "baseline-diff",
+   "diff_models": [
+    "cpl"
+   ],
+   "streak": 8,
+   "open": true,
+   "seen": 7,
+   "of": 7,
+   "bless_state": {
+    "state": "overdue",
+    "date": "2026-11-11",
+    "age": 7
+   },
+   "cause": {
+    "type": "preexisting",
+    "label": "Started before the history window",
+    "group": "pm-cpu / e3sm_eamxx_v1_medres_master_gnu",
+    "why": "Failing on every report of this build since 2026-11-30 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. CDash output: 155 fields differ from the baseline in 1 files.",
+    "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
+   }
+  },
+  {
+   "test": "REP_Ld5.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-preset-6",
+   "category": "noref",
+   "status": "Failed",
+   "details": "Completed (FAIL)",
+   "url": "https://my.cdash.org/tests/632633121",
+   "kind": "timeout",
+   "kind0": "unknown",
+   "build": 89,
+   "group": "Experimental",
+   "site": "pm-cpu",
+   "buildname": "e3sm_eamxx_v1_medres_master_gnu",
+   "ident": "pm-cpu | e3sm_eamxx_v1_medres_master_gnu",
+   "comps": [
+    "eamxx",
+    "elm"
+   ],
+   "machine": "pm-cpu",
+   "compiler": "gnu",
+   "suspects": [],
+   "hint": "",
+   "norm": "REP_Ld5.ne30pg2_ne30pg2.F2010-SCREAMv1.eamxx-output-preset-6",
+   "btid": 632633121,
+   "error": {
+    "class": "timeout",
+    "line": "[2026-12-07T02:04:21.015] error: *** STEP 62736179.1 ON nid004474 CANCELLED AT 2026-12-07T02:04:21 DUE TO TIME LIMIT *** | srun: Job step aborted: Waiting up to 32 seconds for job step to finish.",
+    "phase": "RUN",
+    "others": {
+     "run": "2026-12-06 18:04:21: ERROR: RUN FAIL: Command 'srun --label -n 256 -N 2 --kill-on-bad-exit -c 2 --cpu-bind=cores -m plane=128 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/REP_Ld5.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-preset-6.C.JMasterEamxx_v1_"
+    },
+    "from": "log archive"
+   },
+   "timeline": "FFFFFFFF",
+   "onset": {
+    "known": false,
+    "day": "2026-11-30",
+    "good_day": "",
+    "recurrences": 0,
+    "reported_before": true
+   },
+   "range": null,
+   "attribution": null,
+   "log_path": "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/REP_Ld5.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-preset-6.C.JMasterEamxx_v1_medres20261205_214824/run/case2run/e3sm.log.62736179.261206-175540",
+   "missing": [],
+   "baseline": {},
+   "baseline_notes": [],
+   "digest": "failed phase: RUN; class: time-limit\n[TestStatus.log] ERROR: RUN FAIL: command 'srun ...' failed\n[e3sm.log.62736179.261206-175540:478] [2026-12-07T02:04:21.015] error: *** STEP 62736179.1 ON nid004474 CANCELLED AT 2026-12-07T02:04:21 DUE TO TIME LIMIT *** | srun: Job step aborted: Waiting up to 32 seconds for job step to finish.\n  (1 follow-on abort/kill lines from other ranks omitted)\natmosphere reached: atmosphere step 99 (model time 0001-01-03 01:30:00)\nlast model date in cpl.log: 00010103",
+   "digest_class": "time-limit",
+   "diff_models": [],
+   "streak": 8,
+   "open": true,
+   "seen": 7,
+   "of": 7,
+   "cause": {
+    "type": "preexisting",
+    "label": "Started before the history window",
+    "group": "pm-cpu / e3sm_eamxx_v1_medres_master_gnu",
+    "why": "Failing on every report of this build since 2026-11-30 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"[2026-12-07T02:04:21.015] error: *** STEP 62736179.1 ON nid004474 CANCELLED AT 2026-12-07T02:04:21 DUE TO TIME LIMIT *** | srun: Job step aborted: Waiting up to 32 seconds for job step to finish.\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/REP_Ld5.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-preset-6.C.JMasterEamxx_v1_medres20261205_214824/run/case2run/e3sm.log.62736179.261206-175540 on pm-cpu.",
+    "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
+   }
+  },
+  {
+   "test": "SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.pm-cpu_gnu",
+   "category": "noref",
+   "status": "Failed",
+   "details": "Completed (DIFF)",
+   "url": "https://my.cdash.org/tests/632633122",
+   "kind": "diff",
+   "kind0": "diff",
+   "build": 89,
+   "group": "Experimental",
+   "site": "pm-cpu",
+   "buildname": "e3sm_eamxx_v1_medres_master_gnu",
+   "ident": "pm-cpu | e3sm_eamxx_v1_medres_master_gnu",
+   "comps": [
+    "driver",
+    "eam",
+    "eamxx",
+    "elm",
+    "mosart",
+    "mpas-ocean",
+    "mpas-seaice"
+   ],
+   "machine": "pm-cpu",
+   "compiler": "gnu",
+   "suspects": [],
+   "hint": "",
+   "norm": "SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010",
+   "btid": 632633122,
+   "error": {
+    "class": "diff",
+    "line": "",
+    "phase": "BASELINE COMPARE",
+    "others": {},
+    "from": "log archive"
+   },
+   "timeline": "FFFFFFFF",
+   "onset": {
+    "known": false,
+    "day": "2026-11-30",
+    "good_day": "",
+    "recurrences": 0,
+    "reported_before": true
+   },
+   "range": null,
+   "attribution": null,
+   "log_path": "",
+   "missing": [],
+   "baseline": {
+    "bless_sha": "d490921906384a82c0c9e17272c91044eb7e2e1a",
+    "bless_date": "2026-10-22",
+    "bless_time": "14:03:51",
+    "namelists": {
+     "mpaso_in": [
+      {
+       "var": "config_frazil_heat_of_fusion",
+       "how": "removed"
+      },
+      {
+       "var": "config_frazil_ice_density",
+       "how": "removed"
+      },
+      {
+       "var": "config_frazil_sea_ice_reference_salinity",
+       "how": "removed"
+      },
+      {
+       "var": "config_specific_heat_sea_water",
+       "how": "removed"
+      },
+      {
+       "var": "config_land_ice_rho_ocean",
+       "how": "removed"
+      },
+      {
+       "var": "config_use_land_ice_pressure",
+       "how": "added"
+      },
+      {
+       "var": "config_land_ice_flux_cp_ice",
+       "how": "removed"
+      },
+      {
+       "var": "config_land_ice_flux_rho_ice",
+       "how": "removed"
+      },
+      {
+       "var": "ocean_constants",
+       "how": "removed"
+      }
+     ]
+    },
+    "fields_differing": 242,
+    "files_differing": 1
+   },
+   "baseline_notes": [
+    "242 fields differ from the baseline in 1 files",
+    "namelist mpaso_in differs from the baseline: config_frazil_heat_of_fusion (removed), config_frazil_ice_density (removed), config_frazil_sea_ice_reference_salinity (removed), config_specific_heat_sea_water (removed), config_land_ice_rho_ocean (removed), config_use_land_ice_pressure (added), config_land_ice_flux_cp_ice (removed), config_land_ice_flux_rho_ice (removed) ...",
+    "baselines last blessed 2026-10-22 at d490921906"
+   ],
+   "digest": "failed phase: BASELINE COMPARE; class: baseline-diff\nbaseline mismatch in: cpl",
+   "digest_class": "baseline-diff",
+   "diff_models": [
+    "cpl"
+   ],
+   "streak": 8,
+   "open": true,
+   "seen": 7,
+   "of": 7,
+   "bless_state": {
+    "state": "overdue",
+    "date": "2026-10-22",
+    "age": 7
+   },
+   "cause": {
+    "type": "preexisting",
+    "label": "Started before the history window",
+    "group": "pm-cpu / e3sm_eamxx_v1_medres_master_gnu",
+    "why": "Failing on every report of this build since 2026-11-30 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. CDash output: 242 fields differ from the baseline in 1 files; namelist mpaso_in differs from the baseline: config_frazil_heat_of_fusion (removed), config_frazil_ice_density (removed), config_frazil_sea_ice_reference_salinity (removed), config_specific_heat_sea_water (removed), config_land_ice_rho_ocean (removed), config_use_land_ice_pressure (added), config_land_ice_flux_cp_ice (removed), config_land_ice_flux_rho_ice (removed) ....",
+    "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
+   }
+  },
+  {
+   "test": "SMS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-hremap_nudged",
+   "category": "noref",
+   "status": "Failed",
+   "details": "Completed (FAIL)",
+   "url": "https://my.cdash.org/tests/632633123",
+   "kind": "build",
+   "kind0": "unknown",
+   "build": 89,
+   "group": "Experimental",
+   "site": "pm-cpu",
+   "buildname": "e3sm_eamxx_v1_medres_master_gnu",
+   "ident": "pm-cpu | e3sm_eamxx_v1_medres_master_gnu",
+   "comps": [
+    "eamxx",
+    "elm"
+   ],
+   "machine": "pm-cpu",
+   "compiler": "gnu",
+   "suspects": [],
+   "hint": "",
+   "norm": "SMS.ne30pg2_ne30pg2.F2010-SCREAMv1.eamxx-hremap_nudged",
+   "btid": 632633123,
+   "error": {
+    "class": "resource",
+    "line": "g++-14: fatal error: Killed signal terminated program cc1plus",
+    "phase": "MODEL_BUILD",
+    "others": {
+     "run": "2026-12-05 22:05:35: ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-hremap_nudged.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215316"
+    },
+    "from": "log archive"
+   },
+   "timeline": "FFFFFFFF",
+   "onset": {
+    "known": false,
+    "day": "2026-11-30",
+    "good_day": "",
+    "recurrences": 0,
+    "reported_before": true
+   },
+   "range": null,
+   "attribution": null,
+   "log_path": "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-hremap_nudged.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215316",
+   "missing": [],
+   "baseline": {},
+   "baseline_notes": [],
+   "digest": "failed phase: MODEL_BUILD; class: compiler-killed\n[TestStatus.log] ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-hremap_nudged.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215316\n[e3sm.bldlog.261205-215316] FAILED [code=1] eamxx/src/share/field/CMakeFiles/eamxx_field.dir/field_sync.cpp.o\n    g++-14: fatal error: Killed signal terminated program cc1plus\n    compilation terminated.",
+   "digest_class": "compiler-killed",
+   "diff_models": [],
+   "streak": 8,
+   "open": true,
+   "seen": 7,
+   "of": 7,
+   "cause": {
+    "type": "preexisting",
+    "label": "Started before the history window",
+    "group": "pm-cpu / e3sm_eamxx_v1_medres_master_gnu",
+    "why": "Failing on every report of this build since 2026-11-30 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"g++-14: fatal error: Killed signal terminated program cc1plus\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-hremap_nudged.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215316 on pm-cpu.",
+    "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then."
+   }
+  },
+  {
    "test": "ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.allactive-pioroot1",
    "category": "noref",
    "status": "Failed",
@@ -60551,7 +61696,7 @@
    "url": "https://my.cdash.org/tests/632565448",
    "kind": "diff",
    "kind0": "diff",
-   "build": 89,
+   "build": 90,
    "group": "Experimental",
    "site": "pm-cpu",
    "buildname": "e3sm_integration_next_intel",
@@ -60686,7 +61831,7 @@
    "url": "https://my.cdash.org/tests/632565498",
    "kind": "run",
    "kind0": "unknown",
-   "build": 89,
+   "build": 90,
    "group": "Experimental",
    "site": "pm-cpu",
    "buildname": "e3sm_integration_next_intel",
@@ -60747,7 +61892,7 @@
    "url": "https://my.cdash.org/tests/632565499",
    "kind": "run",
    "kind0": "unknown",
-   "build": 89,
+   "build": 90,
    "group": "Experimental",
    "site": "pm-cpu",
    "buildname": "e3sm_integration_next_intel",
@@ -60808,7 +61953,7 @@
    "url": "https://my.cdash.org/tests/632565523",
    "kind": "build",
    "kind0": "unknown",
-   "build": 89,
+   "build": 90,
    "group": "Experimental",
    "site": "pm-cpu",
    "buildname": "e3sm_integration_next_intel",
@@ -60868,7 +62013,7 @@
    "url": "https://my.cdash.org/tests/632565576",
    "kind": "run",
    "kind0": "unknown",
-   "build": 89,
+   "build": 90,
    "group": "Experimental",
    "site": "pm-cpu",
    "buildname": "e3sm_integration_next_intel",
@@ -61041,7 +62186,7 @@
    "url": "https://my.cdash.org/tests/632565577",
    "kind": "build",
    "kind0": "unknown",
-   "build": 89,
+   "build": 90,
    "group": "Experimental",
    "site": "pm-cpu",
    "buildname": "e3sm_integration_next_intel",
@@ -61165,7 +62310,7 @@
    "url": "https://my.cdash.org/tests/632565586",
    "kind": "diff",
    "kind0": "diff",
-   "build": 89,
+   "build": 90,
    "group": "Experimental",
    "site": "pm-cpu",
    "buildname": "e3sm_integration_next_intel",
@@ -63147,6 +64292,13 @@
     "tests": [
      {
       "test": "SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.pm-cpu_gnu",
+      "url": "https://my.cdash.org/tests/634790247",
+      "timeline": "FFFFFFFF",
+      "since": "2026-11-30",
+      "known": false
+     },
+     {
+      "test": "SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.pm-cpu_gnu",
       "url": "https://my.cdash.org/tests/632633122",
       "timeline": "FFFFFFFF",
       "since": "2026-11-30",
@@ -63156,10 +64308,10 @@
     "since": "2026-11-30",
     "known": false,
     "new": 0,
-    "failing": 1,
+    "failing": 2,
     "range": null,
     "candidates": [],
-    "n_tests": 1
+    "n_tests": 2
    },
    {
     "site": "pm-gpu",
@@ -63230,7 +64382,7 @@
     "n_tests": 1
    }
   ],
-  "tests": 22,
+  "tests": 23,
   "new": 6,
   "gone": [
    "pm-cpu | e3sm_developer_next_gnu :: SMS_P12x2.ne4pg2_oQU480.WCYCL1850NS.pm-cpu_gnu.allactive-mach_mods"
@@ -63239,22 +64391,22 @@
  "health": {
   "matrix": {
    "BUILD": {
-    "persist": 65,
+    "persist": 59,
     "new": 26,
     "fixed": 0,
-    "noref": 25
+    "noref": 31
    },
    "FAIL": {
-    "persist": 179,
+    "persist": 178,
     "new": 1,
     "fixed": 4,
-    "noref": 3
+    "noref": 5
    },
    "DIFF": {
-    "persist": 113,
+    "persist": 120,
     "new": 1,
     "fixed": 29,
-    "noref": 3
+    "noref": 9
    }
   },
   "stale": [],
@@ -63299,7 +64451,7 @@
     "buildname": "e3sm_nbfb_next_intel",
     "n": 4,
     "prev": 4,
-    "url": "https://my.cdash.org/viewTest.php?buildid=4728639"
+    "url": "https://my.cdash.org/viewTest.php?buildid=4740739"
    },
    {
     "site": "pm-cpu",
@@ -63329,7 +64481,7 @@
   },
   "bless": {
    "still-diffs": 47,
-   "overdue": 65,
+   "overdue": 78,
    "not-blessed": 3,
    "unknown": 2
   },
@@ -63430,9 +64582,9 @@
     439,
     440,
     441,
-    443,
-    444,
-    445
+    457,
+    458,
+    459
    ],
    "sites": [
     "pm-cpu"
@@ -63480,7 +64632,7 @@
      "input_tokens": 10558,
      "output_tokens": 547
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -64046,7 +65198,7 @@
      "input_tokens": 18858,
      "output_tokens": 523
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -64063,8 +65215,8 @@
     370,
     371,
     384,
-    442,
-    448
+    456,
+    462
    ],
    "sites": [
     "pm-cpu"
@@ -64313,7 +65465,7 @@
      "input_tokens": 12261,
      "output_tokens": 448
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -64378,7 +65530,7 @@
      "input_tokens": 14189,
      "output_tokens": 552
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -64654,7 +65806,7 @@
      "input_tokens": 16862,
      "output_tokens": 464
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -65020,7 +66172,7 @@
    "members": [
     279,
     381,
-    446
+    460
    ],
    "sites": [
     "pm-cpu",
@@ -65882,6 +67034,89 @@
   {
    "type": "preexisting",
    "label": "Started before the history window",
+   "group": "pm-cpu / e3sm_eamxx_v1_medres_master_gnu",
+   "why": "Failing on every report of this build since 2026-11-30 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. CDash output: 153 fields differ from the baseline in 1 files.",
+   "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then.",
+   "members": [
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    442,
+    443,
+    444,
+    445,
+    446,
+    447,
+    448,
+    449,
+    450,
+    451,
+    452,
+    453,
+    454,
+    455
+   ],
+   "sites": [
+    "pm-cpu"
+   ],
+   "new": 0,
+   "key": "preexisting|pm-cpu / e3sm_eamxx_v1_medres_master_gnu",
+   "n_tests": 14,
+   "builds": [
+    "pm-cpu / e3sm_eamxx_v1_medres_master_gnu"
+   ],
+   "kinds": {
+    "diff": 19,
+    "timeout": 3,
+    "build": 6
+   },
+   "first_onset": "",
+   "last_onset": "",
+   "ids": [],
+   "confidence": "",
+   "evidence": [],
+   "against": [],
+   "log_paths": [
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-prod.C.JMasterEamxx_v1_medres20261205_214824/run/e3sm.log.62736181.261206-195534",
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ln22.ne30_ne30.F2010-SCREAMv1.pm-cpu_gnu.eamxx-internal_diagnostics_level--eamxx-output-preset-3.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215316",
+    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ln22.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-preset-4.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215317"
+   ],
+   "n": 28,
+   "review": {
+    "verdict": "uncertain",
+    "cause": "unknown",
+    "culprit": null,
+    "confidence": "low",
+    "summary": "Baseline diffs, timeouts and build failures on pm-cpu eamxx gnu have failed in all 8 reports; no onset or culprit can be identified.",
+    "reasoning": "The timeline is FFFFFFFF with no passing day, so no onset range or candidate commits exist, and 'preexisting' only reflects the window limit. Baselines were last blessed 2026-11-11, so the diffs could come from any non-BFB change since then, which the evidence does not show. The mixed kinds (diff, timeout at atmosphere step 400, build) suggest more than one cause, and the timeouts may be machine slowness or a hang rather than the diffs' cause.",
+    "fix": "Compare against the 2026-11-11 baseline commit (e66c1cd58a) and bisect the changes merged since. Check whether any were declared non-BFB and bless if so. Look at the build errors and timeouts separately.",
+    "check": "Read the 6 build failure logs and compare run times of the timed-out tests with earlier runs on pm-cpu.",
+    "model": "claude-sonnet-5-5",
+    "name": "Claude",
+    "effort": "medium",
+    "candidates": [],
+    "reviewed_at": "2026-12-08T04:45:59+00:00",
+    "usage": {
+     "input_tokens": 3028,
+     "output_tokens": 378
+    },
+    "cached": false
+   }
+  },
+  {
+   "type": "preexisting",
+   "label": "Started before the history window",
    "group": "pm-cpu / e3sm_developer_next_gnu",
    "why": "Failing on every report of this build since 2026-11-30 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. Test output: \"g++-14: fatal error: Killed signal terminated program cc1plus\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.pm-cpu_gnu.C.JNextDeveloper20261206_220913/bld/e3sm.bldlog.261206-233140 on pm-cpu.",
    "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then.",
@@ -65953,75 +67188,6 @@
     "usage": {
      "input_tokens": 9570,
      "output_tokens": 479
-    },
-    "cached": true
-   }
-  },
-  {
-   "type": "preexisting",
-   "label": "Started before the history window",
-   "group": "pm-cpu / e3sm_eamxx_v1_medres_master_gnu",
-   "why": "Failing on every report of this build since 2026-11-30 (history: FFFFFFFF), so it started before the window and its cause is outside the changes examined. CDash output: 153 fields differ from the baseline in 1 files.",
-   "action": "Compare against an earlier day (--ref YYYY-MM-DD) to find the day it started and the changes merged then.",
-   "members": [
-    156,
-    157,
-    158,
-    159,
-    160,
-    161,
-    162,
-    163,
-    164,
-    165,
-    166,
-    167,
-    168,
-    169
-   ],
-   "sites": [
-    "pm-cpu"
-   ],
-   "new": 0,
-   "key": "preexisting|pm-cpu / e3sm_eamxx_v1_medres_master_gnu",
-   "n_tests": 14,
-   "builds": [
-    "pm-cpu / e3sm_eamxx_v1_medres_master_gnu"
-   ],
-   "kinds": {
-    "diff": 6,
-    "timeout": 2,
-    "build": 6
-   },
-   "first_onset": "",
-   "last_onset": "",
-   "ids": [],
-   "confidence": "",
-   "evidence": [],
-   "against": [],
-   "log_paths": [
-    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-prod.C.JMasterEamxx_v1_medres20261205_214824/run/e3sm.log.62736181.261206-195534",
-    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ln22.ne30_ne30.F2010-SCREAMv1.pm-cpu_gnu.eamxx-internal_diagnostics_level--eamxx-output-preset-3.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215316",
-    "/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ln22.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-preset-4.C.JMasterEamxx_v1_medres20261205_214824/bld/e3sm.bldlog.261205-215317"
-   ],
-   "n": 14,
-   "review": {
-    "verdict": "agree",
-    "cause": "preexisting",
-    "culprit": null,
-    "confidence": "low",
-    "summary": "Mixed failures (baseline diffs, run timeouts, compiler killed during build) on pm-cpu gnu eamxx have failed in every report since 2026-11-30, before any identifiable onset.",
-    "reasoning": "The timeline is FFFFFFFF with no passing report, so there is no onset range and no candidate change can be tied to the errors. The failure kinds differ: the diff is a baseline mismatch in cpl (baselines last blessed 2026-11-11), the timeout hit the time limit at atmosphere step 400, and the build was killed (cc1plus Killed) while compiling field_sync.cpp. The build kill looks like memory pressure and the timeouts may be slowness, so several causes may be mixed. Preexisting is a reasonable label but is not a single root cause.",
-    "fix": "Split the group: rerun the killed builds with less parallelism or more memory; check whether the timeouts are due to a slow node or a too-short time limit; compare the cpl diffs against the last good day (--ref) to find the non-BFB change and bless if it is expected.",
-    "check": "Look at the earlier history of this build before 2026-11-30 and at the changes merged after the 2026-11-11 baseline bless. Check the build node memory (OOM) for the killed compiles.",
-    "model": "claude-sonnet-5-5",
-    "name": "Claude",
-    "effort": "medium",
-    "candidates": [],
-    "reviewed_at": "2026-12-07T23:22:54+00:00",
-    "usage": {
-     "input_tokens": 3154,
-     "output_tokens": 456
     },
     "cached": true
    }
@@ -66574,7 +67740,7 @@
    "why": "Failing since 2026-12-06 (last passed 2026-12-05). No change in the onset range touches what this test exercises. Test output: \"ifx: error #10106: Fatal error in /usr/lib64/gcc/x86_64-suse-linux/13/../../../../x86_64-suse-linux/bin/ld, terminated by kill signal\" The full error is in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_D_Ld1.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.pm-cpu_intel.C.JNextIntegration20261205_190534/bld/e3sm.bldlog.261205-193748 on pm-cpu.",
    "action": "Read /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_D_Ld1.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.pm-cpu_intel.C.JNextIntegration20261205_190534/bld/e3sm.bldlog.261205-193748 on pm-cpu. No change, system error or history explains this failure. Open the test on CDash and read its output.",
    "members": [
-    447
+    461
    ],
    "sites": [
     "pm-cpu"
@@ -66631,39 +67797,71 @@
   "days": 7,
   "rows": [
    {
-    "id": "#9269",
-    "title": "Fix Homme build and standalone test failures with NVIDIA compilers",
+    "id": "#9307",
+    "title": "For pm-cpu, re-enable NTEST_PARALLEL_JOBS and set as 2",
     "author": "ndkeen",
-    "url": "https://github.com/E3SM-Project/E3SM/pull/9269",
-    "into_src": "2026-12-07T18:17:18Z",
+    "url": "https://github.com/E3SM-Project/E3SM/pull/9307",
+    "into_src": "2026-12-08T03:02:05Z",
     "into_dst": "",
     "on_dst": false,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "",
     "state": "waiting",
     "gate": "waiting for next testing on chrysalis, pm-cpu",
     "impact": [
      "BFB"
     ],
     "outside": [
-     "components/homme/cmake/machineFiles/cech-bfb.cmake",
-     "components/homme/cmake/machineFiles/pm-cpu-bfb.cmake",
-     "components/homme/cmake/machineFiles/pm-cpu.cmake"
+     "cime_config/machines/config_machines.xml"
     ],
-    "n_outside": 6,
+    "n_outside": 1,
     "tested_on": [],
     "named": 0,
-    "candidate": 5,
-    "summary": ""
+    "candidate": 0,
+    "summary": "We were missing this value when we turned off BATCHED_BUILDS, so just re-enabled."
+   },
+   {
+    "id": "#8887",
+    "title": "Couple ice-shelf melt between MPAS-Ocean and MALI",
+    "author": "xylar",
+    "url": "https://github.com/E3SM-Project/E3SM/pull/8887",
+    "into_src": "2026-12-07T22:42:50Z",
+    "into_dst": "",
+    "on_dst": false,
+    "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "",
+    "state": "waiting",
+    "gate": "waiting for next testing on chrysalis, pm-cpu",
+    "impact": [
+     "NML",
+     "non-BFB",
+     "BFB",
+     "NCC"
+    ],
+    "outside": [
+     "components/mpas-albany-landice/bld/build-namelist",
+     "components/mpas-albany-landice/bld/build-namelist-section",
+     "components/mpas-albany-landice/bld/namelist_files/namelist_defaults_mali.xml"
+    ],
+    "n_outside": 44,
+    "tested_on": [],
+    "named": 0,
+    "candidate": 0,
+    "summary": "Couple ice-shelf basal melt between MPAS-Ocean and MALI in the MCT driver. MPAS-Ocean sends MALI its net melt"
    },
    {
     "id": "#9222",
     "title": "Apply the machine's compiler flags to Omega in coupled builds",
     "author": "grnydawn",
     "url": "https://github.com/E3SM-Project/E3SM/pull/9222",
-    "into_src": "2026-12-07T15:22:14-06:00",
+    "into_src": "2026-12-07T21:22:14Z",
     "into_dst": "",
     "on_dst": false,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "",
     "state": "waiting",
     "gate": "waiting for next testing on chrysalis, pm-cpu",
     "impact": [
@@ -66685,10 +67883,12 @@
     "title": "EAMxx: update mam4xx",
     "author": "odiazib",
     "url": "https://github.com/E3SM-Project/E3SM/pull/9280",
-    "into_src": "2026-12-07T11:58:32-08:00",
+    "into_src": "2026-12-07T19:58:32Z",
     "into_dst": "",
     "on_dst": false,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "",
     "state": "waiting",
     "gate": "waiting for next testing on chrysalis, pm-cpu",
     "impact": [
@@ -66705,37 +67905,16 @@
     "summary": "Updates the mam4xx submodule to set the default nucleate-ice subgrid"
    },
    {
-    "id": "#9220",
-    "title": "Update CIME submodule",
-    "author": "jgfouca",
-    "url": "https://github.com/E3SM-Project/E3SM/pull/9220",
-    "into_src": "2026-12-07T10:48:52-07:00",
-    "into_dst": "",
-    "on_dst": false,
-    "reverted": "",
-    "state": "waiting",
-    "gate": "waiting for next testing on chrysalis, pm-cpu",
-    "impact": [
-     "BFB"
-    ],
-    "outside": [
-     "cime"
-    ],
-    "n_outside": 1,
-    "tested_on": [],
-    "named": 0,
-    "candidate": 0,
-    "summary": "Update CIME submodule"
-   },
-   {
     "id": "#9299",
     "title": "Limit HOMME limiter warnings and shorten regression test",
     "author": "mt5555",
     "url": "https://github.com/E3SM-Project/E3SM/pull/9299",
-    "into_src": "2026-12-07T10:22:44-08:00",
+    "into_src": "2026-12-07T18:22:44Z",
     "into_dst": "",
     "on_dst": false,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "",
     "state": "waiting",
     "gate": "waiting for next testing on chrysalis, pm-cpu",
     "impact": [
@@ -66753,14 +67932,68 @@
     "summary": "Limit HOMME limiter warnings and shorten regression test"
    },
    {
+    "id": "#9269",
+    "title": "Fix Homme build and standalone test failures with NVIDIA compilers",
+    "author": "ndkeen",
+    "url": "https://github.com/E3SM-Project/E3SM/pull/9269",
+    "into_src": "2026-12-07T18:17:18Z",
+    "into_dst": "",
+    "on_dst": false,
+    "reverted": "",
+    "first_into_src": "2026-12-03T22:54:21Z",
+    "landing_sha": "",
+    "state": "waiting",
+    "gate": "waiting for next testing on chrysalis, pm-cpu",
+    "impact": [
+     "BFB"
+    ],
+    "outside": [
+     "components/homme/cmake/machineFiles/cech-bfb.cmake",
+     "components/homme/cmake/machineFiles/pm-cpu-bfb.cmake",
+     "components/homme/cmake/machineFiles/pm-cpu.cmake"
+    ],
+    "n_outside": 6,
+    "tested_on": [],
+    "named": 0,
+    "candidate": 5,
+    "summary": ""
+   },
+   {
+    "id": "#9220",
+    "title": "Update CIME submodule",
+    "author": "jgfouca",
+    "url": "https://github.com/E3SM-Project/E3SM/pull/9220",
+    "into_src": "2026-12-07T17:48:52Z",
+    "into_dst": "",
+    "on_dst": false,
+    "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "",
+    "state": "waiting",
+    "gate": "waiting for next testing on chrysalis, pm-cpu",
+    "impact": [
+     "BFB"
+    ],
+    "outside": [
+     "cime"
+    ],
+    "n_outside": 1,
+    "tested_on": [],
+    "named": 0,
+    "candidate": 0,
+    "summary": "Update CIME submodule"
+   },
+   {
     "id": "#9148",
     "title": "EAMxx: fix hybrid-coordinate metadata in remapped output",
     "author": "Copilot",
     "url": "https://github.com/E3SM-Project/E3SM/pull/9148",
-    "into_src": "2026-12-07T10:11:37-07:00",
-    "into_dst": "2026-12-07T10:13:05-07:00",
+    "into_src": "2026-12-07T17:11:37Z",
+    "into_dst": "2026-12-07T17:13:05Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "b8d9c8265819b82461c0f30b8d9cc39ad539122c",
     "state": "landed",
     "gate": "fast-track paths only (same-day allowed)",
     "impact": [
@@ -66778,10 +68011,12 @@
     "title": "Error out if Kokkos is compiled as a cmake language",
     "author": "bartgol",
     "url": "https://github.com/E3SM-Project/E3SM/pull/9287",
-    "into_src": "2026-12-07T08:30:15-07:00",
-    "into_dst": "2026-12-07T08:31:37-07:00",
+    "into_src": "2026-12-07T15:30:15Z",
+    "into_dst": "2026-12-07T15:31:37Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "ac2802f5c0756d0d8ec81cf5e04c27bb5892bacd",
     "state": "early",
     "gate": "reached master before next testing on chrysalis, pm-cpu",
     "impact": [
@@ -66803,10 +68038,12 @@
     "title": "Workflows: rebalance eamxx-v1 CI matrix across compilers",
     "author": "bartgol",
     "url": "https://github.com/E3SM-Project/E3SM/pull/9235",
-    "into_src": "2026-12-04T15:50:24-07:00",
-    "into_dst": "2026-12-04T15:52:07-07:00",
+    "into_src": "2026-12-04T22:50:24Z",
+    "into_dst": "2026-12-04T22:52:07Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "3c87c4fa992e43c14e8c3e7bde649fc099091383",
     "state": "landed",
     "gate": "fast-track paths only (same-day allowed)",
     "impact": [
@@ -66824,10 +68061,12 @@
     "title": "EAMxx: C++/Kokkos port of COSP (ISCCP, MODIS, MISR)",
     "author": "whannah1",
     "url": "https://github.com/E3SM-Project/E3SM/pull/8964",
-    "into_src": "2026-12-04T13:44:24-05:00",
-    "into_dst": "2026-12-04T13:46:02-05:00",
+    "into_src": "2026-12-04T18:44:24Z",
+    "into_dst": "2026-12-04T18:46:02Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "5481a75ded18d2ae7acc826e7b5de4fef83664c4",
     "state": "landed",
     "gate": "fast-track paths only (same-day allowed)",
     "impact": [
@@ -66845,10 +68084,12 @@
     "title": "Support non-integer physics time step seconds via eamxx subcycling",
     "author": "whannah1",
     "url": "https://github.com/E3SM-Project/E3SM/pull/9018",
-    "into_src": "2026-12-04T13:37:02-05:00",
-    "into_dst": "2026-12-04T13:38:16-05:00",
+    "into_src": "2026-12-04T18:37:02Z",
+    "into_dst": "2026-12-04T18:38:16Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "8833629bac604f967dd5d7bea8e94cfe28d2fe70",
     "state": "early",
     "gate": "reached master before next testing on chrysalis, pm-cpu",
     "impact": [
@@ -66865,42 +68106,16 @@
     "summary": "This pull request introduces support for fractional (non-integer) "
    },
    {
-    "id": "#9267",
-    "title": "Fix Hommexx CUDA team-size launch failures in preqx_kokkos (and on cech)",
-    "author": "ndkeen",
-    "url": "https://github.com/E3SM-Project/E3SM/pull/9267",
-    "into_src": "2026-12-03T22:06:16Z",
-    "into_dst": "2026-12-07T09:16:51-08:00",
-    "on_dst": true,
-    "reverted": "",
-    "state": "landed",
-    "gate": "tested on chrysalis + pm-cpu",
-    "impact": [
-     "BFB"
-    ],
-    "outside": [
-     "components/homme/cmake/HommeMacros.cmake",
-     "components/homme/cmake/machineFiles/cech.cmake",
-     "components/homme/cmake/machineFiles/ghci-cuda.cmake"
-    ],
-    "n_outside": 5,
-    "tested_on": [
-     "chrysalis",
-     "pm-cpu"
-    ],
-    "named": 0,
-    "candidate": 0,
-    "summary": "Define HOMMEXX_CUDA_MAX_WARP_PER_TEAM=8 on preqx_kokkos test executables and"
-   },
-   {
     "id": "#8814",
     "title": "EAMxx: add rayleigh_friction physics process",
     "author": "whannah1",
     "url": "https://github.com/E3SM-Project/E3SM/pull/8814",
-    "into_src": "2026-12-03T21:36:43-06:00",
-    "into_dst": "2026-12-04T16:28:48-06:00",
+    "into_src": "2026-12-04T03:36:43Z",
+    "into_dst": "2026-12-04T22:28:48Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "c3d4f2ea13bde099b18b93b76a658323c1161ef7",
     "state": "landed",
     "gate": "fast-track paths only (same-day allowed)",
     "impact": [
@@ -66920,10 +68135,12 @@
     "title": "Modify land ice melt equations",
     "author": "cbegeman",
     "url": "https://github.com/E3SM-Project/E3SM/pull/8047",
-    "into_src": "2026-12-03T17:58:15-06:00",
-    "into_dst": "2026-12-04T11:03:18-06:00",
+    "into_src": "2026-12-03T23:58:15Z",
+    "into_dst": "2026-12-04T17:03:18Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "4eef3753612ba9a74ecd0e6773f51dd9688f8c2d",
     "state": "landed",
     "gate": "tested on chrysalis + pm-cpu",
     "impact": [
@@ -66949,10 +68166,12 @@
     "title": "EAMxx: support function-call syntax f(..) in diagnostic expressions",
     "author": "bartgol",
     "url": "https://github.com/E3SM-Project/E3SM/pull/9230",
-    "into_src": "2026-12-03T16:43:56-07:00",
-    "into_dst": "2026-12-03T16:45:58-07:00",
+    "into_src": "2026-12-03T23:43:56Z",
+    "into_dst": "2026-12-03T23:45:58Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "c9fb71c2d373aa7beb02cb082432a4c9bf3dbb4d",
     "state": "landed",
     "gate": "fast-track paths only (same-day allowed)",
     "impact": [
@@ -66970,10 +68189,12 @@
     "title": "Homme: fix cuda crash with internal diagnostics by using rank N-1 MDRangePolicy in hash reductions",
     "author": "bartgol",
     "url": "https://github.com/E3SM-Project/E3SM/pull/9262",
-    "into_src": "2026-12-03T15:38:48-07:00",
-    "into_dst": "2026-12-03T15:39:57-07:00",
+    "into_src": "2026-12-03T22:38:48Z",
+    "into_dst": "2026-12-03T22:39:57Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "9262cc958691c9e84e1d575ddd9a009bb99f228b",
     "state": "early",
     "gate": "reached master before next testing on chrysalis, pm-cpu",
     "impact": [
@@ -66989,14 +68210,46 @@
     "summary": "Fix a cuda crash that happens when internal_diagnostics_level>0"
    },
    {
+    "id": "#9267",
+    "title": "Fix Hommexx CUDA team-size launch failures in preqx_kokkos (and on cech)",
+    "author": "ndkeen",
+    "url": "https://github.com/E3SM-Project/E3SM/pull/9267",
+    "into_src": "2026-12-03T22:06:16Z",
+    "into_dst": "2026-12-07T17:16:51Z",
+    "on_dst": true,
+    "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "a69967271b4b6a5575ff293ae8e6d9ecf6e08fa0",
+    "state": "landed",
+    "gate": "tested on chrysalis + pm-cpu",
+    "impact": [
+     "BFB"
+    ],
+    "outside": [
+     "components/homme/cmake/HommeMacros.cmake",
+     "components/homme/cmake/machineFiles/cech.cmake",
+     "components/homme/cmake/machineFiles/ghci-cuda.cmake"
+    ],
+    "n_outside": 5,
+    "tested_on": [
+     "chrysalis",
+     "pm-cpu"
+    ],
+    "named": 0,
+    "candidate": 0,
+    "summary": "Define HOMMEXX_CUDA_MAX_WARP_PER_TEAM=8 on preqx_kokkos test executables and"
+   },
+   {
     "id": "#9285",
     "title": "Machines: set -O2 flags in release mode for gnu on ghci",
     "author": "bartgol",
     "url": "https://github.com/E3SM-Project/E3SM/pull/9285",
-    "into_src": "2026-12-03T12:42:48-07:00",
-    "into_dst": "2026-12-03T12:43:13-07:00",
+    "into_src": "2026-12-03T19:42:48Z",
+    "into_dst": "2026-12-03T19:43:13Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "49ac0234f7aaf7df2c502a909a84d10c1ed9e644",
     "state": "early",
     "gate": "reached master before next testing on chrysalis, pm-cpu",
     "impact": [
@@ -67012,37 +68265,16 @@
     "summary": "Ensure GNU CIME runs on ghci use reasonable release flags"
    },
    {
-    "id": "#9270",
-    "title": "EAMxx: Update some CI test options",
-    "author": "tcclevenger",
-    "url": "https://github.com/E3SM-Project/E3SM/pull/9270",
-    "into_src": "2026-12-03T11:20:29-05:00",
-    "into_dst": "2026-12-03T11:21:33-05:00",
-    "on_dst": true,
-    "reverted": "",
-    "state": "early",
-    "gate": "reached master before next testing on chrysalis, pm-cpu",
-    "impact": [
-     "BFB"
-    ],
-    "outside": [
-     "cime_config/machines/cmake_macros/ghci_gnu.cmake"
-    ],
-    "n_outside": 1,
-    "tested_on": [],
-    "named": 0,
-    "candidate": 132,
-    "summary": "Use -Og for all debug gnu builds in EAMxx CI."
-   },
-   {
     "id": "#9251",
     "title": "EAMxx: convective transport options",
     "author": "odiazib",
     "url": "https://github.com/E3SM-Project/E3SM/pull/9251",
-    "into_src": "2026-12-03T11:11:22-08:00",
-    "into_dst": "2026-12-04T13:33:57-08:00",
+    "into_src": "2026-12-03T19:11:22Z",
+    "into_dst": "2026-12-04T21:33:57Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "24b34513fda500500faeccaafb895b9325100b5f",
     "state": "landed",
     "gate": "tested on chrysalis + pm-cpu",
     "impact": [
@@ -67061,14 +68293,41 @@
     "summary": "Adds three mam4_wetscav parameters, passed to mam4::wetdep::aero_model_wetdep:"
    },
    {
+    "id": "#9270",
+    "title": "EAMxx: Update some CI test options",
+    "author": "tcclevenger",
+    "url": "https://github.com/E3SM-Project/E3SM/pull/9270",
+    "into_src": "2026-12-03T16:20:29Z",
+    "into_dst": "2026-12-03T16:21:33Z",
+    "on_dst": true,
+    "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "2cef2b7823b30587a045623e612348be63cf2304",
+    "state": "early",
+    "gate": "reached master before next testing on chrysalis, pm-cpu",
+    "impact": [
+     "BFB"
+    ],
+    "outside": [
+     "cime_config/machines/cmake_macros/ghci_gnu.cmake"
+    ],
+    "n_outside": 1,
+    "tested_on": [],
+    "named": 0,
+    "candidate": 132,
+    "summary": "Use -Og for all debug gnu builds in EAMxx CI."
+   },
+   {
     "id": "#9208",
     "title": "v4 Use shared physical constants in MPAS-Ocean",
     "author": "xylar",
     "url": "https://github.com/E3SM-Project/E3SM/pull/9208",
-    "into_src": "2026-12-02T21:39:50-06:00",
-    "into_dst": "2026-12-03T09:38:42-06:00",
+    "into_src": "2026-12-03T03:39:50Z",
+    "into_dst": "2026-12-03T15:38:42Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "f35c7d9316d0b5a6d827e9ac9be41cac2fea3fdd",
     "state": "landed",
     "gate": "tested on chrysalis + pm-cpu",
     "impact": [
@@ -67094,10 +68353,12 @@
     "title": "EAMxx: Add asymmetric VIS/NIR split of RRTMGP transition band",
     "author": "brhillman",
     "url": "https://github.com/E3SM-Project/E3SM/pull/9106",
-    "into_src": "2026-12-02T19:28:43-06:00",
-    "into_dst": "2026-12-03T11:51:47-06:00",
+    "into_src": "2026-12-03T01:28:43Z",
+    "into_dst": "2026-12-03T17:51:47Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "fa2a326b825e6c4ad96c6a3e9523363ba60cdb4b",
     "state": "landed",
     "gate": "fast-track paths only (same-day allowed)",
     "impact": [
@@ -67118,10 +68379,12 @@
     "title": "Update default set_cld_frac_r_to_one for all grids",
     "author": "whannah1",
     "url": "https://github.com/E3SM-Project/E3SM/pull/8870",
-    "into_src": "2026-12-02T19:21:22-06:00",
-    "into_dst": "2026-12-03T11:40:34-06:00",
+    "into_src": "2026-12-03T01:21:22Z",
+    "into_dst": "2026-12-03T17:40:34Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "3073920a23a1d9077a13af93fea08db2986078a4",
     "state": "landed",
     "gate": "fast-track paths only (same-day allowed)",
     "impact": [
@@ -67142,10 +68405,12 @@
     "title": "EAMxx: Init Homme's state from a HommeModelInit (GLL runs)",
     "author": "bartgol",
     "url": "https://github.com/E3SM-Project/E3SM/pull/8948",
-    "into_src": "2026-12-02T16:31:10-07:00",
-    "into_dst": "2026-12-02T16:36:14-07:00",
+    "into_src": "2026-12-02T23:31:10Z",
+    "into_dst": "2026-12-02T23:36:14Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "fb1596f32c707dab155250c04603992eb3454fc1",
     "state": "landed",
     "gate": "fast-track paths only (same-day allowed)",
     "impact": [
@@ -67163,10 +68428,12 @@
     "title": "Homme: stop using EKAT's SetCudaFlags macro",
     "author": "bartgol",
     "url": "https://github.com/E3SM-Project/E3SM/pull/9271",
-    "into_src": "2026-12-02T16:28:49-07:00",
-    "into_dst": "2026-12-03T16:47:49-07:00",
+    "into_src": "2026-12-02T23:28:49Z",
+    "into_dst": "2026-12-03T23:47:49Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "6630e3fa9a19c04c56294e4fd92aceec0df95cee",
     "state": "landed",
     "gate": "tested on chrysalis + pm-cpu",
     "impact": [
@@ -67185,61 +68452,16 @@
     "summary": "Stop using EKAT's SetCudaFlags macro in HOMME"
    },
    {
-    "id": "#9052",
-    "title": "Add ZM Turbulent Fractional Mixing Parameter",
-    "author": "whannah1",
-    "url": "https://github.com/E3SM-Project/E3SM/pull/9052",
-    "into_src": "2026-12-02T16:20:55-05:00",
-    "into_dst": "2026-12-02T16:23:44-05:00",
-    "on_dst": true,
-    "reverted": "",
-    "state": "landed",
-    "gate": "fast-track paths only (same-day allowed)",
-    "impact": [
-     "BFB"
-    ],
-    "outside": [],
-    "n_outside": 0,
-    "tested_on": [],
-    "named": 0,
-    "candidate": 0,
-    "summary": "This pull request adds support for a new parameter, frac_turb_mix, to "
-   },
-   {
-    "id": "#9268",
-    "title": "Fix possible race-condition in Omegas build system",
-    "author": "andrewdnolan",
-    "url": "https://github.com/E3SM-Project/E3SM/pull/9268",
-    "into_src": "2026-12-02T15:04:24-06:00",
-    "into_dst": "2026-12-03T09:33:47-06:00",
-    "on_dst": true,
-    "reverted": "",
-    "state": "landed",
-    "gate": "tested on chrysalis + pm-cpu",
-    "impact": [
-     "BFB"
-    ],
-    "outside": [
-     "components/omega/external/CMakeLists.txt"
-    ],
-    "n_outside": 1,
-    "tested_on": [
-     "chrysalis",
-     "pm-cpu"
-    ],
-    "named": 0,
-    "candidate": 0,
-    "summary": "Fix possible race-condition is Omegas build system, related to gswteos."
-   },
-   {
     "id": "#9276",
     "title": "For perlmutter, disable batched builds",
     "author": "ndkeen",
     "url": "https://github.com/E3SM-Project/E3SM/pull/9276",
-    "into_src": "2026-12-02T14:57:20-08:00",
-    "into_dst": "2026-12-03T15:51:42-08:00",
+    "into_src": "2026-12-02T22:57:20Z",
+    "into_dst": "2026-12-03T23:51:42Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "87a98836ef6c89550f8857d0e2e1478a30e37b4d",
     "state": "landed",
     "gate": "tested on chrysalis + pm-cpu",
     "impact": [
@@ -67258,14 +68480,16 @@
     "summary": "Disable batched builds on perlmutter"
    },
    {
-    "id": "#9099",
-    "title": "EAMxx: Turn hard coded SHOC shear production parameter to runtime namelist",
-    "author": "bogensch",
-    "url": "https://github.com/E3SM-Project/E3SM/pull/9099",
-    "into_src": "2026-12-02T14:26:54-05:00",
-    "into_dst": "2026-12-02T14:28:43-05:00",
+    "id": "#9052",
+    "title": "Add ZM Turbulent Fractional Mixing Parameter",
+    "author": "whannah1",
+    "url": "https://github.com/E3SM-Project/E3SM/pull/9052",
+    "into_src": "2026-12-02T21:20:55Z",
+    "into_dst": "2026-12-02T21:23:44Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "cdd2a75dd1548dbe2e04da780de4b632b40f0d2a",
     "state": "landed",
     "gate": "fast-track paths only (same-day allowed)",
     "impact": [
@@ -67276,17 +68500,47 @@
     "tested_on": [],
     "named": 0,
     "candidate": 0,
-    "summary": "This PR turns a hardcoded shear production parameter into a runtime namelist."
+    "summary": "This pull request adds support for a new parameter, frac_turb_mix, to "
+   },
+   {
+    "id": "#9268",
+    "title": "Fix possible race-condition in Omegas build system",
+    "author": "andrewdnolan",
+    "url": "https://github.com/E3SM-Project/E3SM/pull/9268",
+    "into_src": "2026-12-02T21:04:24Z",
+    "into_dst": "2026-12-03T15:33:47Z",
+    "on_dst": true,
+    "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "27faf7c44cdfb2b55a85b13b942cb78b554014bb",
+    "state": "landed",
+    "gate": "tested on chrysalis + pm-cpu",
+    "impact": [
+     "BFB"
+    ],
+    "outside": [
+     "components/omega/external/CMakeLists.txt"
+    ],
+    "n_outside": 1,
+    "tested_on": [
+     "chrysalis",
+     "pm-cpu"
+    ],
+    "named": 0,
+    "candidate": 0,
+    "summary": "Fix possible race-condition is Omegas build system, related to gswteos."
    },
    {
     "id": "#9274",
     "title": "Mappy: add metis support",
     "author": "jgfouca",
     "url": "https://github.com/E3SM-Project/E3SM/pull/9274",
-    "into_src": "2026-12-02T13:52:03-07:00",
-    "into_dst": "2026-12-02T13:52:46-07:00",
+    "into_src": "2026-12-02T20:52:03Z",
+    "into_dst": "2026-12-02T20:52:46Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "299bbd4fba91ef745d062b662a099d274a5c65fa",
     "state": "early",
     "gate": "reached master before next testing on chrysalis, pm-cpu",
     "impact": [
@@ -67302,14 +68556,39 @@
     "summary": "Mappy: add metis support"
    },
    {
+    "id": "#9099",
+    "title": "EAMxx: Turn hard coded SHOC shear production parameter to runtime namelist",
+    "author": "bogensch",
+    "url": "https://github.com/E3SM-Project/E3SM/pull/9099",
+    "into_src": "2026-12-02T19:26:54Z",
+    "into_dst": "2026-12-02T19:28:43Z",
+    "on_dst": true,
+    "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "3eb754421738e2372c0075a60430d8e3167eb37c",
+    "state": "landed",
+    "gate": "fast-track paths only (same-day allowed)",
+    "impact": [
+     "BFB"
+    ],
+    "outside": [],
+    "n_outside": 0,
+    "tested_on": [],
+    "named": 0,
+    "candidate": 0,
+    "summary": "This PR turns a hardcoded shear production parameter into a runtime namelist."
+   },
+   {
     "id": "#9143",
     "title": "Update F2010xx-BETA compset and add BETA test suite",
     "author": "whannah1",
     "url": "https://github.com/E3SM-Project/E3SM/pull/9143",
-    "into_src": "2026-12-01T22:22:04-06:00",
-    "into_dst": "2026-12-02T12:42:42-06:00",
+    "into_src": "2026-12-02T04:22:04Z",
+    "into_dst": "2026-12-02T18:42:42Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "1c5d91ead0ee3defa17b5d91f5370e986b74f244",
     "state": "landed",
     "gate": "tested on chrysalis + pm-cpu",
     "impact": [
@@ -67333,10 +68612,12 @@
     "title": "EAMxx: set the file provenance entries once, after the run type is known",
     "author": "bartgol",
     "url": "https://github.com/E3SM-Project/E3SM/pull/9266",
-    "into_src": "2026-12-01T17:31:10-07:00",
-    "into_dst": "2026-12-01T17:32:32-07:00",
+    "into_src": "2026-12-02T00:31:10Z",
+    "into_dst": "2026-12-02T00:32:32Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "d5d5a0d7438a95c67a43e58121d4def7d328b1e4",
     "state": "landed",
     "gate": "fast-track paths only (same-day allowed)",
     "impact": [
@@ -67354,10 +68635,12 @@
     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
     "author": "mperego",
     "url": "https://github.com/E3SM-Project/E3SM/pull/9210",
-    "into_src": "2026-12-01T16:20:16-06:00",
-    "into_dst": "2026-12-02T09:48:48-06:00",
+    "into_src": "2026-12-01T22:20:16Z",
+    "into_dst": "2026-12-02T15:48:48Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "cd3b599e7c5b07299e331e051b10815f2c4e4bdf",
     "state": "landed",
     "gate": "tested on chrysalis + pm-cpu",
     "impact": [
@@ -67380,10 +68663,12 @@
     "title": "EAMxx: merge the pressure and height interpolation diagnostics",
     "author": "bartgol",
     "url": "https://github.com/E3SM-Project/E3SM/pull/9100",
-    "into_src": "2026-12-01T09:51:17-07:00",
-    "into_dst": "2026-12-01T10:34:50-07:00",
+    "into_src": "2026-12-01T16:51:17Z",
+    "into_dst": "2026-12-01T17:34:50Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "7ec8bb8d68f14e448a45465dfd8dfb968763624e",
     "state": "landed",
     "gate": "fast-track paths only (same-day allowed)",
     "impact": [
@@ -67402,10 +68687,12 @@
     "title": "EAMxx: add remap_bwd to UniqueGridRemapper, and use it to replace PhysicsDynamicsRemapper",
     "author": "bartgol",
     "url": "https://github.com/E3SM-Project/E3SM/pull/9005",
-    "into_src": "2026-12-01T09:08:05-07:00",
-    "into_dst": "2026-12-01T09:09:07-07:00",
+    "into_src": "2026-12-01T16:08:05Z",
+    "into_dst": "2026-12-01T16:09:07Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "cc72bb2509a03f4840f6cb1327cbeaa3618da427",
     "state": "landed",
     "gate": "fast-track paths only (same-day allowed)",
     "impact": [
@@ -67417,13 +68704,148 @@
     "named": 0,
     "candidate": 0,
     "summary": "- Add an MpiRemapper class that owns the MPI structures"
+   },
+   {
+    "id": "#9256",
+    "title": "EAMxx: update mam4xx submodule to address issues in computing dz within convproc logic",
+    "author": "odiazib",
+    "url": "https://github.com/E3SM-Project/E3SM/pull/9256",
+    "into_src": "2026-11-30T20:54:12Z",
+    "into_dst": "2026-12-01T22:20:35Z",
+    "on_dst": true,
+    "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "43cebfd41a0c8771a123dbe31e6333e5677da695",
+    "state": "landed",
+    "gate": "tested on chrysalis + pm-cpu",
+    "impact": [
+     "non-BFB",
+     "BFB"
+    ],
+    "outside": [
+     "externals/mam4xx"
+    ],
+    "n_outside": 1,
+    "tested_on": [
+     "chrysalis",
+     "pm-cpu"
+    ],
+    "named": 0,
+    "candidate": 7,
+    "summary": "This updates the mam4xx submodule to properly compute layer thicknesses in aerosol convection."
+   },
+   {
+    "id": "#9258",
+    "title": "Use \"short\" HOMME_TESTING_PROFILE, matching pm-cpu and ghci",
+    "author": "tcclevenger",
+    "url": "https://github.com/E3SM-Project/E3SM/pull/9258",
+    "into_src": "2026-11-30T20:11:24Z",
+    "into_dst": "2026-11-30T20:12:14Z",
+    "on_dst": true,
+    "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "30371d97a402e472a6f725e2fd5b519a154bd141",
+    "state": "early",
+    "gate": "reached master before next testing on chrysalis, pm-cpu",
+    "impact": [
+     "BFB"
+    ],
+    "outside": [
+     "components/homme/cmake/machineFiles/chrysalis.cmake"
+    ],
+    "n_outside": 1,
+    "tested_on": [],
+    "named": 0,
+    "candidate": 0,
+    "summary": "Once #9166 were added, the HOMME_P24.f19_g16_rx1.A.chrysalis_intel test became "
+   },
+   {
+    "id": "#9177",
+    "title": "Update EKAT, changes from Legacy to MDSpan view impl in EAMxx",
+    "author": "tcclevenger",
+    "url": "https://github.com/E3SM-Project/E3SM/pull/9177",
+    "into_src": "2026-11-30T19:29:15Z",
+    "into_dst": "2026-12-01T16:39:42Z",
+    "on_dst": true,
+    "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "a1e1159171e7c03636d5fac7fc744085e3ea973f",
+    "state": "landed",
+    "gate": "tested on chrysalis + pm-cpu",
+    "impact": [
+     "non-BFB"
+    ],
+    "outside": [
+     "cime_config/machines/cmake_macros/ghci_gnu-cuda.cmake",
+     "externals/ekat"
+    ],
+    "n_outside": 2,
+    "tested_on": [
+     "chrysalis",
+     "pm-cpu"
+    ],
+    "named": 4,
+    "candidate": 9,
+    "summary": "This PR updates EKAT, and now uses the MDSpan view impl inside EAMxx."
+   },
+   {
+    "id": "#9255",
+    "title": "Mappy: ensure newer python after purge",
+    "author": "jgfouca",
+    "url": "https://github.com/E3SM-Project/E3SM/pull/9255",
+    "into_src": "2026-11-30T17:55:36Z",
+    "into_dst": "2026-11-30T17:56:15Z",
+    "on_dst": true,
+    "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "f78939451a9612541ab9a53a542adf0cb35309f2",
+    "state": "early",
+    "gate": "reached master before next testing on chrysalis, pm-cpu",
+    "impact": [
+     "BFB"
+    ],
+    "outside": [
+     "cime_config/machines/config_machines.xml"
+    ],
+    "n_outside": 1,
+    "tested_on": [],
+    "named": 0,
+    "candidate": 1,
+    "summary": "Mappy: ensure newer python after purge"
+   },
+   {
+    "id": "#9227",
+    "title": "Homme: use a seeded engine for the random inputs of the CEDR unit tests",
+    "author": "bartgol",
+    "url": "https://github.com/E3SM-Project/E3SM/pull/9227",
+    "into_src": "2026-11-30T17:05:57Z",
+    "into_dst": "2026-11-30T17:12:41Z",
+    "on_dst": true,
+    "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "334c829d52b83e21c5e23570b9d85d3c3de914c3",
+    "state": "early",
+    "gate": "reached master before next testing on chrysalis, pm-cpu",
+    "impact": [
+     "BFB"
+    ],
+    "outside": [
+     "components/homme/src/share/compose/cedr_local.cpp",
+     "components/homme/src/share/compose/cedr_test_randomized.cpp",
+     "components/homme/src/share/compose/cedr_util.cpp"
+    ],
+    "n_outside": 7,
+    "tested_on": [],
+    "named": 0,
+    "candidate": 0,
+    "summary": "Draw the random inputs of the COMPOSE/CEDR unit tests from a seeded std::mt19937_64"
    }
   ],
   "counts": {
-   "landed": 22,
-   "early": 6,
+   "landed": 24,
+   "early": 9,
    "ready": 0,
-   "waiting": 5,
+   "waiting": 7,
    "reverted": 0
   },
   "required_sites": [
