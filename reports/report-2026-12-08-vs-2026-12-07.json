@@ -7,10 +7,10 @@
   "cdash_url": "https://my.cdash.org",
   "cdash_project": "E3SM",
   "profile": "builtin:e3sm",
-  "generated": "2026-12-08T04:01:27+00:00",
+  "generated": "2026-12-08T04:49:37+00:00",
   "version": "0.17.0",
   "notes": [],
-  "api_calls": 948,
+  "api_calls": 942,
   "days": [
    "2026-12-01",
    "2026-12-02",
@@ -52,15 +52,15 @@
    "name": "Claude",
    "api": "anthropic",
    "groups": 46,
-   "reviewed": 3,
-   "cached": 43,
+   "reviewed": 0,
+   "cached": 46,
    "failed": 0,
    "skipped": 0,
-   "input_tokens": 27946,
-   "output_tokens": 1312,
+   "input_tokens": 0,
+   "output_tokens": 0,
    "efforts": {
-    "low": 2,
-    "medium": 1
+    "low": 0,
+    "medium": 0
    }
   },
   "rerun_url": "https://github.com/vijaysm/cdash-tracker/actions/workflows/daily.yml"
@@ -79,7 +79,7 @@
     "notrun": 0,
     "pass": 33,
     "revision": "11f0a8b835",
-    "builddate": "14 hours ago",
+    "builddate": "15 hours ago",
     "start": 1796649750
    },
    "ref": {
@@ -89,7 +89,7 @@
     "notrun": 0,
     "pass": 33,
     "revision": null,
-    "builddate": "14 hours ago",
+    "builddate": "15 hours ago",
     "start": 1796649750
    },
    "status": "matched",
@@ -108,7 +108,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": "3c87c4fa99",
-    "builddate": "12 hours ago",
+    "builddate": "13 hours ago",
     "start": 1796658193
    },
    "ref": {
@@ -118,7 +118,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": null,
-    "builddate": "12 hours ago",
+    "builddate": "13 hours ago",
     "start": 1796658193
    },
    "status": "matched",
@@ -166,7 +166,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": "3c87c4fa99",
-    "builddate": "20 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796626771
    },
    "ref": {
@@ -176,7 +176,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "20 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796626771
    },
    "status": "matched",
@@ -195,7 +195,7 @@
     "notrun": 0,
     "pass": 15,
     "revision": null,
-    "builddate": "16 hours ago",
+    "builddate": "17 hours ago",
     "start": 1796643479
    },
    "ref": {
@@ -205,7 +205,7 @@
     "notrun": 0,
     "pass": 15,
     "revision": null,
-    "builddate": "16 hours ago",
+    "builddate": "17 hours ago",
     "start": 1796643479
    },
    "status": "matched",
@@ -224,7 +224,7 @@
     "notrun": 0,
     "pass": 1,
     "revision": null,
-    "builddate": "14 hours ago",
+    "builddate": "15 hours ago",
     "start": 1796650020
    },
    "ref": {
@@ -234,7 +234,7 @@
     "notrun": 0,
     "pass": 1,
     "revision": null,
-    "builddate": "14 hours ago",
+    "builddate": "15 hours ago",
     "start": 1796650020
    },
    "status": "matched",
@@ -253,7 +253,7 @@
     "notrun": 0,
     "pass": 14,
     "revision": null,
-    "builddate": "20 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796628473
    },
    "ref": {
@@ -263,7 +263,7 @@
     "notrun": 0,
     "pass": 14,
     "revision": null,
-    "builddate": "20 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796628473
    },
    "status": "matched",
@@ -282,7 +282,7 @@
     "notrun": 0,
     "pass": 229,
     "revision": null,
-    "builddate": "20 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796627508
    },
    "ref": {
@@ -292,7 +292,7 @@
     "notrun": 0,
     "pass": 229,
     "revision": null,
-    "builddate": "20 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796627508
    },
    "status": "matched",
@@ -311,7 +311,7 @@
     "notrun": 0,
     "pass": 229,
     "revision": null,
-    "builddate": "20 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796628586
    },
    "ref": {
@@ -321,7 +321,7 @@
     "notrun": 0,
     "pass": 229,
     "revision": null,
-    "builddate": "20 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796628586
    },
    "status": "matched",
@@ -340,7 +340,7 @@
     "notrun": 0,
     "pass": 229,
     "revision": null,
-    "builddate": "20 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796627839
    },
    "ref": {
@@ -350,7 +350,7 @@
     "notrun": 0,
     "pass": 229,
     "revision": null,
-    "builddate": "20 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796627839
    },
    "status": "matched",
@@ -369,7 +369,7 @@
     "notrun": 0,
     "pass": 229,
     "revision": null,
-    "builddate": "20 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796629460
    },
    "ref": {
@@ -379,7 +379,7 @@
     "notrun": 0,
     "pass": 229,
     "revision": null,
-    "builddate": "20 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796629460
    },
    "status": "matched",
@@ -398,7 +398,7 @@
     "notrun": 0,
     "pass": 265,
     "revision": null,
-    "builddate": "20 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796627752
    },
    "ref": {
@@ -408,7 +408,7 @@
     "notrun": 0,
     "pass": 265,
     "revision": null,
-    "builddate": "20 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796627752
    },
    "status": "matched",
@@ -427,7 +427,7 @@
     "notrun": 0,
     "pass": 398,
     "revision": null,
-    "builddate": "15 hours ago",
+    "builddate": "16 hours ago",
     "start": 1796645481
    },
    "ref": {
@@ -437,7 +437,7 @@
     "notrun": 0,
     "pass": 398,
     "revision": null,
-    "builddate": "15 hours ago",
+    "builddate": "16 hours ago",
     "start": 1796645481
    },
    "status": "matched",
@@ -456,7 +456,7 @@
     "notrun": 0,
     "pass": 309,
     "revision": null,
-    "builddate": "15 hours ago",
+    "builddate": "16 hours ago",
     "start": 1796645482
    },
    "ref": {
@@ -466,7 +466,7 @@
     "notrun": 0,
     "pass": 309,
     "revision": null,
-    "builddate": "15 hours ago",
+    "builddate": "16 hours ago",
     "start": 1796645482
    },
    "status": "matched",
@@ -485,7 +485,7 @@
     "notrun": 0,
     "pass": 393,
     "revision": null,
-    "builddate": "15 hours ago",
+    "builddate": "16 hours ago",
     "start": 1796645554
    },
    "ref": {
@@ -495,7 +495,7 @@
     "notrun": 0,
     "pass": 393,
     "revision": null,
-    "builddate": "15 hours ago",
+    "builddate": "16 hours ago",
     "start": 1796645554
    },
    "status": "matched",
@@ -514,7 +514,7 @@
     "notrun": 0,
     "pass": 530,
     "revision": null,
-    "builddate": "19 hours ago",
+    "builddate": "20 hours ago",
     "start": 1796630402
    },
    "ref": {
@@ -524,7 +524,7 @@
     "notrun": 0,
     "pass": 530,
     "revision": null,
-    "builddate": "19 hours ago",
+    "builddate": "20 hours ago",
     "start": 1796630402
    },
    "status": "matched",
@@ -543,7 +543,7 @@
     "notrun": 0,
     "pass": 849,
     "revision": null,
-    "builddate": "15 hours ago",
+    "builddate": "16 hours ago",
     "start": 1796646403
    },
    "ref": {
@@ -553,7 +553,7 @@
     "notrun": 0,
     "pass": 849,
     "revision": null,
-    "builddate": "15 hours ago",
+    "builddate": "16 hours ago",
     "start": 1796646403
    },
    "status": "matched",
@@ -572,7 +572,7 @@
     "notrun": 0,
     "pass": 852,
     "revision": null,
-    "builddate": "15 hours ago",
+    "builddate": "16 hours ago",
     "start": 1796645539
    },
    "ref": {
@@ -582,7 +582,7 @@
     "notrun": 0,
     "pass": 852,
     "revision": null,
-    "builddate": "15 hours ago",
+    "builddate": "16 hours ago",
     "start": 1796645539
    },
    "status": "matched",
@@ -601,7 +601,7 @@
     "notrun": 0,
     "pass": 631,
     "revision": null,
-    "builddate": "15 hours ago",
+    "builddate": "16 hours ago",
     "start": 1796645540
    },
    "ref": {
@@ -611,7 +611,7 @@
     "notrun": 0,
     "pass": 631,
     "revision": null,
-    "builddate": "15 hours ago",
+    "builddate": "16 hours ago",
     "start": 1796645540
    },
    "status": "matched",
@@ -630,7 +630,7 @@
     "notrun": 0,
     "pass": 840,
     "revision": null,
-    "builddate": "15 hours ago",
+    "builddate": "16 hours ago",
     "start": 1796646230
    },
    "ref": {
@@ -640,7 +640,7 @@
     "notrun": 0,
     "pass": 840,
     "revision": null,
-    "builddate": "15 hours ago",
+    "builddate": "16 hours ago",
     "start": 1796646230
    },
    "status": "matched",
@@ -659,7 +659,7 @@
     "notrun": 0,
     "pass": 391,
     "revision": null,
-    "builddate": "20 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796628550
    },
    "ref": {
@@ -669,7 +669,7 @@
     "notrun": 0,
     "pass": 391,
     "revision": null,
-    "builddate": "20 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796628550
    },
    "status": "matched",
@@ -688,7 +688,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": null,
-    "builddate": "19 hours ago",
+    "builddate": "20 hours ago",
     "start": 1796630368
    },
    "ref": {
@@ -698,7 +698,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": null,
-    "builddate": "19 hours ago",
+    "builddate": "20 hours ago",
     "start": 1796630368
    },
    "status": "matched",
@@ -717,7 +717,7 @@
     "notrun": 0,
     "pass": 696,
     "revision": null,
-    "builddate": "15 hours ago",
+    "builddate": "16 hours ago",
     "start": 1796645480
    },
    "ref": {
@@ -727,7 +727,7 @@
     "notrun": 0,
     "pass": 696,
     "revision": null,
-    "builddate": "15 hours ago",
+    "builddate": "16 hours ago",
     "start": 1796645480
    },
    "status": "matched",
@@ -746,7 +746,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": "3c87c4fa99",
-    "builddate": "3 hours ago",
+    "builddate": "4 hours ago",
     "start": 1796688733
    },
    "ref": {
@@ -756,7 +756,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "3 hours ago",
+    "builddate": "4 hours ago",
     "start": 1796688733
    },
    "status": "matched",
@@ -775,7 +775,7 @@
     "notrun": 2,
     "pass": 0,
     "revision": "3c87c4fa99",
-    "builddate": "20 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796628159
    },
    "ref": {
@@ -785,7 +785,7 @@
     "notrun": 2,
     "pass": 0,
     "revision": "3c87c4fa992e43c14e8c3e7bde649fc099091383",
-    "builddate": "20 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796628159
    },
    "status": "matched",
@@ -804,7 +804,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": "3c87c4fa99",
-    "builddate": "18 hours ago",
+    "builddate": "19 hours ago",
     "start": 1796635714
    },
    "ref": {
@@ -814,7 +814,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "18 hours ago",
+    "builddate": "19 hours ago",
     "start": 1796635714
    },
    "status": "matched",
@@ -1143,7 +1143,7 @@
     "notrun": 0,
     "pass": 3,
     "revision": null,
-    "builddate": "18 hours ago",
+    "builddate": "19 hours ago",
     "start": 1796636489
    },
    "ref": {
@@ -1153,7 +1153,7 @@
     "notrun": 0,
     "pass": 3,
     "revision": null,
-    "builddate": "18 hours ago",
+    "builddate": "19 hours ago",
     "start": 1796636489
    },
    "status": "matched",
@@ -1201,7 +1201,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": "3c87c4fa99",
-    "builddate": "19 hours ago",
+    "builddate": "20 hours ago",
     "start": 1796630508
    },
    "ref": {
@@ -1211,7 +1211,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": "3c87c4fa992e43c14e8c3e7bde649fc099091383",
-    "builddate": "19 hours ago",
+    "builddate": "20 hours ago",
     "start": 1796630508
    },
    "status": "matched",
@@ -1288,7 +1288,7 @@
     "notrun": 0,
     "pass": 47,
     "revision": "11f0a8b835",
-    "builddate": "18 hours ago",
+    "builddate": "19 hours ago",
     "start": 1796634838
    },
    "ref": {
@@ -1298,7 +1298,7 @@
     "notrun": 0,
     "pass": 47,
     "revision": null,
-    "builddate": "18 hours ago",
+    "builddate": "19 hours ago",
     "start": 1796634838
    },
    "status": "matched",
@@ -1317,7 +1317,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": null,
-    "builddate": "6 hours ago",
+    "builddate": "7 hours ago",
     "start": 1796677931
    },
    "ref": {
@@ -1327,7 +1327,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": null,
-    "builddate": "6 hours ago",
+    "builddate": "7 hours ago",
     "start": 1796677931
    },
    "status": "matched",
@@ -1346,7 +1346,7 @@
     "notrun": 0,
     "pass": 3,
     "revision": null,
-    "builddate": "18 hours ago",
+    "builddate": "19 hours ago",
     "start": 1796635172
    },
    "ref": {
@@ -1356,7 +1356,7 @@
     "notrun": 0,
     "pass": 3,
     "revision": null,
-    "builddate": "18 hours ago",
+    "builddate": "19 hours ago",
     "start": 1796635172
    },
    "status": "matched",
@@ -1375,7 +1375,7 @@
     "notrun": 0,
     "pass": 162,
     "revision": "3c87c4fa99",
-    "builddate": "14 hours ago",
+    "builddate": "15 hours ago",
     "start": 1796650331
    },
    "ref": {
@@ -1385,7 +1385,7 @@
     "notrun": 0,
     "pass": 162,
     "revision": null,
-    "builddate": "14 hours ago",
+    "builddate": "15 hours ago",
     "start": 1796650331
    },
    "status": "matched",
@@ -1404,7 +1404,7 @@
     "notrun": 0,
     "pass": 162,
     "revision": "11f0a8b835",
-    "builddate": "17 hours ago",
+    "builddate": "18 hours ago",
     "start": 1796638479
    },
    "ref": {
@@ -1414,7 +1414,7 @@
     "notrun": 0,
     "pass": 162,
     "revision": null,
-    "builddate": "17 hours ago",
+    "builddate": "18 hours ago",
     "start": 1796638479
    },
    "status": "matched",
@@ -1433,7 +1433,7 @@
     "notrun": 0,
     "pass": 6,
     "revision": "11f0a8b835",
-    "builddate": "19 hours ago",
+    "builddate": "20 hours ago",
     "start": 1796632615
    },
    "ref": {
@@ -1443,7 +1443,7 @@
     "notrun": 0,
     "pass": 6,
     "revision": null,
-    "builddate": "19 hours ago",
+    "builddate": "20 hours ago",
     "start": 1796632615
    },
    "status": "matched",
@@ -1491,7 +1491,7 @@
     "notrun": 0,
     "pass": 11,
     "revision": null,
-    "builddate": "17 hours ago",
+    "builddate": "18 hours ago",
     "start": 1796637809
    },
    "ref": {
@@ -1501,7 +1501,7 @@
     "notrun": 0,
     "pass": 11,
     "revision": null,
-    "builddate": "17 hours ago",
+    "builddate": "18 hours ago",
     "start": 1796637809
    },
    "status": "matched",
@@ -1549,7 +1549,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": null,
-    "builddate": "21 hours ago",
+    "builddate": "22 hours ago",
     "start": 1796625778
    },
    "ref": {
@@ -1559,7 +1559,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": null,
-    "builddate": "21 hours ago",
+    "builddate": "22 hours ago",
     "start": 1796625778
    },
    "status": "matched",
@@ -1578,7 +1578,7 @@
     "notrun": 1,
     "pass": 8,
     "revision": null,
-    "builddate": "20 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796628366
    },
    "ref": {
@@ -1588,7 +1588,7 @@
     "notrun": 1,
     "pass": 8,
     "revision": null,
-    "builddate": "20 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796628366
    },
    "status": "matched",
@@ -1607,7 +1607,7 @@
     "notrun": 0,
     "pass": 9,
     "revision": null,
-    "builddate": "18 hours ago",
+    "builddate": "19 hours ago",
     "start": 1796635441
    },
    "ref": {
@@ -1617,7 +1617,7 @@
     "notrun": 0,
     "pass": 9,
     "revision": null,
-    "builddate": "18 hours ago",
+    "builddate": "19 hours ago",
     "start": 1796635441
    },
    "status": "matched",
@@ -1665,7 +1665,7 @@
     "notrun": 0,
     "pass": 105,
     "revision": "11f0a8b835",
-    "builddate": "15 hours ago",
+    "builddate": "16 hours ago",
     "start": 1796645409
    },
    "ref": {
@@ -1675,7 +1675,7 @@
     "notrun": 0,
     "pass": 105,
     "revision": null,
-    "builddate": "15 hours ago",
+    "builddate": "16 hours ago",
     "start": 1796645409
    },
    "status": "matched",
@@ -1752,7 +1752,7 @@
     "notrun": 0,
     "pass": 153,
     "revision": "11f0a8b835",
-    "builddate": "5 hours ago",
+    "builddate": "6 hours ago",
     "start": 1796680871
    },
    "ref": {
@@ -1762,7 +1762,7 @@
     "notrun": 0,
     "pass": 153,
     "revision": null,
-    "builddate": "5 hours ago",
+    "builddate": "6 hours ago",
     "start": 1796680871
    },
    "status": "matched",
@@ -1859,7 +1859,7 @@
     "notrun": 0,
     "pass": 11,
     "revision": "11f0a8b835",
-    "builddate": "12 hours ago",
+    "builddate": "13 hours ago",
     "start": 1796656247
    },
    "ref": {
@@ -1869,7 +1869,7 @@
     "notrun": 0,
     "pass": 11,
     "revision": null,
-    "builddate": "12 hours ago",
+    "builddate": "13 hours ago",
     "start": 1796656247
    },
    "status": "matched",
@@ -1888,7 +1888,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": null,
-    "builddate": "22 hours ago",
+    "builddate": "23 hours ago",
     "start": 1796621344
    },
    "ref": {
@@ -1898,7 +1898,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": null,
-    "builddate": "22 hours ago",
+    "builddate": "23 hours ago",
     "start": 1796621344
    },
    "status": "matched",
@@ -1976,7 +1976,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "20 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796627398
    },
    "status": "missing-today",
@@ -1996,7 +1996,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "20 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796627498
    },
    "status": "missing-today",
@@ -2016,7 +2016,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "20 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796627382
    },
    "status": "missing-today",
@@ -2036,7 +2036,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "19 hours ago",
+    "builddate": "20 hours ago",
     "start": 1796630412
    },
    "status": "missing-today",
@@ -2056,7 +2056,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "19 hours ago",
+    "builddate": "20 hours ago",
     "start": 1796630589
    },
    "status": "missing-today",
@@ -2076,7 +2076,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "19 hours ago",
+    "builddate": "20 hours ago",
     "start": 1796632655
    },
    "status": "missing-today",
@@ -2096,7 +2096,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "15 hours ago",
+    "builddate": "16 hours ago",
     "start": 1796645229
    },
    "status": "missing-today",
@@ -2116,7 +2116,7 @@
     "notrun": 0,
     "pass": 260,
     "revision": null,
-    "builddate": "15 hours ago",
+    "builddate": "16 hours ago",
     "start": 1796645814
    },
    "status": "missing-today",
@@ -2136,7 +2136,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "20 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796628413
    },
    "status": "missing-today",
@@ -2156,7 +2156,7 @@
     "notrun": 0,
     "pass": 221,
     "revision": null,
-    "builddate": "15 hours ago",
+    "builddate": "16 hours ago",
     "start": 1796645480
    },
    "status": "missing-today",
@@ -2176,7 +2176,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "20 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796627636
    },
    "status": "missing-today",
@@ -2196,7 +2196,7 @@
     "notrun": 0,
     "pass": 257,
     "revision": null,
-    "builddate": "15 hours ago",
+    "builddate": "16 hours ago",
     "start": 1796646351
    },
    "status": "missing-today",
@@ -2216,7 +2216,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "20 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796627902
    },
    "status": "missing-today",
@@ -2236,7 +2236,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "20 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796627386
    },
    "status": "missing-today",
@@ -2256,7 +2256,7 @@
     "notrun": 0,
     "pass": 48,
     "revision": null,
-    "builddate": "20 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796627172
    },
    "status": "missing-today",
@@ -2276,7 +2276,7 @@
     "notrun": 0,
     "pass": 42,
     "revision": null,
-    "builddate": "20 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796627172
    },
    "status": "missing-today",
@@ -2336,7 +2336,7 @@
     "notrun": 0,
     "pass": 48,
     "revision": null,
-    "builddate": "20 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796627173
    },
    "status": "missing-today",
@@ -2356,7 +2356,7 @@
     "notrun": 0,
     "pass": 42,
     "revision": null,
-    "builddate": "20 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796627352
    },
    "status": "missing-today",
@@ -2376,7 +2376,7 @@
     "notrun": 0,
     "pass": 86,
     "revision": null,
-    "builddate": "20 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796627172
    },
    "status": "missing-today",
@@ -2396,7 +2396,7 @@
     "notrun": 0,
     "pass": 74,
     "revision": null,
-    "builddate": "20 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796627281
    },
    "status": "missing-today",
@@ -2416,7 +2416,7 @@
     "notrun": 18,
     "pass": 64,
     "revision": null,
-    "builddate": "22 hours ago",
+    "builddate": "23 hours ago",
     "start": 1796620255
    },
    "status": "missing-today",
@@ -2475,7 +2475,7 @@
     "notrun": 0,
     "pass": 6,
     "revision": "11f0a8b835",
-    "builddate": "2 hours ago",
+    "builddate": "3 hours ago",
     "start": 1796691600
    },
    "ref": null,
@@ -2495,7 +2495,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": null,
-    "builddate": "7 minutes ago",
+    "builddate": "55 minutes ago",
     "start": 1796701882
    },
    "ref": null,
@@ -3762,8 +3762,8 @@
    "n_files": 41,
    "areas": [
     "mpas-ocean",
-    "mpas-albany-landice",
-    "mpas-seaice"
+    "mpas-seaice",
+    "mpas-albany-landice"
    ],
    "sample_files": [
     "components/mpas-framework/src/framework/Makefile",
@@ -3887,8 +3887,8 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9271",
    "n_files": 1,
    "areas": [
-    "homme",
     "eam",
+    "homme",
     "eamxx"
    ],
    "sample_files": [
@@ -4274,8 +4274,8 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9262",
    "n_files": 1,
    "areas": [
-    "homme",
     "eam",
+    "homme",
     "eamxx"
    ],
    "sample_files": [
@@ -4507,8 +4507,8 @@
    "n_files": 12,
    "areas": [
     "eamxx",
-    "homme",
-    "eam"
+    "eam",
+    "homme"
    ],
    "sample_files": [
     "components/eamxx/cime_config/eamxx_buildnml.py",
@@ -4633,8 +4633,8 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9258",
    "n_files": 1,
    "areas": [
-    "homme",
     "eam",
+    "homme",
     "eamxx"
    ],
    "sample_files": [
@@ -4686,8 +4686,8 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9154",
    "n_files": 8,
    "areas": [
-    "homme",
     "eam",
+    "homme",
     "eamxx"
    ],
    "sample_files": [
@@ -4721,8 +4721,8 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9227",
    "n_files": 7,
    "areas": [
-    "homme",
     "eam",
+    "homme",
     "eamxx"
    ],
    "sample_files": [
@@ -4758,8 +4758,8 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9269",
    "n_files": 6,
    "areas": [
-    "homme",
     "eam",
+    "homme",
     "eamxx"
    ],
    "sample_files": [
@@ -4792,8 +4792,8 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9267",
    "n_files": 5,
    "areas": [
-    "homme",
     "eam",
+    "homme",
     "eamxx"
    ],
    "sample_files": [
@@ -4825,8 +4825,8 @@
    "n_files": 16,
    "areas": [
     "eamxx",
-    "homme",
     "eam",
+    "homme",
     "shared infrastructure"
    ],
    "sample_files": [
@@ -5453,8 +5453,8 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9168",
    "n_files": 16,
    "areas": [
-    "homme",
     "eam",
+    "homme",
     "eamxx"
    ],
    "sample_files": [
@@ -50907,12 +50907,12 @@
    ],
    "peers": [
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -51297,13 +51297,13 @@
    "peers": [
     {
      "site": "chrysalis",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
+     "day": "2026-12-02",
+     "range": "29181720712f..f2708b1eead2"
     },
     {
      "site": "chrysalis",
-     "day": "2026-12-02",
-     "range": "29181720712f..f2708b1eead2"
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
     }
    ],
    "streak": 6,
@@ -51658,14 +51658,14 @@
      "range": "fb1596f32c70..87a98836ef6c"
     },
     {
-     "site": "chrysalis",
-     "day": "2026-12-02",
-     "range": "29181720712f..f2708b1eead2"
-    },
-    {
      "site": "pm-cpu",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
+    },
+    {
+     "site": "chrysalis",
+     "day": "2026-12-02",
+     "range": "29181720712f..f2708b1eead2"
     }
    ],
    "streak": 6,
@@ -56068,7 +56068,7 @@
      "input_tokens": 12870,
      "output_tokens": 456
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -56458,7 +56458,7 @@
      "input_tokens": 12165,
      "output_tokens": 482
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -58205,7 +58205,7 @@
      "input_tokens": 2911,
      "output_tokens": 374
     },
-    "cached": false
+    "cached": true
    }
   },
   {
@@ -58830,10 +58830,12 @@
     "title": "For pm-cpu, re-enable NTEST_PARALLEL_JOBS and set as 2",
     "author": "ndkeen",
     "url": "https://github.com/E3SM-Project/E3SM/pull/9307",
-    "into_src": "2026-12-07T19:02:05-08:00",
+    "into_src": "2026-12-08T03:02:05Z",
     "into_dst": "",
     "on_dst": false,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "",
     "state": "waiting",
     "gate": "waiting for next testing on chrysalis, pm-cpu",
     "impact": [
@@ -58849,39 +58851,16 @@
     "summary": "We were missing this value when we turned off BATCHED_BUILDS, so just re-enabled."
    },
    {
-    "id": "#9269",
-    "title": "Fix Homme build and standalone test failures with NVIDIA compilers",
-    "author": "ndkeen",
-    "url": "https://github.com/E3SM-Project/E3SM/pull/9269",
-    "into_src": "2026-12-07T18:17:18Z",
-    "into_dst": "",
-    "on_dst": false,
-    "reverted": "",
-    "state": "waiting",
-    "gate": "waiting for next testing on chrysalis, pm-cpu",
-    "impact": [
-     "BFB"
-    ],
-    "outside": [
-     "components/homme/cmake/machineFiles/cech-bfb.cmake",
-     "components/homme/cmake/machineFiles/pm-cpu-bfb.cmake",
-     "components/homme/cmake/machineFiles/pm-cpu.cmake"
-    ],
-    "n_outside": 6,
-    "tested_on": [],
-    "named": 0,
-    "candidate": 4,
-    "summary": ""
-   },
-   {
     "id": "#8887",
     "title": "Couple ice-shelf melt between MPAS-Ocean and MALI",
     "author": "xylar",
     "url": "https://github.com/E3SM-Project/E3SM/pull/8887",
-    "into_src": "2026-12-07T16:42:50-06:00",
+    "into_src": "2026-12-07T22:42:50Z",
     "into_dst": "",
     "on_dst": false,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "",
     "state": "waiting",
     "gate": "waiting for next testing on chrysalis, pm-cpu",
     "impact": [
@@ -58906,10 +58885,12 @@
     "title": "Apply the machine's compiler flags to Omega in coupled builds",
     "author": "grnydawn",
     "url": "https://github.com/E3SM-Project/E3SM/pull/9222",
-    "into_src": "2026-12-07T15:22:14-06:00",
+    "into_src": "2026-12-07T21:22:14Z",
     "into_dst": "",
     "on_dst": false,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "",
     "state": "waiting",
     "gate": "waiting for next testing on chrysalis, pm-cpu",
     "impact": [
@@ -58931,10 +58912,12 @@
     "title": "EAMxx: update mam4xx",
     "author": "odiazib",
     "url": "https://github.com/E3SM-Project/E3SM/pull/9280",
-    "into_src": "2026-12-07T11:58:32-08:00",
+    "into_src": "2026-12-07T19:58:32Z",
     "into_dst": "",
     "on_dst": false,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "",
     "state": "waiting",
     "gate": "waiting for next testing on chrysalis, pm-cpu",
     "impact": [
@@ -58951,37 +58934,16 @@
     "summary": "Updates the mam4xx submodule to set the default nucleate-ice subgrid"
    },
    {
-    "id": "#9220",
-    "title": "Update CIME submodule",
-    "author": "jgfouca",
-    "url": "https://github.com/E3SM-Project/E3SM/pull/9220",
-    "into_src": "2026-12-07T10:48:52-07:00",
-    "into_dst": "",
-    "on_dst": false,
-    "reverted": "",
-    "state": "waiting",
-    "gate": "waiting for next testing on chrysalis, pm-cpu",
-    "impact": [
-     "BFB"
-    ],
-    "outside": [
-     "cime"
-    ],
-    "n_outside": 1,
-    "tested_on": [],
-    "named": 0,
-    "candidate": 0,
-    "summary": "Update CIME submodule"
-   },
-   {
     "id": "#9299",
     "title": "Limit HOMME limiter warnings and shorten regression test",
     "author": "mt5555",
     "url": "https://github.com/E3SM-Project/E3SM/pull/9299",
-    "into_src": "2026-12-07T10:22:44-08:00",
+    "into_src": "2026-12-07T18:22:44Z",
     "into_dst": "",
     "on_dst": false,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "",
     "state": "waiting",
     "gate": "waiting for next testing on chrysalis, pm-cpu",
     "impact": [
@@ -58999,14 +58961,68 @@
     "summary": "Limit HOMME limiter warnings and shorten regression test"
    },
    {
+    "id": "#9269",
+    "title": "Fix Homme build and standalone test failures with NVIDIA compilers",
+    "author": "ndkeen",
+    "url": "https://github.com/E3SM-Project/E3SM/pull/9269",
+    "into_src": "2026-12-07T18:17:18Z",
+    "into_dst": "",
+    "on_dst": false,
+    "reverted": "",
+    "first_into_src": "2026-12-03T22:54:21Z",
+    "landing_sha": "",
+    "state": "waiting",
+    "gate": "waiting for next testing on chrysalis, pm-cpu",
+    "impact": [
+     "BFB"
+    ],
+    "outside": [
+     "components/homme/cmake/machineFiles/cech-bfb.cmake",
+     "components/homme/cmake/machineFiles/pm-cpu-bfb.cmake",
+     "components/homme/cmake/machineFiles/pm-cpu.cmake"
+    ],
+    "n_outside": 6,
+    "tested_on": [],
+    "named": 0,
+    "candidate": 4,
+    "summary": ""
+   },
+   {
+    "id": "#9220",
+    "title": "Update CIME submodule",
+    "author": "jgfouca",
+    "url": "https://github.com/E3SM-Project/E3SM/pull/9220",
+    "into_src": "2026-12-07T17:48:52Z",
+    "into_dst": "",
+    "on_dst": false,
+    "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "",
+    "state": "waiting",
+    "gate": "waiting for next testing on chrysalis, pm-cpu",
+    "impact": [
+     "BFB"
+    ],
+    "outside": [
+     "cime"
+    ],
+    "n_outside": 1,
+    "tested_on": [],
+    "named": 0,
+    "candidate": 0,
+    "summary": "Update CIME submodule"
+   },
+   {
     "id": "#9148",
     "title": "EAMxx: fix hybrid-coordinate metadata in remapped output",
     "author": "Copilot",
     "url": "https://github.com/E3SM-Project/E3SM/pull/9148",
-    "into_src": "2026-12-07T10:11:37-07:00",
-    "into_dst": "2026-12-07T10:13:05-07:00",
+    "into_src": "2026-12-07T17:11:37Z",
+    "into_dst": "2026-12-07T17:13:05Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "b8d9c8265819b82461c0f30b8d9cc39ad539122c",
     "state": "landed",
     "gate": "fast-track paths only (same-day allowed)",
     "impact": [
@@ -59024,10 +59040,12 @@
     "title": "Error out if Kokkos is compiled as a cmake language",
     "author": "bartgol",
     "url": "https://github.com/E3SM-Project/E3SM/pull/9287",
-    "into_src": "2026-12-07T08:30:15-07:00",
-    "into_dst": "2026-12-07T08:31:37-07:00",
+    "into_src": "2026-12-07T15:30:15Z",
+    "into_dst": "2026-12-07T15:31:37Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "ac2802f5c0756d0d8ec81cf5e04c27bb5892bacd",
     "state": "early",
     "gate": "reached master before next testing on chrysalis, pm-cpu",
     "impact": [
@@ -59049,10 +59067,12 @@
     "title": "Workflows: rebalance eamxx-v1 CI matrix across compilers",
     "author": "bartgol",
     "url": "https://github.com/E3SM-Project/E3SM/pull/9235",
-    "into_src": "2026-12-04T15:50:24-07:00",
-    "into_dst": "2026-12-04T15:52:07-07:00",
+    "into_src": "2026-12-04T22:50:24Z",
+    "into_dst": "2026-12-04T22:52:07Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "3c87c4fa992e43c14e8c3e7bde649fc099091383",
     "state": "landed",
     "gate": "fast-track paths only (same-day allowed)",
     "impact": [
@@ -59070,10 +59090,12 @@
     "title": "EAMxx: C++/Kokkos port of COSP (ISCCP, MODIS, MISR)",
     "author": "whannah1",
     "url": "https://github.com/E3SM-Project/E3SM/pull/8964",
-    "into_src": "2026-12-04T13:44:24-05:00",
-    "into_dst": "2026-12-04T13:46:02-05:00",
+    "into_src": "2026-12-04T18:44:24Z",
+    "into_dst": "2026-12-04T18:46:02Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "5481a75ded18d2ae7acc826e7b5de4fef83664c4",
     "state": "landed",
     "gate": "fast-track paths only (same-day allowed)",
     "impact": [
@@ -59091,10 +59113,12 @@
     "title": "Support non-integer physics time step seconds via eamxx subcycling",
     "author": "whannah1",
     "url": "https://github.com/E3SM-Project/E3SM/pull/9018",
-    "into_src": "2026-12-04T13:37:02-05:00",
-    "into_dst": "2026-12-04T13:38:16-05:00",
+    "into_src": "2026-12-04T18:37:02Z",
+    "into_dst": "2026-12-04T18:38:16Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "8833629bac604f967dd5d7bea8e94cfe28d2fe70",
     "state": "early",
     "gate": "reached master before next testing on chrysalis, pm-cpu",
     "impact": [
@@ -59111,42 +59135,16 @@
     "summary": "This pull request introduces support for fractional (non-integer) "
    },
    {
-    "id": "#9267",
-    "title": "Fix Hommexx CUDA team-size launch failures in preqx_kokkos (and on cech)",
-    "author": "ndkeen",
-    "url": "https://github.com/E3SM-Project/E3SM/pull/9267",
-    "into_src": "2026-12-03T22:06:16Z",
-    "into_dst": "2026-12-07T09:16:51-08:00",
-    "on_dst": true,
-    "reverted": "",
-    "state": "landed",
-    "gate": "tested on chrysalis + pm-cpu",
-    "impact": [
-     "BFB"
-    ],
-    "outside": [
-     "components/homme/cmake/HommeMacros.cmake",
-     "components/homme/cmake/machineFiles/cech.cmake",
-     "components/homme/cmake/machineFiles/ghci-cuda.cmake"
-    ],
-    "n_outside": 5,
-    "tested_on": [
-     "chrysalis",
-     "pm-cpu"
-    ],
-    "named": 0,
-    "candidate": 0,
-    "summary": "Define HOMMEXX_CUDA_MAX_WARP_PER_TEAM=8 on preqx_kokkos test executables and"
-   },
-   {
     "id": "#8814",
     "title": "EAMxx: add rayleigh_friction physics process",
     "author": "whannah1",
     "url": "https://github.com/E3SM-Project/E3SM/pull/8814",
-    "into_src": "2026-12-03T21:36:43-06:00",
-    "into_dst": "2026-12-04T16:28:48-06:00",
+    "into_src": "2026-12-04T03:36:43Z",
+    "into_dst": "2026-12-04T22:28:48Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "c3d4f2ea13bde099b18b93b76a658323c1161ef7",
     "state": "landed",
     "gate": "fast-track paths only (same-day allowed)",
     "impact": [
@@ -59166,10 +59164,12 @@
     "title": "Modify land ice melt equations",
     "author": "cbegeman",
     "url": "https://github.com/E3SM-Project/E3SM/pull/8047",
-    "into_src": "2026-12-03T17:58:15-06:00",
-    "into_dst": "2026-12-04T11:03:18-06:00",
+    "into_src": "2026-12-03T23:58:15Z",
+    "into_dst": "2026-12-04T17:03:18Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "4eef3753612ba9a74ecd0e6773f51dd9688f8c2d",
     "state": "landed",
     "gate": "tested on chrysalis + pm-cpu",
     "impact": [
@@ -59195,10 +59195,12 @@
     "title": "EAMxx: support function-call syntax f(..) in diagnostic expressions",
     "author": "bartgol",
     "url": "https://github.com/E3SM-Project/E3SM/pull/9230",
-    "into_src": "2026-12-03T16:43:56-07:00",
-    "into_dst": "2026-12-03T16:45:58-07:00",
+    "into_src": "2026-12-03T23:43:56Z",
+    "into_dst": "2026-12-03T23:45:58Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "c9fb71c2d373aa7beb02cb082432a4c9bf3dbb4d",
     "state": "landed",
     "gate": "fast-track paths only (same-day allowed)",
     "impact": [
@@ -59216,10 +59218,12 @@
     "title": "Homme: fix cuda crash with internal diagnostics by using rank N-1 MDRangePolicy in hash reductions",
     "author": "bartgol",
     "url": "https://github.com/E3SM-Project/E3SM/pull/9262",
-    "into_src": "2026-12-03T15:38:48-07:00",
-    "into_dst": "2026-12-03T15:39:57-07:00",
+    "into_src": "2026-12-03T22:38:48Z",
+    "into_dst": "2026-12-03T22:39:57Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "9262cc958691c9e84e1d575ddd9a009bb99f228b",
     "state": "early",
     "gate": "reached master before next testing on chrysalis, pm-cpu",
     "impact": [
@@ -59235,14 +59239,46 @@
     "summary": "Fix a cuda crash that happens when internal_diagnostics_level>0"
    },
    {
+    "id": "#9267",
+    "title": "Fix Hommexx CUDA team-size launch failures in preqx_kokkos (and on cech)",
+    "author": "ndkeen",
+    "url": "https://github.com/E3SM-Project/E3SM/pull/9267",
+    "into_src": "2026-12-03T22:06:16Z",
+    "into_dst": "2026-12-07T17:16:51Z",
+    "on_dst": true,
+    "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "a69967271b4b6a5575ff293ae8e6d9ecf6e08fa0",
+    "state": "landed",
+    "gate": "tested on chrysalis + pm-cpu",
+    "impact": [
+     "BFB"
+    ],
+    "outside": [
+     "components/homme/cmake/HommeMacros.cmake",
+     "components/homme/cmake/machineFiles/cech.cmake",
+     "components/homme/cmake/machineFiles/ghci-cuda.cmake"
+    ],
+    "n_outside": 5,
+    "tested_on": [
+     "chrysalis",
+     "pm-cpu"
+    ],
+    "named": 0,
+    "candidate": 0,
+    "summary": "Define HOMMEXX_CUDA_MAX_WARP_PER_TEAM=8 on preqx_kokkos test executables and"
+   },
+   {
     "id": "#9285",
     "title": "Machines: set -O2 flags in release mode for gnu on ghci",
     "author": "bartgol",
     "url": "https://github.com/E3SM-Project/E3SM/pull/9285",
-    "into_src": "2026-12-03T12:42:48-07:00",
-    "into_dst": "2026-12-03T12:43:13-07:00",
+    "into_src": "2026-12-03T19:42:48Z",
+    "into_dst": "2026-12-03T19:43:13Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "49ac0234f7aaf7df2c502a909a84d10c1ed9e644",
     "state": "early",
     "gate": "reached master before next testing on chrysalis, pm-cpu",
     "impact": [
@@ -59258,37 +59294,16 @@
     "summary": "Ensure GNU CIME runs on ghci use reasonable release flags"
    },
    {
-    "id": "#9270",
-    "title": "EAMxx: Update some CI test options",
-    "author": "tcclevenger",
-    "url": "https://github.com/E3SM-Project/E3SM/pull/9270",
-    "into_src": "2026-12-03T11:20:29-05:00",
-    "into_dst": "2026-12-03T11:21:33-05:00",
-    "on_dst": true,
-    "reverted": "",
-    "state": "early",
-    "gate": "reached master before next testing on chrysalis, pm-cpu",
-    "impact": [
-     "BFB"
-    ],
-    "outside": [
-     "cime_config/machines/cmake_macros/ghci_gnu.cmake"
-    ],
-    "n_outside": 1,
-    "tested_on": [],
-    "named": 0,
-    "candidate": 108,
-    "summary": "Use -Og for all debug gnu builds in EAMxx CI."
-   },
-   {
     "id": "#9251",
     "title": "EAMxx: convective transport options",
     "author": "odiazib",
     "url": "https://github.com/E3SM-Project/E3SM/pull/9251",
-    "into_src": "2026-12-03T11:11:22-08:00",
-    "into_dst": "2026-12-04T13:33:57-08:00",
+    "into_src": "2026-12-03T19:11:22Z",
+    "into_dst": "2026-12-04T21:33:57Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "24b34513fda500500faeccaafb895b9325100b5f",
     "state": "landed",
     "gate": "tested on chrysalis + pm-cpu",
     "impact": [
@@ -59307,14 +59322,41 @@
     "summary": "Adds three mam4_wetscav parameters, passed to mam4::wetdep::aero_model_wetdep:"
    },
    {
+    "id": "#9270",
+    "title": "EAMxx: Update some CI test options",
+    "author": "tcclevenger",
+    "url": "https://github.com/E3SM-Project/E3SM/pull/9270",
+    "into_src": "2026-12-03T16:20:29Z",
+    "into_dst": "2026-12-03T16:21:33Z",
+    "on_dst": true,
+    "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "2cef2b7823b30587a045623e612348be63cf2304",
+    "state": "early",
+    "gate": "reached master before next testing on chrysalis, pm-cpu",
+    "impact": [
+     "BFB"
+    ],
+    "outside": [
+     "cime_config/machines/cmake_macros/ghci_gnu.cmake"
+    ],
+    "n_outside": 1,
+    "tested_on": [],
+    "named": 0,
+    "candidate": 108,
+    "summary": "Use -Og for all debug gnu builds in EAMxx CI."
+   },
+   {
     "id": "#9208",
     "title": "v4 Use shared physical constants in MPAS-Ocean",
     "author": "xylar",
     "url": "https://github.com/E3SM-Project/E3SM/pull/9208",
-    "into_src": "2026-12-02T21:39:50-06:00",
-    "into_dst": "2026-12-03T09:38:42-06:00",
+    "into_src": "2026-12-03T03:39:50Z",
+    "into_dst": "2026-12-03T15:38:42Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "f35c7d9316d0b5a6d827e9ac9be41cac2fea3fdd",
     "state": "landed",
     "gate": "tested on chrysalis + pm-cpu",
     "impact": [
@@ -59340,10 +59382,12 @@
     "title": "EAMxx: Add asymmetric VIS/NIR split of RRTMGP transition band",
     "author": "brhillman",
     "url": "https://github.com/E3SM-Project/E3SM/pull/9106",
-    "into_src": "2026-12-02T19:28:43-06:00",
-    "into_dst": "2026-12-03T11:51:47-06:00",
+    "into_src": "2026-12-03T01:28:43Z",
+    "into_dst": "2026-12-03T17:51:47Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "fa2a326b825e6c4ad96c6a3e9523363ba60cdb4b",
     "state": "landed",
     "gate": "fast-track paths only (same-day allowed)",
     "impact": [
@@ -59364,10 +59408,12 @@
     "title": "Update default set_cld_frac_r_to_one for all grids",
     "author": "whannah1",
     "url": "https://github.com/E3SM-Project/E3SM/pull/8870",
-    "into_src": "2026-12-02T19:21:22-06:00",
-    "into_dst": "2026-12-03T11:40:34-06:00",
+    "into_src": "2026-12-03T01:21:22Z",
+    "into_dst": "2026-12-03T17:40:34Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "3073920a23a1d9077a13af93fea08db2986078a4",
     "state": "landed",
     "gate": "fast-track paths only (same-day allowed)",
     "impact": [
@@ -59388,10 +59434,12 @@
     "title": "EAMxx: Init Homme's state from a HommeModelInit (GLL runs)",
     "author": "bartgol",
     "url": "https://github.com/E3SM-Project/E3SM/pull/8948",
-    "into_src": "2026-12-02T16:31:10-07:00",
-    "into_dst": "2026-12-02T16:36:14-07:00",
+    "into_src": "2026-12-02T23:31:10Z",
+    "into_dst": "2026-12-02T23:36:14Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "fb1596f32c707dab155250c04603992eb3454fc1",
     "state": "landed",
     "gate": "fast-track paths only (same-day allowed)",
     "impact": [
@@ -59409,10 +59457,12 @@
     "title": "Homme: stop using EKAT's SetCudaFlags macro",
     "author": "bartgol",
     "url": "https://github.com/E3SM-Project/E3SM/pull/9271",
-    "into_src": "2026-12-02T16:28:49-07:00",
-    "into_dst": "2026-12-03T16:47:49-07:00",
+    "into_src": "2026-12-02T23:28:49Z",
+    "into_dst": "2026-12-03T23:47:49Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "6630e3fa9a19c04c56294e4fd92aceec0df95cee",
     "state": "landed",
     "gate": "tested on chrysalis + pm-cpu",
     "impact": [
@@ -59431,61 +59481,16 @@
     "summary": "Stop using EKAT's SetCudaFlags macro in HOMME"
    },
    {
-    "id": "#9052",
-    "title": "Add ZM Turbulent Fractional Mixing Parameter",
-    "author": "whannah1",
-    "url": "https://github.com/E3SM-Project/E3SM/pull/9052",
-    "into_src": "2026-12-02T16:20:55-05:00",
-    "into_dst": "2026-12-02T16:23:44-05:00",
-    "on_dst": true,
-    "reverted": "",
-    "state": "landed",
-    "gate": "fast-track paths only (same-day allowed)",
-    "impact": [
-     "BFB"
-    ],
-    "outside": [],
-    "n_outside": 0,
-    "tested_on": [],
-    "named": 0,
-    "candidate": 0,
-    "summary": "This pull request adds support for a new parameter, frac_turb_mix, to "
-   },
-   {
-    "id": "#9268",
-    "title": "Fix possible race-condition in Omegas build system",
-    "author": "andrewdnolan",
-    "url": "https://github.com/E3SM-Project/E3SM/pull/9268",
-    "into_src": "2026-12-02T15:04:24-06:00",
-    "into_dst": "2026-12-03T09:33:47-06:00",
-    "on_dst": true,
-    "reverted": "",
-    "state": "landed",
-    "gate": "tested on chrysalis + pm-cpu",
-    "impact": [
-     "BFB"
-    ],
-    "outside": [
-     "components/omega/external/CMakeLists.txt"
-    ],
-    "n_outside": 1,
-    "tested_on": [
-     "chrysalis",
-     "pm-cpu"
-    ],
-    "named": 0,
-    "candidate": 0,
-    "summary": "Fix possible race-condition is Omegas build system, related to gswteos."
-   },
-   {
     "id": "#9276",
     "title": "For perlmutter, disable batched builds",
     "author": "ndkeen",
     "url": "https://github.com/E3SM-Project/E3SM/pull/9276",
-    "into_src": "2026-12-02T14:57:20-08:00",
-    "into_dst": "2026-12-03T15:51:42-08:00",
+    "into_src": "2026-12-02T22:57:20Z",
+    "into_dst": "2026-12-03T23:51:42Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "87a98836ef6c89550f8857d0e2e1478a30e37b4d",
     "state": "landed",
     "gate": "tested on chrysalis + pm-cpu",
     "impact": [
@@ -59504,14 +59509,16 @@
     "summary": "Disable batched builds on perlmutter"
    },
    {
-    "id": "#9099",
-    "title": "EAMxx: Turn hard coded SHOC shear production parameter to runtime namelist",
-    "author": "bogensch",
-    "url": "https://github.com/E3SM-Project/E3SM/pull/9099",
-    "into_src": "2026-12-02T14:26:54-05:00",
-    "into_dst": "2026-12-02T14:28:43-05:00",
+    "id": "#9052",
+    "title": "Add ZM Turbulent Fractional Mixing Parameter",
+    "author": "whannah1",
+    "url": "https://github.com/E3SM-Project/E3SM/pull/9052",
+    "into_src": "2026-12-02T21:20:55Z",
+    "into_dst": "2026-12-02T21:23:44Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "cdd2a75dd1548dbe2e04da780de4b632b40f0d2a",
     "state": "landed",
     "gate": "fast-track paths only (same-day allowed)",
     "impact": [
@@ -59522,17 +59529,47 @@
     "tested_on": [],
     "named": 0,
     "candidate": 0,
-    "summary": "This PR turns a hardcoded shear production parameter into a runtime namelist."
+    "summary": "This pull request adds support for a new parameter, frac_turb_mix, to "
+   },
+   {
+    "id": "#9268",
+    "title": "Fix possible race-condition in Omegas build system",
+    "author": "andrewdnolan",
+    "url": "https://github.com/E3SM-Project/E3SM/pull/9268",
+    "into_src": "2026-12-02T21:04:24Z",
+    "into_dst": "2026-12-03T15:33:47Z",
+    "on_dst": true,
+    "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "27faf7c44cdfb2b55a85b13b942cb78b554014bb",
+    "state": "landed",
+    "gate": "tested on chrysalis + pm-cpu",
+    "impact": [
+     "BFB"
+    ],
+    "outside": [
+     "components/omega/external/CMakeLists.txt"
+    ],
+    "n_outside": 1,
+    "tested_on": [
+     "chrysalis",
+     "pm-cpu"
+    ],
+    "named": 0,
+    "candidate": 0,
+    "summary": "Fix possible race-condition is Omegas build system, related to gswteos."
    },
    {
     "id": "#9274",
     "title": "Mappy: add metis support",
     "author": "jgfouca",
     "url": "https://github.com/E3SM-Project/E3SM/pull/9274",
-    "into_src": "2026-12-02T13:52:03-07:00",
-    "into_dst": "2026-12-02T13:52:46-07:00",
+    "into_src": "2026-12-02T20:52:03Z",
+    "into_dst": "2026-12-02T20:52:46Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "299bbd4fba91ef745d062b662a099d274a5c65fa",
     "state": "early",
     "gate": "reached master before next testing on chrysalis, pm-cpu",
     "impact": [
@@ -59548,14 +59585,39 @@
     "summary": "Mappy: add metis support"
    },
    {
+    "id": "#9099",
+    "title": "EAMxx: Turn hard coded SHOC shear production parameter to runtime namelist",
+    "author": "bogensch",
+    "url": "https://github.com/E3SM-Project/E3SM/pull/9099",
+    "into_src": "2026-12-02T19:26:54Z",
+    "into_dst": "2026-12-02T19:28:43Z",
+    "on_dst": true,
+    "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "3eb754421738e2372c0075a60430d8e3167eb37c",
+    "state": "landed",
+    "gate": "fast-track paths only (same-day allowed)",
+    "impact": [
+     "BFB"
+    ],
+    "outside": [],
+    "n_outside": 0,
+    "tested_on": [],
+    "named": 0,
+    "candidate": 0,
+    "summary": "This PR turns a hardcoded shear production parameter into a runtime namelist."
+   },
+   {
     "id": "#9143",
     "title": "Update F2010xx-BETA compset and add BETA test suite",
     "author": "whannah1",
     "url": "https://github.com/E3SM-Project/E3SM/pull/9143",
-    "into_src": "2026-12-01T22:22:04-06:00",
-    "into_dst": "2026-12-02T12:42:42-06:00",
+    "into_src": "2026-12-02T04:22:04Z",
+    "into_dst": "2026-12-02T18:42:42Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "1c5d91ead0ee3defa17b5d91f5370e986b74f244",
     "state": "landed",
     "gate": "tested on chrysalis + pm-cpu",
     "impact": [
@@ -59579,10 +59641,12 @@
     "title": "EAMxx: set the file provenance entries once, after the run type is known",
     "author": "bartgol",
     "url": "https://github.com/E3SM-Project/E3SM/pull/9266",
-    "into_src": "2026-12-01T17:31:10-07:00",
-    "into_dst": "2026-12-01T17:32:32-07:00",
+    "into_src": "2026-12-02T00:31:10Z",
+    "into_dst": "2026-12-02T00:32:32Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "d5d5a0d7438a95c67a43e58121d4def7d328b1e4",
     "state": "landed",
     "gate": "fast-track paths only (same-day allowed)",
     "impact": [
@@ -59600,10 +59664,12 @@
     "title": "Update Albany and Trilinos on pm-cpu and chrysalis",
     "author": "mperego",
     "url": "https://github.com/E3SM-Project/E3SM/pull/9210",
-    "into_src": "2026-12-01T16:20:16-06:00",
-    "into_dst": "2026-12-02T09:48:48-06:00",
+    "into_src": "2026-12-01T22:20:16Z",
+    "into_dst": "2026-12-02T15:48:48Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "cd3b599e7c5b07299e331e051b10815f2c4e4bdf",
     "state": "landed",
     "gate": "tested on chrysalis + pm-cpu",
     "impact": [
@@ -59626,10 +59692,12 @@
     "title": "EAMxx: merge the pressure and height interpolation diagnostics",
     "author": "bartgol",
     "url": "https://github.com/E3SM-Project/E3SM/pull/9100",
-    "into_src": "2026-12-01T09:51:17-07:00",
-    "into_dst": "2026-12-01T10:34:50-07:00",
+    "into_src": "2026-12-01T16:51:17Z",
+    "into_dst": "2026-12-01T17:34:50Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "7ec8bb8d68f14e448a45465dfd8dfb968763624e",
     "state": "landed",
     "gate": "fast-track paths only (same-day allowed)",
     "impact": [
@@ -59648,10 +59716,12 @@
     "title": "EAMxx: add remap_bwd to UniqueGridRemapper, and use it to replace PhysicsDynamicsRemapper",
     "author": "bartgol",
     "url": "https://github.com/E3SM-Project/E3SM/pull/9005",
-    "into_src": "2026-12-01T09:08:05-07:00",
-    "into_dst": "2026-12-01T09:09:07-07:00",
+    "into_src": "2026-12-01T16:08:05Z",
+    "into_dst": "2026-12-01T16:09:07Z",
     "on_dst": true,
     "reverted": "",
+    "first_into_src": "",
+    "landing_sha": "cc72bb2509a03f4840f6cb1327cbeaa3618da427",
     "state": "landed",
     "gate": "fast-track paths only (same-day allowed)",
     "impact": [
