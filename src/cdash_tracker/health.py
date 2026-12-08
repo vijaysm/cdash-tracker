@@ -42,7 +42,7 @@ def build_health(res_builds, failures, ranges, days, by_ident, ident_of, cur, ol
     # Bless status of every current baseline DIFF, from the bless date CIME prints (no ticket system needed):
     #   blessed      baselines regenerated after this build started: it should pass on its next run
     #   still-diffs  regenerated since the difference appeared, and builds started after that still differ
-    #   not-blessed  not regenerated since the difference appeared (overdue after two days)
+    #   not-blessed  not regenerated since the difference appeared (overdue after two working days)
     bless = Counter()
     for f in failures:
         bl = f.get("baseline") or {}
@@ -51,6 +51,8 @@ def build_health(res_builds, failures, ranges, days, by_ident, ident_of, cur, ol
         b = cur.get(res_builds[f["build"]]["key"]) or {}
         be, o = baseline.bless_epoch(bl), f.get("onset") or {}
         age = (date - dt.date.fromisoformat(o["day"])).days if o.get("day") else None
+        # nobody blesses at the weekend: count working days since the difference appeared
+        work = sum((dt.date.fromisoformat(o["day"]) + dt.timedelta(days=i)).weekday() < 5 for i in range(1, (age or 0) + 1))
         if be and b.get("start") and be > b["start"]:
             state = "blessed"
         elif o.get("from_bless") or (be and o.get("known") and not o.get("from_bless") and bl["bless_date"] > o["day"]):
@@ -58,7 +60,7 @@ def build_health(res_builds, failures, ranges, days, by_ident, ident_of, cur, ol
         elif not bl.get("bless_date") and not bl:
             state = "unknown"
         else:
-            state = "overdue" if (age or 0) >= 2 or not o.get("known") else "not-blessed"
+            state = "overdue" if work >= 2 or not o.get("known") else "not-blessed"
         f["bless_state"] = {"state": state, "date": bl.get("bless_date", ""), "age": age}
         bless[state] += 1
 

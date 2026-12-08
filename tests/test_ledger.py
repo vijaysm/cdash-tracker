@@ -97,7 +97,9 @@ def test_a_second_answer_change_behind_a_standing_diff_is_seen():
     led = ledger.update(led, res)
     ledger.annotate(res, led)
     ac = res["failures"][0]["ledger"]["answers_changed"]
-    assert ac["day"] == "2026-12-03" and ac["from"].startswith("12 fields") and ac["to"].startswith("40 fields")
+    assert ac["day"] == "2026-12-03" and ac["from"] == "12 fields in 1 files" and ac["to"] == "40 fields in 1 files"
+    # the largest differences alone are not a fingerprint: CDash shows an excerpt that varies from day to day
+    assert ledger.fingerprint(diff("2026-12-03", 40, 9e-1)["failures"][0]) == ac["to"]
     assert ac["candidates"] == ["#5"]
     # new baselines explain a new difference: not a second change
     res = diff("2026-12-04", 3, 5e-6, bless="bbb")

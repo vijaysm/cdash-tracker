@@ -25,7 +25,7 @@ from pathlib import Path
 from .incidents import signature_of
 from .rerun import inject
 
-VERSION = 1
+VERSION = 2
 GONE_AFTER = 14      # days a build may be absent before its open failures are closed as "gone"
 KEEP_CLOSED = 180    # days a closed record is kept
 MAX_EPISODES = 8     # episodes kept per record (the count of all episodes is kept apart)
@@ -43,14 +43,15 @@ def _days(a: str, b: str) -> int:
 
 
 def fingerprint(f: dict) -> str:
-    """How a test differs from its baseline: the number of differing fields and the largest differences.
+    """How a test differs from its baseline: how many fields differ, in how many files.
 
-    A deterministic test gives the same fingerprint every day until its answers change again."""
+    The counts come from cprnc's summary lines, which CDash keeps whole.  The per-field RMS values are not
+    used: CDash shows an excerpt of long outputs, and the excerpt is not the same every day.  A deterministic
+    test gives the same fingerprint until its answers change again in a way that reaches another field."""
     bl = f.get("baseline") or {}
     if f.get("kind") != "diff" or not bl.get("fields_differing"):
         return ""
-    worst = ", ".join(f"{w['var']} {w['normalized_rms']:.2e}" for w in (bl.get("worst_fields") or [])[:3])
-    return f"{bl['fields_differing']} fields in {bl.get('files_differing') or '?'} files" + (f" ({worst})" if worst else "")
+    return f"{bl['fields_differing']} fields in {bl.get('files_differing') or '?'} files"
 
 
 def key_of(f: dict) -> str:
