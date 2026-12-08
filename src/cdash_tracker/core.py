@@ -887,6 +887,8 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
     res["health"]["coverage"] = {"target": cov_cfg.get("target"), "builds": cov}
     res["meta"]["scope"] = (profile.d.get("scope") or {}).get("title", "")
     analyze_causes(res, profile)
+    from .incidents import build_incidents
+    res["incidents"] = build_incidents(res)
     if getattr(opts, "release", True):
         from .release import build_release
         try:
@@ -1010,7 +1012,14 @@ def analyze_causes(res: dict, profile: Profile) -> None:
         elsewhere_old = sorted(old_sites[f["norm"]] - {f["site"]})
         dep = err.get("class") == "dependency"
 
-        if dep and not named and att["status"] != "candidates":
+        if err.get("class") == "resource":  # what the log shows decides; the history only words it
+            ctype, group = "resource", f"{f['site']}: compiler or linker killed during the build"
+            why = ((f"{since}. " if o["known"] else f"Failing on every report since {days[0]} (history: {f['timeline']}). ")
+                   + "The compiler or linker was killed while building" + (f" {', '.join(sorted(info_files(f))[:3])}"
+                   if info_files(f) else "") + ", usually because the build node ran out of memory.")
+            if att["ids"]:  # a change that edits the file being compiled can make it heavier, but did not break it
+                why += " Changes in the onset range that could have made it heavier: " + ", ".join(who(i) for i in att["ids"]) + "."
+        elif dep and not named and att["status"] != "candidates":
             ctype, group = "machine", f"{f['site']}: missing build dependency"
             why = ((f"{since}. " if o["known"] else f"Failing on every report since {days[0]} (history: {f['timeline']}). ")
                    + "The build cannot find a header, module or library it needs, and no change in the onset range "
@@ -1060,12 +1069,6 @@ def analyze_causes(res: dict, profile: Profile) -> None:
             ctype, group = "preexisting", f"known failure: {f['norm']}"
             why = (f"{since}, but the same test was already failing on {len(elsewhere)} other sites "
                    f"({', '.join(elsewhere[:4])}) before the window, so its cause is older than these changes.")
-        elif err.get("class") == "resource":
-            ctype, group = "resource", f"compiler killed: {', '.join(sorted(info_files(f))[:2]) or f['site']}"
-            why = (f"{since}. The compiler was killed while building" + (f" {', '.join(sorted(info_files(f))[:3])}"
-                   if info_files(f) else "") + ", usually because the build node ran out of memory.")
-            if att["ids"]:  # a change that edits the file being compiled can make it heavier, but did not break it
-                why += " Changes in the onset range that could have made it heavier: " + ", ".join(who(i) for i in att["ids"]) + "."
         elif named:
             cid = att["ids"][0]
             ctype = "expected" if declared else "code"

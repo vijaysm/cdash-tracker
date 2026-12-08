@@ -28,23 +28,26 @@ import tarfile
 from collections import Counter, OrderedDict
 
 # Bump when what a digest contains changes, so cached digests of older archives are redone.
-DIGEST_VERSION = 6
+DIGEST_VERSION = 7
 MAX_LINE = 300
 MAX_CASE_BYTES = 4000
 
 RANK = re.compile(r"^\s*(?:[\w.\-]+\s+)?\d+:\s?")  # "  12: " or "host 45: " prefixes from srun --label
 NUM = re.compile(r"0x[0-9a-f]+|\d+")
 
+# NaN as a problem ("NaN detected", "found NaN", "is NaN"), not NaN printed as a value ("f107 = NaN NaN")
+NAN_ERR = r"(?i:nans? (?:detected|found|produced|encountered|in )|(?:found|detected|has|contains?|is|are|produced) (?:a )?nans?\b)"
 BUILD_ERR = re.compile(
     r"(?i)\berror\b\s*[:(#]|\bundefined reference\b|\bcatastrophic\b|-Fatal-|-Severe-|-S-\d+|"
-    r"internal compiler error|TERMINATED by signal|\bKilled\b|CMake Error|No rule to make target|"
+    r"internal compiler error|TERMINATED by signal|\bKilled\b|terminated with signal|terminated by kill signal|"
+    r"CMake Error|No rule to make target|"
     r"cannot find -l|ld returned \d+ exit status|Segmentation fault|virtual memory exhausted|cannot allocate memory|"
     r"No space left on device|Disk quota exceeded|Disk is full|Stale file handle|Transport endpoint is not connected|OFI poll failed|MPIDI_OFI_\\w+ error|PTLTE_NOT_FOUND|Transport retry count exceeded|Fatal error in PMPI|Lmod has detected the following error|Unable to locate a modulefile|module command .* failed")
 RUN_ERR = re.compile(
     r"ENDRUN|ERROR:|shr_sys_abort|shr_abort|forrtl: severe|forrtl: error \((?!78\))\d+\)|SIGSEGV|Segmentation fault|Floating[- ]point|"
     r"Assertion .* failed|terminate called|Kokkos::abort|MPICH ERROR|MPI_ABORT was invoked|"
     r"DUE TO TIME LIMIT|NODE_FAIL|OUT_OF_MEMORY|oom-kill|Out Of Memory|Bus error|"
-    r"missing file|Could not find all inputdata|NaN|nan detected|ABORT|FATAL|Traceback \(most recent call last\)|"
+    r"missing file|Could not find all inputdata|" + NAN_ERR + r"|ABORT|FATAL|Traceback \(most recent call last\)|"
     r"did NOT match|RUN FAIL|BUILD FAIL|SUBMIT FAIL|exited on signal \d+|killed by signal \d+|no rank reported an error"
     r"|\*\*\*Failed|\*\*\*Exception|\*\*\*Timeout"  # ctest results (HOMME suites)
     r"|EKAT_REQUIRE|EKAT_ERROR|Fortran runtime error|No space left on device|Disk quota exceeded|Disk is full|Stale file handle|Transport endpoint is not connected|OFI poll failed|MPIDI_OFI_\\w+ error|PTLTE_NOT_FOUND|Transport retry count exceeded|Fatal error in PMPI|Lmod has detected the following error|Unable to locate a modulefile|module command .* failed")
@@ -63,7 +66,8 @@ CLASSES = [  # first match wins, checked over the kept error lines
     ("post-run-kill", r"the model finished normally"),
     ("compare-fail", r"\(COMPARE_\w+\)"),
     ("compiler-killed", r"TERMINATED by signal 9|internal compiler error|\bKilled\b.*(cc1|nvc|ifx|icpx|f951|nvcpfe)"
-                        r"|died due to signal 9|signal 9 \(Kill signal\)|virtual memory exhausted|cannot allocate memory"),
+                        r"|died due to signal 9|signal 9 \(Kill signal\)|virtual memory exhausted|cannot allocate memory"
+                        r"|terminated with signal 9|terminated by kill signal|error #10106|ld: final link failed: Cannot allocate"),
     ("out-of-memory", r"OUT_OF_MEMORY|oom-kill|Out Of Memory|Cannot allocate memory|std::bad_alloc"),
     ("node-failure", r"NODE_FAIL|NODE FAILURE|node failure|DUE TO PREEMPTION|Bus error"),
     ("mpi-network", r"OFI poll failed|MPIDI_OFI_\w+ error|PTLTE_NOT_FOUND|Transport retry count exceeded|Fatal error in PMPI"),
@@ -79,7 +83,7 @@ CLASSES = [  # first match wins, checked over the kept error lines
     ("build-config", r"CMake Error|No rule to make target"),
     ("compile-error", r"(?i)\berror\b|-Fatal-|-Severe-|catastrophic"),
     ("segfault", r"SIGSEGV|Segmentation fault|signal 11"),
-    ("floating-point", r"Floating[- ]point|SIGFPE|floating divide|floating invalid|floating overflow|NaN|nan detected"),
+    ("floating-point", r"Floating[- ]point|SIGFPE|floating divide|floating invalid|floating overflow|" + NAN_ERR),
     ("assertion", r"Assertion .* failed|Kokkos::abort|terminate called"),
     ("process-killed", r"exited on signal 9|signal 9 \(Killed\)|killed by signal 9"),
     ("silent-failure", r"no rank reported an error"),
@@ -155,6 +159,7 @@ def run_errors(text: str, limit: int = 4):
     secondary = Counter()
     trace, traces = [], Counter()
     ranks, killed, kill_trace, first_kill = set(), set(), [], 0
+    before = []
     for i, l in enumerate(lines):
         if NOISE.search(l):
             continue
@@ -180,6 +185,8 @@ def run_errors(text: str, limit: int = 4):
         if len(seen) < limit:
             ctx = [_clip(RANK.sub("", x)) for x in lines[i: i + 2] if x.strip() and not NOISE.search(x)]
             seen[k] = {"line_no": i + 1, "text": ctx, "count": 1}
+            if not before and len(seen) == 1 and rk:  # what the same rank printed just before its first error
+                before = rank_context(lines, i, rk.group(1))
             # the traceback that follows, once
             fr = []
             for x in lines[i + 1: i + 80]:
@@ -211,7 +218,59 @@ def run_errors(text: str, limit: int = 4):
         seen["__silent__"] = {"line_no": first_kill, "text": [txt], "count": 1}
         trace = kill_trace[:14]
     return {"errors": list(seen.values()), "secondary": sum(secondary.values()), "flood": warning_flood(lines),
+            "before": before,
             "traceback": trace, "identical_tracebacks": max(traces.values()) if traces else 0, "more": more}
+
+
+def rank_context(lines, i, rank, want: int = 5, reach: int = 60):
+    """The last few informative lines a rank printed before line i (values, indices, the failing check)."""
+    out = []
+    for j in range(i - 1, max(-1, i - reach), -1):
+        m = RANKNUM.match(lines[j])
+        if not m or m.group(1) != rank:
+            continue
+        body = RANK.sub("", lines[j]).strip()
+        if len(body) < 6 or FRAME.search(body) or NOISE.search(body) or SECONDARY.search(body) or re.match(r"^[-=*#\s]+$", body):
+            continue
+        if not re.search(r"\d|error|warn|fail|=|:", body, re.I):
+            continue
+        out.append(_clip(body)[:200])
+        if len(out) == want:
+            break
+    return out[::-1]
+
+
+# Classes that often only follow the real failure: other ranks losing their peer, the job running into its
+# time limit after a crash, the launcher killing what is left.  They name the failure only when nothing
+# more specific was reported before them.
+FOLLOW_ON = {"mpi-network", "time-limit", "process-killed", "node-failure", "post-run-kill"}
+GENERIC = {"model-abort", "unknown"}
+
+
+def classify_run(errors) -> tuple[str, str]:
+    """Class of a run failure from its errors in log order, and a note on what followed.
+
+    The first specific error decides.  A generic abort line can be refined by a later specific one, but not
+    by a follow-on class."""
+    def one(e):
+        # an error is kept with the lines that follow it: its own line decides before its context does
+        c = classify(e["text"][:1])
+        return c if c not in GENERIC else next((x for x in (classify([t]) for t in e["text"][1:])
+                                                if x not in GENERIC and x not in FOLLOW_ON), c)
+    classes = [(one(e), e) for e in sorted(errors, key=lambda e: e["line_no"])]
+    classes = [(c, e) for c, e in classes if c != "unknown"]
+    if not classes:
+        return "unknown", ""
+    first = classes[0][0]
+    cls = first
+    if first in GENERIC:
+        cls = next((c for c, _ in classes[1:] if c not in GENERIC and c not in FOLLOW_ON), first)
+    later = sorted({c for c, _ in classes if c in FOLLOW_ON and c != cls})
+    words = {"time-limit": "the job then ran into its time limit", "mpi-network": "other ranks then reported MPI errors",
+             "process-killed": "the launcher then killed the remaining processes", "node-failure": "a node failure followed",
+             "post-run-kill": ""}
+    note = "; ".join(words[c] for c in later if words.get(c)) if cls not in FOLLOW_ON else ""
+    return cls, note
 
 
 ABORT_SKIP = re.compile(
@@ -599,7 +658,13 @@ def digest_tarball(fileobj, wanted=None, max_member_mb: float = 60) -> dict:
         elif blines and classify(blines, True) != "unknown":
             d["class"] = classify(blines, True)
         elif rlines and classify(rlines) != "unknown":
-            d["class"] = classify(rlines)
+            # line numbers compare within one log: the model's main log decides, the others only when it is silent
+            order = sorted(d["run"], key=lambda n: (not re.match(r"(e3sm|homme)\.log", n), n))
+            d["class"], d["followed_by"] = "unknown", ""
+            for n in order:
+                d["class"], d["followed_by"] = classify_run(d["run"][n]["errors"])
+                if d["class"] != "unknown":
+                    break
         else:
             d["class"] = classify(st, d["phase"] in ("MODEL_BUILD", "SHAREDLIB_BUILD")) if st else "unknown"
         d["sources"] = sorted({m.lower() for m in re.findall(
@@ -623,6 +688,8 @@ def render(d: dict, limit: int = MAX_CASE_BYTES) -> str:
     for name, r in d["run"].items():
         for e in r["errors"]:
             L.append(f"[{name}:{e['line_no']}]" + (f" (x{e['count']})" if e["count"] > 1 else "") + " " + " | ".join(e["text"]))
+        for c in r.get("before") or []:
+            L.append(f"  just before, same rank: {c}")
         if r["traceback"]:
             L.append(f"  traceback" + (f" (same on {r['identical_tracebacks']} ranks)" if r["identical_tracebacks"] > 1 else "") + ":")
             L += [f"    {t}" for t in r["traceback"]]
@@ -632,6 +699,8 @@ def render(d: dict, limit: int = MAX_CASE_BYTES) -> str:
             L.append(f"  (preceded by {r['flood'][0]:,} repeated warnings like: {r['flood'][1]})")
     if d.get("diff_models"):
         L.append("baseline mismatch in: " + ", ".join(d["diff_models"]))
+    if d.get("followed_by"):
+        L.append(f"after the first error: {d['followed_by']}")
     if d.get("earlier_error") and d["earlier_error"] not in "\n".join(L):
         L.append(f"earlier error in TestStatus.log: {d['earlier_error']}")
     if d.get("note"):

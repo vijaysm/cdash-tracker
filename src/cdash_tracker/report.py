@@ -18,6 +18,19 @@ def _md_review(v) -> str:
     return f"{t}: {v['cause']}{', ' + v['culprit'] if v.get('culprit') else ''} ({v['confidence']}). {v.get('summary', '')}"
 
 
+def _md_incidents(res: dict) -> list[str]:
+    inc = res.get("incidents") or []
+    if not inc:
+        return []
+    L = ["", f"## Incidents ({len(inc)}: one per machine and error)", "",
+         "| Machine | Error | Failures | Since | Cause | Responsible |", "|---|---|---|---|---|---|"]
+    for g in inc[:30]:
+        resp = ", ".join(g["named"]) or (("candidates: " + ", ".join(g["candidates"])) if g["candidates"] else "-")
+        L.append(f"| {g['site']} | {g['signature'][:110].replace('|', '/')}{' (' + ', '.join(list(g.get('detail') or {})[:5]) + ')' if g.get('detail') else ''} | {g['n']}{' (' + str(g['new']) + ' new)' if g['new'] else ''} | "
+                 f"{g['since'] if g['known'] else 'before the window'} | {', '.join(g['causes'])} | {resp} |")
+    return L
+
+
 def _md_health(res: dict) -> list[str]:
     h = res.get("health")
     if not h:
@@ -112,6 +125,7 @@ def to_markdown(res: dict, max_list: int = 60) -> str:
         if len(gs) > 30:
             L.append(f"\n{len(gs) - 30} more cause groups are in the HTML and JSON reports.")
     L += _md_health(res)
+    L += _md_incidents(res)
     L += _md_namelists(res)
     L += _md_release(res)
     if res["rollup"]:
