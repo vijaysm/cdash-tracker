@@ -8,7 +8,8 @@
   "2026-12-04",
   "2026-12-05",
   "2026-12-06",
-  "2026-12-07"
+  "2026-12-07",
+  "2026-12-08"
  ],
  "patterns": [
   {
@@ -19,20 +20,21 @@
     "2026-12-04": 82,
     "2026-12-05": 106,
     "2026-12-06": 100,
-    "2026-12-07": 77
+    "2026-12-07": 77,
+    "2026-12-08": 81
    },
-   "days_seen": 5,
+   "days_seen": 6,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "in_latest": true,
    "new": false,
-   "occurrences": 424,
-   "n_tests": 171,
+   "occurrences": 505,
+   "n_tests": 174,
    "n_builds": 16,
    "sites": {
-    "chrysalis": 171,
-    "pm-gpu": 123,
-    "pm-cpu": 109,
+    "chrysalis": 203,
+    "pm-gpu": 152,
+    "pm-cpu": 129,
     "mappy": 21
    },
    "tests": [
@@ -40,447 +42,447 @@
      "site": "chrysalis",
      "build": "e3sm_eamxx_mam4xx_lowres_debug_master_intel",
      "test": "SMS_D_Ln5.ne30pg2_oECv3.F2010-EAMxx-MAM4xx.chrysalis_intel.eamxx-mam4xx-remap_emiss_ne4_ne30--eamxx-L72",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/633098790"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_mam4xx_lowres_debug_master_intel",
      "test": "SMS_D_Ln5.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.chrysalis_intel.eamxx-L72",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/633098791"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_mam4xx_lowres_debug_master_intel",
      "test": "SMS_D_Ln5.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.chrysalis_intel.eamxx-mam4xx-aci--eamxx-L72",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/633098792"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_mam4xx_lowres_debug_master_intel",
      "test": "SMS_D_Ln5.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.chrysalis_intel.eamxx-mam4xx-aero_microphysics--eamxx-L72",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/633098793"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_mam4xx_lowres_debug_master_intel",
      "test": "SMS_D_Ln5.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.chrysalis_intel.eamxx-mam4xx-constituent_fluxes--eamxx-L72",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/633098794"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_mam4xx_lowres_debug_master_intel",
      "test": "SMS_D_Ln5.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.chrysalis_intel.eamxx-mam4xx-drydep--eamxx-L72",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/633098795"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_mam4xx_lowres_debug_master_intel",
      "test": "SMS_D_Ln5.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.chrysalis_intel.eamxx-mam4xx-optics--eamxx-L72",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/633098796"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_mam4xx_lowres_debug_master_intel",
      "test": "SMS_D_Ln5.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.chrysalis_intel.eamxx-mam4xx-wetscav--eamxx-L72",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/633098797"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_v1_master_intel",
      "test": "ERP_Ln22.conusx4v1pg2_r05_oECv3.F2010-SCREAMv1-noAero.chrysalis_intel.eamxx-bfbhash--eamxx-L72",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632823637"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_v1_master_intel",
      "test": "ERS.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.chrysalis_intel.eamxx-L72",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632823640"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_v1_master_intel",
      "test": "ERS.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.chrysalis_intel.eamxx-mam4xx-aci--eamxx-L72",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632823641"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_v1_master_intel",
      "test": "ERS.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.chrysalis_intel.eamxx-mam4xx-aero_microphysics--eamxx-L72",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632823642"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_v1_master_intel",
      "test": "ERS.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.chrysalis_intel.eamxx-mam4xx-drydep--eamxx-L72",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632823643"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_v1_master_intel",
      "test": "ERS.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.chrysalis_intel.eamxx-mam4xx-optics--eamxx-L72",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632823644"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_v1_master_intel",
      "test": "ERS.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.chrysalis_intel.eamxx-mam4xx-wetscav--eamxx-L72",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632823645"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_v1_master_intel",
      "test": "ERS_Ln90.ne30pg2_ne30pg2.F2010-SCREAMv1.chrysalis_intel.eamxx-sl_nsubstep2",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632823654"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_v1_master_intel",
      "test": "ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.chrysalis_intel.eamxx-dpxx-comble",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632823656"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_v1_master_intel",
      "test": "ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.chrysalis_intel.eamxx-dpxx-dycomsrf01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632823657"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_v1_master_intel",
      "test": "ERS_P16_Ln22.ne30pg2_ne30pg2.FRCE-SCREAMv1-DP.chrysalis_intel",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632823658"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_v1_master_intel",
      "test": "ERS_P16x1_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.chrysalis_intel.eamxx-dpxx-arm97",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632823659"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_v1_master_intel",
      "test": "PEM_Ln90.ne30pg2_ne30pg2.F2010-SCREAMv1.chrysalis_intel.eamxx-spa_remap",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632823660"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_v1_master_intel",
      "test": "REP_Ln5.ne30pg2_oECv3.F2010-EAMxx-MAM4xx.chrysalis_intel.eamxx-mam4xx-remap_emiss_ne4_ne30--eamxx-L72",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632823662"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_v1_master_intel",
      "test": "REP_Ln5.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.chrysalis_intel.eamxx-L72",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632823663"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_v1_master_intel",
      "test": "REP_Ln5.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.chrysalis_intel.eamxx-mam4xx-aci--eamxx-L72",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632823664"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_v1_master_intel",
      "test": "REP_Ln5.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.chrysalis_intel.eamxx-mam4xx-aero_microphysics--eamxx-L72",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632823665"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_v1_master_intel",
      "test": "REP_Ln5.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.chrysalis_intel.eamxx-mam4xx-compute_mam4xx_diags--eamxx-L72",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632823666"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_v1_master_intel",
      "test": "REP_Ln5.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.chrysalis_intel.eamxx-mam4xx-constituent_fluxes--eamxx-L72",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632823667"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_v1_master_intel",
      "test": "REP_Ln5.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.chrysalis_intel.eamxx-mam4xx-drydep--eamxx-L72",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632823668"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_v1_master_intel",
      "test": "REP_Ln5.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.chrysalis_intel.eamxx-mam4xx-optics--eamxx-L72",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632823669"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_v1_master_intel",
      "test": "REP_Ln5.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.chrysalis_intel.eamxx-mam4xx-wetscav--eamxx-L72",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632823670"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_v1_master_intel",
      "test": "SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.chrysalis_intel",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632823671"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_v1_master_intel",
      "test": "SMS.ne30pg2_ne30pg2.F2010-SCREAMv1.chrysalis_intel.eamxx-hremap_nudged",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632823672"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "ERS.ne4pg2_u03-oi240-lr240.WCYCL1850NS.pm-cpu_gnu",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453030"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "SMS_D_Ld1.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.pm-cpu_gnu",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453085"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_eamxx_v1_medres_master_gnu",
      "test": "ERP_Ln22.conusx4v1pg2_r05_oECv3.F2010-SCREAMv1-noAero.pm-cpu_gnu.eamxx-bfbhash--eamxx-L72",
-     "last": "2026-12-07",
-     "url": "https://my.cdash.org/tests/632633110"
+     "last": "2026-12-08",
+     "url": "https://my.cdash.org/tests/634790227"
+    },
+    {
+     "site": "pm-cpu",
+     "build": "e3sm_eamxx_v1_medres_master_gnu",
+     "test": "ERS_Ln90.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-sl_nsubstep2",
+     "last": "2026-12-08",
+     "url": "https://my.cdash.org/tests/634790235"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_eamxx_v1_medres_master_gnu",
      "test": "ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.pm-cpu_gnu.eamxx-dpxx-comble",
-     "last": "2026-12-07",
-     "url": "https://my.cdash.org/tests/632633116"
+     "last": "2026-12-08",
+     "url": "https://my.cdash.org/tests/634790238"
+    },
+    {
+     "site": "pm-cpu",
+     "build": "e3sm_eamxx_v1_medres_master_gnu",
+     "test": "ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.pm-cpu_gnu.eamxx-dpxx-dycomsrf01",
+     "last": "2026-12-08",
+     "url": "https://my.cdash.org/tests/634790239"
+    },
+    {
+     "site": "pm-cpu",
+     "build": "e3sm_eamxx_v1_medres_master_gnu",
+     "test": "ERS_P16_Ln22.ne30pg2_ne30pg2.FRCE-SCREAMv1-DP.pm-cpu_gnu",
+     "last": "2026-12-08",
+     "url": "https://my.cdash.org/tests/634790241"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_eamxx_v1_medres_master_gnu",
      "test": "ERS_P16x1_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.pm-cpu_gnu.eamxx-dpxx-arm97",
-     "last": "2026-12-07",
-     "url": "https://my.cdash.org/tests/632633119"
+     "last": "2026-12-08",
+     "url": "https://my.cdash.org/tests/634790242"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_eamxx_v1_medres_master_gnu",
      "test": "PEM_Ln90.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-spa_remap",
-     "last": "2026-12-07",
-     "url": "https://my.cdash.org/tests/632633120"
+     "last": "2026-12-08",
+     "url": "https://my.cdash.org/tests/634790243"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_eamxx_v1_medres_master_gnu",
      "test": "SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.pm-cpu_gnu",
-     "last": "2026-12-07",
-     "url": "https://my.cdash.org/tests/632633122"
+     "last": "2026-12-08",
+     "url": "https://my.cdash.org/tests/634790247"
+    },
+    {
+     "site": "pm-cpu",
+     "build": "e3sm_eamxx_v1_medres_master_gnu",
+     "test": "SMS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-hremap_nudged",
+     "last": "2026-12-08",
+     "url": "https://my.cdash.org/tests/634790248"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_integration_next_intel",
      "test": "ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.allactive-pioroot1",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634585613"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_integration_next_intel",
      "test": "ERS.ne4pg2_oQU480.WCYCL1850NS.pm-cpu_intel",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634585650"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_integration_next_intel",
      "test": "ERS.ne4pg2_u03-oi240-lr240.WCYCL1850NS.pm-cpu_intel",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634585652"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_integration_next_intel",
      "test": "ERS_Vmoab.ne4pg2_oQU480.WCYCL1850NS.pm-cpu_intel",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634585694"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_integration_next_intel",
      "test": "NCK_Vmct.ne4pg2_oQU480.WCYCL1850NS.pm-cpu_intel",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634585695"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_integration_next_intel",
      "test": "PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.pm-cpu_intel",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634585699"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_integration_next_intel",
      "test": "SMS_D_Ld1.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.pm-cpu_intel",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634585742"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_integration_next_intel",
      "test": "SMS_Ld2.ne30pg2_r05_IcoswISC30E3r5.BGCEXP_CNTL_CNPECACNT_1850.pm-cpu_intel.elm-bgcexp",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634585751"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_prod_next_intel",
      "test": "SMS_Ld1.ne30pg2_r05_EC30to60E2r2.WCYCLXX1850NS-OMEGA.pm-cpu_intel",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/633697430"
     },
     {
      "site": "pm-gpu",
      "build": "e3sm_eamxx_large_master_gnugpu",
      "test": "SMS.ne120pg2_ne120pg2.F2010-SCREAMv1.pm-gpu_gnugpu",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/633183237"
     },
     {
      "site": "pm-gpu",
      "build": "e3sm_eamxx_large_master_gnugpu",
      "test": "SMS.ne256pg2_ne256pg2.F2010-SCREAMv1.pm-gpu_gnugpu",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/633183238"
     },
     {
      "site": "pm-gpu",
      "build": "e3sm_eamxx_mam4xx_lowres_debug_master_gnugpu",
      "test": "SMS_D_Ln5.ne30pg2_oECv3.F2010-EAMxx-MAM4xx.pm-gpu_gnugpu.eamxx-mam4xx-remap_emiss_ne4_ne30--eamxx-L72",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/633099328"
     },
     {
      "site": "pm-gpu",
      "build": "e3sm_eamxx_mam4xx_lowres_debug_master_gnugpu",
      "test": "SMS_D_Ln5.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.pm-gpu_gnugpu.eamxx-mam4xx-aero_microphysics--eamxx-L72",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/633099331"
     },
     {
      "site": "pm-gpu",
      "build": "e3sm_eamxx_v1_long_master_gnugpu",
      "test": "ERP_D_Lh182.ne4pg2_ne4pg2.F2010-SCREAMv1.pm-gpu_gnugpu",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632447857"
     },
     {
      "site": "pm-gpu",
      "build": "e3sm_eamxx_v1_long_master_gnugpu",
      "test": "ERS_Ln362.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632447858"
     },
     {
      "site": "pm-gpu",
      "build": "e3sm_eamxx_v1_master_gnugpu",
      "test": "ERP_Ln22.conusx4v1pg2_r05_oECv3.F2010-SCREAMv1-noAero.pm-gpu_gnugpu.eamxx-bfbhash--eamxx-L72",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634011315"
     },
     {
      "site": "pm-gpu",
      "build": "e3sm_eamxx_v1_master_gnugpu",
      "test": "ERS.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.pm-gpu_gnugpu.eamxx-L72",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634011318"
-    },
-    {
-     "site": "pm-gpu",
-     "build": "e3sm_eamxx_v1_master_gnugpu",
-     "test": "ERS.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.pm-gpu_gnugpu.eamxx-mam4xx-aci--eamxx-L72",
-     "last": "2026-12-07",
-     "url": "https://my.cdash.org/tests/634011319"
-    },
-    {
-     "site": "pm-gpu",
-     "build": "e3sm_eamxx_v1_master_gnugpu",
-     "test": "ERS.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.pm-gpu_gnugpu.eamxx-mam4xx-aero_microphysics--eamxx-L72",
-     "last": "2026-12-07",
-     "url": "https://my.cdash.org/tests/634011320"
-    },
-    {
-     "site": "pm-gpu",
-     "build": "e3sm_eamxx_v1_master_gnugpu",
-     "test": "ERS.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.pm-gpu_gnugpu.eamxx-mam4xx-drydep--eamxx-L72",
-     "last": "2026-12-07",
-     "url": "https://my.cdash.org/tests/634011321"
-    },
-    {
-     "site": "pm-gpu",
-     "build": "e3sm_eamxx_v1_master_gnugpu",
-     "test": "ERS.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.pm-gpu_gnugpu.eamxx-mam4xx-optics--eamxx-L72",
-     "last": "2026-12-07",
-     "url": "https://my.cdash.org/tests/634011322"
     }
    ],
    "causes": {
-    "expected": 369,
-    "suspected": 25,
-    "preexisting": 19,
-    "machine": 8,
+    "expected": 415,
+    "suspected": 49,
+    "preexisting": 28,
+    "machine": 10,
     "code": 3
    },
    "named": {
-    "#9208": 101,
-    "#8814": 25,
-    "#9177": 5,
+    "#9208": 108,
+    "#8814": 34,
+    "#9177": 7,
     "#9143": 3,
     "#8047": 2
    },
    "candidates": {
-    "#8870": 170,
-    "#9106": 169,
-    "#8799": 152,
-    "#9177": 36,
-    "#9208": 35
+    "#8870": 188,
+    "#9106": 187,
+    "#8799": 169,
+    "#8814": 58,
+    "#9177": 43
    },
-   "labelled": 136,
+   "labelled": 154,
    "example": "failed phase: BASELINE COMPARE; class: baseline-diff\nbaseline mismatch in: cpl",
-   "example_of": "2026-12-07 pm-cpu :: SMS_Ld1.ne30pg2_r05_EC30to60E2r2.WCYCLXX1850NS-OMEGA.pm-cpu_intel"
+   "example_of": "2026-12-08 pm-cpu :: SMS_Ld1.ne30pg2_r05_EC30to60E2r2.WCYCLXX1850NS-OMEGA.pm-cpu_intel"
   },
   {
    "class": "baseline-diff",
@@ -490,20 +492,21 @@
     "2026-12-04": 38,
     "2026-12-05": 37,
     "2026-12-06": 35,
-    "2026-12-07": 30
+    "2026-12-07": 30,
+    "2026-12-08": 32
    },
-   "days_seen": 5,
+   "days_seen": 6,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "in_latest": true,
    "new": false,
-   "occurrences": 148,
+   "occurrences": 180,
    "n_tests": 44,
    "n_builds": 11,
    "sites": {
-    "pm-gpu": 63,
-    "chrysalis": 60,
-    "pm-cpu": 21,
+    "pm-gpu": 78,
+    "chrysalis": 73,
+    "pm-cpu": 25,
     "mappy": 4
    },
    "tests": [
@@ -511,210 +514,224 @@
      "site": "chrysalis",
      "build": "e3sm_eamxx_v1_master_intel",
      "test": "ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632823636"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_v1_master_intel",
      "test": "ERP_Ln22.ne4pg2_ne4pg2.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-4",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632823638"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_v1_master_intel",
      "test": "ERS_D_Ln22.ne4pg2_ne4pg2.F2010-SCREAMv1.chrysalis_intel.eamxx-rad_frequency_2--eamxx-output-preset-5",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632823646"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_v1_master_intel",
      "test": "ERS_D_Ln22.ne4pg2_oQU480.F2010-SCREAMv1-MPASSI.chrysalis_intel.atmlndactive-rtm_off--eamxx-output-preset-1",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632823647"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_v1_master_intel",
      "test": "ERS_Ln22.ne30_ne30.F2010-SCREAMv1.chrysalis_intel.eamxx-internal_diagnostics_level--eamxx-output-preset-3",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632823648"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_v1_master_intel",
      "test": "ERS_Ln22.ne30pg2_ne30pg2.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-4",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632823649"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_v1_master_intel",
      "test": "ERS_Ln22.ne4pg2_ne4pg2.F2010-SCREAMv1.chrysalis_intel.eamxx-small_kernels--eamxx-output-preset-5",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632823650"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_v1_master_intel",
      "test": "ERS_Ln22.ne4pg2_ne4pg2.F2010-SCREAMv1.chrysalis_intel.eamxx-small_kernels_p3--eamxx-output-preset-5",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632823651"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_v1_master_intel",
      "test": "ERS_Ln22.ne4pg2_ne4pg2.F2010-SCREAMv1.chrysalis_intel.eamxx-small_kernels_shoc--eamxx-output-preset-5",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632823652"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_v1_master_intel",
      "test": "ERS_Ln9.ne4_ne4.F2000-SCREAMv1-AQP1.chrysalis_intel.eamxx-output-preset-2--eamxx-L72",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632823653"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_v1_master_intel",
      "test": "ERS_Ln90.ne30pg2_ne30pg2.F2010-SCREAMv1.chrysalis_intel.eamxx-small_kernels--eamxx-output-preset-5",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632823655"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_v1_master_intel",
      "test": "REP_Ld5.ne30pg2_ne30pg2.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-6",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632823661"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_v1_master_intel",
      "test": "SMS_D_Ln9.ne4_ne4.F2010-SCREAMv1-noAero.chrysalis_intel.eamxx-output-preset-3",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632823673"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_eamxx_v1_medres_master_gnu",
+     "test": "ERS_Ln22.ne30_ne30.F2010-SCREAMv1.pm-cpu_gnu.eamxx-internal_diagnostics_level--eamxx-output-preset-3",
+     "last": "2026-12-08",
+     "url": "https://my.cdash.org/tests/634790231"
+    },
+    {
+     "site": "pm-cpu",
+     "build": "e3sm_eamxx_v1_medres_master_gnu",
+     "test": "ERS_Ln22.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-preset-4",
+     "last": "2026-12-08",
+     "url": "https://my.cdash.org/tests/634790233"
+    },
+    {
+     "site": "pm-cpu",
+     "build": "e3sm_eamxx_v1_medres_master_gnu",
      "test": "ERS_Ln90.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-small_kernels--eamxx-output-preset-5",
-     "last": "2026-12-07",
-     "url": "https://my.cdash.org/tests/632633115"
+     "last": "2026-12-08",
+     "url": "https://my.cdash.org/tests/634790236"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_prod_next_intel",
      "test": "SMS_Lh4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_intel.eamxx-output-prod",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/633697438"
     },
     {
      "site": "pm-gpu",
      "build": "e3sm_eamxx_large_master_gnugpu",
      "test": "ERS_Lh6.ne120pg2_ne120pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-output-prod",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/633183234"
     },
     {
      "site": "pm-gpu",
      "build": "e3sm_eamxx_large_master_gnugpu",
      "test": "ERS_Lh6.ne256pg2_ne256pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-output-prod",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/633183236"
     },
     {
      "site": "pm-gpu",
      "build": "e3sm_eamxx_large_master_gnugpu",
      "test": "SMS_D_Lh6.ne120pg2_ne120pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-output-prod",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/633183239"
     },
     {
      "site": "pm-gpu",
      "build": "e3sm_eamxx_v1_master_gnugpu",
      "test": "ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-output-preset-1",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634011314"
     },
     {
      "site": "pm-gpu",
      "build": "e3sm_eamxx_v1_master_gnugpu",
      "test": "ERP_Ln22.ne4pg2_ne4pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-output-preset-4",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634011316"
     },
     {
      "site": "pm-gpu",
      "build": "e3sm_eamxx_v1_master_gnugpu",
      "test": "ERS_D_Ln22.ne4pg2_ne4pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-rad_frequency_2--eamxx-output-preset-5",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634011324"
     },
     {
      "site": "pm-gpu",
      "build": "e3sm_eamxx_v1_master_gnugpu",
      "test": "ERS_D_Ln22.ne4pg2_oQU480.F2010-SCREAMv1-MPASSI.pm-gpu_gnugpu.atmlndactive-rtm_off--eamxx-output-preset-1",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634011325"
     },
     {
      "site": "pm-gpu",
      "build": "e3sm_eamxx_v1_master_gnugpu",
      "test": "ERS_Ln22.ne30_ne30.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-internal_diagnostics_level--eamxx-output-preset-3",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634011326"
     },
     {
      "site": "pm-gpu",
      "build": "e3sm_eamxx_v1_master_gnugpu",
      "test": "ERS_Ln22.ne4pg2_ne4pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-small_kernels--eamxx-output-preset-5",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634011328"
     },
     {
      "site": "pm-gpu",
      "build": "e3sm_eamxx_v1_master_gnugpu",
      "test": "ERS_Ln22.ne4pg2_ne4pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-small_kernels_p3--eamxx-output-preset-5",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634011329"
     },
     {
      "site": "pm-gpu",
      "build": "e3sm_eamxx_v1_master_gnugpu",
      "test": "ERS_Ln22.ne4pg2_ne4pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-small_kernels_shoc--eamxx-output-preset-5",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634011330"
     },
     {
      "site": "pm-gpu",
      "build": "e3sm_eamxx_v1_master_gnugpu",
      "test": "ERS_Ln9.ne4_ne4.F2000-SCREAMv1-AQP1.pm-gpu_gnugpu.eamxx-output-preset-2--eamxx-L72",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634011331"
     },
     {
      "site": "pm-gpu",
      "build": "e3sm_eamxx_v1_master_gnugpu",
      "test": "ERS_Ln90.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-small_kernels--eamxx-output-preset-5",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634011333"
     },
     {
      "site": "pm-gpu",
      "build": "e3sm_eamxx_v1_master_gnugpu",
      "test": "REP_Ld5.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-output-preset-6",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634011339"
     },
     {
      "site": "pm-gpu",
      "build": "e3sm_eamxx_v1_master_gnugpu",
      "test": "SMS_D_Ln9.ne4_ne4.F2010-SCREAMv1-noAero.pm-gpu_gnugpu.eamxx-output-preset-3",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634011351"
     },
     {
@@ -782,20 +799,6 @@
     },
     {
      "site": "pm-cpu",
-     "build": "e3sm_eamxx_v1_medres_master_gnu",
-     "test": "ERS_Ln22.ne30_ne30.F2010-SCREAMv1.pm-cpu_gnu.eamxx-internal_diagnostics_level--eamxx-output-preset-3",
-     "last": "2026-12-05",
-     "url": "https://my.cdash.org/tests/630358298"
-    },
-    {
-     "site": "pm-cpu",
-     "build": "e3sm_eamxx_v1_medres_master_gnu",
-     "test": "ERS_Ln22.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-preset-4",
-     "last": "2026-12-06",
-     "url": "https://my.cdash.org/tests/631657158"
-    },
-    {
-     "site": "pm-cpu",
      "build": "e3sm_integration_next_intel",
      "test": "SMS_Lh4.ne4_ne4.F2010-SCREAMv1.pm-cpu_intel.eamxx-output-preset-1--eamxx-fixer_debug_output",
      "last": "2026-12-06",
@@ -817,22 +820,22 @@
     }
    ],
    "causes": {
-    "expected": 124,
-    "suspected": 13,
-    "preexisting": 11
+    "expected": 140,
+    "suspected": 26,
+    "preexisting": 14
    },
    "named": {
-    "#8814": 3
+    "#8814": 4
    },
    "candidates": {
-    "#9106": 121,
-    "#8870": 121,
-    "#8799": 121,
-    "#8814": 13
+    "#9106": 136,
+    "#8870": 136,
+    "#8799": 136,
+    "#8814": 26
    },
-   "labelled": 3,
+   "labelled": 4,
    "example": "failed phase: BASELINE COMPARE; class: baseline-diff\nbaseline mismatch in: scream, cpl",
-   "example_of": "2026-12-07 pm-cpu :: SMS_Lh4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_intel.eamxx-output-prod"
+   "example_of": "2026-12-08 pm-cpu :: SMS_Lh4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_intel.eamxx-output-prod"
   },
   {
    "class": "compiler-killed",
@@ -842,96 +845,55 @@
     "2026-12-04": 12,
     "2026-12-05": 8,
     "2026-12-06": 10,
-    "2026-12-07": 11
+    "2026-12-07": 11,
+    "2026-12-08": 5
    },
-   "days_seen": 5,
+   "days_seen": 6,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "in_latest": true,
    "new": false,
-   "occurrences": 53,
+   "occurrences": 58,
    "n_tests": 19,
    "n_builds": 4,
    "sites": {
-    "pm-cpu": 51,
-    "pm-gpu": 2
+    "pm-cpu": 54,
+    "pm-gpu": 4
    },
    "tests": [
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.pm-cpu_gnu",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453046"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.pm-cpu_gnu",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453066"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_nvidia",
      "test": "SMS_Lh4.ne4pg2_ne4pg2.F2010-SCREAMv1.pm-cpu_nvidia.eamxx-output-preset-1--eamxx-output-prod",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632630237"
-    },
-    {
-     "site": "pm-cpu",
-     "build": "e3sm_eamxx_v1_medres_master_gnu",
-     "test": "ERS_Ln22.ne30_ne30.F2010-SCREAMv1.pm-cpu_gnu.eamxx-internal_diagnostics_level--eamxx-output-preset-3",
-     "last": "2026-12-07",
-     "url": "https://my.cdash.org/tests/632633112"
-    },
-    {
-     "site": "pm-cpu",
-     "build": "e3sm_eamxx_v1_medres_master_gnu",
-     "test": "ERS_Ln22.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-preset-4",
-     "last": "2026-12-07",
-     "url": "https://my.cdash.org/tests/632633113"
-    },
-    {
-     "site": "pm-cpu",
-     "build": "e3sm_eamxx_v1_medres_master_gnu",
-     "test": "ERS_Ln90.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-sl_nsubstep2",
-     "last": "2026-12-07",
-     "url": "https://my.cdash.org/tests/632633114"
-    },
-    {
-     "site": "pm-cpu",
-     "build": "e3sm_eamxx_v1_medres_master_gnu",
-     "test": "ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.pm-cpu_gnu.eamxx-dpxx-dycomsrf01",
-     "last": "2026-12-07",
-     "url": "https://my.cdash.org/tests/632633117"
-    },
-    {
-     "site": "pm-cpu",
-     "build": "e3sm_eamxx_v1_medres_master_gnu",
-     "test": "ERS_P16_Ln22.ne30pg2_ne30pg2.FRCE-SCREAMv1-DP.pm-cpu_gnu",
-     "last": "2026-12-07",
-     "url": "https://my.cdash.org/tests/632633118"
-    },
-    {
-     "site": "pm-cpu",
-     "build": "e3sm_eamxx_v1_medres_master_gnu",
-     "test": "SMS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-hremap_nudged",
-     "last": "2026-12-07",
-     "url": "https://my.cdash.org/tests/632633123"
     },
     {
      "site": "pm-gpu",
      "build": "e3sm_eamxx_v1_master_gnugpu",
      "test": "ERS_Ln22.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-output-preset-4",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634011327"
     },
     {
      "site": "pm-gpu",
      "build": "e3sm_eamxx_v1_master_gnugpu",
      "test": "REP_Ln5.ne30pg2_oECv3.F2010-EAMxx-MAM4xx.pm-gpu_gnugpu.eamxx-mam4xx-remap_emiss_ne4_ne30--eamxx-L72",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634011340"
     },
     {
@@ -958,6 +920,27 @@
     {
      "site": "pm-cpu",
      "build": "e3sm_eamxx_v1_medres_master_gnu",
+     "test": "ERS_Ln22.ne30_ne30.F2010-SCREAMv1.pm-cpu_gnu.eamxx-internal_diagnostics_level--eamxx-output-preset-3",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/632633112"
+    },
+    {
+     "site": "pm-cpu",
+     "build": "e3sm_eamxx_v1_medres_master_gnu",
+     "test": "ERS_Ln22.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-preset-4",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/632633113"
+    },
+    {
+     "site": "pm-cpu",
+     "build": "e3sm_eamxx_v1_medres_master_gnu",
+     "test": "ERS_Ln90.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-sl_nsubstep2",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/632633114"
+    },
+    {
+     "site": "pm-cpu",
+     "build": "e3sm_eamxx_v1_medres_master_gnu",
      "test": "ERS_Ln90.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-small_kernels--eamxx-output-preset-5",
      "last": "2026-12-06",
      "url": "https://my.cdash.org/tests/631657160"
@@ -968,6 +951,20 @@
      "test": "ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.pm-cpu_gnu.eamxx-dpxx-comble",
      "last": "2026-12-06",
      "url": "https://my.cdash.org/tests/631657161"
+    },
+    {
+     "site": "pm-cpu",
+     "build": "e3sm_eamxx_v1_medres_master_gnu",
+     "test": "ERS_P16_Ln22.ne30pg2_ne30pg2.FIOP-SCREAMv1-DP.pm-cpu_gnu.eamxx-dpxx-dycomsrf01",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/632633117"
+    },
+    {
+     "site": "pm-cpu",
+     "build": "e3sm_eamxx_v1_medres_master_gnu",
+     "test": "ERS_P16_Ln22.ne30pg2_ne30pg2.FRCE-SCREAMv1-DP.pm-cpu_gnu",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/632633118"
     },
     {
      "site": "pm-cpu",
@@ -989,23 +986,30 @@
      "test": "SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.pm-cpu_gnu",
      "last": "2026-12-05",
      "url": "https://my.cdash.org/tests/630358308"
+    },
+    {
+     "site": "pm-cpu",
+     "build": "e3sm_eamxx_v1_medres_master_gnu",
+     "test": "SMS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-hremap_nudged",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/632633123"
     }
    ],
    "causes": {
-    "preexisting": 49,
-    "resource": 4
+    "preexisting": 52,
+    "resource": 6
    },
    "named": {},
    "candidates": {
+    "#9270": 4,
+    "#9230": 4,
+    "#9271": 4,
     "#9077": 2,
-    "#8843": 2,
-    "#9154": 2,
-    "#9270": 2,
-    "#9230": 2
+    "#8843": 2
    },
    "labelled": 0,
    "example": "failed phase: MODEL_BUILD; class: compiler-killed\n[TestStatus.log] ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.pm-cpu_gnu.C.JNextDeveloper20261206_220913/bld/e3sm.bldlog.261206-233158\n[e3sm.bldlog.261206-233158] FAILED [code=1] eamxx/src/share/field/CMakeFiles/eamxx_field.dir/field_sync.cpp.o\n    g++-14: fatal error: Killed signal terminated program cc1plus\n    compilation terminated.\n[e3sm.bldlog.261206-233158] FAILED [code=1] eamxx/src/share/field/CMakeFiles/eamxx_field.dir/field_sync.cpp.o\n    g++-14: fatal error: Killed signal terminated program cc1plus\n    compilation terminated.",
-   "example_of": "2026-12-07 pm-cpu :: PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.pm-cpu_gnu"
+   "example_of": "2026-12-08 pm-cpu :: PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.pm-cpu_gnu"
   },
   {
    "class": "compiler-killed",
@@ -1015,81 +1019,82 @@
     "2026-12-04": 12,
     "2026-12-05": 1,
     "2026-12-06": 13,
-    "2026-12-07": 9
+    "2026-12-07": 9,
+    "2026-12-08": 9
    },
-   "days_seen": 5,
+   "days_seen": 6,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "in_latest": true,
    "new": false,
-   "occurrences": 47,
+   "occurrences": 56,
    "n_tests": 15,
    "n_builds": 3,
    "sites": {
-    "pm-cpu": 47
+    "pm-cpu": 56
    },
    "tests": [
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "ERS_Ld5.T62_oQU120.CMPASO-NYF.pm-cpu_gnu",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453051"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "ERS_Ld5.T62_oQU240wLI.GMPAS-DIB-IAF-DISMF.pm-cpu_gnu",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453053"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "ERS_Ld5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.pm-cpu_gnu",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453054"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.GMPAS-JRA1p5-DIB-PISMF-DIS.pm-cpu_gnu.mpaso-ocn_glcshelf",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453059"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.GMPAS-JRA1p5-DIB-PISMF-SIS.pm-cpu_gnu.mpaso-ocn_glcshelf",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453060"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "PEM_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.pm-cpu_gnu",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453069"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-DISMF.pm-cpu_gnu",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453072"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.pm-cpu_gnu",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453073"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_nvidia",
      "test": "PEM_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-DISMF.pm-cpu_nvidia",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632630213"
     },
     {
@@ -1136,8 +1141,8 @@
     }
    ],
    "causes": {
-    "resource": 36,
-    "preexisting": 7,
+    "resource": 38,
+    "preexisting": 14,
     "suspected": 3,
     "unknown": 1
    },
@@ -1145,14 +1150,14 @@
     "#9208": 15
    },
    "candidates": {
-    "#9208": 19,
+    "#9208": 26,
     "#9269": 2,
-    "#9271": 1,
-    "#8047": 1
+    "#8047": 2,
+    "#9271": 1
    },
    "labelled": 15,
    "example": "failed phase: MODEL_BUILD; class: compiler-killed\n[TestStatus.log] ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.pm-cpu_gnu.C.JNextDeveloper20261206_220913/bld/e3sm.bldlog.261206-232839\n[e3sm.bldlog.261206-232839] FAILED [code=1] mpas-framework/src/CMakeFiles/ocn.dir/__/__/core_ocean/driver/mpas_ocn_core_interface.f90.o mpas-framework/src/ocn_core_interface.mod\n    gfortran-14: fatal error: Killed signal terminated program f951\n    compilation terminated.\n[e3sm.bldlog.261206-232839] FAILED [code=1] mpas-framework/src/CMakeFiles/ocn.dir/__/__/core_ocean/driver/mpas_ocn_core_interface.f90.o mpas-framework/src/ocn_core_interface.mod\n    gfortran-14: fatal error: Killed signal terminated program f951\n    compilation terminated.",
-   "example_of": "2026-12-07 pm-cpu :: PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.pm-cpu_gnu"
+   "example_of": "2026-12-08 pm-cpu :: PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.pm-cpu_gnu"
   },
   {
    "class": "baseline-diff",
@@ -1162,19 +1167,20 @@
     "2026-12-04": 7,
     "2026-12-05": 5,
     "2026-12-06": 3,
-    "2026-12-07": 2
+    "2026-12-07": 2,
+    "2026-12-08": 2
    },
-   "days_seen": 5,
+   "days_seen": 6,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "in_latest": true,
    "new": false,
-   "occurrences": 26,
+   "occurrences": 28,
    "n_tests": 12,
    "n_builds": 6,
    "sites": {
-    "pm-cpu": 15,
-    "chrysalis": 9,
+    "pm-cpu": 16,
+    "chrysalis": 10,
     "mappy": 2
    },
    "tests": [
@@ -1182,15 +1188,15 @@
      "site": "chrysalis",
      "build": "e3sm_landice_developer_next_gnu",
      "test": "ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.BGWCYCL1850.chrysalis_gnu.allactive-landiceBG",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/633094003"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_landice_developer_next_gnu",
      "test": "ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.BGWCYCL1850.pm-cpu_gnu.allactive-landiceBG",
-     "last": "2026-12-07",
-     "url": "https://my.cdash.org/tests/632564012"
+     "last": "2026-12-08",
+     "url": "https://my.cdash.org/tests/634933476"
     },
     {
      "site": "chrysalis",
@@ -1264,21 +1270,22 @@
     }
    ],
    "causes": {
-    "expected": 16,
-    "preexisting": 10
+    "expected": 17,
+    "preexisting": 10,
+    "machine": 1
    },
    "named": {
     "#9208": 7,
-    "#9149": 2
+    "#9149": 3
    },
    "candidates": {
     "#9210": 6,
     "#8047": 1,
     "#9208": 1
    },
-   "labelled": 9,
+   "labelled": 10,
    "example": "failed phase: BASELINE COMPARE; class: baseline-diff\nbaseline mismatch in: cpl, mali",
-   "example_of": "2026-12-07 pm-cpu :: ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.BGWCYCL1850.pm-cpu_gnu.allactive-landiceBG"
+   "example_of": "2026-12-08 pm-cpu :: ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.BGWCYCL1850.pm-cpu_gnu.allactive-landiceBG"
   },
   {
    "class": "python-error",
@@ -1288,81 +1295,82 @@
     "2026-12-04": 10,
     "2026-12-05": 10,
     "2026-12-06": 10,
-    "2026-12-07": 9
+    "2026-12-07": 9,
+    "2026-12-08": 9
    },
-   "days_seen": 5,
+   "days_seen": 6,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "in_latest": true,
    "new": false,
-   "occurrences": 49,
+   "occurrences": 58,
    "n_tests": 10,
    "n_builds": 1,
    "sites": {
-    "pm-cpu": 49
+    "pm-cpu": 58
    },
    "tests": [
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_nvidia",
      "test": "ERS.T62_oQU240.COMEGA-IAF.pm-cpu_nvidia",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632630158"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_nvidia",
      "test": "ERS_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.pm-cpu_nvidia",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632630191"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_nvidia",
      "test": "ERS_Ln9.TL319_EC30to60E2r2.GOMEGA-JRA1p5.pm-cpu_nvidia.omega-jra_1958",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632630200"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_nvidia",
      "test": "PEM.T62_oQU240.COMEGA-IAF.pm-cpu_nvidia",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632630209"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_nvidia",
      "test": "PEM.T62_oQU240.GOMEGA-IAF.pm-cpu_nvidia",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632630210"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_nvidia",
      "test": "PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.pm-cpu_nvidia",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632630211"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_nvidia",
      "test": "PEM_Ln9.TL319_EC30to60E2r2.COMEGA-JRA1p5.pm-cpu_nvidia.omega-jra_1958",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632630215"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_nvidia",
      "test": "SMS_D_Ld1.T62_oQU240.COMEGA-IAF.pm-cpu_nvidia",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632630226"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_nvidia",
      "test": "SMS_D_Ld1.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.pm-cpu_nvidia",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632630230"
     },
     {
@@ -1374,7 +1382,7 @@
     }
    ],
    "causes": {
-    "preexisting": 39,
+    "preexisting": 48,
     "unknown": 7,
     "suspected": 3
    },
@@ -1386,7 +1394,7 @@
    },
    "labelled": 0,
    "example": "failed phase: MODEL_BUILD; class: python-error\n[TestStatus.log] KeyError: 'METIS_ROOT' (raised in buildlib at buildlib_cmake:25)",
-   "example_of": "2026-12-07 pm-cpu :: SMS_D_Ld1.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.pm-cpu_nvidia"
+   "example_of": "2026-12-08 pm-cpu :: SMS_D_Ld1.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.pm-cpu_nvidia"
   },
   {
    "class": "time-limit",
@@ -1396,20 +1404,21 @@
     "2026-12-04": 3,
     "2026-12-05": 5,
     "2026-12-06": 4,
-    "2026-12-07": 5
+    "2026-12-07": 5,
+    "2026-12-08": 4
    },
-   "days_seen": 5,
+   "days_seen": 6,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "in_latest": true,
    "new": false,
-   "occurrences": 21,
+   "occurrences": 25,
    "n_tests": 8,
    "n_builds": 5,
    "sites": {
-    "mappy": 11,
-    "pm-cpu": 6,
-    "chrysalis": 3,
+    "mappy": 13,
+    "pm-cpu": 7,
+    "chrysalis": 4,
     "pm-gpu": 1
    },
    "tests": [
@@ -1417,36 +1426,29 @@
      "site": "chrysalis",
      "build": "e3sm_eamxx_mam4xx_long_runtime_master_intel",
      "test": "SMS_D_Ld40.ne4pg2_oQU480.F2010-EAMxx-MAM4xx-MPASSI.chrysalis_intel.eamxx-L72",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/633754452"
     },
     {
      "site": "mappy",
      "build": "e3sm_developer_master_gnu",
      "test": "PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632967982"
     },
     {
      "site": "mappy",
      "build": "e3sm_developer_next_gnu",
      "test": "PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/633376360"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_eamxx_v1_medres_master_gnu",
-     "test": "ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-prod",
-     "last": "2026-12-07",
-     "url": "https://my.cdash.org/tests/632633111"
-    },
-    {
-     "site": "pm-cpu",
-     "build": "e3sm_eamxx_v1_medres_master_gnu",
      "test": "REP_Ld5.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-preset-6",
-     "last": "2026-12-07",
-     "url": "https://my.cdash.org/tests/632633121"
+     "last": "2026-12-08",
+     "url": "https://my.cdash.org/tests/634790245"
     },
     {
      "site": "mappy",
@@ -1463,6 +1465,13 @@
      "url": "https://my.cdash.org/tests/625825555"
     },
     {
+     "site": "pm-cpu",
+     "build": "e3sm_eamxx_v1_medres_master_gnu",
+     "test": "ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-prod",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/632633111"
+    },
+    {
      "site": "pm-gpu",
      "build": "e3sm_eamxx_large_master_gnugpu",
      "test": "SMS.ne256pg2_ne256pg2.F2010-SCREAMv1.pm-gpu_gnugpu",
@@ -1471,22 +1480,22 @@
     }
    ],
    "causes": {
-    "preexisting": 16,
-    "suspected": 3,
+    "preexisting": 19,
+    "suspected": 4,
     "intermittent": 1,
     "expected": 1
    },
    "named": {},
    "candidates": {
-    "#9177": 3,
-    "#9256": 3,
+    "#9177": 4,
+    "#9256": 4,
     "#9271": 2,
     "#9274": 1,
     "#9230": 1
    },
    "labelled": 0,
    "example": "failed phase: RUN; class: time-limit\n[TestStatus.log] ERROR: RUN FAIL: command 'srun ...' failed\n[e3sm.log.2881567.261207-034720:1948] slurmstepd: error: *** STEP 2881567.1 ON localhost CANCELLED AT 2026-12-07T04:05:01 DUE TO TIME LIMIT *** | srun: got SIGCONT\n  (3 follow-on abort/kill lines from other ranks omitted)\natmosphere reached: atmosphere step 30 (model time 0001-01-02 06:00:00)\nlast model date in cpl.log: 00010102",
-   "example_of": "2026-12-07 mappy :: PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu"
+   "example_of": "2026-12-08 mappy :: PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.mappy_gnu"
   },
   {
    "class": "model-abort",
@@ -1496,19 +1505,20 @@
     "2026-12-04": 6,
     "2026-12-05": 6,
     "2026-12-06": 6,
-    "2026-12-07": 4
+    "2026-12-07": 4,
+    "2026-12-08": 4
    },
-   "days_seen": 5,
+   "days_seen": 6,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "in_latest": true,
    "new": false,
-   "occurrences": 28,
+   "occurrences": 32,
    "n_tests": 6,
    "n_builds": 3,
    "sites": {
-    "aurora": 10,
-    "polaris": 10,
+    "aurora": 12,
+    "polaris": 12,
     "pm-cpu": 8
    },
    "tests": [
@@ -1516,28 +1526,28 @@
      "site": "aurora",
      "build": "e3sm_integration_next_intel",
      "test": "ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.aurora_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/630285854"
     },
     {
      "site": "aurora",
      "build": "e3sm_integration_next_intel",
      "test": "ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.aurora_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/630285855"
     },
     {
      "site": "polaris",
      "build": "e3sm_integration_next_gnu",
      "test": "ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.polaris_gnu.elm-elm_gsw_I1850GSWCNPPHSWFMCROP",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/631125110"
     },
     {
      "site": "polaris",
      "build": "e3sm_integration_next_gnu",
      "test": "ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.polaris_gnu.elm-elm_wc_I1850WCCNPPHSWFMCROP",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/631125111"
     },
     {
@@ -1556,13 +1566,13 @@
     }
    ],
    "causes": {
-    "preexisting": 28
+    "preexisting": 32
    },
    "named": {},
    "candidates": {},
    "labelled": 0,
    "example": "failed phase: RUN; class: model-abort\n[TestStatus.log] ERROR: RUN FAIL: command 'mpiexec ...' failed\n[e3sm.log.7947838.261204-075205:1315] ENDRUN:ERROR in /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/elm/src/biogeophys/BalanceCheckMod.F90 at line 794 | ERROR: Unknown error submitted to shr_abort_abort.\n[e3sm.log.7947838.261204-075205:1316] ERROR: Unknown error submitted to shr_abort_abort. | #0 0x14f84e98625e in ???\n  traceback (same on 2 ranks):\n    #0 0x14f84e98625e in ???\n    #1 0x247094b in __shr_abort_mod_MOD_shr_abort_backtrace\n    at /lus/eagle/projects/E3SMinput/gitlabci/E3SM/share/util/shr_abort_mod.F90:104\n    #2 0x2470a94 in __shr_abort_mod_MOD_shr_abort_abort\n    at /lus/eagle/projects/E3SMinput/gitlabci/E3SM/share/util/shr_abort_mod.F90:61\n    #3 0x68ea43 in __abortutils_MOD_endrun_globalindex\n    at /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/elm/src/main/abortutils.F90:77\n    #4 0xe5e04d in __balancecheckmod_MOD_colwaterbalancecheck\n    at /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/elm/src/biogeophys/BalanceCheckMod.F90:794\n    #5 0x6b6cd2 in __elm_driver_MOD_elm_drv\n    at /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/elm/src/main/elm_driver.F90:1297\n    #6 0x678904 in __lnd_comp_mct_MOD_lnd_run_mct\n    at /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/elm/src/cpl/lnd_comp_mct.F90:634\n    #7 0x49cbdb in __component_mod_MOD_component_run\n  (2 follow-on abort/kill lines from other ranks omitted)\nstopped while the coupler was initializing: esp",
-   "example_of": "2026-12-07 polaris :: ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.polaris_gnu.elm-elm_wc_I1850WCCNPPHSWFMCROP"
+   "example_of": "2026-12-08 polaris :: ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.polaris_gnu.elm-elm_wc_I1850WCCNPPHSWFMCROP"
   },
   {
    "class": "time-limit",
@@ -1572,18 +1582,19 @@
     "2026-12-04": 5,
     "2026-12-05": 2,
     "2026-12-06": 2,
-    "2026-12-07": 1
+    "2026-12-07": 1,
+    "2026-12-08": 1
    },
-   "days_seen": 5,
+   "days_seen": 6,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "in_latest": true,
    "new": false,
-   "occurrences": 12,
+   "occurrences": 13,
    "n_tests": 6,
    "n_builds": 5,
    "sites": {
-    "pm-cpu": 10,
+    "pm-cpu": 11,
     "chrysalis": 2
    },
    "tests": [
@@ -1591,7 +1602,7 @@
      "site": "pm-cpu",
      "build": "e3sm_superbfb_next_intel",
      "test": "PEM_Ld3_D.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.pemod-omp1",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/633153709"
     },
     {
@@ -1631,7 +1642,7 @@
     }
    ],
    "causes": {
-    "preexisting": 5,
+    "preexisting": 6,
     "machine": 3,
     "code": 2,
     "suspected": 2
@@ -1648,7 +1659,7 @@
    },
    "labelled": 2,
    "example": "failed phase: RUN; class: time-limit\n[TestStatus.log] ERROR: RUN FAIL: command 'srun ...' failed\n[e3sm.log.62676135.261206-025128:653] [2026-12-06T11:20:35.120] error: *** STEP 62676135.1 ON nid004146 CANCELLED AT 2026-12-06T11:20:35 DUE TO TIME LIMIT *** | forrtl: error (78): process killed (SIGTERM)\n[e3sm.log.62676135.261206-025128:679] (x4) No errorforrtl: severe (174): SIGSEGV, segmentation fault occurred | Image PC Routine Line Source\n[e3sm.log.62676135.261206-025128:847] (x1021) forrtl: severe (174): SIGSEGV, segmentation fault occurred | Image PC Routine Line Source\n  traceback:\n    Image PC Routine Line Source\n    libc.so.6 000014F04321F920 Unknown Unknown Unknown\n    e3sm.exe 0000000001323DEF vert_interp_uci_s 2752 tracer_data.F90\n    e3sm.exe 0000000001323AAF vert_interp_uci 2715 tracer_data.F90\n    e3sm.exe 00000000013127DA interpolate_trcda 2133 tracer_data.F90\n    e3sm.exe 00000000012AE840 advance_trcdata 672 tracer_data.F90\n    e3sm.exe 0000000000C8F9DD linoz_data_adv 372 linoz_data.F90\n    e3sm.exe 0000000000C24CC7 chem_timestep_ini 1327 chemistry.F90\n  (512 follow-on abort/kill lines from other ranks omitted)\n[atm.log.62676135.261206-025128:3101] chemini: f107,f107a = NaN NaN | (GETFIL): attempting to find local file temp_prs_GT200nm_JPL10_c130206.nc\nlast model date in cpl.log: 00010102",
-   "example_of": "2026-12-07 pm-cpu :: PEM_Ld3_D.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.pemod-omp1"
+   "example_of": "2026-12-08 pm-cpu :: PEM_Ld3_D.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.pemod-omp1"
   },
   {
    "class": "model-abort",
@@ -1658,57 +1669,58 @@
     "2026-12-04": 4,
     "2026-12-05": 4,
     "2026-12-06": 4,
-    "2026-12-07": 4
+    "2026-12-07": 4,
+    "2026-12-08": 4
    },
-   "days_seen": 5,
+   "days_seen": 6,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "in_latest": true,
    "new": false,
-   "occurrences": 20,
+   "occurrences": 24,
    "n_tests": 4,
    "n_builds": 2,
    "sites": {
-    "chrysalis": 20
+    "chrysalis": 24
    },
    "tests": [
     {
      "site": "chrysalis",
      "build": "e3sm_integration_master_intel",
      "test": "ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.chrysalis_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/633575468"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_integration_master_intel",
      "test": "ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.chrysalis_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/633575469"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_integration_next_intel",
      "test": "ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.chrysalis_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/633233958"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_integration_next_intel",
      "test": "ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.chrysalis_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/633233959"
     }
    ],
    "causes": {
-    "preexisting": 20
+    "preexisting": 24
    },
    "named": {},
    "candidates": {},
    "labelled": 0,
    "example": "failed phase: RUN; class: model-abort\n[TestStatus.log] ERROR: RUN FAIL: command 'srun ...' failed\n[e3sm.log.1342292.261206-235732:2417] ERROR: get_proc_bounds ERROR: Calling from inside a threaded region | Image PC Routine Line Source\n[e3sm.log.1342292.261206-235732:2437] NOTE: invoking MPI_ABORT causes Open MPI to kill all MPI processes. | You may or may not see output from other processes, depending on\n  traceback:\n    Image PC Routine Line Source\n    e3sm.exe 00000000041F88C5 shr_abort_backtra 114 shr_abort_mod.F90\n    e3sm.exe 00000000041F877E shr_abort_abort 61 shr_abort_mod.F90\n    e3sm.exe 00000000008DE14A get_proc_bounds_n 402 decompMod.F90\n    e3sm.exe 00000000035779DF getglobalindex 44 GetGlobalValuesMod.F90\n    e3sm.exe 000000000357A8A6 getglobalwrite 185 GetGlobalValuesMod.F90\n    e3sm.exe 00000000008C7056 endrun_globalinde 69 abortutils.F90\n    e3sm.exe 00000000015A416E colwaterbalancech 794 BalanceCheckMod.F90\n    e3sm.exe 00000000009178E0 elm_driver_mp_elm 1241 elm_driver.F90\n    libiomp5.so 000015554973E603 __kmp_invoke_micr Unknown Unknown\n    libiomp5.so 00001555496BEFB3 Unknown Unknown Unknown\n    libiomp5.so 00001555496BDCAE Unknown Unknown Unknown\n    libiomp5.so 000015554973FB22 Unknown Unknown Unknown\n    libpthread-2.28.s 000015554D70E1CA Unknown Unknown Unknown\n  (3 follow-on abort/kill lines from other ranks omitted)\nlast model date in cpl.log: 00010101",
-   "example_of": "2026-12-07 chrysalis :: ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.chrysalis_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP"
+   "example_of": "2026-12-08 chrysalis :: ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.chrysalis_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP"
   },
   {
    "class": "missing-dependency",
@@ -1718,44 +1730,45 @@
     "2026-12-04": 2,
     "2026-12-05": 2,
     "2026-12-06": 2,
-    "2026-12-07": 2
+    "2026-12-07": 2,
+    "2026-12-08": 2
    },
-   "days_seen": 5,
+   "days_seen": 6,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "in_latest": true,
    "new": false,
-   "occurrences": 10,
+   "occurrences": 12,
    "n_tests": 2,
    "n_builds": 2,
    "sites": {
-    "aurora": 5,
-    "polaris": 5
+    "aurora": 6,
+    "polaris": 6
    },
    "tests": [
     {
      "site": "aurora",
      "build": "e3sm_integration_next_intel",
      "test": "ERS_Vmct.ne30pg2_f09_oEC60to30v3.SSP245_ZATM_BGC.aurora_intel",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/630285879"
     },
     {
      "site": "polaris",
      "build": "e3sm_integration_next_gnu",
      "test": "ERS_Vmct.ne30pg2_f09_oEC60to30v3.SSP245_ZATM_BGC.polaris_gnu",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/631125135"
     }
    ],
    "causes": {
-    "machine": 10
+    "machine": 12
    },
    "named": {},
    "candidates": {},
    "labelled": 0,
    "example": "failed phase: MODEL_BUILD; class: missing-dependency\n[TestStatus.log] ERROR: BUILD FAIL: build e3sm failed, cat /eagle/E3SMinput/azamat/scratch/polaris/ERS_Vmct.ne30pg2_f09_oEC60to30v3.SSP245_ZATM_BGC.polaris_gnu.JNextIntegration20261204_070806/bld/e3sm.bldlog.261204-075542\n[e3sm.bldlog.261204-075542] FAILED gmake[2]: *** [cmake/iac/CMakeFiles/iac.dir/build.make:640: cmake/iac/CMakeFiles/iac.dir/__/__/gcam/src/iac/gcam/cpl/source/GCAM_E3SM_interface.cpp.o] Error 1\n    /lus/eagle/projects/E3SMinput/gitlabci/E3SM/components/gcam/src/iac/gcam/cvs/objects/util/base/include/auto_file.h:48:10: fatal error: boost/iostreams/filtering_stream.hpp: No such file or directory\n    48 | #include <boost/iostreams/filtering_stream.hpp>\n    | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
-   "example_of": "2026-12-07 polaris :: ERS_Vmct.ne30pg2_f09_oEC60to30v3.SSP245_ZATM_BGC.polaris_gnu"
+   "example_of": "2026-12-08 polaris :: ERS_Vmct.ne30pg2_f09_oEC60to30v3.SSP245_ZATM_BGC.polaris_gnu"
   },
   {
    "class": "python-error",
@@ -1765,40 +1778,41 @@
     "2026-12-04": 1,
     "2026-12-05": 1,
     "2026-12-06": 1,
-    "2026-12-07": 1
+    "2026-12-07": 1,
+    "2026-12-08": 1
    },
-   "days_seen": 5,
+   "days_seen": 6,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "in_latest": true,
    "new": false,
-   "occurrences": 5,
+   "occurrences": 6,
    "n_tests": 1,
    "n_builds": 1,
    "sites": {
-    "pm-gpu": 5
+    "pm-gpu": 6
    },
    "tests": [
     {
      "site": "pm-gpu",
      "build": "e3sm_eamxx_v1_long_master_gnugpu",
      "test": "RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632447859"
     }
    ],
    "causes": {
-    "expected": 5
+    "expected": 6
    },
    "named": {
-    "#9177": 4
+    "#9177": 5
    },
    "candidates": {
     "#9177": 1
    },
-   "labelled": 4,
+   "labelled": 5,
    "example": "failed phase: TEST SCRIPT; class: python-error\n[TestStatus.log] FileNotFoundError: Missing scream output in ...ugpu.eamxx-perturb.C.JMasterEamxx_v1_long20261206_045350/run or ...4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb (raised in run_stats_comparison at rcs_stats.py:784)",
-   "example_of": "2026-12-07 pm-gpu :: RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb"
+   "example_of": "2026-12-08 pm-gpu :: RCS_Vmct_C4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb"
   },
   {
    "class": "test-config",
@@ -1808,36 +1822,37 @@
     "2026-12-04": 1,
     "2026-12-05": 1,
     "2026-12-06": 1,
-    "2026-12-07": 1
+    "2026-12-07": 1,
+    "2026-12-08": 1
    },
-   "days_seen": 5,
+   "days_seen": 6,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "in_latest": true,
    "new": false,
-   "occurrences": 5,
+   "occurrences": 6,
    "n_tests": 1,
    "n_builds": 1,
    "sites": {
-    "improv": 5
+    "improv": 6
    },
    "tests": [
     {
      "site": "improv",
      "build": "e3sm_extra_coverage_next_gnu",
      "test": "ERP_Ld3.ne4pg2_oQU480.F2010.improv_gnu.eam-condidiag_dcape",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/622236637"
     }
    ],
    "causes": {
-    "preexisting": 5
+    "preexisting": 6
    },
    "named": {},
    "candidates": {},
    "labelled": 0,
    "example": "failed phase: CREATE_NEWCASE; class: test-config\n[TestStatus.log] Could not locate testmod 'condidiag_dcape'",
-   "example_of": "2026-12-07 improv :: ERP_Ld3.ne4pg2_oQU480.F2010.improv_gnu.eam-condidiag_dcape"
+   "example_of": "2026-12-08 improv :: ERP_Ld3.ne4pg2_oQU480.F2010.improv_gnu.eam-condidiag_dcape"
   },
   {
    "class": "test-config",
@@ -1847,36 +1862,37 @@
     "2026-12-04": 1,
     "2026-12-05": 1,
     "2026-12-06": 1,
-    "2026-12-07": 1
+    "2026-12-07": 1,
+    "2026-12-08": 1
    },
-   "days_seen": 5,
+   "days_seen": 6,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "in_latest": true,
    "new": false,
-   "occurrences": 5,
+   "occurrences": 6,
    "n_tests": 1,
    "n_builds": 1,
    "sites": {
-    "improv": 5
+    "improv": 6
    },
    "tests": [
     {
      "site": "improv",
      "build": "e3sm_extra_coverage_next_gnu",
      "test": "ERP_Ld3.ne4pg2_oQU480.F2010.improv_gnu.eam-condidiag_rhi",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/622236638"
     }
    ],
    "causes": {
-    "preexisting": 5
+    "preexisting": 6
    },
    "named": {},
    "candidates": {},
    "labelled": 0,
    "example": "failed phase: CREATE_NEWCASE; class: test-config\n[TestStatus.log] Could not locate testmod 'condidiag_rhi'",
-   "example_of": "2026-12-07 improv :: ERP_Ld3.ne4pg2_oQU480.F2010.improv_gnu.eam-condidiag_rhi"
+   "example_of": "2026-12-08 improv :: ERP_Ld3.ne4pg2_oQU480.F2010.improv_gnu.eam-condidiag_rhi"
   },
   {
    "class": "process-killed",
@@ -1886,36 +1902,37 @@
     "2026-12-04": 1,
     "2026-12-05": 1,
     "2026-12-06": 1,
-    "2026-12-07": 1
+    "2026-12-07": 1,
+    "2026-12-08": 1
    },
-   "days_seen": 5,
+   "days_seen": 6,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "in_latest": true,
    "new": false,
-   "occurrences": 5,
+   "occurrences": 6,
    "n_tests": 1,
    "n_builds": 1,
    "sites": {
-    "improv": 5
+    "improv": 6
    },
    "tests": [
     {
      "site": "improv",
      "build": "e3sm_extra_coverage_next_gnu",
      "test": "SMS_Vmct_D_Ln3.TL319_IcoswISC30E3r5_wQU225Icos30E3r5.GMPAS-JRA1p5-WW3.improv_gnu.ww3-jra_1958",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/622236667"
     }
    ],
    "causes": {
-    "machine": 5
+    "machine": 6
    },
    "named": {},
    "candidates": {},
    "labelled": 0,
    "example": "failed phase: RUN; class: process-killed\n[TestStatus.log] ERROR: RUN FAIL: command 'mpirun ...' failed\n[e3sm.log.7888292.261201-184138:112] mpirun noticed that process rank 0 with PID 0 on node i001 exited on signal 9 (Killed). | --------------------------------------------------------------------------\nstopped while the coupler was initializing: ice",
-   "example_of": "2026-12-07 improv :: SMS_Vmct_D_Ln3.TL319_IcoswISC30E3r5_wQU225Icos30E3r5.GMPAS-JRA1p5-WW3.improv_gnu.ww3-jra_1958"
+   "example_of": "2026-12-08 improv :: SMS_Vmct_D_Ln3.TL319_IcoswISC30E3r5_wQU225Icos30E3r5.GMPAS-JRA1p5-WW3.improv_gnu.ww3-jra_1958"
   },
   {
    "class": "compiler-killed",
@@ -1925,193 +1942,194 @@
     "2026-12-04": 2,
     "2026-12-05": 0,
     "2026-12-06": 19,
-    "2026-12-07": 25
+    "2026-12-07": 25,
+    "2026-12-08": 25
    },
-   "days_seen": 4,
+   "days_seen": 5,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "in_latest": true,
    "new": false,
-   "occurrences": 48,
+   "occurrences": 73,
    "n_tests": 27,
    "n_builds": 1,
    "sites": {
-    "pm-cpu": 48
+    "pm-cpu": 73
    },
    "tests": [
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "ERS.1x1_icycape.I1850GSWCNPRDCTCBC.pm-cpu_gnu.elm-polygonal_tundra",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453003"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "ERS.ELM_USRDAT.I1850CNPRDCTCBC.pm-cpu_gnu.elm-usrpft_arctic_codetest_I1850CNPRDCTCBC",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453004"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "ERS.ELM_USRDAT.I1850CNPRDCTCBC.pm-cpu_gnu.elm-usrpft_arctic_onsetgdd_I1850CNPRDCTCBC",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453005"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "ERS.ELM_USRDAT.I1850CNPRDCTCBC.pm-cpu_gnu.elm-usrpft_codetest_I1850CNPRDCTCBC",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453006"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "ERS.ELM_USRDAT.I1850CNPRDCTCBC.pm-cpu_gnu.elm-usrpft_default_I1850CNPRDCTCBC",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453007"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "ERS.f09_g16.I1850GSWCNPRDCTCBC.pm-cpu_gnu.elm-vstrd",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453015"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "ERS.f09_g16.IELMBC.pm-cpu_gnu",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453016"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "ERS.f09_g16.IELMBC.pm-cpu_gnu.elm-simple_decomp",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453017"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "ERS.f19_g16.I1850CNECACNTBC.pm-cpu_gnu.elm-eca",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453020"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "ERS.f19_g16.I1850CNECACTCBC.pm-cpu_gnu.elm-eca",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453021"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "ERS.f19_g16.I1850CNRDCTCBC.pm-cpu_gnu.elm-rd",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453022"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "ERS.f19_g16.I1850GSWCNPECACNTBC.pm-cpu_gnu.elm-eca_f19_g16_I1850GSWCNPECACNTBC",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453024"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "ERS.f19_g16.I20TRGSWCNPECACNTBC.pm-cpu_gnu.elm-eca_f19_g16_I20TRGSWCNPECACNTBC",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453025"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "ERS.f19_g16.I20TRGSWCNPRDCTCBC.pm-cpu_gnu.elm-ctc_f19_g16_I20TRGSWCNPRDCTCBC",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453026"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "ERS.r05_r05.ICNPRDCTCBC.pm-cpu_gnu.elm-cbudget",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453031"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "ERS_Ld150.ELM_USRDAT.I1850CNPRDCTCBC.pm-cpu_gnu.elm-snowveg_arctic",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453044"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "ERS_Ld20.f45_f45.IELMFATES.pm-cpu_gnu.elm-fates",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453045"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "ERS_Ld30.f45_f45.IELMFATES.pm-cpu_gnu.elm-fates_satphen",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453049"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "ERS_Ld30.f45_g37.IELMFATES.pm-cpu_gnu.elm-fates_cold_sizeagemort",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453050"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "ERS_Ly5.ELM_USRDAT.I1850CNPRDCTCBC.pm-cpu_gnu.elm-usrpft_arctic_maxpft12_I1850CNPRDCTCBC",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453056"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "SMS_Ld20.f45_f45.IELMFATES.pm-cpu_gnu.elm-fates_eca",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453089"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "SMS_Ld5_PS.f19_g16.IELMFATES.pm-cpu_gnu.elm-fates_cold",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453090"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "SMS_Ly1.ELM_USRDAT.I1850CNPRDCTCBC.pm-cpu_gnu.elm-kilocraft",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453099"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "SMS_Ly2_P1x1.1x1_smallvilleIA.I20TRGSWCNPCROP.pm-cpu_gnu.elm-lulcc_sville",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453100"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "SMS_Vmct.ELM_USRDAT.GTSM2ELM.pm-cpu_gnu.elm-lnd_docn_1way",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453106"
     },
     {
@@ -2130,14 +2148,14 @@
     }
    ],
    "causes": {
-    "resource": 42,
-    "machine": 6
+    "resource": 61,
+    "machine": 12
    },
    "named": {},
    "candidates": {},
    "labelled": 0,
    "example": "failed phase: MODEL_BUILD; class: compiler-killed\n[TestStatus.log] ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Vmct.ELM_USRDAT.GTSM2ELM.pm-cpu_gnu.elm-lnd_docn_1way.C.JNextDeveloper20261206_220913/bld/e3sm.bldlog.261206-232823\n[e3sm.bldlog.261206-232823] FAILED [code=1] cmake/lnd/CMakeFiles/lnd.dir/__/__/elm/src/external_models/fates/main/FatesHistoryInterfaceMod.F90.o cmake/lnd/fateshistoryinterfacemod.mod\n    gfortran-14: fatal error: Killed signal terminated program f951\n    compilation terminated.",
-   "example_of": "2026-12-07 pm-cpu :: SMS_Vmct.ELM_USRDAT.GTSM2ELM.pm-cpu_gnu.elm-lnd_docn_1way"
+   "example_of": "2026-12-08 pm-cpu :: SMS_Vmct.ELM_USRDAT.GTSM2ELM.pm-cpu_gnu.elm-lnd_docn_1way"
   },
   {
    "class": "compiler-killed",
@@ -2147,54 +2165,55 @@
     "2026-12-04": 1,
     "2026-12-05": 0,
     "2026-12-06": 7,
-    "2026-12-07": 5
+    "2026-12-07": 5,
+    "2026-12-08": 4
    },
-   "days_seen": 4,
+   "days_seen": 5,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "in_latest": true,
    "new": false,
-   "occurrences": 14,
+   "occurrences": 18,
    "n_tests": 12,
    "n_builds": 1,
    "sites": {
-    "pm-cpu": 14
+    "pm-cpu": 18
    },
    "tests": [
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
-     "test": "ERS_D.ne4pg2_oQU480.F2010.pm-cpu_gnu.eam-hommexx",
-     "last": "2026-12-07",
-     "url": "https://my.cdash.org/tests/632668033"
-    },
-    {
-     "site": "pm-cpu",
-     "build": "e3sm_developer_next_gnu",
      "test": "ERS_Ld5.T62_oQU240.DTESTM.pm-cpu_gnu",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453052"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "PEM_Ln5.T62_oQU240wLI.DTESTM.pm-cpu_gnu",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453067"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "PET_Ln5.T62_oQU240.DTESTM.pm-cpu_gnu",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453071"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "SMS_D_Ld1.TL319_IcoswISC30E3r5.GMPAS-JRA1p5-DIB-PISMF.pm-cpu_gnu.mpaso-jra_1958",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453084"
+    },
+    {
+     "site": "pm-cpu",
+     "build": "e3sm_developer_next_gnu",
+     "test": "ERS_D.ne4pg2_oQU480.F2010.pm-cpu_gnu.eam-hommexx",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/632668033"
     },
     {
      "site": "pm-cpu",
@@ -2248,16 +2267,16 @@
    ],
    "causes": {
     "resource": 9,
-    "machine": 4,
-    "preexisting": 1
+    "machine": 7,
+    "preexisting": 2
    },
    "named": {},
    "candidates": {
-    "#9208": 1
+    "#9208": 2
    },
    "labelled": 0,
-   "example": "failed phase: MODEL_BUILD; class: compiler-killed\n[TestStatus.log] ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_D.ne4pg2_oQU480.F2010.pm-cpu_gnu.eam-hommexx.C.JNextDeveloper20261205_221026/bld/e3sm.bldlog.261205-223822\n[e3sm.bldlog.261205-223822] FAILED [code=1] mpas-framework/src/CMakeFiles/ice.dir/__/__/core_seaice/icepack/columnphysics/icepack_shortwave_data.f90.o mpas-framework/src/icepack_shortwave_data.mod\n    gfortran-14: fatal error: Killed signal terminated program f951\n    compilation terminated.",
-   "example_of": "2026-12-07 pm-cpu :: ERS_D.ne4pg2_oQU480.F2010.pm-cpu_gnu.eam-hommexx"
+   "example": "failed phase: MODEL_BUILD; class: compiler-killed\n[TestStatus.log] ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_D_Ld1.TL319_IcoswISC30E3r5.GMPAS-JRA1p5-DIB-PISMF.pm-cpu_gnu.mpaso-jra_1958.C.JNextDeveloper20261206_220913/bld/e3sm.bldlog.261206-232617\n[e3sm.bldlog.261206-232617] FAILED [code=1] mpas-framework/src/CMakeFiles/ice.dir/__/__/core_seaice/icepack/columnphysics/icepack_shortwave_data.f90.o mpas-framework/src/icepack_shortwave_data.mod\n    gfortran-14: fatal error: Killed signal terminated program f951\n    compilation terminated.\n[e3sm.bldlog.261206-232617] FAILED [code=1] mpas-framework/src/CMakeFiles/ocn.dir/__/__/core_ocean/driver/mpas_ocn_core_interface.f90.o mpas-framework/src/ocn_core_interface.mod",
+   "example_of": "2026-12-08 pm-cpu :: SMS_D_Ld1.TL319_IcoswISC30E3r5.GMPAS-JRA1p5-DIB-PISMF.pm-cpu_gnu.mpaso-jra_1958"
   },
   {
    "class": "compiler-killed",
@@ -2267,73 +2286,74 @@
     "2026-12-04": 5,
     "2026-12-05": 0,
     "2026-12-06": 4,
-    "2026-12-07": 7
+    "2026-12-07": 7,
+    "2026-12-08": 7
    },
-   "days_seen": 4,
+   "days_seen": 5,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "in_latest": true,
    "new": false,
-   "occurrences": 21,
+   "occurrences": 28,
    "n_tests": 7,
    "n_builds": 1,
    "sites": {
-    "pm-cpu": 21
+    "pm-cpu": 28
    },
    "tests": [
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "ERS.T62_oQU240.COMEGA-IAF.pm-cpu_gnu",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453013"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "ERS_Ln9.TL319_EC30to60E2r2.GOMEGA-JRA1p5.pm-cpu_gnu.omega-jra_1958",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453055"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "PEM.T62_oQU240.COMEGA-IAF.pm-cpu_gnu",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453064"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "PEM.T62_oQU240.GOMEGA-IAF.pm-cpu_gnu",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453065"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "PEM_Ln9.TL319_EC30to60E2r2.COMEGA-JRA1p5.pm-cpu_gnu.omega-jra_1958",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453070"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "SMS_D_Ld1.T62_oQU240.COMEGA-IAF.pm-cpu_gnu",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453081"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "SMS_D_Ld1.T62_oQU240.GOMEGA-IAF.pm-cpu_gnu",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453082"
     }
    ],
    "causes": {
-    "resource": 18,
-    "machine": 3
+    "resource": 22,
+    "machine": 6
    },
    "named": {},
    "candidates": {
@@ -2341,7 +2361,7 @@
    },
    "labelled": 0,
    "example": "failed phase: MODEL_BUILD; class: compiler-killed\n[TestStatus.log] ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_D_Ld1.T62_oQU240.GOMEGA-IAF.pm-cpu_gnu.C.JNextDeveloper20261206_220913/bld/e3sm.bldlog.261206-232619\n[e3sm.bldlog.261206-232619] FAILED [code=1] omega/src/CMakeFiles/OmegaLib.dir/analysis/operators/Ops.cpp.o\n    g++-14: fatal error: Killed signal terminated program cc1plus\n    compilation terminated.\n[e3sm.bldlog.261206-232619] FAILED [code=1] omega/src/CMakeFiles/OmegaLib.dir/infra/IOStream.cpp.o\n    g++-14: fatal error: Killed signal terminated program cc1plus\n    compilation terminated.",
-   "example_of": "2026-12-07 pm-cpu :: SMS_D_Ld1.T62_oQU240.GOMEGA-IAF.pm-cpu_gnu"
+   "example_of": "2026-12-08 pm-cpu :: SMS_D_Ld1.T62_oQU240.GOMEGA-IAF.pm-cpu_gnu"
   },
   {
    "class": "baseline-diff",
@@ -2351,59 +2371,69 @@
     "2026-12-04": 2,
     "2026-12-05": 2,
     "2026-12-06": 2,
-    "2026-12-07": 3
+    "2026-12-07": 3,
+    "2026-12-08": 4
    },
-   "days_seen": 4,
+   "days_seen": 5,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "in_latest": true,
    "new": false,
-   "occurrences": 9,
-   "n_tests": 3,
-   "n_builds": 3,
+   "occurrences": 13,
+   "n_tests": 4,
+   "n_builds": 4,
    "sites": {
-    "pm-gpu": 5,
-    "chrysalis": 4
+    "pm-gpu": 7,
+    "chrysalis": 5,
+    "pm-cpu": 1
    },
    "tests": [
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_v1_master_intel",
      "test": "ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.chrysalis_intel.eamxx-output-prod",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632823639"
+    },
+    {
+     "site": "pm-cpu",
+     "build": "e3sm_eamxx_v1_medres_master_gnu",
+     "test": "ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-prod",
+     "last": "2026-12-08",
+     "url": "https://my.cdash.org/tests/634790229"
     },
     {
      "site": "pm-gpu",
      "build": "e3sm_eamxx_extra_large_master_gnugpu",
      "test": "ERS_Lh6.ne512pg2_ne512pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-output-prod",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632892060"
     },
     {
      "site": "pm-gpu",
      "build": "e3sm_eamxx_v1_master_gnugpu",
      "test": "ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-output-prod",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634011317"
     }
    ],
    "causes": {
-    "expected": 8,
-    "suspected": 1
+    "expected": 10,
+    "suspected": 2,
+    "preexisting": 1
    },
    "named": {
-    "#9177": 1
+    "#9177": 2
    },
    "candidates": {
-    "#9106": 7,
-    "#8870": 7,
-    "#8799": 7,
-    "#8814": 1
+    "#9106": 8,
+    "#8870": 8,
+    "#8799": 8,
+    "#8814": 2
    },
-   "labelled": 1,
+   "labelled": 2,
    "example": "failed phase: BASELINE COMPARE; class: baseline-diff\nbaseline mismatch in: scream, elm, cpl",
-   "example_of": "2026-12-07 pm-gpu :: ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-output-prod"
+   "example_of": "2026-12-08 pm-gpu :: ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-output-prod"
   },
   {
    "class": "model-abort",
@@ -2413,33 +2443,34 @@
     "2026-12-04": 1,
     "2026-12-05": 2,
     "2026-12-06": 1,
-    "2026-12-07": 2
+    "2026-12-07": 2,
+    "2026-12-08": 2
    },
-   "days_seen": 4,
+   "days_seen": 5,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "in_latest": true,
    "new": false,
-   "occurrences": 6,
+   "occurrences": 8,
    "n_tests": 3,
    "n_builds": 3,
    "sites": {
-    "aurora": 3,
-    "polaris": 3
+    "aurora": 4,
+    "polaris": 4
    },
    "tests": [
     {
      "site": "aurora",
      "build": "e3sm_gpucxx_master_intelgpu",
      "test": "ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632973210"
     },
     {
      "site": "polaris",
      "build": "e3sm_integration_next_gnu",
      "test": "PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.polaris_gnu",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/631125146"
     },
     {
@@ -2451,20 +2482,20 @@
     }
    ],
    "causes": {
-    "suspected": 5,
-    "machine": 1
+    "suspected": 6,
+    "machine": 2
    },
    "named": {},
    "candidates": {
-    "#9177": 3,
-    "#9269": 3,
+    "#9177": 4,
+    "#9269": 4,
+    "#8799": 3,
     "#9230": 2,
-    "#9270": 2,
-    "#8799": 2
+    "#9270": 2
    },
    "labelled": 0,
    "example": "failed phase: RUN; class: model-abort\n[TestStatus.log] ERROR: RUN FAIL: command 'mpiexec ...' failed\natmosphere reached: atmosphere step 528 (model time 0001-01-12 00:00:00)\nlast model date in cpl.log: 00010112",
-   "example_of": "2026-12-07 aurora :: ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod"
+   "example_of": "2026-12-08 aurora :: ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.aurora_intelgpu.eamxx-output-prod"
   },
   {
    "class": "compiler-killed",
@@ -2474,25 +2505,26 @@
     "2026-12-04": 5,
     "2026-12-05": 0,
     "2026-12-06": 0,
-    "2026-12-07": 1
+    "2026-12-07": 1,
+    "2026-12-08": 1
    },
-   "days_seen": 3,
+   "days_seen": 4,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "in_latest": true,
    "new": false,
-   "occurrences": 11,
+   "occurrences": 12,
    "n_tests": 6,
    "n_builds": 1,
    "sites": {
-    "pm-cpu": 11
+    "pm-cpu": 12
    },
    "tests": [
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_nvidia",
      "test": "SMS.ne4pg2_oQU480.F2010.pm-cpu_nvidia.eam-cosplite",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632630221"
     },
     {
@@ -2532,7 +2564,7 @@
     }
    ],
    "causes": {
-    "resource": 4,
+    "resource": 5,
     "machine": 4,
     "preexisting": 3
    },
@@ -2540,7 +2572,7 @@
    "candidates": {},
    "labelled": 0,
    "example": "failed phase: SHAREDLIB_BUILD; class: compiler-killed\n[TestStatus.log] ERROR: /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_nvidia/E3SM/share/build/buildlib.spio FAILED, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS.ne4pg2_oQU480.F2010.pm-cpu_nvidia.eam-cosplite.JNextDeveloper20261205_205622/bld/spio.bldlog.261205-205751\n[spio.bldlog.261205-205751] FAILED [code=2] tools/adios2pio-nm/CMakeFiles/adios2pio-nm-lib-objs.dir/adios2pio-nm-lib.cxx.o\n    nvc++-Fatal-/opt/nvidia/hpc_sdk/Linux_x86_64/25.9/compilers/bin/tools/nvcpfe TERMINATED by signal 9",
-   "example_of": "2026-12-07 pm-cpu :: SMS.ne4pg2_oQU480.F2010.pm-cpu_nvidia.eam-cosplite"
+   "example_of": "2026-12-08 pm-cpu :: SMS.ne4pg2_oQU480.F2010.pm-cpu_nvidia.eam-cosplite"
   },
   {
    "class": "compiler-killed",
@@ -2550,25 +2582,26 @@
     "2026-12-04": 1,
     "2026-12-05": 0,
     "2026-12-06": 0,
-    "2026-12-07": 1
+    "2026-12-07": 1,
+    "2026-12-08": 1
    },
-   "days_seen": 3,
+   "days_seen": 4,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "in_latest": true,
    "new": false,
-   "occurrences": 3,
+   "occurrences": 4,
    "n_tests": 2,
    "n_builds": 2,
    "sites": {
-    "pm-cpu": 3
+    "pm-cpu": 4
    },
    "tests": [
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_nvidia",
      "test": "SMS_Lh4.ne4_ne4.F2010-SCREAMv1.pm-cpu_nvidia.eamxx-output-preset-1--eamxx-fixer_debug_output",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632630236"
     },
     {
@@ -2580,13 +2613,13 @@
     }
    ],
    "causes": {
-    "preexisting": 3
+    "preexisting": 4
    },
    "named": {},
    "candidates": {},
    "labelled": 0,
    "example": "failed phase: MODEL_BUILD; class: compiler-killed\n[TestStatus.log] ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Lh4.ne4_ne4.F2010-SCREAMv1.pm-cpu_nvidia.eamxx-output-preset-1--eamxx-fixer_debug_output.JNextDeveloper20261205_205622/bld/e3sm.bldlog.261205-212441\n[e3sm.bldlog.261205-212441] FAILED [code=2] eamxx/src/share/remap/CMakeFiles/eamxx_remap.dir/horiz_interp_remapper_data.cpp.o\n    nvc++-Fatal-/opt/nvidia/hpc_sdk/Linux_x86_64/25.9/compilers/bin/tools/nvcpfe TERMINATED by signal 9\n[e3sm.bldlog.261205-212441] FAILED [code=2] eamxx/src/share/remap/CMakeFiles/eamxx_remap.dir/mpi_remapper.cpp.o\n    nvc++-Fatal-/opt/nvidia/hpc_sdk/Linux_x86_64/25.9/compilers/bin/tools/nvcpfe TERMINATED by signal 9\n[e3sm.bldlog.261205-212441] FAILED [code=2] eamxx/src/share/remap/CMakeFiles/eamxx_remap.dir/horizontal_remapper.cpp.o\n    nvc++-Fatal-/opt/nvidia/hpc_sdk/Linux_x86_64/25.9/compilers/bin/tools/nvcpfe TERMINATED by signal 9",
-   "example_of": "2026-12-07 pm-cpu :: SMS_Lh4.ne4_ne4.F2010-SCREAMv1.pm-cpu_nvidia.eamxx-output-preset-1--eamxx-fixer_debug_output"
+   "example_of": "2026-12-08 pm-cpu :: SMS_Lh4.ne4_ne4.F2010-SCREAMv1.pm-cpu_nvidia.eamxx-output-preset-1--eamxx-fixer_debug_output"
   },
   {
    "class": "statistical-diff",
@@ -2596,40 +2629,41 @@
     "2026-12-04": 0,
     "2026-12-05": 1,
     "2026-12-06": 1,
-    "2026-12-07": 1
+    "2026-12-07": 1,
+    "2026-12-08": 1
    },
-   "days_seen": 3,
+   "days_seen": 4,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "in_latest": true,
    "new": false,
-   "occurrences": 3,
+   "occurrences": 4,
    "n_tests": 1,
    "n_builds": 1,
    "sites": {
-    "pm-gpu": 3
+    "pm-gpu": 4
    },
    "tests": [
     {
      "site": "pm-gpu",
      "build": "e3sm_eamxx_v1_long_master_gnugpu",
      "test": "RCS_Vmct_C4.ne4pg2_ne4pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632447860"
     }
    ],
    "causes": {
-    "expected": 3
+    "expected": 4
    },
    "named": {},
    "candidates": {
-    "#8814": 3,
-    "#9106": 3,
-    "#8870": 3
+    "#8814": 4,
+    "#9106": 4,
+    "#8870": 4
    },
    "labelled": 0,
    "example": "failed phase: STATISTICAL COMPARE; class: statistical-diff\n[TestStatus.log] ensemble statistical test (Kolmogorov-Smirnov) failed: 17 of 81 variables differ (at most 0 allowed); e.g. RelativeHumidity_vert_avg_dp_weighted, qc_vert_avg_dp_weighted, qr_vert_avg_dp_weighted, nc_vert_avg_dp_weighted, nr_vert_avg_dp_weighted",
-   "example_of": "2026-12-07 pm-gpu :: RCS_Vmct_C4.ne4pg2_ne4pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb"
+   "example_of": "2026-12-08 pm-gpu :: RCS_Vmct_C4.ne4pg2_ne4pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-perturb"
   },
   {
    "class": "silent-failure",
@@ -2639,41 +2673,42 @@
     "2026-12-04": 0,
     "2026-12-05": 1,
     "2026-12-06": 1,
-    "2026-12-07": 1
+    "2026-12-07": 1,
+    "2026-12-08": 1
    },
-   "days_seen": 3,
+   "days_seen": 4,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "in_latest": true,
    "new": false,
-   "occurrences": 3,
+   "occurrences": 4,
    "n_tests": 1,
    "n_builds": 1,
    "sites": {
-    "aurora": 3
+    "aurora": 4
    },
    "tests": [
     {
      "site": "aurora",
      "build": "e3sm_integration_next_intel",
      "test": "PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.aurora_intel",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/630285890"
     }
    ],
    "causes": {
-    "suspected": 3
+    "suspected": 4
    },
    "named": {},
    "candidates": {
-    "#9269": 3,
-    "#9143": 3,
-    "#8799": 2,
+    "#9269": 4,
+    "#9143": 4,
+    "#8799": 3,
     "#9208": 1
    },
    "labelled": 0,
    "example": "failed phase: RUN; class: silent-failure\n[TestStatus.log] ERROR: RUN FAIL: command 'mpiexec ...' failed\n[e3sm.log.9159781.261204-094111:490] no rank reported an error: 39 ranks were killed (SIGTERM) while in component_exch_mo (cplcomp_exchange_mod.F90:1489) < cime_run_atm_recv (cime_comp_mod.F90:4223); ranks 0-11 stopped without a message\n  traceback:\n    Image PC Routine Line Source\n    libc.so.6 000014CF8350D920 Unknown Unknown Unknown\n    libc.so.6 000014CF835C9A57 __sched_yield Unknown Unknown\n    libmpi.so.12.5.0 000014CF85A5AE18 Unknown Unknown Unknown\n    libmpi.so.12.5.0 000014CF85A7FAE8 Unknown Unknown Unknown\n    libmpi.so.12.5.0 000014CF839B6AA3 Unknown Unknown Unknown\n    e3sm.exe 00000000055FBC70 Unknown Unknown Unknown\n    e3sm.exe 000000000552474B Unknown Unknown Unknown\n    e3sm.exe 00000000004F9FDE component_exch_mo 1489 cplcomp_exchange_mod.F90\n    e3sm.exe 00000000004BAF7C cime_run_atm_recv 4223 cime_comp_mod.F90\n    e3sm.exe 00000000004A620E cime_run 3488 cime_comp_mod.F90\n    e3sm.exe 00000000004CBD97 cime_driver 153 cime_driver.F90\n    e3sm.exe 000000000046BFBD Unknown Unknown Unknown\n    libc.so.6 000014CF834F6EEC Unknown Unknown Unknown\n  (39 follow-on abort/kill lines from other ranks omitted)\natmosphere reached: atmosphere step 34 (model time 0001-01-02 10:00:00)\nlast model date in cpl.log: 00010102",
-   "example_of": "2026-12-07 aurora :: PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.aurora_intel"
+   "example_of": "2026-12-08 aurora :: PEM_D_Ld3.ne4pg2_oQU240.WCYCLXX1850NS-OMEGA.aurora_intel"
   },
   {
    "class": "floating-point",
@@ -2683,40 +2718,41 @@
     "2026-12-04": 0,
     "2026-12-05": 1,
     "2026-12-06": 1,
-    "2026-12-07": 1
+    "2026-12-07": 1,
+    "2026-12-08": 1
    },
-   "days_seen": 3,
+   "days_seen": 4,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "in_latest": true,
    "new": false,
-   "occurrences": 3,
+   "occurrences": 4,
    "n_tests": 1,
    "n_builds": 1,
    "sites": {
-    "polaris": 3
+    "polaris": 4
    },
    "tests": [
     {
      "site": "polaris",
      "build": "e3sm_integration_next_gnu",
      "test": "SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.polaris_gnu.allactive-wcprodssp",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/631125188"
     }
    ],
    "causes": {
-    "suspected": 3
+    "suspected": 4
    },
    "named": {},
    "candidates": {
-    "#9269": 3,
-    "#8047": 3,
-    "#9208": 3
+    "#9269": 4,
+    "#8047": 4,
+    "#9208": 4
    },
    "labelled": 0,
    "example": "failed phase: RUN; class: floating-point\n[TestStatus.log] ERROR: RUN FAIL: command 'mpiexec ...' failed\n[e3sm.log.7948230.261204-102613:298] (x64) Program received signal SIGFPE: Floating-point exception - erroneous arithmetic operation.\nstopped while the coupler was initializing: ocn",
-   "example_of": "2026-12-07 polaris :: SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.polaris_gnu.allactive-wcprodssp"
+   "example_of": "2026-12-08 polaris :: SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.polaris_gnu.allactive-wcprodssp"
   },
   {
    "class": "floating-point",
@@ -2726,40 +2762,41 @@
     "2026-12-04": 0,
     "2026-12-05": 1,
     "2026-12-06": 1,
-    "2026-12-07": 1
+    "2026-12-07": 1,
+    "2026-12-08": 1
    },
-   "days_seen": 3,
+   "days_seen": 4,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "in_latest": true,
    "new": false,
-   "occurrences": 3,
+   "occurrences": 4,
    "n_tests": 1,
    "n_builds": 1,
    "sites": {
-    "pm-cpu": 3
+    "pm-cpu": 4
    },
    "tests": [
     {
      "site": "pm-cpu",
      "build": "e3sm_integration_next_intel",
      "test": "SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.pm-cpu_intel.allactive-wcprodssp",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634585741"
     }
    ],
    "causes": {
-    "suspected": 3
+    "suspected": 4
    },
    "named": {},
    "candidates": {
-    "#9269": 3,
-    "#8047": 3,
-    "#9208": 3
+    "#9269": 4,
+    "#8047": 4,
+    "#9208": 4
    },
    "labelled": 0,
    "example": "failed phase: RUN; class: floating-point\n[TestStatus.log] ERROR: RUN FAIL: command 'srun ...' failed\n[e3sm.log.62791296.261206-225930:506] (x1024) forrtl: error (73): floating divide by zero | Image PC Routine Line Source\n  traceback:\n    Image PC Routine Line Source\n    libc.so.6 0000146B04726920 Unknown Unknown Unknown\n    e3sm.exe 000000000BFE8D72 mpas_sphere_angle 74 mpas_geometry_utils.f90\n    e3sm.exe 000000000997F5FC computederivtwo 478 mpas_ocn_tracer_advection_shared.f90\n    e3sm.exe 000000000996C543 ocn_tracer_advect 137 mpas_ocn_tracer_advection_shared.f90\n    e3sm.exe 000000000992C0DE ocn_tracer_advect 171 mpas_ocn_tracer_advection.f90\n    e3sm.exe 000000000AA05353 ocn_forward_mode_ 485 mpas_ocn_forward_mode.f90\n    e3sm.exe 000000000ABA7E40 ocn_core_init 86 mpas_ocn_core.f90\n    e3sm.exe 000000000945A081 ocn_init_mct 607 ocn_comp_mct.f90\n    e3sm.exe 00000000004BD97E component_init_cc 267 component_mod.F90\n    e3sm.exe 0000000000469574 cime_init 1611 cime_comp_mod.F90\n    e3sm.exe 00000000004B6320 cime_driver 122 cime_driver.F90\n    e3sm.exe 000000000045641D Unknown Unknown Unknown\n    libc.so.6 0000146B0470FEEC Unknown Unknown Unknown\n[atm.log.62791296.261206-225930:3152] chemini: f107,f107a = NaN NaN | (GETFIL): attempting to find local file temp_prs_GT200nm_JPL10_c130206.nc\nstopped while the coupler was initializing: ocn",
-   "example_of": "2026-12-07 pm-cpu :: SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.pm-cpu_intel.allactive-wcprodssp"
+   "example_of": "2026-12-08 pm-cpu :: SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.pm-cpu_intel.allactive-wcprodssp"
   },
   {
    "class": "silent-failure",
@@ -2769,18 +2806,19 @@
     "2026-12-04": 0,
     "2026-12-05": 2,
     "2026-12-06": 0,
-    "2026-12-07": 1
+    "2026-12-07": 1,
+    "2026-12-08": 1
    },
-   "days_seen": 2,
+   "days_seen": 3,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "in_latest": true,
    "new": false,
-   "occurrences": 3,
+   "occurrences": 4,
    "n_tests": 2,
    "n_builds": 2,
    "sites": {
-    "pm-cpu": 2,
+    "pm-cpu": 3,
     "mappy": 1
    },
    "tests": [
@@ -2788,7 +2826,7 @@
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.MPAS_LISIO_JRA1p5.pm-cpu_gnu.mpaso-ocn_glcshelf",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453061"
     },
     {
@@ -2800,20 +2838,20 @@
     }
    ],
    "causes": {
+    "preexisting": 2,
     "suspected": 1,
-    "code": 1,
-    "preexisting": 1
+    "code": 1
    },
    "named": {
     "#9208": 1
    },
    "candidates": {
-    "#9208": 2,
+    "#9208": 3,
     "#9274": 1
    },
    "labelled": 1,
    "example": "failed phase: RUN; class: silent-failure\n[TestStatus.log] ERROR: RUN FAIL: command 'srun ...' failed\n[e3sm.log.62799575.261207-095806:245] no rank reported an error: 1 ranks were killed (SIGTERM); ranks 1-64 stopped without a message\n  (3 follow-on abort/kill lines from other ranks omitted)\nlast model date in cpl.log: 20000106",
-   "example_of": "2026-12-07 pm-cpu :: ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.MPAS_LISIO_JRA1p5.pm-cpu_gnu.mpaso-ocn_glcshelf"
+   "example_of": "2026-12-08 pm-cpu :: ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.MPAS_LISIO_JRA1p5.pm-cpu_gnu.mpaso-ocn_glcshelf"
   },
   {
    "class": "missing-input",
@@ -2823,96 +2861,97 @@
     "2026-12-04": 0,
     "2026-12-05": 0,
     "2026-12-06": 0,
-    "2026-12-07": 9
+    "2026-12-07": 9,
+    "2026-12-08": 9
    },
-   "days_seen": 1,
+   "days_seen": 2,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "in_latest": true,
-   "new": true,
-   "occurrences": 9,
+   "new": false,
+   "occurrences": 18,
    "n_tests": 9,
    "n_builds": 1,
    "sites": {
-    "aurora": 9
+    "aurora": 18
    },
    "tests": [
     {
      "site": "aurora",
      "build": "e3sm_integration_next_intel",
      "test": "ERS_Ld5.T62_oQU240wLI.GMPAS-DIB-IAF-DISMF.aurora_intel",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/630285869"
     },
     {
      "site": "aurora",
      "build": "e3sm_integration_next_intel",
      "test": "ERS_Ld5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.aurora_intel",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/630285870"
     },
     {
      "site": "aurora",
      "build": "e3sm_integration_next_intel",
      "test": "ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.GMPAS-JRA1p5-DIB-PISMF-DIS.aurora_intel.mpaso-ocn_glcshelf",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/630285882"
     },
     {
      "site": "aurora",
      "build": "e3sm_integration_next_intel",
      "test": "ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.GMPAS-JRA1p5-DIB-PISMF-SIS.aurora_intel.mpaso-ocn_glcshelf",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/630285883"
     },
     {
      "site": "aurora",
      "build": "e3sm_integration_next_intel",
      "test": "ERS_Vmct_Ld5.TL319_oQU240wLI_ais8to30.MPAS_LISIO_JRA1p5.aurora_intel.mpaso-ocn_glcshelf",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/630285884"
     },
     {
      "site": "aurora",
      "build": "e3sm_integration_next_intel",
      "test": "PEM_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-DISMF.aurora_intel",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/630285893"
     },
     {
      "site": "aurora",
      "build": "e3sm_integration_next_intel",
      "test": "PEM_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.aurora_intel",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/630285894"
     },
     {
      "site": "aurora",
      "build": "e3sm_integration_next_intel",
      "test": "PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-DISMF.aurora_intel",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/630285901"
     },
     {
      "site": "aurora",
      "build": "e3sm_integration_next_intel",
      "test": "PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.aurora_intel",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/630285902"
     }
    ],
    "causes": {
-    "input": 9
+    "input": 18
    },
    "named": {
-    "#9208": 8
+    "#9208": 16
    },
    "candidates": {
-    "#9208": 1
+    "#9208": 2
    },
-   "labelled": 8,
+   "labelled": 16,
    "example": "failed phase: RUN; class: missing-input\n[TestStatus.log] Model mpaso missing file mesh = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc' | Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc'\n[TestStatus.log] Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc' | Loading input file list: 'Buildconf/drof.input_data_list'\n[TestStatus.log] Cannot write to \u2018/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU240wLI/ocean.QU.240wLI.20261118.nc.tmp.44611db08a074163ab391fd7e5501dd4\u2019 (Disk quota exceeded).",
-   "example_of": "2026-12-07 aurora :: PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.aurora_intel"
+   "example_of": "2026-12-08 aurora :: PET_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-PISMF.aurora_intel"
   },
   {
    "class": "missing-input",
@@ -2922,80 +2961,81 @@
     "2026-12-04": 0,
     "2026-12-05": 0,
     "2026-12-06": 0,
-    "2026-12-07": 7
+    "2026-12-07": 7,
+    "2026-12-08": 7
    },
-   "days_seen": 1,
+   "days_seen": 2,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "in_latest": true,
-   "new": true,
-   "occurrences": 7,
+   "new": false,
+   "occurrences": 14,
    "n_tests": 7,
    "n_builds": 1,
    "sites": {
-    "aurora": 7
+    "aurora": 14
    },
    "tests": [
     {
      "site": "aurora",
      "build": "e3sm_integration_next_intel",
      "test": "ERP_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.aurora_intel.allactive-pioroot1",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/630285804"
     },
     {
      "site": "aurora",
      "build": "e3sm_integration_next_intel",
      "test": "ERS_Vmct_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.aurora_intel.allactive-nlmaps",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/630285881"
     },
     {
      "site": "aurora",
      "build": "e3sm_integration_next_intel",
      "test": "PEM_Ln9.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.aurora_intel",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/630285897"
     },
     {
      "site": "aurora",
      "build": "e3sm_integration_next_intel",
      "test": "PET_Ln9_PS.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.aurora_intel.allactive-mach-pet",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/630285904"
     },
     {
      "site": "aurora",
      "build": "e3sm_integration_next_intel",
      "test": "SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-DISMF.aurora_intel",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/630285930"
     },
     {
      "site": "aurora",
      "build": "e3sm_integration_next_intel",
      "test": "SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.aurora_intel.allactive-wcprod",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/630285931"
     },
     {
      "site": "aurora",
      "build": "e3sm_integration_next_intel",
      "test": "SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.aurora_intel.allactive-wcprodssp",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/630285932"
     }
    ],
    "causes": {
-    "input": 7
+    "input": 14
    },
    "named": {
-    "#9208": 7
+    "#9208": 14
    },
    "candidates": {},
-   "labelled": 7,
+   "labelled": 14,
    "example": "failed phase: RUN; class: missing-input\n[TestStatus.log] Model mpaso missing file mesh = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.rstFromG-chrysalis.20261118.nc' | Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.rstFromG-chrysalis.20261118.nc'\n[TestStatus.log] Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.rstFromG-chrysalis.20261118.nc' | Loading input file list: 'Buildconf/mosart.input_data_list'\n[TestStatus.log] Cannot write to \u2018/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.rstFromG-chrysalis.20261118.nc.tmp.284b0e6b44d545e7a0b2fa0bda64aee2\u2019 (Disk quota exceeded).",
-   "example_of": "2026-12-07 aurora :: SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.aurora_intel.allactive-wcprodssp"
+   "example_of": "2026-12-08 aurora :: SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.aurora_intel.allactive-wcprodssp"
   },
   {
    "class": "compiler-killed",
@@ -3005,71 +3045,72 @@
     "2026-12-04": 0,
     "2026-12-05": 0,
     "2026-12-06": 0,
-    "2026-12-07": 6
+    "2026-12-07": 6,
+    "2026-12-08": 6
    },
-   "days_seen": 1,
+   "days_seen": 2,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "in_latest": true,
-   "new": true,
-   "occurrences": 6,
+   "new": false,
+   "occurrences": 12,
    "n_tests": 6,
    "n_builds": 1,
    "sites": {
-    "pm-cpu": 6
+    "pm-cpu": 12
    },
    "tests": [
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_nvidia",
      "test": "ERS_D.ne4pg2_oQU480.F2010.pm-cpu_nvidia.eam-hommexx",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632630186"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_nvidia",
      "test": "ERS_Ld3.ne4pg2_oQU480.F2010.pm-cpu_nvidia.eam-thetahy_sl_pg2",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632630192"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_nvidia",
      "test": "ERS_Ld3.ne4pg2_oQU480.F2010.pm-cpu_nvidia.eam-thetahy_sl_pg2_ftype0",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632630193"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_nvidia",
      "test": "SMS_Ln5.ne4pg2_oQU480.F2010.pm-cpu_nvidia.eam-thetahy_pg2",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632630239"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_nvidia",
      "test": "SMS_Ln5.ne4pg2_oQU480.F2010.pm-cpu_nvidia.eam-thetahy_sl_pg2",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632630240"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_nvidia",
      "test": "SMS_Ln5.ne4pg2_oQU480.F2010.pm-cpu_nvidia.eam-thetahy_sl_pg2_ftype0",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632630241"
     }
    ],
    "causes": {
-    "resource": 6
+    "resource": 12
    },
    "named": {},
    "candidates": {},
    "labelled": 0,
    "example": "failed phase: MODEL_BUILD; class: compiler-killed\n[e3sm.bldlog.261205-212222] FAILED [code=2] cmake/atm/CMakeFiles/atm.dir/__/__/homme/src/share/compose/compose_cedr_sl_run_global.cpp.o\n    nvc++-Fatal-/opt/nvidia/hpc_sdk/Linux_x86_64/25.9/compilers/bin/tools/nvcpfe TERMINATED by signal 9",
-   "example_of": "2026-12-07 pm-cpu :: SMS_Ln5.ne4pg2_oQU480.F2010.pm-cpu_nvidia.eam-thetahy_sl_pg2_ftype0"
+   "example_of": "2026-12-08 pm-cpu :: SMS_Ln5.ne4pg2_oQU480.F2010.pm-cpu_nvidia.eam-thetahy_sl_pg2_ftype0"
   },
   {
    "class": "compiler-killed",
@@ -3079,64 +3120,65 @@
     "2026-12-04": 0,
     "2026-12-05": 0,
     "2026-12-06": 0,
-    "2026-12-07": 5
+    "2026-12-07": 5,
+    "2026-12-08": 5
    },
-   "days_seen": 1,
+   "days_seen": 2,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "in_latest": true,
-   "new": true,
-   "occurrences": 5,
+   "new": false,
+   "occurrences": 10,
    "n_tests": 5,
    "n_builds": 1,
    "sites": {
-    "pm-cpu": 5
+    "pm-cpu": 10
    },
    "tests": [
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "ERS_Ld3.ne4pg2_oQU480.F2010.pm-cpu_gnu.eam-thetahy_sl_pg2",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453047"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "ERS_Ld3.ne4pg2_oQU480.F2010.pm-cpu_gnu.eam-thetahy_sl_pg2_ftype0",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453048"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "SMS_Ln5.ne4pg2_oQU480.F2010.pm-cpu_gnu.eam-thetahy_pg2",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453094"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "SMS_Ln5.ne4pg2_oQU480.F2010.pm-cpu_gnu.eam-thetahy_sl_pg2",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453095"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "SMS_Ln5.ne4pg2_oQU480.F2010.pm-cpu_gnu.eam-thetahy_sl_pg2_ftype0",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453096"
     }
    ],
    "causes": {
-    "resource": 5
+    "resource": 10
    },
    "named": {},
    "candidates": {},
    "labelled": 0,
    "example": "failed phase: MODEL_BUILD; class: compiler-killed\n[csm_share.bldlog.261206-221201] FAILED [code=1] CMakeFiles/csm_share.dir/shr_assert_mod.F90.o shr_assert_mod.mod\n    gfortran-14: fatal error: Killed signal terminated program f951\n    compilation terminated.",
-   "example_of": "2026-12-07 pm-cpu :: SMS_Ln5.ne4pg2_oQU480.F2010.pm-cpu_gnu.eam-thetahy_sl_pg2_ftype0"
+   "example_of": "2026-12-08 pm-cpu :: SMS_Ln5.ne4pg2_oQU480.F2010.pm-cpu_gnu.eam-thetahy_sl_pg2_ftype0"
   },
   {
    "class": "missing-input",
@@ -3146,45 +3188,46 @@
     "2026-12-04": 0,
     "2026-12-05": 0,
     "2026-12-06": 0,
-    "2026-12-07": 2
+    "2026-12-07": 2,
+    "2026-12-08": 2
    },
-   "days_seen": 1,
+   "days_seen": 2,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "in_latest": true,
-   "new": true,
-   "occurrences": 2,
+   "new": false,
+   "occurrences": 4,
    "n_tests": 2,
    "n_builds": 1,
    "sites": {
-    "aurora": 2
+    "aurora": 4
    },
    "tests": [
     {
      "site": "aurora",
      "build": "e3sm_integration_next_intel",
      "test": "ERS.ne30pg2_r05_IcoswISC30E3r5.GPMPAS-JRA.aurora_intel.mosart-rof_ocn_2way",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/630285837"
     },
     {
      "site": "aurora",
      "build": "e3sm_integration_next_intel",
      "test": "SMS_D_Ld1.TL319_IcoswISC30E3r5.GMPAS-JRA1p5-DIB-PISMF.aurora_intel.mpaso-jra_1958",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/630285929"
     }
    ],
    "causes": {
-    "input": 2
+    "input": 4
    },
    "named": {
-    "#9208": 2
+    "#9208": 4
    },
    "candidates": {},
-   "labelled": 2,
+   "labelled": 4,
    "example": "failed phase: RUN; class: missing-input\n[TestStatus.log] Model mpaso missing file mesh = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.20261118.nc' | Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.20261118.nc'\n[TestStatus.log] Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.20261118.nc' | Loading input file list: 'Buildconf/drof.input_data_list'\n[TestStatus.log] Cannot write to \u2018/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.20261118.nc.tmp.8af41a3388264967b6f5f05c7250eb5a\u2019 (Disk quota exceeded).",
-   "example_of": "2026-12-07 aurora :: SMS_D_Ld1.TL319_IcoswISC30E3r5.GMPAS-JRA1p5-DIB-PISMF.aurora_intel.mpaso-jra_1958"
+   "example_of": "2026-12-08 aurora :: SMS_D_Ld1.TL319_IcoswISC30E3r5.GMPAS-JRA1p5-DIB-PISMF.aurora_intel.mpaso-jra_1958"
   },
   {
    "class": "missing-input",
@@ -3194,48 +3237,49 @@
     "2026-12-04": 0,
     "2026-12-05": 0,
     "2026-12-06": 0,
-    "2026-12-07": 2
+    "2026-12-07": 2,
+    "2026-12-08": 2
    },
-   "days_seen": 1,
+   "days_seen": 2,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "in_latest": true,
-   "new": true,
-   "occurrences": 2,
+   "new": false,
+   "occurrences": 4,
    "n_tests": 2,
    "n_builds": 1,
    "sites": {
-    "aurora": 2
+    "aurora": 4
    },
    "tests": [
     {
      "site": "aurora",
      "build": "e3sm_integration_next_intel",
      "test": "ERS_Ld5.T62_oQU120.CMPASO-NYF.aurora_intel",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/630285867"
     },
     {
      "site": "aurora",
      "build": "e3sm_integration_next_intel",
      "test": "SMS_D_Ld3.T62_oQU120.CMPASO-IAF.aurora_intel",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/630285935"
     }
    ],
    "causes": {
-    "input": 2
+    "input": 4
    },
    "named": {
-    "#9208": 1
+    "#9208": 2
    },
    "candidates": {
-    "#9208": 1,
-    "#8047": 1
+    "#9208": 2,
+    "#8047": 2
    },
-   "labelled": 1,
+   "labelled": 2,
    "example": "failed phase: RUN; class: missing-input\n[TestStatus.log] Model mpaso missing file mesh = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU120/ocean.QU.120km.20261118.nc' | Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU120/ocean.QU.120km.20261118.nc'\n[TestStatus.log] Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU120/ocean.QU.120km.20261118.nc' | Loading input file list: 'Buildconf/drof.input_data_list'\n[TestStatus.log] Cannot write to \u2018/lus/flare/projects/E3SMinput/data/ocn/mpas-o/oQU120/ocean.QU.120km.20261118.nc.tmp.d4c065de75b147bb9c3b9a2e0d138a15\u2019 (Disk quota exceeded).",
-   "example_of": "2026-12-07 aurora :: SMS_D_Ld3.T62_oQU120.CMPASO-IAF.aurora_intel"
+   "example_of": "2026-12-08 aurora :: SMS_D_Ld3.T62_oQU120.CMPASO-IAF.aurora_intel"
   },
   {
    "class": "missing-input",
@@ -3245,45 +3289,46 @@
     "2026-12-04": 0,
     "2026-12-05": 0,
     "2026-12-06": 0,
-    "2026-12-07": 2
+    "2026-12-07": 2,
+    "2026-12-08": 2
    },
-   "days_seen": 1,
+   "days_seen": 2,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "in_latest": true,
-   "new": true,
-   "occurrences": 2,
+   "new": false,
+   "occurrences": 4,
    "n_tests": 2,
    "n_builds": 1,
    "sites": {
-    "aurora": 2
+    "aurora": 4
    },
    "tests": [
     {
      "site": "aurora",
      "build": "e3sm_integration_next_intel",
      "test": "SMS_Ld2.ne30pg2_r05_IcoswISC30E3r5.BGCEXP_CNTL_CNPECACNT_1850.aurora_intel.elm-bgcexp",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/630285942"
     },
     {
      "site": "aurora",
      "build": "e3sm_integration_next_intel",
      "test": "SMS_Ld2.ne30pg2_r05_IcoswISC30E3r5.BGCEXP_CNTL_CNPRDCTC_1850.aurora_intel.elm-bgcexp",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/630285943"
     }
    ],
    "causes": {
-    "input": 2
+    "input": 4
    },
    "named": {
-    "#9208": 2
+    "#9208": 4
    },
    "candidates": {},
-   "labelled": 2,
+   "labelled": 4,
    "example": "failed phase: RUN; class: missing-input\n[TestStatus.log] Model mpaso missing file mesh = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.20231120+MARBL_ICfromOMIP_64levels.20261118.nc' | Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.20231120+MARBL_ICfromOMIP_64levels.20261118.nc'\n[TestStatus.log] Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.20231120+MARBL_ICfromOMIP_64levels.20261118.nc' | Loading input file list: 'Buildconf/mosart.input_data_list'\n[TestStatus.log] Cannot write to \u2018/lus/flare/projects/E3SMinput/data/ocn/mpas-o/IcoswISC30E3r5/mpaso.IcoswISC30E3r5.20231120+MARBL_ICfromOMIP_64levels.20261118.nc.tmp.3b4520dda35d42e485ca199be80092d7\u2019 (Disk quota exceeded).",
-   "example_of": "2026-12-07 aurora :: SMS_Ld2.ne30pg2_r05_IcoswISC30E3r5.BGCEXP_CNTL_CNPRDCTC_1850.aurora_intel.elm-bgcexp"
+   "example_of": "2026-12-08 aurora :: SMS_Ld2.ne30pg2_r05_IcoswISC30E3r5.BGCEXP_CNTL_CNPRDCTC_1850.aurora_intel.elm-bgcexp"
   },
   {
    "class": "compile-error",
@@ -3293,46 +3338,47 @@
     "2026-12-04": 0,
     "2026-12-05": 0,
     "2026-12-06": 0,
-    "2026-12-07": 2
+    "2026-12-07": 2,
+    "2026-12-08": 2
    },
-   "days_seen": 1,
+   "days_seen": 2,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "in_latest": true,
-   "new": true,
-   "occurrences": 2,
+   "new": false,
+   "occurrences": 4,
    "n_tests": 2,
    "n_builds": 1,
    "sites": {
-    "pm-cpu": 2
+    "pm-cpu": 4
    },
    "tests": [
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "ERP_Ld3.ne4pg2_oQU480.F2010.pm-cpu_gnu",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453002"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "PEM_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-DISMF.pm-cpu_gnu",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453068"
     }
    ],
    "causes": {
-    "machine": 1,
-    "preexisting": 1
+    "machine": 2,
+    "preexisting": 2
    },
    "named": {},
    "candidates": {
-    "#9208": 1
+    "#9208": 2
    },
    "labelled": 0,
    "example": "failed phase: SHAREDLIB_BUILD; class: compile-error\n[TestStatus.log] ERROR: /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next/E3SM/share/build/buildlib.spio FAILED, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/PEM_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-DISMF.pm-cpu_gnu.C.JNextDeveloper20261206_220913/bld/spio.bldlog.261206-221322\n[spio.bldlog.261206-221322] FAILED [code=1] tools/adios2pio-nm/adios2pio-nm.exe\n    collect2: fatal error: ld terminated with signal 9 [Killed]\n    compilation terminated.\n[spio.bldlog.261206-221322] FAILED [code=1] tools/adios2pio-nm/adios2pio-nm.exe\n    collect2: fatal error: ld terminated with signal 9 [Killed]\n    compilation terminated.",
-   "example_of": "2026-12-07 pm-cpu :: PEM_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-DISMF.pm-cpu_gnu"
+   "example_of": "2026-12-08 pm-cpu :: PEM_Ln5.T62_oQU240wLI.GMPAS-DIB-IAF-DISMF.pm-cpu_gnu"
   },
   {
    "class": "compiler-killed",
@@ -3342,44 +3388,47 @@
     "2026-12-04": 0,
     "2026-12-05": 0,
     "2026-12-06": 0,
-    "2026-12-07": 2
+    "2026-12-07": 2,
+    "2026-12-08": 2
    },
-   "days_seen": 1,
+   "days_seen": 2,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "in_latest": true,
-   "new": true,
-   "occurrences": 2,
+   "new": false,
+   "occurrences": 4,
    "n_tests": 2,
    "n_builds": 1,
    "sites": {
-    "pm-cpu": 2
+    "pm-cpu": 4
    },
    "tests": [
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "ERS_Vmoab.ne4pg2_oQU480.WCYCL1850NS.pm-cpu_gnu",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453062"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "SMS_D_Ln5.ne4pg2_oQU480.F2010.pm-cpu_gnu",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453087"
     }
    ],
    "causes": {
-    "preexisting": 1,
-    "machine": 1
+    "preexisting": 2,
+    "machine": 2
    },
    "named": {},
-   "candidates": {},
+   "candidates": {
+    "#9208": 1
+   },
    "labelled": 0,
    "example": "failed phase: SHAREDLIB_BUILD; class: compiler-killed\n[TestStatus.log] ERROR: /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next/E3SM/share/build/buildlib.ekat FAILED, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_D_Ln5.ne4pg2_oQU480.F2010.pm-cpu_gnu.C.JNextDeveloper20261206_220913/bld/ekat.bldlog.261206-221157\n[ekat.bldlog.261206-221157] FAILED [code=1] externals/kokkos/core/src/CMakeFiles/kokkoscore.dir/impl/Kokkos_Core.cpp.o\n    g++-14: fatal error: Killed signal terminated program cc1plus\n    compilation terminated.\n[ekat.bldlog.261206-221157] FAILED [code=1] externals/kokkos/core/src/CMakeFiles/kokkoscore.dir/impl/Kokkos_Error.cpp.o\n    g++-14: fatal error: Killed signal terminated program cc1plus\n    compilation terminated.",
-   "example_of": "2026-12-07 pm-cpu :: SMS_D_Ln5.ne4pg2_oQU480.F2010.pm-cpu_gnu"
+   "example_of": "2026-12-08 pm-cpu :: SMS_D_Ln5.ne4pg2_oQU480.F2010.pm-cpu_gnu"
   },
   {
    "class": "compile-error",
@@ -3389,43 +3438,44 @@
     "2026-12-04": 0,
     "2026-12-05": 0,
     "2026-12-06": 0,
-    "2026-12-07": 2
+    "2026-12-07": 2,
+    "2026-12-08": 2
    },
-   "days_seen": 1,
+   "days_seen": 2,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "in_latest": true,
-   "new": true,
-   "occurrences": 2,
+   "new": false,
+   "occurrences": 4,
    "n_tests": 2,
    "n_builds": 1,
    "sites": {
-    "pm-cpu": 2
+    "pm-cpu": 4
    },
    "tests": [
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "SEQ.f19_g16.X.pm-cpu_gnu",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453074"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "SMS_R_Ld5.ne4_ne4.FSCM-ARM97.pm-cpu_gnu.eam-scm",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453105"
     }
    ],
    "causes": {
-    "machine": 2
+    "machine": 4
    },
    "named": {},
    "candidates": {},
    "labelled": 0,
    "example": "failed phase: SHAREDLIB_BUILD; class: compile-error\n[TestStatus.log] ERROR: /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next/E3SM/share/build/buildlib.spio FAILED, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_R_Ld5.ne4_ne4.FSCM-ARM97.pm-cpu_gnu.eam-scm.C.JNextDeveloper20261206_220913/bld/spio.bldlog.261206-221316\n[spio.bldlog.261206-221316] FAILED [code=1] tools/spio_finfo/spio_finfo.exe\n    collect2: fatal error: ld terminated with signal 9 [Killed]\n    compilation terminated.",
-   "example_of": "2026-12-07 pm-cpu :: SMS_R_Ld5.ne4_ne4.FSCM-ARM97.pm-cpu_gnu.eam-scm"
+   "example_of": "2026-12-08 pm-cpu :: SMS_R_Ld5.ne4_ne4.FSCM-ARM97.pm-cpu_gnu.eam-scm"
   },
   {
    "class": "mpi-network",
@@ -3435,43 +3485,44 @@
     "2026-12-04": 0,
     "2026-12-05": 0,
     "2026-12-06": 0,
-    "2026-12-07": 2
+    "2026-12-07": 2,
+    "2026-12-08": 2
    },
-   "days_seen": 1,
+   "days_seen": 2,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "in_latest": true,
-   "new": true,
-   "occurrences": 2,
+   "new": false,
+   "occurrences": 4,
    "n_tests": 2,
    "n_builds": 1,
    "sites": {
-    "pm-cpu": 2
+    "pm-cpu": 4
    },
    "tests": [
     {
      "site": "pm-cpu",
      "build": "e3sm_integration_next_intel",
      "test": "ERS_D.ne30pg2_r05_EC30to60E2r2.I1850GSWCNPPHSWFMCROP.pm-cpu_intel.elm-elm_gsw_I1850GSWCNPPHSWFMCROP",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634585663"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_integration_next_intel",
      "test": "ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634585664"
     }
    ],
    "causes": {
-    "machine": 2
+    "machine": 4
    },
    "named": {},
    "candidates": {},
    "labelled": 0,
    "example": "failed phase: RUN; class: mpi-network\n[TestStatus.log] ERROR: RUN FAIL: command 'srun ...' failed\n[e3sm.log.62787670.261207-092851:16902] ENDRUN: | ERROR in BalanceCheckMod.F90 at line 794\n[e3sm.log.62787670.261207-092851:16910] ERROR: Unknown error submitted to shr_abort_abort. | Image PC Routine Line Source\n[e3sm.log.62787670.261207-092851:16929] (x225) MPICH ERROR [Rank 458] [job id 62787670.0] [Mon Dec 7 09:31:14 2026] [nid006025] - Abort(136458639) (rank 458 in comm 0): Fatal error in internal_Recv: Other MPI error, error stack: | internal_Recv(127)............: MPI_Recv(buf=0x140d0a90, count=268, MPI_UNSIGNED_CHAR, 13, 19, comm=0xc400000b, status=0x7ffe71e87574) failed\n[e3sm.log.62787670.261207-092851:16934] (x450) MPIDI_OFI_handle_cq_error(979): OFI poll failed (ofi_events.c:981:MPIDI_OFI_handle_cq_error:Input/output error - PTLTE_NOT_FOUND) | \n  traceback (same on 2 ranks):\n    Image PC Routine Line Source\n    e3sm.exe 00000000042842C5 shr_abort_backtra 114 shr_abort_mod.F90\n    e3sm.exe 000000000428417D shr_abort_abort 61 shr_abort_mod.F90\n    e3sm.exe 0000000000914DB3 endrun_globalinde 77 abortutils.F90\n    e3sm.exe 00000000015F3012 colwaterbalancech 794 BalanceCheckMod.F90\n    e3sm.exe 00000000009562D8 elm_drv 1241 elm_driver.F90\n    e3sm.exe 00000000008B5CA0 lnd_run_mct 634 lnd_comp_mct.F90\n    e3sm.exe 00000000004C64B7 component_run 832 component_mod.F90\n    e3sm.exe 000000000048AB27 cime_run 3248 cime_comp_mod.F90\n    e3sm.exe 00000000004B21CD cime_driver 153 cime_driver.F90\n    e3sm.exe 00000000004521CD Unknown Unknown Unknown\n    libc.so.6 00001553EACDBEEC Unknown Unknown Unknown\n    libc.so.6 00001553EACDBFB5 __libc_start_main Unknown Unknown\n    e3sm.exe 00000000004520D1 Unknown Unknown Unknown\n  (696 follow-on abort/kill lines from other ranks omitted)\nlast model date in cpl.log: 00010101",
-   "example_of": "2026-12-07 pm-cpu :: ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP"
+   "example_of": "2026-12-08 pm-cpu :: ERS_D.ne30pg2_r05_EC30to60E2r2.I1850WCCNPPHSWFMCROP.pm-cpu_intel.elm-elm_wc_I1850WCCNPPHSWFMCROP"
   },
   {
    "class": "missing-input",
@@ -3481,38 +3532,39 @@
     "2026-12-04": 0,
     "2026-12-05": 0,
     "2026-12-06": 0,
-    "2026-12-07": 1
+    "2026-12-07": 1,
+    "2026-12-08": 1
    },
-   "days_seen": 1,
+   "days_seen": 2,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "in_latest": true,
-   "new": true,
-   "occurrences": 1,
+   "new": false,
+   "occurrences": 2,
    "n_tests": 1,
    "n_builds": 1,
    "sites": {
-    "aurora": 1
+    "aurora": 2
    },
    "tests": [
     {
      "site": "aurora",
      "build": "e3sm_eamxx_v1_release_next_intelgpu",
      "test": "SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.aurora_intelgpu",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/633556855"
     }
    ],
    "causes": {
-    "input": 1
+    "input": 2
    },
    "named": {},
    "candidates": {
-    "#9208": 1
+    "#9208": 2
    },
    "labelled": 0,
    "example": "failed phase: RUN; class: missing-input\n[TestStatus.log] Model mpaso missing file mesh = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/EC30to60E2r2/ocean.EC30to60E2r2.20261118.nc' | Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/EC30to60E2r2/ocean.EC30to60E2r2.20261118.nc'\n[TestStatus.log] Model mpaso missing file ic = '/lus/flare/projects/E3SMinput/data/ocn/mpas-o/EC30to60E2r2/ocean.EC30to60E2r2.20261118.nc' | Loading input file list: 'Buildconf/mosart.input_data_list'\n[TestStatus.log] Cannot write to \u2018/lus/flare/projects/E3SMinput/data/ocn/mpas-o/EC30to60E2r2/ocean.EC30to60E2r2.20261118.nc.tmp.0f581ff6cf434bda9140fa9f98f00436\u2019 (Disk quota exceeded).",
-   "example_of": "2026-12-07 aurora :: SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.aurora_intelgpu"
+   "example_of": "2026-12-08 aurora :: SMS.ne30pg2_EC30to60E2r2.WCYCLXX2010.aurora_intelgpu"
   },
   {
    "class": "compiler-killed",
@@ -3522,36 +3574,37 @@
     "2026-12-04": 0,
     "2026-12-05": 0,
     "2026-12-06": 0,
-    "2026-12-07": 1
+    "2026-12-07": 1,
+    "2026-12-08": 1
    },
-   "days_seen": 1,
+   "days_seen": 2,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "in_latest": true,
-   "new": true,
-   "occurrences": 1,
+   "new": false,
+   "occurrences": 2,
    "n_tests": 1,
    "n_builds": 1,
    "sites": {
-    "pm-cpu": 1
+    "pm-cpu": 2
    },
    "tests": [
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_nvidia",
      "test": "ERS.f09_g16.IELMBC.pm-cpu_nvidia.elm-simple_decomp",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632630162"
     }
    ],
    "causes": {
-    "resource": 1
+    "resource": 2
    },
    "named": {},
    "candidates": {},
    "labelled": 0,
    "example": "failed phase: MODEL_BUILD; class: compiler-killed\n[TestStatus.log] ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS.f09_g16.IELMBC.pm-cpu_nvidia.elm-simple_decomp.JNextDeveloper20261205_205622/bld/e3sm.bldlog.261205-211554\n[e3sm.bldlog.261205-211554] FAILED [code=2] cmake/cpl/CMakeFiles/e3sm.exe.dir/pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_nvidia/E3SM/driver-moab/main/seq_map_type_mod.F90.o cmake/cpl/seq_map_type_mod.mod\n    nvfortran-Fatal-/opt/nvidia/hpc_sdk/Linux_x86_64/25.9/compilers/share/llvm/bin/llc TERMINATED by signal 9",
-   "example_of": "2026-12-07 pm-cpu :: ERS.f09_g16.IELMBC.pm-cpu_nvidia.elm-simple_decomp"
+   "example_of": "2026-12-08 pm-cpu :: ERS.f09_g16.IELMBC.pm-cpu_nvidia.elm-simple_decomp"
   },
   {
    "class": "compile-error",
@@ -3561,36 +3614,37 @@
     "2026-12-04": 0,
     "2026-12-05": 0,
     "2026-12-06": 0,
-    "2026-12-07": 1
+    "2026-12-07": 1,
+    "2026-12-08": 1
    },
-   "days_seen": 1,
+   "days_seen": 2,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "in_latest": true,
-   "new": true,
-   "occurrences": 1,
+   "new": false,
+   "occurrences": 2,
    "n_tests": 1,
    "n_builds": 1,
    "sites": {
-    "pm-cpu": 1
+    "pm-cpu": 2
    },
    "tests": [
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_nvidia",
      "test": "SMS_D_Ld1.T62_oQU240.GOMEGA-IAF.pm-cpu_nvidia",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/632630227"
     }
    ],
    "causes": {
-    "preexisting": 1
+    "preexisting": 2
    },
    "named": {},
    "candidates": {},
    "labelled": 0,
    "example": "failed phase: SHAREDLIB_BUILD; class: compile-error\n[TestStatus.log] ERROR: /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_next_nvidia/E3SM/share/build/buildlib.spio FAILED, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_D_Ld1.T62_oQU240.GOMEGA-IAF.pm-cpu_nvidia.JNextDeveloper20261205_205622/bld/spio.bldlog.261205-205936\n[spio.bldlog.261205-205936] FAILED \n    ERROR:",
-   "example_of": "2026-12-07 pm-cpu :: SMS_D_Ld1.T62_oQU240.GOMEGA-IAF.pm-cpu_nvidia"
+   "example_of": "2026-12-08 pm-cpu :: SMS_D_Ld1.T62_oQU240.GOMEGA-IAF.pm-cpu_nvidia"
   },
   {
    "class": "compile-error",
@@ -3600,75 +3654,37 @@
     "2026-12-04": 0,
     "2026-12-05": 0,
     "2026-12-06": 0,
-    "2026-12-07": 1
+    "2026-12-07": 1,
+    "2026-12-08": 1
    },
-   "days_seen": 1,
+   "days_seen": 2,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "in_latest": true,
-   "new": true,
-   "occurrences": 1,
+   "new": false,
+   "occurrences": 2,
    "n_tests": 1,
    "n_builds": 1,
    "sites": {
-    "pm-cpu": 1
+    "pm-cpu": 2
    },
    "tests": [
     {
      "site": "pm-cpu",
      "build": "e3sm_developer_next_gnu",
      "test": "SMS_D_Ld1.TL319_IcoswISC30E3r5.DTESTM-JRA1p5.pm-cpu_gnu.mpassi-jra_1958",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "url": "https://my.cdash.org/tests/634453083"
     }
    ],
    "causes": {
-    "machine": 1
+    "machine": 2
    },
    "named": {},
    "candidates": {},
    "labelled": 0,
    "example": "failed phase: MODEL_BUILD; class: compile-error\n[TestStatus.log] ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_D_Ld1.TL319_IcoswISC30E3r5.DTESTM-JRA1p5.pm-cpu_gnu.mpassi-jra_1958.C.JNextDeveloper20261206_220913/bld/e3sm.bldlog.261206-232618\n[e3sm.bldlog.261206-232618] FAILED [code=1] mpas-framework/src/CMakeFiles/ice.dir/__/__/core_seaice/model_forward/mpas_seaice_core_interface_structs.f90.o mpas-framework/src/seaice_core_interface_structs.mod",
-   "example_of": "2026-12-07 pm-cpu :: SMS_D_Ld1.TL319_IcoswISC30E3r5.DTESTM-JRA1p5.pm-cpu_gnu.mpassi-jra_1958"
-  },
-  {
-   "class": "compile-error",
-   "signature": "compiler killed building library iac",
-   "per_day": {
-    "2026-12-03": 0,
-    "2026-12-04": 0,
-    "2026-12-05": 0,
-    "2026-12-06": 0,
-    "2026-12-07": 1
-   },
-   "days_seen": 1,
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07",
-   "in_latest": true,
-   "new": true,
-   "occurrences": 1,
-   "n_tests": 1,
-   "n_builds": 1,
-   "sites": {
-    "pm-cpu": 1
-   },
-   "tests": [
-    {
-     "site": "pm-cpu",
-     "build": "e3sm_integration_next_intel",
-     "test": "ERS_Vmct.ne30pg2_f09_oEC60to30v3.SSP245_ZATM_BGC.pm-cpu_intel",
-     "last": "2026-12-07",
-     "url": "https://my.cdash.org/tests/632565523"
-    }
-   ],
-   "causes": {
-    "machine": 1
-   },
-   "named": {},
-   "candidates": {},
-   "labelled": 0,
-   "example": "failed phase: MODEL_BUILD; class: compile-error\n[TestStatus.log] ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Vmct.ne30pg2_f09_oEC60to30v3.SSP245_ZATM_BGC.pm-cpu_intel.C.JNextIntegration20261205_190534/bld/e3sm.bldlog.261205-194407\n[e3sm.bldlog.261205-194407] FAILED [code=1] cmake/iac/CMakeFiles/iac.dir/__/__/gcam/src/iac/gcam/cpl/source/set_data_helper.cpp.o\n    icpx: error #10106: Fatal error in /opt/intel/oneapi/compiler/2025.3/bin/compiler/clang++, terminated by kill signal",
-   "example_of": "2026-12-07 pm-cpu :: ERS_Vmct.ne30pg2_f09_oEC60to30v3.SSP245_ZATM_BGC.pm-cpu_intel"
+   "example_of": "2026-12-08 pm-cpu :: SMS_D_Ld1.TL319_IcoswISC30E3r5.DTESTM-JRA1p5.pm-cpu_gnu.mpassi-jra_1958"
   },
   {
    "class": "baseline-diff",
@@ -3678,7 +3694,8 @@
     "2026-12-04": 5,
     "2026-12-05": 7,
     "2026-12-06": 1,
-    "2026-12-07": 0
+    "2026-12-07": 0,
+    "2026-12-08": 0
    },
    "days_seen": 4,
    "first_seen": "2026-12-03",
@@ -3814,7 +3831,8 @@
     "2026-12-04": 1,
     "2026-12-05": 1,
     "2026-12-06": 1,
-    "2026-12-07": 0
+    "2026-12-07": 0,
+    "2026-12-08": 0
    },
    "days_seen": 4,
    "first_seen": "2026-12-03",
@@ -3857,7 +3875,8 @@
     "2026-12-04": 1,
     "2026-12-05": 1,
     "2026-12-06": 0,
-    "2026-12-07": 0
+    "2026-12-07": 0,
+    "2026-12-08": 0
    },
    "days_seen": 3,
    "first_seen": "2026-12-03",
@@ -3898,7 +3917,8 @@
     "2026-12-04": 0,
     "2026-12-05": 9,
     "2026-12-06": 9,
-    "2026-12-07": 0
+    "2026-12-07": 0,
+    "2026-12-08": 0
    },
    "days_seen": 2,
    "first_seen": "2026-12-05",
@@ -3997,7 +4017,8 @@
     "2026-12-04": 0,
     "2026-12-05": 7,
     "2026-12-06": 7,
-    "2026-12-07": 0
+    "2026-12-07": 0,
+    "2026-12-08": 0
    },
    "days_seen": 2,
    "first_seen": "2026-12-05",
@@ -4083,7 +4104,8 @@
     "2026-12-04": 5,
     "2026-12-05": 0,
     "2026-12-06": 0,
-    "2026-12-07": 0
+    "2026-12-07": 0,
+    "2026-12-08": 0
    },
    "days_seen": 2,
    "first_seen": "2026-12-03",
@@ -4159,7 +4181,8 @@
     "2026-12-04": 3,
     "2026-12-05": 0,
     "2026-12-06": 0,
-    "2026-12-07": 0
+    "2026-12-07": 0,
+    "2026-12-08": 0
    },
    "days_seen": 2,
    "first_seen": "2026-12-03",
@@ -4212,7 +4235,8 @@
     "2026-12-04": 2,
     "2026-12-05": 0,
     "2026-12-06": 0,
-    "2026-12-07": 0
+    "2026-12-07": 0,
+    "2026-12-08": 0
    },
    "days_seen": 2,
    "first_seen": "2026-12-03",
@@ -4261,7 +4285,8 @@
     "2026-12-04": 2,
     "2026-12-05": 0,
     "2026-12-06": 0,
-    "2026-12-07": 0
+    "2026-12-07": 0,
+    "2026-12-08": 0
    },
    "days_seen": 2,
    "first_seen": "2026-12-03",
@@ -4312,7 +4337,8 @@
     "2026-12-04": 0,
     "2026-12-05": 2,
     "2026-12-06": 2,
-    "2026-12-07": 0
+    "2026-12-07": 0,
+    "2026-12-08": 0
    },
    "days_seen": 2,
    "first_seen": "2026-12-05",
@@ -4360,7 +4386,8 @@
     "2026-12-04": 0,
     "2026-12-05": 2,
     "2026-12-06": 2,
-    "2026-12-07": 0
+    "2026-12-07": 0,
+    "2026-12-08": 0
    },
    "days_seen": 2,
    "first_seen": "2026-12-05",
@@ -4411,7 +4438,8 @@
     "2026-12-04": 0,
     "2026-12-05": 2,
     "2026-12-06": 2,
-    "2026-12-07": 0
+    "2026-12-07": 0,
+    "2026-12-08": 0
    },
    "days_seen": 2,
    "first_seen": "2026-12-05",
@@ -4459,7 +4487,8 @@
     "2026-12-04": 1,
     "2026-12-05": 0,
     "2026-12-06": 0,
-    "2026-12-07": 0
+    "2026-12-07": 0,
+    "2026-12-08": 0
    },
    "days_seen": 2,
    "first_seen": "2026-12-03",
@@ -4500,7 +4529,8 @@
     "2026-12-04": 0,
     "2026-12-05": 1,
     "2026-12-06": 1,
-    "2026-12-07": 0
+    "2026-12-07": 0,
+    "2026-12-08": 0
    },
    "days_seen": 2,
    "first_seen": "2026-12-05",
@@ -4539,7 +4569,8 @@
     "2026-12-04": 0,
     "2026-12-05": 0,
     "2026-12-06": 0,
-    "2026-12-07": 0
+    "2026-12-07": 0,
+    "2026-12-08": 0
    },
    "days_seen": 1,
    "first_seen": "2026-12-03",
@@ -4641,7 +4672,8 @@
     "2026-12-04": 0,
     "2026-12-05": 0,
     "2026-12-06": 0,
-    "2026-12-07": 0
+    "2026-12-07": 0,
+    "2026-12-08": 0
    },
    "days_seen": 1,
    "first_seen": "2026-12-03",
@@ -4736,7 +4768,8 @@
     "2026-12-04": 0,
     "2026-12-05": 0,
     "2026-12-06": 0,
-    "2026-12-07": 0
+    "2026-12-07": 0,
+    "2026-12-08": 0
    },
    "days_seen": 1,
    "first_seen": "2026-12-03",
@@ -4777,7 +4810,8 @@
     "2026-12-04": 1,
     "2026-12-05": 0,
     "2026-12-06": 0,
-    "2026-12-07": 0
+    "2026-12-07": 0,
+    "2026-12-08": 0
    },
    "days_seen": 1,
    "first_seen": "2026-12-04",
@@ -4818,7 +4852,8 @@
     "2026-12-04": 0,
     "2026-12-05": 0,
     "2026-12-06": 1,
-    "2026-12-07": 0
+    "2026-12-07": 0,
+    "2026-12-08": 0
    },
    "days_seen": 1,
    "first_seen": "2026-12-06",
@@ -4848,9 +4883,49 @@
    "labelled": 0,
    "example": "failed phase: MEMLEAK; class: memory-leak\n[TestStatus.log] memory leak detected: highwater went from 498 to 628 MB in 4 years, 11 months, 29 days",
    "example_of": "2026-12-06 pm-cpu :: SMS_Ly5_P1x1.1x1_smallvilleIA.IELMCNCROP.pm-cpu_gnu.elm-force_netcdf_pio"
+  },
+  {
+   "class": "compile-error",
+   "signature": "compiler killed building library iac",
+   "per_day": {
+    "2026-12-03": 0,
+    "2026-12-04": 0,
+    "2026-12-05": 0,
+    "2026-12-06": 0,
+    "2026-12-07": 1,
+    "2026-12-08": 0
+   },
+   "days_seen": 1,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "in_latest": false,
+   "new": false,
+   "occurrences": 1,
+   "n_tests": 1,
+   "n_builds": 1,
+   "sites": {
+    "pm-cpu": 1
+   },
+   "tests": [
+    {
+     "site": "pm-cpu",
+     "build": "e3sm_integration_next_intel",
+     "test": "ERS_Vmct.ne30pg2_f09_oEC60to30v3.SSP245_ZATM_BGC.pm-cpu_intel",
+     "last": "2026-12-07",
+     "url": "https://my.cdash.org/tests/632565523"
+    }
+   ],
+   "causes": {
+    "machine": 1
+   },
+   "named": {},
+   "candidates": {},
+   "labelled": 0,
+   "example": "failed phase: MODEL_BUILD; class: compile-error\n[TestStatus.log] ERROR: BUILD FAIL: build e3sm failed, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Vmct.ne30pg2_f09_oEC60to30v3.SSP245_ZATM_BGC.pm-cpu_intel.C.JNextIntegration20261205_190534/bld/e3sm.bldlog.261205-194407\n[e3sm.bldlog.261205-194407] FAILED [code=1] cmake/iac/CMakeFiles/iac.dir/__/__/gcam/src/iac/gcam/cpl/source/set_data_helper.cpp.o\n    icpx: error #10106: Fatal error in /opt/intel/oneapi/compiler/2025.3/bin/compiler/clang++, terminated by kill signal",
+   "example_of": "2026-12-07 pm-cpu :: ERS_Vmct.ne30pg2_f09_oEC60to30v3.SSP245_ZATM_BGC.pm-cpu_intel"
   }
  ],
- "n_rows": 1152,
+ "n_rows": 1403,
  "changes": {
   "#9208": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9208",
@@ -4933,5 +5008,5 @@
    "author": "mperego"
   }
  },
- "generated": "2026-12-07T23:30:55+00:00"
+ "generated": "2026-12-08T04:01:52+00:00"
 }
