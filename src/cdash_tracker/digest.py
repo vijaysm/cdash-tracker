@@ -405,8 +405,9 @@ def status_findings(text: str):
         failed, allowed = g(r"Variables Failed:\s*(\d+)"), g(r"Max Failed Variables:\s*(\d+)")
         if failed != "?" and (allowed == "?" or int(failed) > int(allowed)):
             names = re.findall(r"^(\w+):\s*\n\s+Result: p=", text, re.M)[:5]
-            lines.append(f"ensemble statistical test ({g(r'Statistical Test:\s*(.+)')}) failed: {failed} of "
-                         f"{g(r'Variables to Test:\s*(\d+)')} variables differ (at most {allowed} allowed)"
+            which, total = g(r"Statistical Test:\s*(.+)"), g(r"Variables to Test:\s*(\d+)")  # no backslash in f-strings before 3.12
+            lines.append(f"ensemble statistical test ({which}) failed: {failed} of "
+                         f"{total} variables differ (at most {allowed} allowed)"
                          + (f"; e.g. {', '.join(names)}" if names else ""))
             phase, cls = "STATISTICAL COMPARE", "statistical-diff"
     m = re.search(r"memleak detected, memory went from ([\d.]+) to ([\d.]+) in (.+)", text)
