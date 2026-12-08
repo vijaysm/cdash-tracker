@@ -94,9 +94,10 @@ def main():
                     "names": collections.Counter(re.sub(r"\d+", "N", str(t.get("testname"))) for t in ct).most_common(60)}
     (out / "ctest").mkdir(exist_ok=True)
     picked, per_name = [], collections.Counter()
+    ct.sort(key=lambda t: "baseline_cmp" in str(t.get("testname")))  # unit tests first: fewer of them are sampled
     for t in ct:  # a few of each kind of test name, from different builds
         kind = re.sub(r"\d+", "N", str(t.get("testname")))
-        if per_name[kind] < (3 if "baseline_cmp" in kind else 2) and len(picked) < 24:
+        if per_name[kind] < (1 if "baseline_cmp" in kind else 4) and len(picked) < 24:
             per_name[kind] += 1
             picked.append(t)
     builds_seen = {}
@@ -138,6 +139,16 @@ def main():
                     e["node"]["text"] = e["node"]["text"][:3000]
             builds_seen[mb.group(1)] = info
     res["ctest"]["build_info"] = builds_seen
+    # what CDash keeps of a test that passed (ctest truncates passed output): can the revision be read there?
+    res["ctest"]["passed"] = []
+    for bid in list(builds_seen)[:2]:
+        d = cd.gql('{ build(id: "%s") { tests(first: 400) { edges { node { id name status } } } } }' % bid) or {}
+        nodes = [e["node"] for e in ((d.get("build") or {}).get("tests") or {}).get("edges", [])]
+        res["ctest"].setdefault("statuses", {})[bid] = collections.Counter(n.get("status") for n in nodes).most_common()
+        ok = [n for n in nodes if str(n.get("status")).upper().startswith("PASS")]
+        for n in [x for x in ok if "baseline_cmp" in x["name"]][:2] + [x for x in ok if "baseline_cmp" not in x["name"]][:2]:
+            text = cd.test_output(int(n["id"]))
+            res["ctest"]["passed"].append({"build": bid, "name": n["name"], "len": len(text), "head": text[:2500]})
     (out / "probe.json").write_text(json.dumps(res, indent=1, default=str))
 
 
