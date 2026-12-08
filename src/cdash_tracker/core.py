@@ -20,7 +20,9 @@ import threading
 from .gitlocal import LocalGit
 from .profile import Profile
 
-BUILD_FIELDS = ("id", "url", "fail", "notrun", "pass", "revision", "builddate", "start")
+BUILD_FIELDS = ("id", "url", "fail", "notrun", "pass", "revision", "builddate", "start", "stale_days", "ran_on",
+                "partial", "group")
+DAY = 86400
 
 
 def resolve_date(s: str, today: dt.date, anchor: dt.date | None = None) -> dt.date:
@@ -42,6 +44,7 @@ def collect_day(cdash: CDash, date: dt.date, today: dt.date, opts, only_keys=Non
     """
     cache = date < today - dt.timedelta(days=1) and not opts.no_cache  # old days no longer change
     keep = {}
+    t0 = cdash.day_start(date.isoformat(), cache)
     for b in cdash.builds(date.isoformat(), cache):
         if opts.group and not re.search(opts.group, b["group"], re.I):
             continue
@@ -54,9 +57,19 @@ def collect_day(cdash: CDash, date: dt.date, today: dt.date, opts, only_keys=Non
             continue
         if getattr(opts, "test", None):  # a test-name filter from the command line narrows every build
             b["test_rx"] = re.compile(opts.test if not b["test_rx"] else f"(?={b['test_rx'].pattern})(?=.*(?:{opts.test}))")
-        key = f"{b['group']} | {b['site']} | {b['buildname']}"
+        # One build per site and build name per day.  A dashboard lists a build under several groups, and
+        # "Latest" groups list a build's last submission however old it is: such a build did not run today.
+        key = f"{b['site']} | {b['buildname']}"
         b["key"], b["day"] = key, date
-        if key not in keep or b["id"] > keep[key]["id"]:
+        fresh = not (t0 and b.get("start")) or t0 <= b["start"] < t0 + DAY
+        b["stale_days"] = 0 if fresh else max(1, -((b["start"] - t0) // DAY)) if b["start"] < t0 else 0
+        b["ran_on"] = (date - dt.timedelta(days=b["stale_days"])).isoformat()
+        o = keep.get(key)
+        # prefer a build that ran today, then the one with more tests, then a named group, then the later one
+        rank = (b["stale_days"] == 0, b["pass"] + b["fail"] + b["notrun"], not re.search("experimental", b["group"], re.I),
+                b["id"])
+        if o is None or rank > o["_rank"]:
+            b["_rank"] = rank
             keep[key] = b
 
     day = cdash.day_failures(date.isoformat(), opts.include_notrun, cache)
@@ -75,6 +88,9 @@ def collect_day(cdash: CDash, date: dt.date, today: dt.date, opts, only_keys=Non
         if want and len(tests) < want and not rx and (only_keys is None or b["key"] in only_keys):
             tests = cdash.build_failures(b, opts.include_notrun, cache) or tests
         b["tests"], b["notrun_tests"] = tests, notrun
+        # Nothing can be said of a test that is not listed as failed when the failures could not be read at
+        # all, or when the build has no passing test (it never got to run them).
+        b["blind"] = (day is None and not tests and bool(want)) or (b["pass"] == 0 and not rx)
         return b
 
     with ThreadPoolExecutor(max_workers=opts.jobs) as ex:
@@ -229,7 +245,24 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
     for d in days:
         if d not in data:
             data[d] = collect_day(cdash, d, today, opts, only_keys=focus, profile=profile)
+    # What the dashboard shows on a day (state) is not what ran that day: carried-forward builds are the last
+    # known state of their build, and count once in history, on the day they ran.
     cur, old = data[date], data[ref]
+    for d in days:
+        data[d] = {k: b for k, b in data[d].items() if not b["stale_days"]}
+    totals = defaultdict(list)
+    for d in days:
+        for k, b in data[d].items():
+            totals[k].append(b["pass"] + b["fail"] + b["notrun"])
+    for d in list(days) + ["cur", "old"]:
+        for k, b in (cur if d == "cur" else old if d == "old" else data[d]).items():
+            usual = sorted(totals[k])[len(totals[k]) // 2] if len(totals[k]) >= 3 else 0
+            # a build with far fewer tests than usual is still submitting, or died part-way
+            b["partial"] = bool(usual) and b["pass"] + b["fail"] + b["notrun"] < 0.5 * usual
+    n_carried = sum(1 for b in cur.values() if b["stale_days"])
+    if n_carried:
+        notes.append(f"{n_carried} of the {len(cur)} builds listed for {date} did not run that day: the dashboard carries "
+                     "their last submission forward. Their failures are shown as last known state, not as today's.")
     if not cur:
         notes.append(f"No builds found on {date}: nothing submitted yet, or the filters are too narrow.")
     if not old:
@@ -245,13 +278,16 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
             if o is None or b["id"] > o["id"]:
                 by_ident[d][ident(b)] = b
 
-    def build_on(d, key, idn):
+    def build_on(d, key, idn, state=False):
+        """The build that ran on day d; with state=True, on the report day, the last known build instead."""
+        if state and d == date:
+            return cur.get(key) or cur.get(idn)
         return data[d].get(key) or by_ident[d].get(idn)
 
     def history(key, idn, name):
         tl, kinds = [], []
         for d in days:
-            b = build_on(d, key, idn) if key else by_ident[d].get(idn)
+            b = build_on(d, key, idn, state=True) if key else by_ident[d].get(idn)
             if not b:
                 tl.append(".")
                 kinds.append("")
@@ -259,8 +295,11 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
                 t = b["tests"][name]
                 tl.append("F")
                 kinds.append(profile.failure_kind(t["details"], t["status"]))
-            else:
-                tl.append("N" if name in b["notrun_tests"] else "P")
+            elif name in b["notrun_tests"]:
+                tl.append("N")
+                kinds.append("")
+            else:  # not among the failures: a pass only if the build ran its tests and reported them all
+                tl.append("." if b.get("blind") or b.get("partial") else "P")
                 kinds.append("")
         return "".join(tl), kinds
 
@@ -291,10 +330,10 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
         for name in sorted(set(ct) | set(ot)):
             if name in ct:
                 cat, t = (("persist" if name in ot else "new") if o else "noref"), ct[name]
-            elif c:
+            elif c and not (c.get("blind") or c.get("partial") or c["stale_days"]):
                 cat, t = "fixed", ot[name]
             else:
-                continue  # the build did not report today, so the test cannot be called fixed
+                continue  # no complete build today, so the test cannot be called fixed
             norm, info = norm_of(name, b)
             info = {**info, "comps": set(info["comps"])}
             infos.append(info)
@@ -308,6 +347,13 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
                 "norm": norm, "btid": t.get("btid", 0), "error": None, "timeline": tl,
                 "onset": None, "range": None, "attribution": None, "log_path": "", "missing": [],
             }
+            if cat == "new" and (o.get("blind") or o.get("partial")):
+                # the reference build says nothing about this test: go by the last report that does
+                prev = tl[:-1].replace(".", "").replace("N", "")[-1:]
+                cat = "persist" if prev == "F" else "new" if prev == "P" else "noref"
+                f["category"] = cat
+            if c and c["stale_days"]:
+                f["stale_days"], f["ran_on"] = c["stale_days"], c["ran_on"]
             if cat != "fixed":
                 st = _streaks(tl, kinds)
                 last = st[-1] if st and st[-1]["end"] == len(tl) - 1 else None
@@ -317,6 +363,8 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
                               "day": days[last["start"]].isoformat() if last else date.isoformat(),
                               "good_day": days[last["good"]].isoformat() if last and last["good"] is not None else "",
                               "recurrences": len(blips), "reported_before": tl[:-1].strip(".") != ""}
+                if f.get("stale_days"):  # the report-day entry is the carried build: it did not run that day
+                    f["timeline"] = tl[:-1] + "."
             failures.append(f)
 
     # ---- error signatures from the test output (onset failures first, bounded)
@@ -434,7 +482,7 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
                              "streak": sum(1 for ch in tl[first:] if ch == "L"), "pair": pair, "files": {}})
     o_nl = {(k, n) for k, b in old.items() for n in b.get("nl_tests", {})}
     c_nl = {(k, n) for k, b in cur.items() for n in b.get("nl_tests", {})}
-    nl_gone = sorted(f"{k.split(' | ', 1)[1]} :: {n}" for k, n in o_nl - c_nl if k in cur)
+    nl_gone = sorted(f"{k} :: {n}" for k, n in o_nl - c_nl if k in cur and not cur[k]["stale_days"])
 
     def read_nl(it):
         if it["btid"]:

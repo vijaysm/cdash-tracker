@@ -62,20 +62,27 @@ def build_health(res_builds, failures, ranges, days, by_ident, ident_of, cur, ol
         f["bless_state"] = {"state": state, "date": bl.get("bless_date", ""), "age": age}
         bless[state] += 1
 
+    # Stale builds: listed today with an older submission (carried forward), or seen earlier in the window
+    # and not listed at all today.
     today = {ident_of(b) for b in cur.values()}
     last_seen = {}
     for d in days[:-1]:
         for idn, b in by_ident[d].items():
             last_seen[idn] = (d.isoformat(), b)
-    stale = sorted(({"site": b["site"], "buildname": b["buildname"], "last": day, "url": b.get("url", ""),
-                     "days": (date - dt.date.fromisoformat(day)).days}
-                    for idn, (day, b) in last_seen.items() if idn not in today),
-                   key=lambda x: (x["last"], x["site"]), reverse=True)
+    stale = [{"site": b["site"], "buildname": b["buildname"], "last": b["ran_on"], "url": b.get("url", ""),
+              "days": b["stale_days"], "fail": b["fail"], "notrun": b["notrun"], "listed": True}
+             for b in cur.values() if b.get("stale_days")]
+    stale += [{"site": b["site"], "buildname": b["buildname"], "last": day, "url": b.get("url", ""),
+               "days": (date - dt.date.fromisoformat(day)).days, "fail": b["fail"], "notrun": b["notrun"], "listed": False}
+              for idn, (day, b) in last_seen.items() if idn not in today]
+    stale.sort(key=lambda x: (-x["fail"], x["days"], x["site"]))
+    partial = [{"site": b["site"], "buildname": b["buildname"], "url": b.get("url", ""),
+                "total": b["pass"] + b["fail"] + b["notrun"]} for b in cur.values() if b.get("partial")]
 
     not_completed = []
     for key, b in cur.items():
         prev = (old.get(key) or {}).get("notrun")
-        if b.get("notrun"):
+        if b.get("notrun") and not b.get("stale_days"):
             not_completed.append({"site": b["site"], "buildname": b["buildname"], "n": b["notrun"],
                                   "prev": prev, "url": b.get("url", "")})
     not_completed.sort(key=lambda x: -x["n"])
@@ -118,7 +125,8 @@ def build_health(res_builds, failures, ranges, days, by_ident, ident_of, cur, ol
     how = Counter((f.get("resolution") or {}).get("how", "not checked") for f in gone)
     unexplained = Counter((f["site"], f["buildname"]) for f in gone if (f.get("resolution") or {}).get("how") == "unexplained")
     return {
-        "matrix": matrix, "stale": stale[:40], "not_completed": not_completed[:40], "no_merge_diffs": suspicious,
+        "matrix": matrix, "stale": stale[:60], "partial": partial,
+        "carried_failures": sum(1 for f in failures if f.get("stale_days") and f["category"] != "fixed"), "not_completed": not_completed[:40], "no_merge_diffs": suspicious,
         "resolved_diffs": dict(how), "bless": dict(bless),
         "unexplained": [{"site": s, "buildname": b, "n": n,
                          "tests": sorted(f["test"] for f in gone if (f["site"], f["buildname"]) == (s, b)

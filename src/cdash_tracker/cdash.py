@@ -98,8 +98,16 @@ class CDash:
                 continue
         return out
 
+    def day_start(self, date: str, cache=False):
+        """Epoch at which the testing day begins (the project's nightly start time), or None."""
+        ts = self.index(date, cache).get("unixtimestamp")
+        return _int(ts) or None
+
     def builds(self, date: str, cache=False):
-        """All builds submitted for a testing day, flattened across build groups."""
+        """All builds the dashboard lists for a testing day, flattened across build groups.
+
+        Groups of type "Latest" list each build's most recent submission, however old: compare a
+        build's start with day_start() to tell today's builds from those carried forward."""
         out = []
         groups = self.index(date, cache).get("buildgroups", [])
         # A build can be listed under several groups (e.g. a catch-all plus its own): keep the most specific.
@@ -114,6 +122,7 @@ class CDash:
                 out.append({
                     "id": bid,
                     "group": g.get("name", ""),
+                    "group_type": g.get("type", ""),
                     "site": b.get("site", ""),
                     "buildname": b.get("buildname", ""),
                     "builddate": b.get("builddateelapsed") or b.get("builddate") or "",

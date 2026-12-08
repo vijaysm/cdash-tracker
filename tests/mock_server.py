@@ -156,7 +156,10 @@ class H(BaseHTTPRequestHandler):
         if p.endswith("/api/v1/index.php"):
             bs=DAYS.get(q["date"][0],[]); gs={}
             for b in bs: gs.setdefault(b.get("g","E3SM_SCREAM" if "scream" in b["buildname"] else "E3SM_Baselines"),[]).append(b)
-            out={"buildgroups":[{"name":g,"builds":l} for g,l in gs.items()],
+            import calendar
+            y,m,d=(int(x) for x in q["date"][0].split("-"))
+            out={"unixtimestamp":calendar.timegm((y,m,d,0,0,0)),  # the testing day starts at 00:00 UTC
+                 "buildgroups":[{"name":g,"type":"Latest","builds":l} for g,l in gs.items()],
                  "coverages":[{"buildid":303,"site":"mappy","buildname":"scream_unit_tests_coverage","percentage":87.25,"percentagediff":-0.5,"loctested":8725,"locuntested":1275}]*2 if q["date"][0]=="2026-12-03" else []}
         elif re.search(r"/builds/301/files/9$",p):
             self.send_response(200); self.send_header("Content-Type","application/gzip"); self.end_headers(); self.wfile.write(ARCHIVE); return
