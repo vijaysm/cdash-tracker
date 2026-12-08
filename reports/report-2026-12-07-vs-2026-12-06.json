@@ -7,7 +7,7 @@
   "cdash_url": "https://my.cdash.org",
   "cdash_project": "E3SM",
   "profile": "builtin:e3sm",
-  "generated": "2026-12-08T06:41:43+00:00",
+  "generated": "2026-12-08T07:04:31+00:00",
   "version": "0.18.0",
   "notes": [
    "11 of the 88 builds listed for 2026-12-07 did not run that day: the dashboard carries their last submission forward. Their failures are shown as last known state, not as today's."
@@ -125,7 +125,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": "3c87c4fa992e43c14e8c3e7bde649fc099091383",
-    "builddate": "22 hours ago",
+    "builddate": "23 hours ago",
     "start": 1796630508,
     "stale_days": 0,
     "ran_on": "2026-12-07",
@@ -162,7 +162,7 @@
     "notrun": 0,
     "pass": 3,
     "revision": null,
-    "builddate": "21 hours ago",
+    "builddate": "22 hours ago",
     "start": 1796633862,
     "stale_days": 0,
     "ran_on": "2026-12-07",
@@ -236,7 +236,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": "3c87c4fa99",
-    "builddate": "14 hours ago",
+    "builddate": "15 hours ago",
     "start": 1796658193,
     "stale_days": 0,
     "ran_on": "2026-12-07",
@@ -273,7 +273,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": "3c87c4fa99",
-    "builddate": "21 hours ago",
+    "builddate": "22 hours ago",
     "start": 1796633479,
     "stale_days": 0,
     "ran_on": "2026-12-07",
@@ -310,7 +310,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": "3c87c4fa99",
-    "builddate": "23 hours ago",
+    "builddate": "Dec 07, 2026 - 01:59 EST",
     "start": 1796626771,
     "stale_days": 0,
     "ran_on": "2026-12-07",
@@ -458,7 +458,7 @@
     "notrun": 0,
     "pass": 4,
     "revision": "11f0a8b835",
-    "builddate": "20 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796637255,
     "stale_days": 0,
     "ran_on": "2026-12-07",
@@ -606,7 +606,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": null,
-    "builddate": "23 hours ago",
+    "builddate": "Dec 07, 2026 - 01:42 EST",
     "start": 1796625778,
     "stale_days": 0,
     "ran_on": "2026-12-07",
@@ -902,7 +902,7 @@
     "notrun": 0,
     "pass": 229,
     "revision": null,
-    "builddate": "22 hours ago",
+    "builddate": "23 hours ago",
     "start": 1796629460,
     "stale_days": 0,
     "ran_on": "2026-12-07",
@@ -1159,7 +1159,7 @@
     "notrun": 0,
     "pass": 530,
     "revision": null,
-    "builddate": "22 hours ago",
+    "builddate": "23 hours ago",
     "start": 1796630402,
     "stale_days": 0,
     "ran_on": "2026-12-07",
@@ -1233,7 +1233,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": null,
-    "builddate": "22 hours ago",
+    "builddate": "23 hours ago",
     "start": 1796630412,
     "stale_days": 0,
     "ran_on": "2026-12-07",
@@ -1477,7 +1477,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": null,
-    "builddate": "22 hours ago",
+    "builddate": "23 hours ago",
     "start": 1796630368,
     "stale_days": 0,
     "ran_on": "2026-12-07",
@@ -1832,7 +1832,7 @@
     "notrun": 0,
     "pass": 86,
     "revision": null,
-    "builddate": "22 hours ago",
+    "builddate": "23 hours ago",
     "start": 1796630105,
     "stale_days": 0,
     "ran_on": "2026-12-07",
@@ -1869,7 +1869,7 @@
     "notrun": 0,
     "pass": 74,
     "revision": null,
-    "builddate": "22 hours ago",
+    "builddate": "23 hours ago",
     "start": 1796630315,
     "stale_days": 0,
     "ran_on": "2026-12-07",
@@ -2165,7 +2165,7 @@
     "notrun": 0,
     "pass": 105,
     "revision": "3c87c4fa99",
-    "builddate": "22 hours ago",
+    "builddate": "23 hours ago",
     "start": 1796630280,
     "stale_days": 0,
     "ran_on": "2026-12-07",
@@ -2350,7 +2350,7 @@
     "notrun": 0,
     "pass": 45,
     "revision": "11f0a8b83585cf87f0d655229a3075d9d6c6d7c1",
-    "builddate": "9 hours ago",
+    "builddate": "10 hours ago",
     "start": 1796676436,
     "stale_days": 0,
     "ran_on": "2026-12-07",
@@ -2498,7 +2498,7 @@
     "notrun": 0,
     "pass": 153,
     "revision": "11f0a8b835",
-    "builddate": "8 hours ago",
+    "builddate": "9 hours ago",
     "start": 1796680871,
     "stale_days": 0,
     "ran_on": "2026-12-07",
@@ -2572,7 +2572,7 @@
     "notrun": 4,
     "pass": 0,
     "revision": null,
-    "builddate": "6 hours ago",
+    "builddate": "7 hours ago",
     "start": 1796687342,
     "stale_days": 0,
     "ran_on": "2026-12-07",
@@ -2868,7 +2868,7 @@
     "notrun": 6,
     "pass": 0,
     "revision": "3c87c4fa99",
-    "builddate": "21 hours ago",
+    "builddate": "22 hours ago",
     "start": 1796633827,
     "stale_days": 0,
     "ran_on": "2026-12-07",
@@ -2942,7 +2942,7 @@
     "notrun": 0,
     "pass": 0,
     "revision": "3c87c4fa99",
-    "builddate": "12 hours ago",
+    "builddate": "13 hours ago",
     "start": 1796665620,
     "stale_days": 0,
     "ran_on": "2026-12-07",
@@ -2979,7 +2979,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": null,
-    "builddate": "22 hours ago",
+    "builddate": "23 hours ago",
     "start": 1796630159,
     "stale_days": 0,
     "ran_on": "2026-12-07",
@@ -3090,7 +3090,7 @@
     "notrun": 0,
     "pass": 2,
     "revision": null,
-    "builddate": "22 hours ago",
+    "builddate": "23 hours ago",
     "start": 1796629778,
     "stale_days": 0,
     "ran_on": "2026-12-07",
@@ -3127,7 +3127,7 @@
     "notrun": 0,
     "pass": 3,
     "revision": null,
-    "builddate": "20 hours ago",
+    "builddate": "21 hours ago",
     "start": 1796636489,
     "stale_days": 0,
     "ran_on": "2026-12-07",
@@ -3834,8 +3834,8 @@
    "n_files": 41,
    "areas": [
     "mpas-ocean",
-    "mpas-seaice",
-    "mpas-albany-landice"
+    "mpas-albany-landice",
+    "mpas-seaice"
    ],
    "sample_files": [
     "components/mpas-framework/src/framework/Makefile",
@@ -3960,8 +3960,8 @@
    "n_files": 1,
    "areas": [
     "eam",
-    "homme",
-    "eamxx"
+    "eamxx",
+    "homme"
    ],
    "sample_files": [
     "components/homme/CMakeLists.txt"
@@ -4291,8 +4291,8 @@
    "n_files": 6,
    "areas": [
     "eam",
-    "homme",
-    "eamxx"
+    "eamxx",
+    "homme"
    ],
    "sample_files": [
     "components/homme/cmake/machineFiles/cech-bfb.cmake",
@@ -4322,8 +4322,8 @@
    "n_files": 1,
    "areas": [
     "eam",
-    "homme",
-    "eamxx"
+    "eamxx",
+    "homme"
    ],
    "sample_files": [
     "components/homme/src/share/cxx/utilities/Hash.cpp"
@@ -4351,8 +4351,8 @@
    "n_files": 5,
    "areas": [
     "eam",
-    "homme",
-    "eamxx"
+    "eamxx",
+    "homme"
    ],
    "sample_files": [
     "components/homme/cmake/HommeMacros.cmake",
@@ -4775,8 +4775,8 @@
    "n_files": 1,
    "areas": [
     "eam",
-    "homme",
-    "eamxx"
+    "eamxx",
+    "homme"
    ],
    "sample_files": [
     "components/homme/cmake/machineFiles/chrysalis.cmake"
@@ -4828,8 +4828,8 @@
    "n_files": 8,
    "areas": [
     "eam",
-    "homme",
-    "eamxx"
+    "eamxx",
+    "homme"
    ],
    "sample_files": [
     "components/homme/src/preqx/share/prim_state_mod.F90",
@@ -4863,8 +4863,8 @@
    "n_files": 7,
    "areas": [
     "eam",
-    "homme",
-    "eamxx"
+    "eamxx",
+    "homme"
    ],
    "sample_files": [
     "components/homme/src/share/compose/cedr_local.cpp",
@@ -5020,8 +5020,8 @@
    "n_files": 38,
    "areas": [
     "mpas-albany-landice",
-    "mpas-seaice",
     "mpas-ocean",
+    "mpas-seaice",
     "shared infrastructure"
    ],
    "sample_files": [
@@ -5586,8 +5586,8 @@
    "n_files": 16,
    "areas": [
     "eam",
-    "homme",
-    "eamxx"
+    "eamxx",
+    "homme"
    ],
    "sample_files": [
     "components/homme/CMakeLists.txt",
@@ -10238,7 +10238,7 @@
    "seen": 3,
    "of": 7,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-18",
     "age": 2
    },
@@ -10431,7 +10431,7 @@
    "seen": 3,
    "of": 7,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-18",
     "age": 2
    },
@@ -10624,7 +10624,7 @@
    "seen": 3,
    "of": 7,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-18",
     "age": 2
    },
@@ -10817,7 +10817,7 @@
    "seen": 3,
    "of": 7,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-18",
     "age": 2
    },
@@ -11010,7 +11010,7 @@
    "seen": 3,
    "of": 7,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-18",
     "age": 2
    },
@@ -11203,7 +11203,7 @@
    "seen": 3,
    "of": 7,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-18",
     "age": 2
    },
@@ -11396,7 +11396,7 @@
    "seen": 3,
    "of": 7,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-18",
     "age": 2
    },
@@ -11634,12 +11634,7 @@
     "regressed": false,
     "prev_closed": "",
     "prev_how": "",
-    "answers_changed": {
-     "day": "2026-12-07",
-     "from": "177 fields in 4 files (tracers 2.34e+00, LiqWaterPath 1.81e-01, T_mid 2.76e-04)",
-     "to": "177 fields in 4 files (tracers 2.34e+00, horiz_winds 5.58e-02, PotentialTemperature 9.31e-04)",
-     "candidates": []
-    },
+    "answers_changed": null,
     "unstable": false
    }
   },
@@ -12025,12 +12020,7 @@
     "regressed": false,
     "prev_closed": "",
     "prev_how": "",
-    "answers_changed": {
-     "day": "2026-12-07",
-     "from": "167 fields in 3 files (horiz_winds 1.18e-01)",
-     "to": "167 fields in 3 files (p_mid 8.26e-06)",
-     "candidates": []
-    },
+    "answers_changed": null,
     "unstable": false
    }
   },
@@ -13573,12 +13563,7 @@
     "regressed": false,
     "prev_closed": "",
     "prev_how": "",
-    "answers_changed": {
-     "day": "2026-12-07",
-     "from": "171 fields in 3 files (nvalid_vremap_ncol_dim10_lev 9.41e-04, nvalid_vremap_ncol_ilev 8.55e-04)",
-     "to": "171 fields in 3 files (nvalid_vremap_ncol_dim10_lev 9.41e-04)",
-     "candidates": []
-    },
+    "answers_changed": null,
     "unstable": false
    }
   },
@@ -13788,12 +13773,7 @@
     "regressed": false,
     "prev_closed": "",
     "prev_how": "",
-    "answers_changed": {
-     "day": "2026-12-07",
-     "from": "180 fields in 4 files (LiqWaterPath 2.06e-01, T_mid 1.68e-03, p_int 3.14e-05)",
-     "to": "180 fields in 4 files (tracers 2.02e+00, LiqWaterPath 2.06e-01, horiz_winds 1.83e-01)",
-     "candidates": []
-    },
+    "answers_changed": null,
     "unstable": false
    }
   },
@@ -14000,12 +13980,7 @@
     "regressed": false,
     "prev_closed": "",
     "prev_how": "",
-    "answers_changed": {
-     "day": "2026-12-07",
-     "from": "167 fields in 3 files (ShortwaveCloudForcing 3.06e-01, p_mid 1.65e-05)",
-     "to": "167 fields in 3 files (horiz_winds_at_100m_above_sealev 6.77e-03, T_mid 1.09e-03)",
-     "candidates": []
-    },
+    "answers_changed": null,
     "unstable": false
    }
   },
@@ -14409,12 +14384,7 @@
     "regressed": false,
     "prev_closed": "",
     "prev_how": "",
-    "answers_changed": {
-     "day": "2026-12-07",
-     "from": "171 fields in 3 files (nvalid_vremap_ncol_dim2_lev 8.91e-04)",
-     "to": "171 fields in 3 files (nvalid_vremap_ncol_dim10_lev 8.91e-04)",
-     "candidates": []
-    },
+    "answers_changed": null,
     "unstable": false
    }
   },
@@ -14616,12 +14586,7 @@
     "regressed": false,
     "prev_closed": "",
     "prev_how": "",
-    "answers_changed": {
-     "day": "2026-12-07",
-     "from": "171 fields in 3 files (nvalid_vremap_ncol_dim2_lev 8.91e-04)",
-     "to": "171 fields in 3 files (nvalid_vremap_ncol_dim10_lev 8.91e-04)",
-     "candidates": []
-    },
+    "answers_changed": null,
     "unstable": false
    }
   },
@@ -14827,12 +14792,7 @@
     "regressed": false,
     "prev_closed": "",
     "prev_how": "",
-    "answers_changed": {
-     "day": "2026-12-07",
-     "from": "171 fields in 3 files (nvalid_vremap_ncol_dim2_lev 8.91e-04, nvalid_vremap_ncol_ilev 8.72e-04)",
-     "to": "171 fields in 3 files (nvalid_vremap_ncol_dim10_lev 8.91e-04, nvalid_vremap_ncol_ilev 8.72e-04)",
-     "candidates": []
-    },
+    "answers_changed": null,
     "unstable": false
    }
   },
@@ -15038,12 +14998,7 @@
     "regressed": false,
     "prev_closed": "",
     "prev_how": "",
-    "answers_changed": {
-     "day": "2026-12-07",
-     "from": "87 fields in 4 files (T_mid 2.65e-04, p_mid 6.35e-06)",
-     "to": "87 fields in 4 files (T_mid 2.65e-04, p_int 6.37e-06)",
-     "candidates": []
-    },
+    "answers_changed": null,
     "unstable": false
    }
   },
@@ -15432,12 +15387,7 @@
     "regressed": false,
     "prev_closed": "",
     "prev_how": "",
-    "answers_changed": {
-     "day": "2026-12-07",
-     "from": "173 fields in 3 files (nvalid_vremap_ncol_ilev 6.05e-04, nvalid_900hPa 5.21e-04)",
-     "to": "173 fields in 3 files (nvalid_vremap_ncol_ilev 6.05e-04)",
-     "candidates": []
-    },
+    "answers_changed": null,
     "unstable": false
    }
   },
@@ -16574,12 +16524,7 @@
     "regressed": false,
     "prev_closed": "",
     "prev_how": "",
-    "answers_changed": {
-     "day": "2026-12-07",
-     "from": "172 fields in 3 files (nvalid_vremap_ncol_dim2_lev 1.04e-03, nvalid_vremap_ncol_ilev 9.57e-04)",
-     "to": "172 fields in 3 files (nvalid_vremap_ncol_dim2_lev 1.04e-03)",
-     "candidates": []
-    },
+    "answers_changed": null,
     "unstable": false
    }
   },
@@ -18854,12 +18799,7 @@
     "regressed": false,
     "prev_closed": "",
     "prev_how": "",
-    "answers_changed": {
-     "day": "2026-12-07",
-     "from": "167 fields in 3 files (tracers 2.33e+00, LiqWaterPath 1.85e-01)",
-     "to": "167 fields in 3 files (T_mid 7.65e-04, geopotential_int 5.63e-04)",
-     "candidates": []
-    },
+    "answers_changed": null,
     "unstable": false
    }
   },
@@ -20203,22 +20143,7 @@
    "standalone": true,
    "peers": [
     {
-     "site": "ghci-cuda",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
      "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-intel",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -20231,6 +20156,21 @@
      "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "fb1596f32c70..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-intel",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
     }
    ],
    "streak": 3,
@@ -20238,7 +20178,7 @@
    "seen": 3,
    "of": 7,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-12-04",
     "age": 2
    },
@@ -21105,6 +21045,16 @@
    "standalone": true,
    "peers": [
     {
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
      "site": "ghci-intel",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
@@ -21115,7 +21065,7 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-hip",
+     "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -21123,16 +21073,6 @@
      "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "fb1596f32c70..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-cuda",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
     }
    ],
    "streak": 3,
@@ -21140,7 +21080,7 @@
    "seen": 3,
    "of": 7,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-12-04",
     "age": 2
    },
@@ -21567,6 +21507,21 @@
    "standalone": true,
    "peers": [
     {
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "fb1596f32c70..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-intel",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
      "site": "ghci-cuda",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
@@ -21577,24 +21532,9 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-intel",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-hip",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
      "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-hip",
-     "day": "2026-12-05",
-     "range": "fb1596f32c70..3c87c4fa992e"
     }
    ],
    "streak": 3,
@@ -21602,7 +21542,7 @@
    "seen": 3,
    "of": 7,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-12-04",
     "age": 2
    },
@@ -21786,17 +21726,17 @@
    ],
    "peers": [
     {
-     "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-cuda",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
      "site": "ghci-intel",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -21826,7 +21766,7 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-hip",
+     "site": "ghci-cuda",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     }
@@ -22023,17 +21963,17 @@
    ],
    "peers": [
     {
-     "site": "ghci-cuda",
+     "site": "ghci-intel",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
      "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-intel",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -22063,7 +22003,7 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-hip",
+     "site": "ghci-cuda",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     }
@@ -22948,21 +22888,6 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-cuda",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-intel",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-hip",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
      "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
@@ -22971,6 +22896,21 @@
      "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "fb1596f32c70..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-intel",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
     }
    ],
    "streak": 3,
@@ -22978,7 +22918,7 @@
    "seen": 3,
    "of": 7,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-12-04",
     "age": 2
    },
@@ -23845,6 +23785,16 @@
    "standalone": true,
    "peers": [
     {
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
      "site": "ghci-intel",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
@@ -23855,7 +23805,7 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-hip",
+     "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -23863,16 +23813,6 @@
      "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "fb1596f32c70..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-cuda",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
     }
    ],
    "streak": 3,
@@ -23880,7 +23820,7 @@
    "seen": 3,
    "of": 7,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-12-04",
     "age": 2
    },
@@ -24307,12 +24247,12 @@
    "standalone": true,
    "peers": [
     {
-     "site": "ghci-gnu",
+     "site": "ghci-hip",
      "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
+     "range": "fb1596f32c70..3c87c4fa992e"
     },
     {
-     "site": "ghci-cuda",
+     "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -24322,7 +24262,7 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-hip",
+     "site": "ghci-cuda",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -24332,9 +24272,9 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-hip",
+     "site": "ghci-gnu",
      "day": "2026-12-05",
-     "range": "fb1596f32c70..3c87c4fa992e"
+     "range": "87a98836ef6c..3c87c4fa992e"
     }
    ],
    "streak": 3,
@@ -24342,7 +24282,7 @@
    "seen": 3,
    "of": 7,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-12-04",
     "age": 2
    },
@@ -24526,22 +24466,17 @@
    ],
    "peers": [
     {
-     "site": "ghci-cuda",
+     "site": "ghci-intel",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
      "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-cuda",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-intel",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -24566,7 +24501,12 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-hip",
+     "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-cuda",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     }
@@ -25780,12 +25720,22 @@
    "standalone": true,
    "peers": [
     {
-     "site": "ghci-cuda",
+     "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-gnu",
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "fb1596f32c70..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-cuda",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -25798,16 +25748,6 @@
      "site": "ghci-intel",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-hip",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-hip",
-     "day": "2026-12-05",
-     "range": "fb1596f32c70..3c87c4fa992e"
     }
    ],
    "streak": 3,
@@ -25815,7 +25755,7 @@
    "seen": 3,
    "of": 7,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-12-04",
     "age": 2
    },
@@ -26682,27 +26622,22 @@
    "standalone": true,
    "peers": [
     {
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
      "site": "ghci-intel",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-hip",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-hip",
-     "day": "2026-12-05",
-     "range": "fb1596f32c70..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-cuda",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-cuda",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -26710,6 +26645,11 @@
      "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "fb1596f32c70..3c87c4fa992e"
     }
    ],
    "streak": 3,
@@ -26717,7 +26657,7 @@
    "seen": 3,
    "of": 7,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-12-04",
     "age": 2
    },
@@ -27144,17 +27084,12 @@
    "standalone": true,
    "peers": [
     {
-     "site": "ghci-cuda",
+     "site": "ghci-hip",
      "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
+     "range": "fb1596f32c70..3c87c4fa992e"
     },
     {
-     "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-cuda",
+     "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -27164,14 +27099,19 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-hip",
+     "site": "ghci-cuda",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-hip",
+     "site": "ghci-cuda",
      "day": "2026-12-05",
-     "range": "fb1596f32c70..3c87c4fa992e"
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-gnu",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
     }
    ],
    "streak": 3,
@@ -27179,7 +27119,7 @@
    "seen": 3,
    "of": 7,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-12-04",
     "age": 2
    },
@@ -27363,22 +27303,17 @@
    ],
    "peers": [
     {
-     "site": "ghci-cuda",
+     "site": "ghci-intel",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
      "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-cuda",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-intel",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -27403,7 +27338,12 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-hip",
+     "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-cuda",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     }
@@ -29221,12 +29161,12 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-intel",
+     "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-gnu",
+     "site": "ghci-intel",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     }
@@ -29630,12 +29570,12 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-intel",
+     "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-gnu",
+     "site": "ghci-intel",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     }
@@ -30039,12 +29979,12 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-intel",
+     "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-gnu",
+     "site": "ghci-intel",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     }
@@ -30638,12 +30578,12 @@
     {
      "site": "ghci-gnu",
      "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
+     "range": "49ac0234f7aa..87a98836ef6c"
     },
     {
      "site": "ghci-gnu",
      "day": "2026-12-04",
-     "range": "49ac0234f7aa..87a98836ef6c"
+     "range": "fb1596f32c70..87a98836ef6c"
     }
    ],
    "streak": 4,
@@ -30830,22 +30770,17 @@
    ],
    "peers": [
     {
-     "site": "ghci-cuda",
+     "site": "ghci-intel",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
      "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-cuda",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-intel",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -30870,7 +30805,12 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-hip",
+     "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-cuda",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     }
@@ -33506,12 +33446,12 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-intel",
+     "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-gnu",
+     "site": "ghci-intel",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     }
@@ -34795,6 +34735,21 @@
    "standalone": true,
    "peers": [
     {
+     "site": "ghci-gnu",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "fb1596f32c70..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
      "site": "ghci-cuda",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
@@ -34808,21 +34763,6 @@
      "site": "ghci-intel",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-hip",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-hip",
-     "day": "2026-12-05",
-     "range": "fb1596f32c70..3c87c4fa992e"
     }
    ],
    "streak": 3,
@@ -34830,7 +34770,7 @@
    "seen": 3,
    "of": 7,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-12-04",
     "age": 2
    },
@@ -35697,6 +35637,21 @@
    "standalone": true,
    "peers": [
     {
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
      "site": "ghci-intel",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
@@ -35709,22 +35664,7 @@
     {
      "site": "ghci-hip",
      "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-hip",
-     "day": "2026-12-05",
      "range": "fb1596f32c70..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-cuda",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-cuda",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
     }
    ],
    "streak": 3,
@@ -35732,7 +35672,7 @@
    "seen": 3,
    "of": 7,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-12-04",
     "age": 2
    },
@@ -36159,12 +36099,12 @@
    "standalone": true,
    "peers": [
     {
-     "site": "ghci-cuda",
+     "site": "ghci-hip",
      "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
+     "range": "fb1596f32c70..3c87c4fa992e"
     },
     {
-     "site": "ghci-cuda",
+     "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -36174,7 +36114,12 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-hip",
+     "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-cuda",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -36182,11 +36127,6 @@
      "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-hip",
-     "day": "2026-12-05",
-     "range": "fb1596f32c70..3c87c4fa992e"
     }
    ],
    "streak": 3,
@@ -36194,7 +36134,7 @@
    "seen": 3,
    "of": 7,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-12-04",
     "age": 2
    },
@@ -36378,17 +36318,12 @@
    ],
    "peers": [
     {
-     "site": "ghci-cuda",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-cuda",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
      "site": "ghci-intel",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -36418,7 +36353,12 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-hip",
+     "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-cuda",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     }
@@ -38231,12 +38171,12 @@
    ],
    "peers": [
     {
-     "site": "ghci-intel",
+     "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-gnu",
+     "site": "ghci-intel",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -38640,12 +38580,12 @@
    ],
    "peers": [
     {
-     "site": "ghci-intel",
+     "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-gnu",
+     "site": "ghci-intel",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -39049,17 +38989,17 @@
    ],
    "peers": [
     {
+     "site": "ghci-gnu",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-gnu",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
      "site": "ghci-intel",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     }
@@ -40295,12 +40235,22 @@
    "standalone": true,
    "peers": [
     {
-     "site": "ghci-cuda",
+     "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
      "site": "ghci-gnu",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-cuda",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -40311,16 +40261,6 @@
     },
     {
      "site": "ghci-intel",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-hip",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     }
@@ -41149,16 +41089,6 @@
    "standalone": true,
    "peers": [
     {
-     "site": "ghci-intel",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
      "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
@@ -41170,6 +41100,16 @@
     },
     {
      "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-intel",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -41597,17 +41537,7 @@
    "standalone": true,
    "peers": [
     {
-     "site": "ghci-cuda",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-cuda",
+     "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -41617,7 +41547,17 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-hip",
+     "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -41819,26 +41759,21 @@
    ],
    "peers": [
     {
-     "site": "ghci-cuda",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-cuda",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
      "site": "ghci-intel",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-gnu",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
      "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
@@ -41859,7 +41794,12 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-hip",
+     "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-cuda",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     }
@@ -42056,22 +41996,12 @@
    ],
    "peers": [
     {
-     "site": "ghci-cuda",
+     "site": "ghci-intel",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
      "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-cuda",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-intel",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -42092,6 +42022,16 @@
     },
     {
      "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-cuda",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -42338,14 +42278,14 @@
      "range": "fb1596f32c70..87a98836ef6c"
     },
     {
-     "site": "ghci-gnu",
-     "day": "2026-12-04",
-     "range": "49ac0234f7aa..87a98836ef6c"
-    },
-    {
      "site": "ghci-intel",
      "day": "2026-12-04",
      "range": "fb1596f32c70..87a98836ef6c"
+    },
+    {
+     "site": "ghci-gnu",
+     "day": "2026-12-04",
+     "range": "49ac0234f7aa..87a98836ef6c"
     },
     {
      "site": "ghci-gnu",
@@ -42572,11 +42512,6 @@
    "standalone": true,
    "peers": [
     {
-     "site": "ghci-intel",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
-    },
-    {
      "site": "ghci-gnu",
      "day": "2026-12-04",
      "range": "49ac0234f7aa..87a98836ef6c"
@@ -42585,6 +42520,11 @@
      "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "fb1596f32c70..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-intel",
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
     },
     {
      "site": "ghci-cuda",
@@ -42821,6 +42761,16 @@
    "standalone": true,
    "peers": [
     {
+     "site": "ghci-cuda",
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
+    },
+    {
+     "site": "ghci-gnu",
+     "day": "2026-12-04",
+     "range": "49ac0234f7aa..87a98836ef6c"
+    },
+    {
      "site": "ghci-gnu",
      "day": "2026-12-04",
      "range": "49ac0234f7aa..87a98836ef6c"
@@ -42831,22 +42781,12 @@
      "range": "fb1596f32c70..3c87c4fa992e"
     },
     {
-     "site": "ghci-cuda",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
-    },
-    {
-     "site": "ghci-gnu",
-     "day": "2026-12-04",
-     "range": "49ac0234f7aa..87a98836ef6c"
-    },
-    {
-     "site": "ghci-cuda",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
-    },
-    {
      "site": "ghci-intel",
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
+    },
+    {
+     "site": "ghci-cuda",
      "day": "2026-12-04",
      "range": "fb1596f32c70..87a98836ef6c"
     }
@@ -43063,22 +43003,7 @@
    "standalone": true,
    "peers": [
     {
-     "site": "ghci-cuda",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
      "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-cuda",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-intel",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -43091,6 +43016,21 @@
      "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "fb1596f32c70..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-intel",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
     }
    ],
    "streak": 3,
@@ -43098,7 +43038,7 @@
    "seen": 3,
    "of": 6,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-12-02",
     "age": 2
    },
@@ -43312,9 +43252,9 @@
    "standalone": true,
    "peers": [
     {
-     "site": "ghci-cuda",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "fb1596f32c70..3c87c4fa992e"
     },
     {
      "site": "ghci-cuda",
@@ -43322,9 +43262,9 @@
      "range": "fb1596f32c70..87a98836ef6c"
     },
     {
-     "site": "ghci-gnu",
+     "site": "ghci-cuda",
      "day": "2026-12-04",
-     "range": "49ac0234f7aa..87a98836ef6c"
+     "range": "fb1596f32c70..87a98836ef6c"
     },
     {
      "site": "ghci-intel",
@@ -43337,9 +43277,9 @@
      "range": "49ac0234f7aa..87a98836ef6c"
     },
     {
-     "site": "ghci-hip",
-     "day": "2026-12-05",
-     "range": "fb1596f32c70..3c87c4fa992e"
+     "site": "ghci-gnu",
+     "day": "2026-12-04",
+     "range": "49ac0234f7aa..87a98836ef6c"
     }
    ],
    "streak": 4,
@@ -43561,24 +43501,9 @@
    "standalone": true,
    "peers": [
     {
-     "site": "ghci-cuda",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
-    },
-    {
      "site": "ghci-gnu",
      "day": "2026-12-04",
      "range": "49ac0234f7aa..87a98836ef6c"
-    },
-    {
-     "site": "ghci-cuda",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
-    },
-    {
-     "site": "ghci-intel",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
     },
     {
      "site": "ghci-gnu",
@@ -43589,6 +43514,21 @@
      "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "fb1596f32c70..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-cuda",
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
+    },
+    {
+     "site": "ghci-cuda",
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
+    },
+    {
+     "site": "ghci-intel",
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
     }
    ],
    "streak": 4,
@@ -43810,24 +43750,9 @@
    "standalone": true,
    "peers": [
     {
-     "site": "ghci-gnu",
-     "day": "2026-12-04",
-     "range": "49ac0234f7aa..87a98836ef6c"
-    },
-    {
-     "site": "ghci-hip",
-     "day": "2026-12-05",
-     "range": "fb1596f32c70..3c87c4fa992e"
-    },
-    {
      "site": "ghci-cuda",
      "day": "2026-12-04",
      "range": "fb1596f32c70..87a98836ef6c"
-    },
-    {
-     "site": "ghci-gnu",
-     "day": "2026-12-04",
-     "range": "49ac0234f7aa..87a98836ef6c"
     },
     {
      "site": "ghci-cuda",
@@ -43838,6 +43763,21 @@
      "site": "ghci-intel",
      "day": "2026-12-04",
      "range": "fb1596f32c70..87a98836ef6c"
+    },
+    {
+     "site": "ghci-gnu",
+     "day": "2026-12-04",
+     "range": "49ac0234f7aa..87a98836ef6c"
+    },
+    {
+     "site": "ghci-gnu",
+     "day": "2026-12-04",
+     "range": "49ac0234f7aa..87a98836ef6c"
+    },
+    {
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "fb1596f32c70..3c87c4fa992e"
     }
    ],
    "streak": 4,
@@ -44052,7 +43992,22 @@
    "standalone": true,
    "peers": [
     {
+     "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
      "site": "ghci-intel",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -44065,21 +44020,6 @@
      "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "fb1596f32c70..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-cuda",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-cuda",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
     }
    ],
    "streak": 3,
@@ -44087,7 +44027,7 @@
    "seen": 3,
    "of": 6,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-12-02",
     "age": 2
    },
@@ -44306,16 +44246,6 @@
      "range": "49ac0234f7aa..87a98836ef6c"
     },
     {
-     "site": "ghci-intel",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
-    },
-    {
-     "site": "ghci-gnu",
-     "day": "2026-12-04",
-     "range": "49ac0234f7aa..87a98836ef6c"
-    },
-    {
      "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "fb1596f32c70..3c87c4fa992e"
@@ -44329,6 +44259,16 @@
      "site": "ghci-cuda",
      "day": "2026-12-04",
      "range": "fb1596f32c70..87a98836ef6c"
+    },
+    {
+     "site": "ghci-intel",
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
+    },
+    {
+     "site": "ghci-gnu",
+     "day": "2026-12-04",
+     "range": "49ac0234f7aa..87a98836ef6c"
     }
    ],
    "streak": 4,
@@ -44543,19 +44483,9 @@
    "standalone": true,
    "peers": [
     {
-     "site": "ghci-cuda",
+     "site": "ghci-hip",
      "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-cuda",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
+     "range": "fb1596f32c70..3c87c4fa992e"
     },
     {
      "site": "ghci-intel",
@@ -44563,14 +44493,24 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
+     "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
      "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-hip",
+     "site": "ghci-gnu",
      "day": "2026-12-05",
-     "range": "fb1596f32c70..3c87c4fa992e"
+     "range": "87a98836ef6c..3c87c4fa992e"
     }
    ],
    "streak": 3,
@@ -44578,7 +44518,7 @@
    "seen": 3,
    "of": 6,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-12-02",
     "age": 2
    },
@@ -44762,22 +44702,17 @@
    ],
    "peers": [
     {
-     "site": "ghci-cuda",
+     "site": "ghci-intel",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
      "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-cuda",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-intel",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -44802,7 +44737,12 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-hip",
+     "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-cuda",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     }
@@ -45034,6 +44974,11 @@
      "range": "fb1596f32c70..87a98836ef6c"
     },
     {
+     "site": "ghci-cuda",
+     "day": "2026-12-04",
+     "range": "fb1596f32c70..87a98836ef6c"
+    },
+    {
      "site": "ghci-intel",
      "day": "2026-12-04",
      "range": "fb1596f32c70..87a98836ef6c"
@@ -45042,11 +44987,6 @@
      "site": "ghci-gnu",
      "day": "2026-12-04",
      "range": "49ac0234f7aa..87a98836ef6c"
-    },
-    {
-     "site": "ghci-cuda",
-     "day": "2026-12-04",
-     "range": "fb1596f32c70..87a98836ef6c"
     },
     {
      "site": "ghci-gnu",
@@ -45926,22 +45866,7 @@
    "standalone": true,
    "peers": [
     {
-     "site": "ghci-cuda",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
      "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-cuda",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -45954,6 +45879,21 @@
      "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "fb1596f32c70..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
     }
    ],
    "streak": 3,
@@ -45961,7 +45901,7 @@
    "seen": 3,
    "of": 7,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-12-04",
     "age": 2
    },
@@ -46828,12 +46768,27 @@
    "standalone": true,
    "peers": [
     {
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
      "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-hip",
+     "site": "ghci-gnu",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -46841,21 +46796,6 @@
      "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "fb1596f32c70..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-cuda",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-cuda",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
     }
    ],
    "streak": 3,
@@ -46863,7 +46803,7 @@
    "seen": 3,
    "of": 7,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-12-04",
     "age": 2
    },
@@ -47290,34 +47230,34 @@
    "standalone": true,
    "peers": [
     {
-     "site": "ghci-cuda",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-cuda",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-hip",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
      "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "fb1596f32c70..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-hip",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-gnu",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-gnu",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
     }
    ],
    "streak": 3,
@@ -47325,7 +47265,7 @@
    "seen": 3,
    "of": 7,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-12-04",
     "age": 2
    },
@@ -47509,17 +47449,12 @@
    ],
    "peers": [
     {
-     "site": "ghci-cuda",
+     "site": "ghci-hip",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
      "site": "ghci-gnu",
-     "day": "2026-12-05",
-     "range": "87a98836ef6c..3c87c4fa992e"
-    },
-    {
-     "site": "ghci-cuda",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     },
@@ -47549,7 +47484,12 @@
      "range": "87a98836ef6c..3c87c4fa992e"
     },
     {
-     "site": "ghci-hip",
+     "site": "ghci-cuda",
+     "day": "2026-12-05",
+     "range": "87a98836ef6c..3c87c4fa992e"
+    },
+    {
+     "site": "ghci-cuda",
      "day": "2026-12-05",
      "range": "87a98836ef6c..3c87c4fa992e"
     }
@@ -57976,12 +57916,7 @@
     "regressed": false,
     "prev_closed": "",
     "prev_how": "",
-    "answers_changed": {
-     "day": "2026-12-07",
-     "from": "175 fields in 3 files (T_mid_at_900hPa 8.94e-04, p_mid 1.81e-04)",
-     "to": "175 fields in 3 files (dz 5.97e-03, T_mid 1.25e-03)",
-     "candidates": []
-    },
+    "answers_changed": null,
     "unstable": false
    }
   },
@@ -58077,12 +58012,7 @@
     "regressed": false,
     "prev_closed": "",
     "prev_how": "",
-    "answers_changed": {
-     "day": "2026-12-07",
-     "from": "173 fields in 3 files (pseudo_density 9.74e-05)",
-     "to": "173 fields in 3 files (T_mid 5.23e-04)",
-     "candidates": []
-    },
+    "answers_changed": null,
     "unstable": false
    }
   },
@@ -59183,7 +59113,7 @@
    "seen": 3,
    "of": 5,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-17",
     "age": 2
    },
@@ -59421,7 +59351,7 @@
    "seen": 3,
    "of": 5,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-17",
     "age": 2
    },
@@ -59626,7 +59556,7 @@
    "seen": 3,
    "of": 5,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-17",
     "age": 2
    },
@@ -60301,12 +60231,12 @@
    ],
    "peers": [
     {
-     "site": "chrysalis",
+     "site": "mappy",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     },
     {
-     "site": "mappy",
+     "site": "chrysalis",
      "day": "2026-12-03",
      "range": "f2708b1eead2..b6f26158f809"
     }
@@ -60316,7 +60246,7 @@
    "seen": 3,
    "of": 5,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-17",
     "age": 2
    },
@@ -60518,7 +60448,7 @@
    "seen": 3,
    "of": 5,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-17",
     "age": 2
    },
@@ -61661,7 +61591,7 @@
    "seen": 3,
    "of": 5,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-17",
     "age": 2
    },
@@ -62189,7 +62119,7 @@
    "seen": 5,
    "of": 7,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-12-03",
     "age": 2
    },
@@ -62384,7 +62314,7 @@
    "seen": 4,
    "of": 7,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-12-03",
     "age": 2
    },
@@ -62788,7 +62718,7 @@
    "seen": 4,
    "of": 7,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-18",
     "age": 3
    },
@@ -63013,7 +62943,7 @@
    "seen": 4,
    "of": 7,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-18",
     "age": 3
    },
@@ -63205,7 +63135,7 @@
    "seen": 4,
    "of": 7,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-18",
     "age": 3
    },
@@ -63397,7 +63327,7 @@
    "seen": 4,
    "of": 7,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-18",
     "age": 3
    },
@@ -63614,7 +63544,7 @@
    "seen": 4,
    "of": 7,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-18",
     "age": 3
    },
@@ -63986,7 +63916,7 @@
    "seen": 2,
    "of": 3,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-18",
     "age": 2
    },
@@ -64181,7 +64111,7 @@
    "seen": 2,
    "of": 3,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-18",
     "age": 2
    },
@@ -64679,7 +64609,7 @@
    "seen": 4,
    "of": 6,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-18",
     "age": 3
    },
@@ -64706,12 +64636,7 @@
     "regressed": false,
     "prev_closed": "",
     "prev_how": "",
-    "answers_changed": {
-     "day": "2026-12-07",
-     "from": "177 fields in 4 files (T_mid 3.17e-04, Exner 6.51e-06)",
-     "to": "177 fields in 4 files (horiz_winds 5.58e-02, dz 1.23e-03, pseudo_density 3.72e-05)",
-     "candidates": []
-    },
+    "answers_changed": null,
     "unstable": false
    }
   },
@@ -64892,7 +64817,7 @@
    "seen": 4,
    "of": 6,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-20",
     "age": 3
    },
@@ -65117,7 +65042,7 @@
    "seen": 4,
    "of": 6,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-18",
     "age": 3
    },
@@ -65359,7 +65284,7 @@
    "seen": 4,
    "of": 6,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-18",
     "age": 3
    },
@@ -65971,7 +65896,7 @@
    "seen": 4,
    "of": 6,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-18",
     "age": 3
    },
@@ -66179,7 +66104,7 @@
    "seen": 4,
    "of": 6,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-18",
     "age": 3
    },
@@ -66589,7 +66514,7 @@
    "seen": 4,
    "of": 6,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-18",
     "age": 3
    },
@@ -66814,7 +66739,7 @@
    "seen": 4,
    "of": 6,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-18",
     "age": 3
    },
@@ -67047,7 +66972,7 @@
    "seen": 4,
    "of": 6,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-18",
     "age": 3
    },
@@ -67074,12 +66999,7 @@
     "regressed": false,
     "prev_closed": "",
     "prev_how": "",
-    "answers_changed": {
-     "day": "2026-12-07",
-     "from": "180 fields in 4 files (horiz_winds 1.83e-01, geopotential_int 1.44e-03, p_mid 2.33e-04)",
-     "to": "180 fields in 4 files (horiz_winds 1.83e-01, T_mid_at_900hPa 1.04e-03, pseudo_density 2.86e-04)",
-     "candidates": []
-    },
+    "answers_changed": null,
     "unstable": false
    }
   },
@@ -67281,7 +67201,7 @@
    "seen": 4,
    "of": 6,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-18",
     "age": 3
    },
@@ -67308,12 +67228,7 @@
     "regressed": false,
     "prev_closed": "",
     "prev_how": "",
-    "answers_changed": {
-     "day": "2026-12-07",
-     "from": "167 fields in 3 files (LiqWaterPath 5.60e-01, p_mid 1.74e-04)",
-     "to": "167 fields in 3 files (LiqWaterPath 5.60e-01, p_int 1.74e-04)",
-     "candidates": []
-    },
+    "answers_changed": null,
     "unstable": false
    }
   },
@@ -67677,7 +67592,7 @@
    "seen": 4,
    "of": 6,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-18",
     "age": 3
    },
@@ -67902,7 +67817,7 @@
    "seen": 4,
    "of": 6,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-18",
     "age": 3
    },
@@ -67929,12 +67844,7 @@
     "regressed": false,
     "prev_closed": "",
     "prev_how": "",
-    "answers_changed": {
-     "day": "2026-12-07",
-     "from": "171 fields in 3 files (nvalid_vremap_ncol_dim2_lev 2.18e-03)",
-     "to": "171 fields in 3 files (nvalid_vremap_ncol_ilev 1.71e-03)",
-     "candidates": []
-    },
+    "answers_changed": null,
     "unstable": false
    }
   },
@@ -68136,7 +68046,7 @@
    "seen": 4,
    "of": 6,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-18",
     "age": 3
    },
@@ -68163,12 +68073,7 @@
     "regressed": false,
     "prev_closed": "",
     "prev_how": "",
-    "answers_changed": {
-     "day": "2026-12-07",
-     "from": "171 fields in 3 files (nvalid_vremap_ncol_dim2_lev 2.18e-03)",
-     "to": "171 fields in 3 files (nvalid_vremap_ncol_dim2_lev 2.18e-03, nvalid_vremap_ncol_ilev 1.71e-03)",
-     "candidates": []
-    },
+    "answers_changed": null,
     "unstable": false
    }
   },
@@ -68370,7 +68275,7 @@
    "seen": 4,
    "of": 6,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-18",
     "age": 3
    },
@@ -68397,12 +68302,7 @@
     "regressed": false,
     "prev_closed": "",
     "prev_how": "",
-    "answers_changed": {
-     "day": "2026-12-07",
-     "from": "87 fields in 4 files (horiz_winds 2.99e-02)",
-     "to": "87 fields in 4 files (horiz_winds 2.99e-02, T_mid 5.14e-04)",
-     "candidates": []
-    },
+    "answers_changed": null,
     "unstable": false
    }
   },
@@ -68805,7 +68705,7 @@
    "seen": 4,
    "of": 6,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-18",
     "age": 3
    },
@@ -68832,12 +68732,7 @@
     "regressed": false,
     "prev_closed": "",
     "prev_how": "",
-    "answers_changed": {
-     "day": "2026-12-07",
-     "from": "173 fields in 3 files (nvalid_vremap_ncol_ilev 3.29e-03)",
-     "to": "173 fields in 3 files (nvalid_100m_above_sealevel_dim2 2.99e-04, nvalid_vremap_ncol_dim10_lev -2.63e-02)",
-     "candidates": []
-    },
+    "answers_changed": null,
     "unstable": false
    }
   },
@@ -69018,7 +68913,7 @@
    "seen": 4,
    "of": 6,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-18",
     "age": 3
    },
@@ -69226,7 +69121,7 @@
    "seen": 4,
    "of": 6,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-18",
     "age": 3
    },
@@ -69434,7 +69329,7 @@
    "seen": 4,
    "of": 6,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-18",
     "age": 3
    },
@@ -69642,7 +69537,7 @@
    "seen": 4,
    "of": 6,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-18",
     "age": 3
    },
@@ -69850,7 +69745,7 @@
    "seen": 4,
    "of": 6,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-18",
     "age": 3
    },
@@ -70075,7 +69970,7 @@
    "seen": 4,
    "of": 6,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-18",
     "age": 3
    },
@@ -70102,12 +69997,7 @@
     "regressed": false,
     "prev_closed": "",
     "prev_how": "",
-    "answers_changed": {
-     "day": "2026-12-07",
-     "from": "173 fields in 3 files (nvalid_vremap_ncol_dim10_lev 5.16e-03, nvalid_900hPa 2.29e-03)",
-     "to": "173 fields in 3 files (nvalid_vremap_ncol_dim10_lev 5.16e-03)",
-     "candidates": []
-    },
+    "answers_changed": null,
     "unstable": false
    }
   },
@@ -70656,7 +70546,7 @@
    "seen": 4,
    "of": 6,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-18",
     "age": 3
    },
@@ -70864,7 +70754,7 @@
    "seen": 4,
    "of": 6,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-18",
     "age": 3
    },
@@ -71274,7 +71164,7 @@
    "seen": 4,
    "of": 6,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-18",
     "age": 3
    },
@@ -71482,7 +71372,7 @@
    "seen": 4,
    "of": 6,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-18",
     "age": 3
    },
@@ -71892,7 +71782,7 @@
    "seen": 4,
    "of": 6,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-18",
     "age": 3
    },
@@ -72148,7 +72038,7 @@
    "seen": 4,
    "of": 6,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-18",
     "age": 3
    },
@@ -72357,7 +72247,7 @@
    "seen": 4,
    "of": 6,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-18",
     "age": 3
    },
@@ -72586,7 +72476,7 @@
    "seen": 4,
    "of": 6,
    "bless_state": {
-    "state": "overdue",
+    "state": "not-blessed",
     "date": "2026-11-18",
     "age": 3
    },
@@ -72613,12 +72503,7 @@
     "regressed": false,
     "prev_closed": "",
     "prev_how": "",
-    "answers_changed": {
-     "day": "2026-12-07",
-     "from": "167 fields in 3 files (dz 3.60e-03, p_int 7.58e-05)",
-     "to": "167 fields in 3 files (horiz_winds_at_100m_above_sealev 2.36e-02, p_mid 7.57e-05)",
-     "candidates": []
-    },
+    "answers_changed": null,
     "unstable": false
    }
   },
@@ -75092,8 +74977,9 @@
   },
   "bless": {
    "still-diffs": 97,
-   "overdue": 93,
-   "unknown": 60
+   "not-blessed": 69,
+   "unknown": 60,
+   "overdue": 24
   },
   "unexplained": [
    {
