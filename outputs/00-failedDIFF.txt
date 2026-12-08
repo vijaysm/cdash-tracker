@@ -1,0 +1,752 @@
+{"testname": "ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1", "site": "chrysalis", "buildName": "e3sm_eamxx_v1_master_intel", "status": "Failed", "details": "Completed (DIFF)\n", "testDetailsLink": "tests/632823636"}
+
+2026-12-06 22:27:20: CREATE_NEWCASE PASSED for test 'ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1'.
+Command: /lcrc/soft/climate/e3sm-unified/cime_env_1_10_0/improv/pixi/.pixi/envs/default/bin/python3 /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/cime/CIME/scripts/create_newcase.py --case /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647 --res ne4_ne4 --compset F2010-SCREAMv1 --test --machine chrysalis --compiler intel --project e3sm  --output-root /lcrc/group/e3sm2/e3smtest/scratch/chrys  --workflow default --pesfile /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM_test_scripts/../E3SM/cime_config/testmods_dirs/config_pes_tests.xml  --srcroot /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM --driver moab --user-mods-dir /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/components/eamxx//cime_config/testdefs/testmods_dirs/eamxx/output/preset/1 --walltime 00:31:40
+Output: Compset longname is 2010_SCREAM_ELM%SPBC_CICE%PRES_DOCN%DOM_SROF_SGLC_SWAV_SIAC_SESP
+Compset specification file is /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/components/eamxx//cime_config/config_compsets.xml
+Compset forcing is 
+ATM component is scream default
+LND component is ELM with :Satellite phenology :Satellite phenology with black carbon deposition :
+ICE component is prescribed cice:
+OCN component is DOCN   prescribed ocean mode
+ROF component is Stub river component
+GLC component is Stub glacier (land ice) component
+WAV component is Stub wave component
+IAC component is Stub iac component
+ESP component is Stub external system processing (ESP) component
+Machine is chrysalis
+Pes setting: grid match    is a%ne4np4.* 
+Pes setting: machine match is chrysalis 
+Pes setting: grid          is a%ne4np4_l%ne4np4_oi%ne4np4_r%null_g%null_w%null_z%null_m%oQU240 
+Pes setting: compset       is 2010_SCREAM_ELM%SPBC_CICE%PRES_DOCN%DOM_SROF_SGLC_SWAV_SIAC_SESP 
+Pes setting: tasks       is {'NTASKS_ATM': 96, 'NTASKS_ICE': 96, 'NTASKS_CPL': 96, 'NTASKS_LND': 96, 'NTASKS_ROF': 96, 'NTASKS_OCN': 96, 'NTASKS_GLC': 96, 'NTASKS_WAV': 96} 
+Pes setting: threads     is {'NTHRDS_ATM': 2, 'NTHRDS_ICE': 2, 'NTHRDS_CPL': 2, 'NTHRDS_LND': 2, 'NTHRDS_ROF': 2, 'NTHRDS_OCN': 2, 'NTHRDS_GLC': 2, 'NTHRDS_WAV': 2} 
+Pes setting: rootpe      is {} 
+Pes setting: pstrid      is {} 
+Pes setting: excl_stride is {} 
+Pes other settings: {'MAX_MPITASKS_PER_NODE': '32', 'MAX_TASKS_PER_NODE': '64'}
+Pes other settings append: {}
+Pes comments: tests+chrysalis: any compset on ne4 grid, 3x32x2 NODESxMPIxOMP
+setting additional fields from config_pes: {'MAX_MPITASKS_PER_NODE': '32', 'MAX_TASKS_PER_NODE': '64'}, append {}
+ Compset is: 2010_SCREAM_ELM%SPBC_CICE%PRES_DOCN%DOM_SROF_SGLC_SWAV_SIAC_SESP 
+ Grid is: a%ne4np4_l%ne4np4_oi%ne4np4_r%null_g%null_w%null_z%null_m%oQU240 
+ Components in compset are: ['scream', 'elm', 'cice', 'docn', 'srof', 'sglc', 'swav', 'siac', 'sesp'] 
+No charge_account info available, using value from PROJECT
+e3sm model version found: 3c87c4fa99
+Batch_system_type is slurm
+job is case.build USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.test USER_REQUESTED_WALLTIME 00:31:40 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.post_run_io USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.st_archive USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+ Creating Case directory /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647
+Adding user mods directory /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/components/eamxx/cime_config/testdefs/testmods_dirs/eamxx/output/preset/1
+RUN: /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/shell_commands
+FROM: /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647
+Deprecated "arg" node detected in /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/env_batch.xml, check files /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/env_batch.xml, check files /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/env_batch.xml, check files /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/env_batch.xml, check files /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/cime_config/machines/config_batch.xml
+
+ ---------------------------------------------------
+2026-12-06 22:27:28: SETUP PASSED for test 'ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1'.
+Command: ./case.setup
+Output: WARNING: Found difference in test STOP_OPTION: case: nhours original value ndays
+job is case.test USER_REQUESTED_WALLTIME 00:31:40 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+Creating batch scripts
+Writing case.build script from input template /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/cime_config/machines/template.case.build
+Creating file .case.build
+Writing case.test script from input template /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/cime_config/machines/template.case.test
+Creating file .case.test
+Writing case.post_run_io script from input template /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/cime_config/machines/template.post_run_io
+Creating file .case.post_run_io
+Writing case.st_archive script from input template /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/cime_config/machines/template.st_archive
+Creating file case.st_archive
+Creating user_nl_xxx files for components and cpl
+If an old case build already exists, might want to run 'case.build --clean' before building
+Generating component namelists as part of setup
+  2026-12-06 22:27:25 atm 
+Create namelist for component scream
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/components/eamxx//cime_config/buildnml
+Regenerating /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/namelist_scream.xml. Manual edits will be lost.
+ERS/ERP test with INSTANT output detected. Adjusting output control specs:
+
+  - setting skip_t0_output=true
+
+  - setting freq and freq_units to HIST_N and HIST_OPTION respectively
+
+ERS/ERP test with INSTANT output detected. Adjusting output control specs:
+
+  - setting skip_t0_output=true
+
+  - setting freq and freq_units to HIST_N and HIST_OPTION respectively
+
+ERS/ERP test with INSTANT output detected. Adjusting output control specs:
+
+  - setting skip_t0_output=true
+
+  - setting freq and freq_units to HIST_N and HIST_OPTION respectively
+
+  2026-12-06 22:27:25 lnd 
+Create namelist for component elm
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/components/elm/cime_config/buildnml
+  2026-12-06 22:27:27 ice 
+Create namelist for component cice
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/components/cice/cime_config/buildnml
+  2026-12-06 22:27:27 ocn 
+Create namelist for component docn
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/components/data_comps/docn/cime_config/buildnml
+  2026-12-06 22:27:27 rof 
+Create namelist for component srof
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/components/stub_comps/srof/cime_config/buildnml
+  2026-12-06 22:27:27 glc 
+Create namelist for component sglc
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/components/stub_comps/sglc/cime_config/buildnml
+  2026-12-06 22:27:27 wav 
+Create namelist for component swav
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/components/stub_comps/swav/cime_config/buildnml
+  2026-12-06 22:27:27 iac 
+Create namelist for component siac
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/components/stub_comps/siac/cime_config/buildnml
+  2026-12-06 22:27:27 esp 
+Create namelist for component sesp
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/components/stub_comps/sesp/cime_config/buildnml
+  2026-12-06 22:27:27 cpl 
+Create namelist for component drv
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/driver-moab/cime_config/buildnml
+You can now run './preview_run' to get more info on how your case will be run
+Setting up test for ERP in directory /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647
+   NOTE: ignoring setting of lnd2ocn_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of lnd2ocn_smapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_smapname=idmap in seq_maps.rc
+
+ ---------------------------------------------------
+2026-12-06 22:27:29: NLCOMP
+
+ ---------------------------------------------------
+2026-12-06 22:32:13: SHAREDLIB_BUILD PASSED for test 'ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1'.
+Command: ./case.build --sharedlib-only
+Output: WARNING: Found difference in test STOP_OPTION: case: nhours original value ndays
+ Successfully created new case ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647 from clone case ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647 
+correcting calendar for no leap 0
+doing an 4 nhours initial test with restart file at 3 nhours
+Successfully cleaned .case.test
+Successfully cleaned env_mach_specific.xml
+Successfully cleaned Macros.cmake
+Successfully cleaned cmake_macros
+job is case.test USER_REQUESTED_WALLTIME 00:31:40 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+Creating batch scripts
+Writing case.build script from input template /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/cime_config/machines/template.case.build
+Creating file .case.build
+Writing case.test script from input template /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/cime_config/machines/template.case.test
+Creating file .case.test
+Writing case.post_run_io script from input template /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/cime_config/machines/template.post_run_io
+Creating file .case.post_run_io
+Writing case.st_archive script from input template /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/cime_config/machines/template.st_archive
+Creating file case.st_archive
+If an old case build already exists, might want to run 'case.build --clean' before building
+Generating component namelists as part of setup
+  2026-12-06 22:27:34 atm 
+Create namelist for component scream
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/components/eamxx//cime_config/buildnml
+Regenerating /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/namelist_scream.xml. Manual edits will be lost.
+ERS/ERP test with INSTANT output detected. Adjusting output control specs:
+
+  - setting skip_t0_output=true
+
+  - setting freq and freq_units to HIST_N and HIST_OPTION respectively
+
+ERS/ERP test with INSTANT output detected. Adjusting output control specs:
+
+  - setting skip_t0_output=true
+
+  - setting freq and freq_units to HIST_N and HIST_OPTION respectively
+
+ERS/ERP test with INSTANT output detected. Adjusting output control specs:
+
+  - setting skip_t0_output=true
+
+  - setting freq and freq_units to HIST_N and HIST_OPTION respectively
+
+  2026-12-06 22:27:35 lnd 
+Create namelist for component elm
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/components/elm/cime_config/buildnml
+  2026-12-06 22:27:36 ice 
+Create namelist for component cice
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/components/cice/cime_config/buildnml
+  2026-12-06 22:27:36 ocn 
+Create namelist for component docn
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/components/data_comps/docn/cime_config/buildnml
+  2026-12-06 22:27:36 rof 
+Create namelist for component srof
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/components/stub_comps/srof/cime_config/buildnml
+  2026-12-06 22:27:36 glc 
+Create namelist for component sglc
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/components/stub_comps/sglc/cime_config/buildnml
+  2026-12-06 22:27:36 wav 
+Create namelist for component swav
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/components/stub_comps/swav/cime_config/buildnml
+  2026-12-06 22:27:36 iac 
+Create namelist for component siac
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/components/stub_comps/siac/cime_config/buildnml
+  2026-12-06 22:27:36 esp 
+Create namelist for component sesp
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/components/stub_comps/sesp/cime_config/buildnml
+  2026-12-06 22:27:36 cpl 
+Create namelist for component drv
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/driver-moab/cime_config/buildnml
+You can now run './preview_run' to get more info on how your case will be run
+Successfully cleaned env_mach_specific.xml
+job is case.test USER_REQUESTED_WALLTIME 00:31:40 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+Creating batch scripts
+Writing case.build script from input template /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/cime_config/machines/template.case.build
+Creating file .case.build
+Writing case.test script from input template /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/cime_config/machines/template.case.test
+Creating file .case.test
+Writing case.post_run_io script from input template /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/cime_config/machines/template.post_run_io
+Creating file .case.post_run_io
+Writing case.st_archive script from input template /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/cime_config/machines/template.st_archive
+Creating file case.st_archive
+If an old case build already exists, might want to run 'case.build --clean' before building
+Generating component namelists as part of setup
+  2026-12-06 22:27:41 atm 
+Create namelist for component scream
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/cime/../components/eamxx//cime_config/buildnml
+Regenerating /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/case2/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/namelist_scream.xml. Manual edits will be lost.
+ERS/ERP test with INSTANT output detected. Adjusting output control specs:
+
+  - setting skip_t0_output=true
+
+  - setting freq and freq_units to HIST_N and HIST_OPTION respectively
+
+ERS/ERP test with INSTANT output detected. Adjusting output control specs:
+
+  - setting skip_t0_output=true
+
+  - setting freq and freq_units to HIST_N and HIST_OPTION respectively
+
+ERS/ERP test with INSTANT output detected. Adjusting output control specs:
+
+  - setting skip_t0_output=true
+
+  - setting freq and freq_units to HIST_N and HIST_OPTION respectively
+
+  2026-12-06 22:27:42 lnd 
+Create namelist for component elm
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/cime/../components/elm/cime_config/buildnml
+  2026-12-06 22:27:42 ice 
+Create namelist for component cice
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/cime/../components/cice/cime_config/buildnml
+  2026-12-06 22:27:43 ocn 
+Create namelist for component docn
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/cime/../components/data_comps/docn/cime_config/buildnml
+  2026-12-06 22:27:43 rof 
+Create namelist for component srof
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/cime/../components/stub_comps/srof/cime_config/buildnml
+  2026-12-06 22:27:43 glc 
+Create namelist for component sglc
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/cime/../components/stub_comps/sglc/cime_config/buildnml
+  2026-12-06 22:27:43 wav 
+Create namelist for component swav
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/cime/../components/stub_comps/swav/cime_config/buildnml
+  2026-12-06 22:27:43 iac 
+Create namelist for component siac
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/cime/../components/stub_comps/siac/cime_config/buildnml
+  2026-12-06 22:27:43 esp 
+Create namelist for component sesp
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/cime/../components/stub_comps/sesp/cime_config/buildnml
+  2026-12-06 22:27:43 cpl 
+Create namelist for component drv
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/cime/../driver-moab/cime_config/buildnml
+You can now run './preview_run' to get more info on how your case will be run
+Building case in directory /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647
+sharedlib_only is True
+model_only is False
+Generating component namelists as part of build
+  2026-12-06 22:27:45 atm 
+Create namelist for component scream
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/components/eamxx//cime_config/buildnml
+Regenerating /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/namelist_scream.xml. Manual edits will be lost.
+ERS/ERP test with INSTANT output detected. Adjusting output control specs:
+
+  - setting skip_t0_output=true
+
+  - setting freq and freq_units to HIST_N and HIST_OPTION respectively
+
+ERS/ERP test with INSTANT output detected. Adjusting output control specs:
+
+  - setting skip_t0_output=true
+
+  - setting freq and freq_units to HIST_N and HIST_OPTION respectively
+
+ERS/ERP test with INSTANT output detected. Adjusting output control specs:
+
+  - setting skip_t0_output=true
+
+  - setting freq and freq_units to HIST_N and HIST_OPTION respectively
+
+  2026-12-06 22:27:45 lnd 
+Create namelist for component elm
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/components/elm/cime_config/buildnml
+  2026-12-06 22:27:45 ice 
+Create namelist for component cice
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/components/cice/cime_config/buildnml
+  2026-12-06 22:27:45 ocn 
+Create namelist for component docn
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/components/data_comps/docn/cime_config/buildnml
+  2026-12-06 22:27:45 rof 
+Create namelist for component srof
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/components/stub_comps/srof/cime_config/buildnml
+  2026-12-06 22:27:45 glc 
+Create namelist for component sglc
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/components/stub_comps/sglc/cime_config/buildnml
+  2026-12-06 22:27:45 wav 
+Create namelist for component swav
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/components/stub_comps/swav/cime_config/buildnml
+  2026-12-06 22:27:45 iac 
+Create namelist for component siac
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/components/stub_comps/siac/cime_config/buildnml
+  2026-12-06 22:27:45 esp 
+Create namelist for component sesp
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/components/stub_comps/sesp/cime_config/buildnml
+  2026-12-06 22:27:45 cpl 
+Create namelist for component drv
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/driver-moab/cime_config/buildnml
+libs from case_support_libraries ['gptl', 'mct', 'spio', 'csm_share', 'ekat']
+Building gptl with output to file /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/bld/gptl.bldlog.261206-222744
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/share/build/buildlib.gptl
+Building mct with output to file /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/bld/mct.bldlog.261206-222744
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/share/build/buildlib.mct
+Component mct build complete with 110 warnings
+Building spio with output to file /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/bld/spio.bldlog.261206-222744
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/share/build/buildlib.spio
+Component spio build complete with 7 warnings
+Building csm_share with output to file /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/bld/csm_share.bldlog.261206-222744
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/share/build/buildlib.csm_share
+Component csm_share build complete with 15 warnings
+Building ekat with output to file /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/bld/ekat.bldlog.261206-222744
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/share/build/buildlib.ekat
+build_indv complete
+Building case in directory /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/case2/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647
+sharedlib_only is True
+model_only is False
+Generating component namelists as part of build
+  2026-12-06 22:30:03 atm 
+Create namelist for component scream
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/cime/../components/eamxx//cime_config/buildnml
+Regenerating /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/case2/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/namelist_scream.xml. Manual edits will be lost.
+ERS/ERP test with INSTANT output detected. Adjusting output control specs:
+
+  - setting skip_t0_output=true
+
+  - setting freq and freq_units to HIST_N and HIST_OPTION respectively
+
+ERS/ERP test with INSTANT output detected. Adjusting output control specs:
+
+  - setting skip_t0_output=true
+
+  - setting freq and freq_units to HIST_N and HIST_OPTION respectively
+
+ERS/ERP test with INSTANT output detected. Adjusting output control specs:
+
+  - setting skip_t0_output=true
+
+  - setting freq and freq_units to HIST_N and HIST_OPTION respectively
+
+  2026-12-06 22:30:03 lnd 
+Create namelist for component elm
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/cime/../components/elm/cime_config/buildnml
+  2026-12-06 22:30:05 ice 
+Create namelist for component cice
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/cime/../components/cice/cime_config/buildnml
+  2026-12-06 22:30:06 ocn 
+Create namelist for component docn
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/cime/../components/data_comps/docn/cime_config/buildnml
+  2026-12-06 22:30:07 rof 
+Create namelist for component srof
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/cime/../components/stub_comps/srof/cime_config/buildnml
+  2026-12-06 22:30:07 glc 
+Create namelist for component sglc
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/cime/../components/stub_comps/sglc/cime_config/buildnml
+  2026-12-06 22:30:07 wav 
+Create namelist for component swav
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/cime/../components/stub_comps/swav/cime_config/buildnml
+  2026-12-06 22:30:07 iac 
+Create namelist for component siac
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/cime/../components/stub_comps/siac/cime_config/buildnml
+  2026-12-06 22:30:07 esp 
+Create namelist for component sesp
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/cime/../components/stub_comps/sesp/cime_config/buildnml
+  2026-12-06 22:30:07 cpl 
+Create namelist for component drv
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/cime/../driver-moab/cime_config/buildnml
+libs from case_support_libraries ['gptl', 'mct', 'spio', 'csm_share', 'ekat']
+Building gptl with output to file /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/bld/case2bld/gptl.bldlog.261206-223002
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/share/build/buildlib.gptl
+Building mct with output to file /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/bld/case2bld/mct.bldlog.261206-223002
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/share/build/buildlib.mct
+Component mct build complete with 110 warnings
+Building spio with output to file /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/bld/case2bld/spio.bldlog.261206-223002
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/share/build/buildlib.spio
+Component spio build complete with 7 warnings
+Building csm_share with output to file /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/bld/case2bld/csm_share.bldlog.261206-223002
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/share/build/buildlib.csm_share
+Component csm_share build complete with 15 warnings
+Building ekat with output to file /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/bld/case2bld/ekat.bldlog.261206-223002
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/SCREAM_NightlyTests_Chrysalis_Cime/E3SM/share/build/buildlib.ekat
+build_indv complete
+Building test for ERP in directory /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647
+   NOTE: ignoring setting of lnd2ocn_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of lnd2ocn_smapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_smapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of lnd2ocn_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of lnd2ocn_smapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_smapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of lnd2ocn_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of lnd2ocn_smapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_smapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of lnd2ocn_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of lnd2ocn_smapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_fmapname=idmap in seq_maps.rc
+   NOTE: ignoring setting of ocn2lnd_smapname=idmap in seq_maps.rc
+
+ ---------------------------------------------------
+2026-12-06 22:51:13: MODEL_BUILD PASSED for test 'ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1'.
+Command: ./case.build --model-only
+Output: WARNING: Found difference in test STOP_OPTION: case: nhours original value ndays
+Building case in directory /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647
+sharedlib_only is False
+model_only is True
+building scream
+scream cmake options: ' -DSCREAM_NP=4 -DSCREAM_NUM_TRACERS=10 -DSCREAM_NUM_VERTICAL_LEV=128 -DSCREAM_DYN_TARGET=theta-l_kokkos -DSCREAM_CIME_BUILD=ON'
+Configuring full e3sm model with output to file /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/bld/e3sm.bldlog.261206-223217
+   Calling cmake directly, see top of log file for specific call
+Building e3sm model with output to file /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/bld/e3sm.bldlog.261206-223217
+   Calling make, see top of log file for specific call
+Total build time: 364.619971 seconds
+MODEL BUILD HAS FINISHED SUCCESSFULLY
+build_indv complete
+Building case in directory /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/case2/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647
+sharedlib_only is False
+model_only is True
+building scream
+scream cmake options: ' -DSCREAM_NP=4 -DSCREAM_NUM_TRACERS=10 -DSCREAM_NUM_VERTICAL_LEV=128 -DSCREAM_DYN_TARGET=theta-l_kokkos -DSCREAM_CIME_BUILD=ON'
+Configuring full e3sm model with output to file /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/bld/case2bld/e3sm.bldlog.261206-223822
+   Calling cmake directly, see top of log file for specific call
+Building e3sm model with output to file /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/bld/case2bld/e3sm.bldlog.261206-223822
+   Calling make, see top of log file for specific call
+Total build time: 770.763918 seconds
+MODEL BUILD HAS FINISHED SUCCESSFULLY
+build_indv complete
+Building test for ERP in directory /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647
+
+ ---------------------------------------------------
+2026-12-06 22:51:24: SUBMIT PASSED for test 'ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1'.
+Command: ./case.submit --skip-preview-namelist
+Output: Checking that inputdata is available as part of case submission
+Loading input file list: 'Buildconf/cpl.input_data_list'
+Loading input file list: 'Buildconf/scream.input_data_list'
+Loading input file list: 'Buildconf/cice.input_data_list'
+Loading input file list: 'Buildconf/docn.input_data_list'
+Loading input file list: 'Buildconf/elm.input_data_list'
+Check case OK
+Submitting job script sbatch --time 00:31:40 -p debug --account e3sm /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/.case.test --skip-preview-namelist
+Submitted job id is 1342255
+Submitted job case.test with id 1342255
+Model elm no file specified for finidat
+submit_jobs case.build
+Submit job case.test
+
+ ---------------------------------------------------
+2026-12-06 22:52:25: Copying hist files to suffix 'base'
+  Copying hist files for model 'scream'
+    Copying '/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/run/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647.scream.diags.h.INSTANT.nhours_x4.0001-01-01-14400.nc' to '/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/run/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647.scream.diags.h.INSTANT.nhours_x4.0001-01-01-14400.nc.base'
+  Copying hist files for model 'scream'
+    Copying '/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/run/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647.scream.phys.h.INSTANT.nhours_x4.0001-01-01-14400.nc' to '/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/run/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647.scream.phys.h.INSTANT.nhours_x4.0001-01-01-14400.nc.base'
+  Copying hist files for model 'scream'
+    Copying '/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/run/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647.scream.phys_dyn.h.INSTANT.nhours_x4.0001-01-01-14400.nc' to '/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/run/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647.scream.phys_dyn.h.INSTANT.nhours_x4.0001-01-01-14400.nc.base'
+  Copying hist files for model 'cpl'
+    Copying '/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/run/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647.cpl.hi.0001-01-01-14400.nc' to '/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/run/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647.cpl.hi.0001-01-01-14400.nc.base'
+
+ ---------------------------------------------------
+2026-12-06 22:53:19: Copying hist files to suffix 'rest'
+  Copying hist files for model 'scream'
+    Copying '/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/run/case2run/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647.scream.diags.h.INSTANT.nhours_x4.0001-01-01-14400.nc' to '/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/run/case2run/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647.scream.diags.h.INSTANT.nhours_x4.0001-01-01-14400.nc.rest'
+  Copying hist files for model 'scream'
+    Copying '/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/run/case2run/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647.scream.phys.h.INSTANT.nhours_x4.0001-01-01-14400.nc' to '/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/run/case2run/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647.scream.phys.h.INSTANT.nhours_x4.0001-01-01-14400.nc.rest'
+  Copying hist files for model 'scream'
+    Copying '/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/run/case2run/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647.scream.phys_dyn.h.INSTANT.nhours_x4.0001-01-01-14400.nc' to '/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/run/case2run/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647.scream.phys_dyn.h.INSTANT.nhours_x4.0001-01-01-14400.nc.rest'
+  Copying hist files for model 'cpl'
+    Copying '/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/run/case2run/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647.cpl.hi.0001-01-01-14400.nc' to '/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/run/case2run/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647.cpl.hi.0001-01-01-14400.nc.rest'
+
+ ---------------------------------------------------
+2026-12-06 22:53:22: Comparing hists for case 'ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647' dir1='/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/run', suffix1='base',  dir2='/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/run' suffix2='rest'
+  comparing model 'scream'
+    ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647.scream.diags.h.INSTANT.nhours_x4.0001-01-01-14400.nc.base matched ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647.scream.diags.h.INSTANT.nhours_x4.0001-01-01-14400.nc.rest
+    ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647.scream.phys.h.INSTANT.nhours_x4.0001-01-01-14400.nc.base matched ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647.scream.phys.h.INSTANT.nhours_x4.0001-01-01-14400.nc.rest
+    ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647.scream.phys_dyn.h.INSTANT.nhours_x4.0001-01-01-14400.nc.base matched ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647.scream.phys_dyn.h.INSTANT.nhours_x4.0001-01-01-14400.nc.rest
+  comparing model 'elm'
+    no hist files found for model elm
+  comparing model 'cice'
+    no hist files found for model cice
+  comparing model 'docn'
+    no hist files found for model docn
+  comparing model 'srof'
+    no hist files found for model srof
+  comparing model 'sglc'
+    no hist files found for model sglc
+  comparing model 'swav'
+    no hist files found for model swav
+  comparing model 'siac'
+    no hist files found for model siac
+  comparing model 'sesp'
+    no hist files found for model sesp
+  comparing model 'cpl'
+    ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647.cpl.hi.0001-01-01-14400.nc.base matched ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647.cpl.hi.0001-01-01-14400.nc.rest
+PASS
+ ---------------------------------------------------
+2026-12-06 22:53:22: compared suffixes suffix1 'base' suffix2 'rest'
+
+tail -n20 /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/run/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647.scream.phys_dyn.h.INSTANT.nhours_x4.0001-01-01-14400.nc.base.cprnc.out
+
+              221696   0.785096130371094E+02         -0.983319244384766E+02
+              221696   0.785096130371094E+02         -0.983319244384766E+02
+              221696  (    48,     1,   450,     1) (     1,     1,    53,     1)
+          avg abs field values:    8.282860755920410E+00
+                                   8.282860755920410E+00
+************************************************************************************************************************************
+  
+SUMMARY of cprnc:
+ A total number of     22 fields were compared
+          of which      0 had non-zero differences
+               and      0 had differences in fill patterns
+               and      0 had different dimension sizes
+               and      0 had different data types
+ A total number of      0 fields could not be analyzed
+ A total number of      0 time-varying fields on file 1 were not found on file 2.
+ A total number of      0 time-constant fields on file 1 were not found on file 2.
+ A total number of      0 time-varying fields on file 2 were not found on file 1.
+ A total number of      0 time-constant fields on file 2 were not found on file 1.
+  diff_test: the two files seem to be IDENTICAL 
+  
+
+ ---------------------------------------------------
+2026-12-06 22:53:22: compared suffixes suffix1 'base' suffix2 'rest'
+
+tail -n20 /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/run/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647.scream.diags.h.INSTANT.nhours_x4.0001-01-01-14400.nc.base.cprnc.out
+
+              110848   0.237583007812500E+04   0.245864410400391E+03
+              110848   0.237583007812500E+04   0.245864410400391E+03
+              110848  (     1,   675,     1) (     0,   824,     1)
+          avg abs field values:    4.535432739257812E+02
+                                   4.535432739257812E+02
+************************************************************************************************************************************
+  
+SUMMARY of cprnc:
+ A total number of     23 fields were compared
+          of which      0 had non-zero differences
+               and      0 had differences in fill patterns
+               and      0 had different dimension sizes
+               and      0 had different data types
+ A total number of      0 fields could not be analyzed
+ A total number of      0 time-varying fields on file 1 were not found on file 2.
+ A total number of      0 time-constant fields on file 1 were not found on file 2.
+ A total number of      0 time-varying fields on file 2 were not found on file 1.
+ A total number of      0 time-constant fields on file 2 were not found on file 1.
+  diff_test: the two files seem to be IDENTICAL 
+  
+
+ ---------------------------------------------------
+2026-12-06 22:53:22: compared suffixes suffix1 'base' suffix2 'rest'
+
+tail -n20 /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/run/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647.cpl.hi.0001-01-01-14400.nc.base.cprnc.out
+
+                 722   0.000000000000000E+00   0.000000000000000E+00
+                 722   0.000000000000000E+00   0.000000000000000E+00
+                 866  (     1,     1,     1) (     1,     1,     1)
+          avg abs field values:    0.000000000000000E+00
+                                   0.000000000000000E+00
+************************************************************************************************************************************
+  
+SUMMARY of cprnc:
+ A total number of    425 fields were compared
+          of which      0 had non-zero differences
+               and      0 had differences in fill patterns
+               and      0 had different dimension sizes
+               and      0 had different data types
+ A total number of      0 fields could not be analyzed
+ A total number of      0 time-varying fields on file 1 were not found on file 2.
+ A total number of      0 time-constant fields on file 1 were not found on file 2.
+ A total number of      0 time-varying fields on file 2 were not found on file 1.
+ A total number of      0 time-constant fields on file 2 were not found on file 1.
+  diff_test: the two files seem to be IDENTICAL 
+  
+
+ ---------------------------------------------------
+2026-12-06 22:53:22: compared suffixes suffix1 'base' suffix2 'rest'
+
+tail -n20 /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/run/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647.scream.phys.h.INSTANT.nhours_x4.0001-01-01-14400.nc.base.cprnc.out
+
+             1108480   0.164835888000000E+09          0.000000000000000E+00
+             1108480   0.164835888000000E+09          0.000000000000000E+00
+             1108480  (     0,    10,   113,     1) (     1,     3,     1,     1)
+          avg abs field values:    8.690815625000000E+04
+                                   8.690815625000000E+04
+************************************************************************************************************************************
+  
+SUMMARY of cprnc:
+ A total number of     17 fields were compared
+          of which      0 had non-zero differences
+               and      0 had differences in fill patterns
+               and      0 had different dimension sizes
+               and      0 had different data types
+ A total number of      0 fields could not be analyzed
+ A total number of      0 time-varying fields on file 1 were not found on file 2.
+ A total number of      0 time-constant fields on file 1 were not found on file 2.
+ A total number of      0 time-varying fields on file 2 were not found on file 1.
+ A total number of      0 time-constant fields on file 2 were not found on file 1.
+  diff_test: the two files seem to be IDENTICAL 
+  
+
+ ---------------------------------------------------
+2026-12-06 22:53:24: tail -n20 /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/run/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647.scream.phys_dyn.h.INSTANT.nhours_x4.0001-01-01-14400.nc.cprnc.out
+
+              221696  (    48,     1,   450,     1) (     1,     1,    53,     1)
+          avg abs field values:    8.282860755920410E+00    rms diff: 4.6E-01   avg rel diff(npos):  5.9E-03
+                                   8.335305213928223E+00                        avg decimal digits(ndif):  3.8 worst: -0.3
+ RMS horiz_winds                      4.6377E-01            NORMALIZED  5.5814E-02
+
+************************************************************************************************************************************
+  
+SUMMARY of cprnc:
+ A total number of     22 fields were compared
+          of which     10 had non-zero differences
+               and      0 had differences in fill patterns
+               and      0 had different dimension sizes
+               and      0 had different data types
+ A total number of      0 fields could not be analyzed
+ A total number of      0 time-varying fields on file 1 were not found on file 2.
+ A total number of      0 time-constant fields on file 1 were not found on file 2.
+ A total number of      0 time-varying fields on file 2 were not found on file 1.
+ A total number of      0 time-constant fields on file 2 were not found on file 1.
+  diff_test: the two files seem to be DIFFERENT 
+  
+
+ ---------------------------------------------------
+2026-12-06 22:53:24: tail -n20 /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/run/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647.scream.phys.h.INSTANT.nhours_x4.0001-01-01-14400.nc.cprnc.out
+
+             1108480  (     0,    10,   113,     1) (     1,     3,     1,     1)
+          avg abs field values:    8.690815625000000E+04    rms diff: 2.0E+05   avg rel diff(npos):  6.8E-03
+                                   8.766970312500000E+04                        avg decimal digits(ndif):  3.9 worst:  0.0
+ RMS tracers                          2.0435E+05            NORMALIZED  2.3411E+00
+
+************************************************************************************************************************************
+  
+SUMMARY of cprnc:
+ A total number of     17 fields were compared
+          of which      6 had non-zero differences
+               and      0 had differences in fill patterns
+               and      0 had different dimension sizes
+               and      0 had different data types
+ A total number of      0 fields could not be analyzed
+ A total number of      0 time-varying fields on file 1 were not found on file 2.
+ A total number of      0 time-constant fields on file 1 were not found on file 2.
+ A total number of      0 time-varying fields on file 2 were not found on file 1.
+ A total number of      0 time-constant fields on file 2 were not found on file 1.
+  diff_test: the two files seem to be DIFFERENT 
+  
+
+ ---------------------------------------------------
+2026-12-06 22:53:24: tail -n20 /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/run/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647.cpl.hi.0001-01-01-14400.nc.cprnc.out
+
+                 722   0.000000000000000E+00   0.000000000000000E+00
+                 722   0.000000000000000E+00   0.000000000000000E+00
+                 866  (     1,     1,     1) (     1,     1,     1)
+          avg abs field values:    0.000000000000000E+00
+                                   0.000000000000000E+00
+************************************************************************************************************************************
+  
+SUMMARY of cprnc:
+ A total number of    425 fields were compared
+          of which    149 had non-zero differences
+               and      0 had differences in fill patterns
+               and      0 had different dimension sizes
+               and      0 had different data types
+ A total number of      0 fields could not be analyzed
+ A total number of      0 time-varying fields on file 1 were not found on file 2.
+ A total number of      0 time-constant fields on file 1 were not found on file 2.
+ A total number of      0 time-varying fields on file 2 were not found on file 1.
+ A total number of      0 time-constant fields on file 2 were not found on file 1.
+  diff_test: the two files seem to be DIFFERENT 
+  
+
+ ---------------------------------------------------
+2026-12-06 22:53:24: tail -n20 /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/run/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647.scream.diags.h.INSTANT.nhours_x4.0001-01-01-14400.nc.cprnc.out
+
+              110848  (     1,   675,     1) (     0,   824,     1)
+          avg abs field values:    4.535432739257812E+02    rms diff: 4.2E-01   avg rel diff(npos):  5.4E-05
+                                   4.534938659667969E+02                        avg decimal digits(ndif):  5.6 worst:  2.0
+ RMS PotentialTemperature             4.2216E-01            NORMALIZED  9.3085E-04
+
+************************************************************************************************************************************
+  
+SUMMARY of cprnc:
+ A total number of     23 fields were compared
+          of which     12 had non-zero differences
+               and      0 had differences in fill patterns
+               and      0 had different dimension sizes
+               and      0 had different data types
+ A total number of      0 fields could not be analyzed
+ A total number of      0 time-varying fields on file 1 were not found on file 2.
+ A total number of      0 time-constant fields on file 1 were not found on file 2.
+ A total number of      0 time-varying fields on file 2 were not found on file 1.
+ A total number of      0 time-constant fields on file 2 were not found on file 1.
+  diff_test: the two files seem to be DIFFERENT 
+  
+
+ ---------------------------------------------------
+2026-12-06 22:53:24: Comparing hists for case 'ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647' dir1='/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/run', suffix1='',  dir2='/lcrc/group/e3sm/baselines/chrys/intel/master/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1' suffix2=''
+  comparing model 'scream'
+    ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647.scream.diags.h.INSTANT.nhours_x4.0001-01-01-14400.nc did NOT match scream.diags.h.INSTANT.nhours_x4.0001-01-01-14400.nc
+    cat /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/run/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647.scream.diags.h.INSTANT.nhours_x4.0001-01-01-14400.nc.cprnc.out
+    ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647.scream.phys.h.INSTANT.nhours_x4.0001-01-01-14400.nc did NOT match scream.phys.h.INSTANT.nhours_x4.0001-01-01-14400.nc
+    cat /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/run/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647.scream.phys.h.INSTANT.nhours_x4.0001-01-01-14400.nc.cprnc.out
+    ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647.scream.phys_dyn.h.INSTANT.nhours_x4.0001-01-01-14400.nc did NOT match scream.phys_dyn.h.INSTANT.nhours_x4.0001-01-01-14400.nc
+    cat /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/run/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647.scream.phys_dyn.h.INSTANT.nhours_x4.0001-01-01-14400.nc.cprnc.out
+  comparing model 'elm'
+    no hist files found for model elm
+  comparing model 'cice'
+    no hist files found for model cice
+  comparing model 'docn'
+    no hist files found for model docn
+  comparing model 'srof'
+    no hist files found for model srof
+  comparing model 'sglc'
+    no hist files found for model sglc
+  comparing model 'swav'
+    no hist files found for model swav
+  comparing model 'siac'
+    no hist files found for model siac
+  comparing model 'sesp'
+    no hist files found for model sesp
+  comparing model 'cpl'
+    ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647.cpl.hi.0001-01-01-14400.nc did NOT match cpl.hi.0001-01-01-14400.nc
+    cat /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647/run/ERP_D_Lh4.ne4_ne4.F2010-SCREAMv1.chrysalis_intel.eamxx-output-preset-1.C.JMasterEamxx_v120261206_214647.cpl.hi.0001-01-01-14400.nc.cprnc.out
+FAIL
+  Most recent bless: sha:87a98836ef6c89550f8857d0e2e1478a30e37b4d date:2026-12-04_15:46:04
+
+
+============ BASELINE COMPARE SYNOPSIS =============
+master: DIFF
+====================================================
+
+ ---------------------------------------------------
+2026-12-06 22:53:24: Found 0 memory usage samples, need atleast 4
+ ---------------------------------------------------
+2026-12-06 22:53:24: Could not compare throughput to baseline, as baseline had no value.
+ ---------------------------------------------------
+2026-12-06 22:53:24: insufficient data for memleak test
+ ---------------------------------------------------

@@ -1,0 +1,401 @@
+{"testname": "ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG", "site": "pm-cpu", "buildName": "e3sm_landice_developer_next_gnu", "status": "Passed", "details": "Completed (NLFAIL)\n", "testDetailsLink": "tests/632564013"}
+
+2026-12-05 20:10:42: CREATE_NEWCASE PASSED for test 'ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG'.
+Command: /global/common/software/e3sm/anaconda_envs/cime_env_1_10_0/pm-cpu/pixi/.pixi/envs/default/bin/python3 /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_landice/E3SM/cime/CIME/scripts/create_newcase.py --case /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037 --res ne30pg2_r05_IcoswISC30E3r5_gis4to40 --compset IGELM_MLI --test --machine pm-cpu --compiler gnu --project e3sm  --workflow default --srcroot /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_landice/E3SM --driver mct --user-mods-dir /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_landice/E3SM/components/mpas-albany-landice/cime_config/testdefs/testmods_dirs/mali/landiceIG --walltime 00:31:40
+Output: Compset longname is 2000_DATM%QIA_ELM%SP_SICE_SOCN_MOSART_MALI_SWAV
+Compset specification file is /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_landice/E3SM/components/elm/cime_config/config_compsets.xml
+Automatically adding SIAC to compset
+Automatically adding SESP to compset
+Compset forcing is 
+Com forcing is present day:
+ATM component is  Data driven ATM  QIAN data set 
+LND component is ELM with :Satellite phenology :
+ICE component is Stub ice component
+OCN component is Stub ocn component
+ROF component is MOSART:
+GLC component is MPAS-Albany Land Ice default (Albany-FO solver):
+WAV component is Stub wave component
+IAC component is Stub iac component
+ESP component is Stub external system processing (ESP) component
+Pes     specification file is /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_landice/E3SM/components/elm/cime_config/config_pes.xml
+Machine is pm-cpu
+Pes setting: grid match    is a%ne30np4.pg2_l%r05_oi%null_r%r05_g%mpas.gis4to40km_w%null_z%null_m%IcoswISC30E3r5 
+Pes setting: machine match is pm-cpu|muller-cpu|alvarez-cpu 
+Pes setting: grid          is a%ne30np4.pg2_l%r05_oi%null_r%r05_g%mpas.gis4to40km_w%null_z%null_m%IcoswISC30E3r5 
+Pes setting: compset       is 2000_DATM%QIA_ELM%SP_SICE_SOCN_MOSART_MALI_SWAV_SIAC_SESP 
+Pes setting: tasks       is {'NTASKS_ATM': 128, 'NTASKS_LND': 128, 'NTASKS_ROF': 128, 'NTASKS_ICE': 128, 'NTASKS_OCN': 128, 'NTASKS_GLC': 128, 'NTASKS_WAV': 128, 'NTASKS_CPL': 128} 
+Pes setting: threads     is {'NTHRDS_ATM': 1, 'NTHRDS_LND': 1, 'NTHRDS_ROF': 1, 'NTHRDS_ICE': 1, 'NTHRDS_OCN': 1, 'NTHRDS_GLC': 1, 'NTHRDS_WAV': 1, 'NTHRDS_CPL': 1} 
+Pes setting: rootpe      is {'ROOTPE_ATM': 0, 'ROOTPE_LND': 0, 'ROOTPE_ROF': 0, 'ROOTPE_ICE': 0, 'ROOTPE_OCN': 0, 'ROOTPE_GLC': 0, 'ROOTPE_WAV': 0, 'ROOTPE_CPL': 0} 
+Pes setting: pstrid      is {} 
+Pes setting: excl_stride is {} 
+Pes other settings: {'MAX_MPITASKS_PER_NODE': '128', 'MAX_TASKS_PER_NODE': '128'}
+Pes other settings append: {}
+Pes comments: pm-cpu: IG-case testing config. using 4-to-40km (med-res) GIS init. cond.
+setting additional fields from config_pes: {'MAX_MPITASKS_PER_NODE': '128', 'MAX_TASKS_PER_NODE': '128'}, append {}
+ Compset is: 2000_DATM%QIA_ELM%SP_SICE_SOCN_MOSART_MALI_SWAV_SIAC_SESP 
+ Grid is: a%ne30np4.pg2_l%r05_oi%null_r%r05_g%mpas.gis4to40km_w%null_z%null_m%IcoswISC30E3r5 
+ Components in compset are: ['datm', 'elm', 'sice', 'socn', 'mosart', 'mali', 'swav', 'siac', 'sesp'] 
+No charge_account info available, using value from PROJECT
+e3sm model version found: 11f0a8b835
+Batch_system_type is nersc_slurm
+job is case.build USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.test USER_REQUESTED_WALLTIME 00:31:40 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.post_run_io USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.st_archive USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+ Creating Case directory /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037
+Adding user mods directory /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_landice/E3SM/components/mpas-albany-landice/cime_config/testdefs/testmods_dirs/mali/landiceIG
+RUN: /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037/shell_commands
+FROM: /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037
+WARNING: Requested walltime '02:00:00' could not be matched by any None queue
+  Using walltime '00:30:00' instead
+Deprecated "arg" node detected in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037/env_batch.xml, check files /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_landice/E3SM/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037/env_batch.xml, check files /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_landice/E3SM/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037/env_batch.xml, check files /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_landice/E3SM/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037/env_batch.xml, check files /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_landice/E3SM/cime_config/machines/config_batch.xml
+
+ ---------------------------------------------------
+2026-12-05 20:10:52: SETUP PASSED for test 'ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG'.
+Command: ./case.setup
+Output: WARNING: Found difference in test STOP_N: case: 3 original value 5
+Setting resource.RLIMIT_STACK to -1 from (8388608, -1)
+job is case.test USER_REQUESTED_WALLTIME 00:31:40 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+Creating batch scripts
+Writing case.build script from input template /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_landice/E3SM/cime_config/machines/template.case.build
+Creating file .case.build
+Writing case.test script from input template /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_landice/E3SM/cime_config/machines/template.case.test
+Creating file .case.test
+Writing case.post_run_io script from input template /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_landice/E3SM/cime_config/machines/template.post_run_io
+Creating file .case.post_run_io
+Writing case.st_archive script from input template /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_landice/E3SM/cime_config/machines/template.st_archive
+Creating file case.st_archive
+Creating user_nl_xxx files for components and cpl
+If an old case build already exists, might want to run 'case.build --clean' before building
+Generating component namelists as part of setup
+  2026-12-05 20:10:50 atm 
+Create namelist for component datm
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_landice/E3SM/components/data_comps/datm/cime_config/buildnml
+  2026-12-05 20:10:51 lnd 
+Create namelist for component elm
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_landice/E3SM/components/elm/cime_config/buildnml
+  2026-12-05 20:10:51 ice 
+Create namelist for component sice
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_landice/E3SM/components/stub_comps/sice/cime_config/buildnml
+  2026-12-05 20:10:51 ocn 
+Create namelist for component socn
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_landice/E3SM/components/stub_comps/socn/cime_config/buildnml
+  2026-12-05 20:10:51 rof 
+Create namelist for component mosart
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_landice/E3SM/components/mosart//cime_config/buildnml
+MOSART::buildnml compset  2000_DATM%QIA_ELM%SP_SICE_SOCN_MOSART_MALI_SWAV_SIAC_SESP
+False
+MOSART::buildnml final infile_text is: 
+  2026-12-05 20:10:51 glc 
+Create namelist for component mali
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_landice/E3SM/components/mpas-albany-landice/cime_config/buildnml
+Setting up albany_input.yaml file for use with MALI.
+  2026-12-05 20:10:51 wav 
+Create namelist for component swav
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_landice/E3SM/components/stub_comps/swav/cime_config/buildnml
+  2026-12-05 20:10:51 iac 
+Create namelist for component siac
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_landice/E3SM/components/stub_comps/siac/cime_config/buildnml
+  2026-12-05 20:10:51 esp 
+Create namelist for component sesp
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_landice/E3SM/components/stub_comps/sesp/cime_config/buildnml
+  2026-12-05 20:10:51 cpl 
+Create namelist for component drv
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_landice/E3SM/driver-mct/cime_config/buildnml
+You can now run './preview_run' to get more info on how your case will be run
+Setting up test for ERS in directory /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037
+
+ ---------------------------------------------------
+2026-12-05 20:10:53: NLCOMP
+Comparison failed between '/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037/CaseDocs/drv_in' with '/global/cfs/cdirs/e3sm/baselines/gnu/master/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG/CaseDocs/drv_in'
+  missing variable: 'cpl_compute_maps_online'
+
+ ---------------------------------------------------
+2026-12-05 20:12:52: SHAREDLIB_BUILD PASSED for test 'ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG'.
+Command: ./case.build --sharedlib-only
+Output: WARNING: Found difference in test STOP_N: case: 3 original value 5
+Building case in directory /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037
+sharedlib_only is True
+model_only is False
+Setting resource.RLIMIT_STACK to -1 from (8388608, -1)
+Generating component namelists as part of build
+  2026-12-05 20:10:54 atm 
+Create namelist for component datm
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_landice/E3SM/components/data_comps/datm/cime_config/buildnml
+  2026-12-05 20:10:55 lnd 
+Create namelist for component elm
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_landice/E3SM/components/elm/cime_config/buildnml
+  2026-12-05 20:10:55 ice 
+Create namelist for component sice
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_landice/E3SM/components/stub_comps/sice/cime_config/buildnml
+  2026-12-05 20:10:55 ocn 
+Create namelist for component socn
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_landice/E3SM/components/stub_comps/socn/cime_config/buildnml
+  2026-12-05 20:10:55 rof 
+Create namelist for component mosart
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_landice/E3SM/components/mosart//cime_config/buildnml
+MOSART::buildnml compset  2000_DATM%QIA_ELM%SP_SICE_SOCN_MOSART_MALI_SWAV_SIAC_SESP
+False
+MOSART::buildnml final infile_text is: 
+  2026-12-05 20:10:55 glc 
+Create namelist for component mali
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_landice/E3SM/components/mpas-albany-landice/cime_config/buildnml
+Setting up albany_input.yaml file for use with MALI.
+  2026-12-05 20:10:55 wav 
+Create namelist for component swav
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_landice/E3SM/components/stub_comps/swav/cime_config/buildnml
+  2026-12-05 20:10:55 iac 
+Create namelist for component siac
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_landice/E3SM/components/stub_comps/siac/cime_config/buildnml
+  2026-12-05 20:10:55 esp 
+Create namelist for component sesp
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_landice/E3SM/components/stub_comps/sesp/cime_config/buildnml
+  2026-12-05 20:10:55 cpl 
+Create namelist for component drv
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_landice/E3SM/driver-mct/cime_config/buildnml
+libs from case_support_libraries ['gptl', 'mct', 'spio', 'csm_share']
+Building gptl with output to file /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037/bld/gptl.bldlog.261205-201054
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_landice/E3SM/share/build/buildlib.gptl
+Component gptl build complete with 2 warnings
+Building mct with output to file /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037/bld/mct.bldlog.261205-201054
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_landice/E3SM/share/build/buildlib.mct
+Component mct build complete with 48 warnings
+Building spio with output to file /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037/bld/spio.bldlog.261205-201054
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_landice/E3SM/share/build/buildlib.spio
+Building csm_share with output to file /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037/bld/csm_share.bldlog.261205-201054
+   Calling /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_landice/E3SM/share/build/buildlib.csm_share
+build_indv complete
+Building test for ERS in directory /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037
+
+ ---------------------------------------------------
+2026-12-05 20:16:58: MODEL_BUILD PASSED for test 'ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG'.
+Command: ./case.build --model-only
+Output: WARNING: Found difference in test STOP_N: case: 3 original value 5
+Building case in directory /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037
+sharedlib_only is False
+model_only is True
+Setting resource.RLIMIT_STACK to -1 from (8388608, -1)
+Configuring full e3sm model with output to file /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037/bld/e3sm.bldlog.261205-201253
+   Calling cmake directly, see top of log file for specific call
+Building e3sm model with output to file /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037/bld/e3sm.bldlog.261205-201253
+   Calling make, see top of log file for specific call
+Total build time: 244.786541 seconds
+MODEL BUILD HAS FINISHED SUCCESSFULLY
+build_indv complete
+Building test for ERS in directory /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037
+
+ ---------------------------------------------------
+2026-12-05 20:17:04: SUBMIT PASSED for test 'ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG'.
+Command: ./case.submit --skip-preview-namelist
+Output: Checking that inputdata is available as part of case submission
+Setting resource.RLIMIT_STACK to -1 from (8388608, -1)
+Loading input file list: 'Buildconf/mosart.input_data_list'
+Loading input file list: 'Buildconf/cpl.input_data_list'
+Loading input file list: 'Buildconf/datm.input_data_list'
+Loading input file list: 'Buildconf/mali.input_data_list'
+Loading input file list: 'Buildconf/elm.input_data_list'
+Check case OK
+Submitting job script sbatch --time 00:31:40 -q regular --account e3sm /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/J/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037/.case.test --skip-preview-namelist
+Submitted job id is 62731239
+Submitted job case.test with id 62731239
+Model elm no file specified for finidat
+submit_jobs case.build
+Submit job case.test
+
+ ---------------------------------------------------
+2026-12-06 16:56:26: Copying hist files to suffix 'base'
+  Copying hist files for model 'elm'
+    Copying '/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037/run/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037.elm.h1.0001-01-01-00000.nc' to '/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037/run/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037.elm.h1.0001-01-01-00000.nc.base'
+  Copying hist files for model 'cpl'
+    Copying '/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037/run/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037.cpl.hi.0001-01-04-00000.nc' to '/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037/run/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037.cpl.hi.0001-01-04-00000.nc.base'
+
+ ---------------------------------------------------
+2026-12-06 16:57:15: Copying hist files to suffix 'rest'
+  Copying hist files for model 'elm'
+    Copying '/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037/run/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037.elm.h1.0001-01-01-00000.nc' to '/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037/run/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037.elm.h1.0001-01-01-00000.nc.rest'
+  Copying hist files for model 'cpl'
+    Copying '/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037/run/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037.cpl.hi.0001-01-04-00000.nc' to '/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037/run/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037.cpl.hi.0001-01-04-00000.nc.rest'
+
+ ---------------------------------------------------
+2026-12-06 16:57:17: Comparing hists for case 'ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037' dir1='/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037/run', suffix1='base',  dir2='/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037/run' suffix2='rest'
+  comparing model 'datm'
+    no hist files found for model datm
+  comparing model 'elm'
+    ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037.elm.h1.0001-01-01-00000.nc.base matched ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037.elm.h1.0001-01-01-00000.nc.rest
+  comparing model 'sice'
+    no hist files found for model sice
+  comparing model 'socn'
+    no hist files found for model socn
+  comparing model 'mali'
+    no hist files found for model mali
+  comparing model 'swav'
+    no hist files found for model swav
+  comparing model 'siac'
+    no hist files found for model siac
+  comparing model 'sesp'
+    no hist files found for model sesp
+  comparing model 'cpl'
+    ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037.cpl.hi.0001-01-04-00000.nc.base matched ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037.cpl.hi.0001-01-04-00000.nc.rest
+PASS
+ ---------------------------------------------------
+2026-12-06 16:57:17: compared suffixes suffix1 'base' suffix2 'rest'
+
+tail -n20 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037/run/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037.cpl.hi.0001-01-04-00000.nc.base.cprnc.out
+
+               81796   0.000000000000000E+00   0.000000000000000E+00
+               81796   0.000000000000000E+00   0.000000000000000E+00
+               81796  (     1,     1,     1) (     1,     1,     1)
+          avg abs field values:    0.000000000000000E+00
+                                   0.000000000000000E+00
+************************************************************************************************************************************
+  
+SUMMARY of cprnc:
+ A total number of    286 fields were compared
+          of which      0 had non-zero differences
+               and      0 had differences in fill patterns
+               and      0 had different dimension sizes
+               and      0 had different data types
+ A total number of      0 fields could not be analyzed
+ A total number of      0 time-varying fields on file 1 were not found on file 2.
+ A total number of      0 time-constant fields on file 1 were not found on file 2.
+ A total number of      0 time-varying fields on file 2 were not found on file 1.
+ A total number of      0 time-constant fields on file 2 were not found on file 1.
+  diff_test: the two files seem to be IDENTICAL 
+  
+
+ ---------------------------------------------------
+2026-12-06 16:57:17: compared suffixes suffix1 'base' suffix2 'rest'
+
+tail -n20 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037/run/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037.elm.h1.0001-01-01-00000.nc.base.cprnc.out
+
+               31997   0.000000000000000E+00   0.000000000000000E+00
+               31997   0.000000000000000E+00   0.000000000000000E+00
+              259200  (     1,     1,     1) (     1,     1,     1)
+          avg abs field values:    0.000000000000000E+00
+                                   0.000000000000000E+00
+************************************************************************************************************************************
+  
+SUMMARY of cprnc:
+ A total number of     21 fields were compared
+          of which      0 had non-zero differences
+               and      0 had differences in fill patterns
+               and      0 had different dimension sizes
+               and      0 had different data types
+ A total number of      2 fields could not be analyzed
+ A total number of      0 time-varying fields on file 1 were not found on file 2.
+ A total number of      0 time-constant fields on file 1 were not found on file 2.
+ A total number of      0 time-varying fields on file 2 were not found on file 1.
+ A total number of      0 time-constant fields on file 2 were not found on file 1.
+  diff_test: the two files seem to be IDENTICAL 
+  
+
+ ---------------------------------------------------
+2026-12-06 16:57:20: tail -n20 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037/run/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037.mali.hist.0001-01-01_00000.nc.cprnc.out
+
+                   1   0.000000000000000E+00   0.000000000000000E+00
+                   1   0.000000000000000E+00   0.000000000000000E+00
+                   1  (     1) (     1)
+          avg abs field values:    0.000000000000000E+00
+                                   0.000000000000000E+00
+************************************************************************************************************************************
+  
+SUMMARY of cprnc:
+ A total number of     16 fields were compared
+          of which      0 had non-zero differences
+               and      0 had differences in fill patterns
+               and      0 had different dimension sizes
+               and      0 had different data types
+ A total number of      2 fields could not be analyzed
+ A total number of      0 time-varying fields on file 1 were not found on file 2.
+ A total number of      0 time-constant fields on file 1 were not found on file 2.
+ A total number of      0 time-varying fields on file 2 were not found on file 1.
+ A total number of      0 time-constant fields on file 2 were not found on file 1.
+  diff_test: the two files seem to be IDENTICAL 
+  
+
+ ---------------------------------------------------
+2026-12-06 16:57:20: tail -n20 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037/run/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037.elm.h1.0001-01-01-00000.nc.cprnc.out
+
+               31997   0.000000000000000E+00   0.000000000000000E+00
+               31997   0.000000000000000E+00   0.000000000000000E+00
+              259200  (     1,     1,     1) (     1,     1,     1)
+          avg abs field values:    0.000000000000000E+00
+                                   0.000000000000000E+00
+************************************************************************************************************************************
+  
+SUMMARY of cprnc:
+ A total number of     21 fields were compared
+          of which      0 had non-zero differences
+               and      0 had differences in fill patterns
+               and      0 had different dimension sizes
+               and      0 had different data types
+ A total number of      2 fields could not be analyzed
+ A total number of      0 time-varying fields on file 1 were not found on file 2.
+ A total number of      0 time-constant fields on file 1 were not found on file 2.
+ A total number of      0 time-varying fields on file 2 were not found on file 1.
+ A total number of      0 time-constant fields on file 2 were not found on file 1.
+  diff_test: the two files seem to be IDENTICAL 
+  
+
+ ---------------------------------------------------
+2026-12-06 16:57:20: tail -n20 /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037/run/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037.cpl.hi.0001-01-04-00000.nc.cprnc.out
+
+               81796   0.000000000000000E+00   0.000000000000000E+00
+               81796   0.000000000000000E+00   0.000000000000000E+00
+               81796  (     1,     1,     1) (     1,     1,     1)
+          avg abs field values:    0.000000000000000E+00
+                                   0.000000000000000E+00
+************************************************************************************************************************************
+  
+SUMMARY of cprnc:
+ A total number of    286 fields were compared
+          of which      0 had non-zero differences
+               and      0 had differences in fill patterns
+               and      0 had different dimension sizes
+               and      0 had different data types
+ A total number of      0 fields could not be analyzed
+ A total number of      0 time-varying fields on file 1 were not found on file 2.
+ A total number of      0 time-constant fields on file 1 were not found on file 2.
+ A total number of      0 time-varying fields on file 2 were not found on file 1.
+ A total number of      0 time-constant fields on file 2 were not found on file 1.
+  diff_test: the two files seem to be IDENTICAL 
+  
+
+ ---------------------------------------------------
+2026-12-06 16:57:20: Comparing hists for case 'ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037' dir1='/pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037/run', suffix1='',  dir2='/global/cfs/cdirs/e3sm/baselines/gnu/master/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG' suffix2=''
+  comparing model 'datm'
+    no hist files found for model datm
+  comparing model 'elm'
+    ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037.elm.h1.0001-01-01-00000.nc matched elm.h1.0001-01-01-00000.nc
+  comparing model 'sice'
+    no hist files found for model sice
+  comparing model 'socn'
+    no hist files found for model socn
+  comparing model 'mali'
+    ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037.mali.hist.0001-01-01_00000.nc matched mali.hist.0001-01-01_00000.nc
+  comparing model 'swav'
+    no hist files found for model swav
+  comparing model 'siac'
+    no hist files found for model siac
+  comparing model 'sesp'
+    no hist files found for model sesp
+  comparing model 'cpl'
+    ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.pm-cpu_gnu.mali-landiceIG.C.JNextLandice_developer20261205_201037.cpl.hi.0001-01-04-00000.nc matched cpl.hi.0001-01-04-00000.nc
+PASS
+  Most recent bless: sha:013cccb206539e0b8a9aca83def9e76317664906 date:2026-12-02_08:06:30
+
+
+============ BASELINE COMPARE SYNOPSIS =============
+master: 
+====================================================
+
+ ---------------------------------------------------
+2026-12-06 16:57:20: Found 1 memory usage samples, need atleast 4
+ ---------------------------------------------------
+2026-12-06 16:57:20: Could not compare throughput to baseline, as baseline had no value.
+ ---------------------------------------------------
+2026-12-06 16:57:20: insufficient data for memleak test
+ ---------------------------------------------------

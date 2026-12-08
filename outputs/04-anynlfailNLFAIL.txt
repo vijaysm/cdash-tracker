@@ -1,0 +1,393 @@
+{"testname": "ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG", "site": "chrysalis", "buildName": "e3sm_landice_developer_next_gnu", "status": "Passed", "details": "Completed (NLFAIL)\n", "testDetailsLink": "tests/633094004"}
+
+2026-12-07 01:01:35: CREATE_NEWCASE PASSED for test 'ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG'.
+Command: /lcrc/soft/climate/e3sm-unified/cime_env_1_10_0/improv/pixi/.pixi/envs/default/bin/python3 /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/cime/CIME/scripts/create_newcase.py --case /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127 --res ne30pg2_r05_IcoswISC30E3r5_gis4to40 --compset IGELM_MLI --test --machine chrysalis --compiler gnu --project e3sm  --output-root /lcrc/group/e3sm2/e3smtest/scratch/chrys  --workflow default --pesfile /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM_test_scripts/../E3SM/cime_config/testmods_dirs/config_pes_tests.xml  --srcroot /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM --driver mct --user-mods-dir /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/components/mpas-albany-landice/cime_config/testdefs/testmods_dirs/mali/landiceIG --walltime 00:31:40
+Output: Compset longname is 2000_DATM%QIA_ELM%SP_SICE_SOCN_MOSART_MALI_SWAV
+Compset specification file is /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/components/elm/cime_config/config_compsets.xml
+Automatically adding SIAC to compset
+Automatically adding SESP to compset
+Compset forcing is 
+Com forcing is present day:
+ATM component is  Data driven ATM  QIAN data set 
+LND component is ELM with :Satellite phenology :
+ICE component is Stub ice component
+OCN component is Stub ocn component
+ROF component is MOSART:
+GLC component is MPAS-Albany Land Ice default (Albany-FO solver):
+WAV component is Stub wave component
+IAC component is Stub iac component
+ESP component is Stub external system processing (ESP) component
+Machine is chrysalis
+Pes setting: machine match is chrysalis 
+Pes setting: grid          is a%ne30np4.pg2_l%r05_oi%null_r%r05_g%mpas.gis4to40km_w%null_z%null_m%IcoswISC30E3r5 
+Pes setting: compset       is 2000_DATM%QIA_ELM%SP_SICE_SOCN_MOSART_MALI_SWAV_SIAC_SESP 
+Pes setting: tasks       is {'NTASKS_ATM': -4, 'NTASKS_LND': -4, 'NTASKS_ROF': -4, 'NTASKS_ICE': -4, 'NTASKS_OCN': -4, 'NTASKS_GLC': -4, 'NTASKS_WAV': -4, 'NTASKS_CPL': -4} 
+Pes setting: threads     is {'NTHRDS_ATM': 2, 'NTHRDS_LND': 2, 'NTHRDS_ROF': 2, 'NTHRDS_ICE': 2, 'NTHRDS_OCN': 2, 'NTHRDS_GLC': 2, 'NTHRDS_WAV': 2, 'NTHRDS_CPL': 2} 
+Pes setting: rootpe      is {} 
+Pes setting: pstrid      is {} 
+Pes setting: excl_stride is {} 
+Pes other settings: {'MAX_MPITASKS_PER_NODE': '32', 'MAX_TASKS_PER_NODE': '64'}
+Pes other settings append: {}
+Pes comments: tests+chrysalis: default, 4 nodes x 32 mpi x 2 omp @ root 0
+setting additional fields from config_pes: {'MAX_MPITASKS_PER_NODE': '32', 'MAX_TASKS_PER_NODE': '64'}, append {}
+ Compset is: 2000_DATM%QIA_ELM%SP_SICE_SOCN_MOSART_MALI_SWAV_SIAC_SESP 
+ Grid is: a%ne30np4.pg2_l%r05_oi%null_r%r05_g%mpas.gis4to40km_w%null_z%null_m%IcoswISC30E3r5 
+ Components in compset are: ['datm', 'elm', 'sice', 'socn', 'mosart', 'mali', 'swav', 'siac', 'sesp'] 
+No charge_account info available, using value from PROJECT
+e3sm model version found: 11f0a8b835
+Batch_system_type is slurm
+job is case.build USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.test USER_REQUESTED_WALLTIME 00:31:40 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.post_run_io USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.st_archive USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+ Creating Case directory /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127
+Adding user mods directory /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/components/mpas-albany-landice/cime_config/testdefs/testmods_dirs/mali/landiceIG
+RUN: /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127/shell_commands
+FROM: /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127
+Deprecated "arg" node detected in /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127/env_batch.xml, check files /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127/env_batch.xml, check files /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127/env_batch.xml, check files /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127/env_batch.xml, check files /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/cime_config/machines/config_batch.xml
+
+ ---------------------------------------------------
+2026-12-07 01:02:15: SETUP PASSED for test 'ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG'.
+Command: ./case.setup
+Output: WARNING: Found difference in test STOP_N: case: 3 original value 5
+job is case.test USER_REQUESTED_WALLTIME 00:31:40 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+Creating batch scripts
+Writing case.build script from input template /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/cime_config/machines/template.case.build
+Creating file .case.build
+Writing case.test script from input template /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/cime_config/machines/template.case.test
+Creating file .case.test
+Writing case.post_run_io script from input template /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/cime_config/machines/template.post_run_io
+Creating file .case.post_run_io
+Writing case.st_archive script from input template /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/cime_config/machines/template.st_archive
+Creating file case.st_archive
+Creating user_nl_xxx files for components and cpl
+If an old case build already exists, might want to run 'case.build --clean' before building
+Generating component namelists as part of setup
+  2026-12-07 01:02:08 atm 
+Create namelist for component datm
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/components/data_comps/datm/cime_config/buildnml
+  2026-12-07 01:02:08 lnd 
+Create namelist for component elm
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/components/elm/cime_config/buildnml
+  2026-12-07 01:02:11 ice 
+Create namelist for component sice
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/components/stub_comps/sice/cime_config/buildnml
+  2026-12-07 01:02:11 ocn 
+Create namelist for component socn
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/components/stub_comps/socn/cime_config/buildnml
+  2026-12-07 01:02:11 rof 
+Create namelist for component mosart
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/components/mosart//cime_config/buildnml
+MOSART::buildnml compset  2000_DATM%QIA_ELM%SP_SICE_SOCN_MOSART_MALI_SWAV_SIAC_SESP
+False
+MOSART::buildnml final infile_text is: 
+  2026-12-07 01:02:11 glc 
+Create namelist for component mali
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/components/mpas-albany-landice/cime_config/buildnml
+Setting up albany_input.yaml file for use with MALI.
+  2026-12-07 01:02:12 wav 
+Create namelist for component swav
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/components/stub_comps/swav/cime_config/buildnml
+  2026-12-07 01:02:12 iac 
+Create namelist for component siac
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/components/stub_comps/siac/cime_config/buildnml
+  2026-12-07 01:02:12 esp 
+Create namelist for component sesp
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/components/stub_comps/sesp/cime_config/buildnml
+  2026-12-07 01:02:12 cpl 
+Create namelist for component drv
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/driver-mct/cime_config/buildnml
+You can now run './preview_run' to get more info on how your case will be run
+Setting up test for ERS in directory /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127
+
+ ---------------------------------------------------
+2026-12-07 01:02:18: NLCOMP
+Comparison failed between '/lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127/CaseDocs/drv_in' with '/lcrc/group/e3sm/baselines/chrys/gnu/master/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG/CaseDocs/drv_in'
+  missing variable: 'cpl_compute_maps_online'
+
+ ---------------------------------------------------
+2026-12-07 01:05:59: SHAREDLIB_BUILD PASSED for test 'ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG'.
+Command: ./case.build --sharedlib-only
+Output: WARNING: Found difference in test STOP_N: case: 3 original value 5
+Building case in directory /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127
+sharedlib_only is True
+model_only is False
+Generating component namelists as part of build
+  2026-12-07 01:02:25 atm 
+Create namelist for component datm
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/components/data_comps/datm/cime_config/buildnml
+  2026-12-07 01:02:26 lnd 
+Create namelist for component elm
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/components/elm/cime_config/buildnml
+  2026-12-07 01:02:28 ice 
+Create namelist for component sice
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/components/stub_comps/sice/cime_config/buildnml
+  2026-12-07 01:02:28 ocn 
+Create namelist for component socn
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/components/stub_comps/socn/cime_config/buildnml
+  2026-12-07 01:02:28 rof 
+Create namelist for component mosart
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/components/mosart//cime_config/buildnml
+MOSART::buildnml compset  2000_DATM%QIA_ELM%SP_SICE_SOCN_MOSART_MALI_SWAV_SIAC_SESP
+False
+MOSART::buildnml final infile_text is: 
+  2026-12-07 01:02:28 glc 
+Create namelist for component mali
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/components/mpas-albany-landice/cime_config/buildnml
+Setting up albany_input.yaml file for use with MALI.
+  2026-12-07 01:02:29 wav 
+Create namelist for component swav
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/components/stub_comps/swav/cime_config/buildnml
+  2026-12-07 01:02:29 iac 
+Create namelist for component siac
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/components/stub_comps/siac/cime_config/buildnml
+  2026-12-07 01:02:30 esp 
+Create namelist for component sesp
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/components/stub_comps/sesp/cime_config/buildnml
+  2026-12-07 01:02:30 cpl 
+Create namelist for component drv
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/driver-mct/cime_config/buildnml
+libs from case_support_libraries ['gptl', 'mct', 'spio', 'csm_share']
+Building gptl with output to file /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127/bld/gptl.bldlog.261207-010222
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/share/build/buildlib.gptl
+Component gptl build complete with 2 warnings
+Building mct with output to file /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127/bld/mct.bldlog.261207-010222
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/share/build/buildlib.mct
+Component mct build complete with 42 warnings
+Building spio with output to file /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127/bld/spio.bldlog.261207-010222
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/share/build/buildlib.spio
+Building csm_share with output to file /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127/bld/csm_share.bldlog.261207-010222
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/share/build/buildlib.csm_share
+build_indv complete
+Building test for ERS in directory /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127
+
+ ---------------------------------------------------
+2026-12-07 01:17:00: MODEL_BUILD PASSED for test 'ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG'.
+Command: ./case.build --model-only
+Output: WARNING: Found difference in test STOP_N: case: 3 original value 5
+Building case in directory /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127
+sharedlib_only is False
+model_only is True
+Configuring full e3sm model with output to file /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127/bld/e3sm.bldlog.261207-010604
+   Calling cmake directly, see top of log file for specific call
+Building e3sm model with output to file /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127/bld/e3sm.bldlog.261207-010604
+   Calling make, see top of log file for specific call
+Total build time: 656.344002 seconds
+MODEL BUILD HAS FINISHED SUCCESSFULLY
+build_indv complete
+Building test for ERS in directory /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127
+
+ ---------------------------------------------------
+2026-12-07 01:17:07: SUBMIT PASSED for test 'ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG'.
+Command: ./case.submit --skip-preview-namelist
+Output: Checking that inputdata is available as part of case submission
+Loading input file list: 'Buildconf/cpl.input_data_list'
+Loading input file list: 'Buildconf/datm.input_data_list'
+Loading input file list: 'Buildconf/elm.input_data_list'
+Loading input file list: 'Buildconf/mosart.input_data_list'
+Loading input file list: 'Buildconf/mali.input_data_list'
+Check case OK
+Submitting job script sbatch --time 00:31:40 -p debug --account e3sm /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127/.case.test --skip-preview-namelist
+Submitted job id is 1342355
+Submitted job case.test with id 1342355
+Model elm no file specified for finidat
+submit_jobs case.build
+Submit job case.test
+
+ ---------------------------------------------------
+2026-12-07 02:32:42: Copying hist files to suffix 'base'
+  Copying hist files for model 'elm'
+    Copying '/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127/run/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127.elm.h1.0001-01-01-00000.nc' to '/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127/run/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127.elm.h1.0001-01-01-00000.nc.base'
+  Copying hist files for model 'cpl'
+    Copying '/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127/run/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127.cpl.hi.0001-01-04-00000.nc' to '/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127/run/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127.cpl.hi.0001-01-04-00000.nc.base'
+
+ ---------------------------------------------------
+2026-12-07 02:33:24: Copying hist files to suffix 'rest'
+  Copying hist files for model 'elm'
+    Copying '/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127/run/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127.elm.h1.0001-01-01-00000.nc' to '/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127/run/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127.elm.h1.0001-01-01-00000.nc.rest'
+  Copying hist files for model 'cpl'
+    Copying '/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127/run/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127.cpl.hi.0001-01-04-00000.nc' to '/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127/run/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127.cpl.hi.0001-01-04-00000.nc.rest'
+
+ ---------------------------------------------------
+2026-12-07 02:33:29: Comparing hists for case 'ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127' dir1='/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127/run', suffix1='base',  dir2='/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127/run' suffix2='rest'
+  comparing model 'datm'
+    no hist files found for model datm
+  comparing model 'elm'
+    ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127.elm.h1.0001-01-01-00000.nc.base matched ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127.elm.h1.0001-01-01-00000.nc.rest
+  comparing model 'sice'
+    no hist files found for model sice
+  comparing model 'socn'
+    no hist files found for model socn
+  comparing model 'mali'
+    no hist files found for model mali
+  comparing model 'swav'
+    no hist files found for model swav
+  comparing model 'siac'
+    no hist files found for model siac
+  comparing model 'sesp'
+    no hist files found for model sesp
+  comparing model 'cpl'
+    ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127.cpl.hi.0001-01-04-00000.nc.base matched ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127.cpl.hi.0001-01-04-00000.nc.rest
+PASS
+ ---------------------------------------------------
+2026-12-07 02:33:29: compared suffixes suffix1 'base' suffix2 'rest'
+
+tail -n20 /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127/run/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127.elm.h1.0001-01-01-00000.nc.base.cprnc.out
+
+               31997   0.000000000000000E+00   0.000000000000000E+00
+               31997   0.000000000000000E+00   0.000000000000000E+00
+              259200  (     1,     1,     1) (     1,     1,     1)
+          avg abs field values:    0.000000000000000E+00
+                                   0.000000000000000E+00
+************************************************************************************************************************************
+  
+SUMMARY of cprnc:
+ A total number of     21 fields were compared
+          of which      0 had non-zero differences
+               and      0 had differences in fill patterns
+               and      0 had different dimension sizes
+               and      0 had different data types
+ A total number of      2 fields could not be analyzed
+ A total number of      0 time-varying fields on file 1 were not found on file 2.
+ A total number of      0 time-constant fields on file 1 were not found on file 2.
+ A total number of      0 time-varying fields on file 2 were not found on file 1.
+ A total number of      0 time-constant fields on file 2 were not found on file 1.
+  diff_test: the two files seem to be IDENTICAL 
+  
+
+ ---------------------------------------------------
+2026-12-07 02:33:29: compared suffixes suffix1 'base' suffix2 'rest'
+
+tail -n20 /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127/run/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127.cpl.hi.0001-01-04-00000.nc.base.cprnc.out
+
+               81796   0.000000000000000E+00   0.000000000000000E+00
+               81796   0.000000000000000E+00   0.000000000000000E+00
+               81796  (     1,     1,     1) (     1,     1,     1)
+          avg abs field values:    0.000000000000000E+00
+                                   0.000000000000000E+00
+************************************************************************************************************************************
+  
+SUMMARY of cprnc:
+ A total number of    286 fields were compared
+          of which      0 had non-zero differences
+               and      0 had differences in fill patterns
+               and      0 had different dimension sizes
+               and      0 had different data types
+ A total number of      0 fields could not be analyzed
+ A total number of      0 time-varying fields on file 1 were not found on file 2.
+ A total number of      0 time-constant fields on file 1 were not found on file 2.
+ A total number of      0 time-varying fields on file 2 were not found on file 1.
+ A total number of      0 time-constant fields on file 2 were not found on file 1.
+  diff_test: the two files seem to be IDENTICAL 
+  
+
+ ---------------------------------------------------
+2026-12-07 02:33:34: tail -n20 /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127/run/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127.mali.hist.0001-01-01_00000.nc.cprnc.out
+
+                   1   0.000000000000000E+00   0.000000000000000E+00
+                   1   0.000000000000000E+00   0.000000000000000E+00
+                   1  (     1) (     1)
+          avg abs field values:    0.000000000000000E+00
+                                   0.000000000000000E+00
+************************************************************************************************************************************
+  
+SUMMARY of cprnc:
+ A total number of     16 fields were compared
+          of which      0 had non-zero differences
+               and      0 had differences in fill patterns
+               and      0 had different dimension sizes
+               and      0 had different data types
+ A total number of      2 fields could not be analyzed
+ A total number of      0 time-varying fields on file 1 were not found on file 2.
+ A total number of      0 time-constant fields on file 1 were not found on file 2.
+ A total number of      0 time-varying fields on file 2 were not found on file 1.
+ A total number of      0 time-constant fields on file 2 were not found on file 1.
+  diff_test: the two files seem to be IDENTICAL 
+  
+
+ ---------------------------------------------------
+2026-12-07 02:33:34: tail -n20 /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127/run/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127.cpl.hi.0001-01-04-00000.nc.cprnc.out
+
+               81796   0.000000000000000E+00   0.000000000000000E+00
+               81796   0.000000000000000E+00   0.000000000000000E+00
+               81796  (     1,     1,     1) (     1,     1,     1)
+          avg abs field values:    0.000000000000000E+00
+                                   0.000000000000000E+00
+************************************************************************************************************************************
+  
+SUMMARY of cprnc:
+ A total number of    286 fields were compared
+          of which      0 had non-zero differences
+               and      0 had differences in fill patterns
+               and      0 had different dimension sizes
+               and      0 had different data types
+ A total number of      0 fields could not be analyzed
+ A total number of      0 time-varying fields on file 1 were not found on file 2.
+ A total number of      0 time-constant fields on file 1 were not found on file 2.
+ A total number of      0 time-varying fields on file 2 were not found on file 1.
+ A total number of      0 time-constant fields on file 2 were not found on file 1.
+  diff_test: the two files seem to be IDENTICAL 
+  
+
+ ---------------------------------------------------
+2026-12-07 02:33:34: tail -n20 /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127/run/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127.elm.h1.0001-01-01-00000.nc.cprnc.out
+
+               31997   0.000000000000000E+00   0.000000000000000E+00
+               31997   0.000000000000000E+00   0.000000000000000E+00
+              259200  (     1,     1,     1) (     1,     1,     1)
+          avg abs field values:    0.000000000000000E+00
+                                   0.000000000000000E+00
+************************************************************************************************************************************
+  
+SUMMARY of cprnc:
+ A total number of     21 fields were compared
+          of which      0 had non-zero differences
+               and      0 had differences in fill patterns
+               and      0 had different dimension sizes
+               and      0 had different data types
+ A total number of      2 fields could not be analyzed
+ A total number of      0 time-varying fields on file 1 were not found on file 2.
+ A total number of      0 time-constant fields on file 1 were not found on file 2.
+ A total number of      0 time-varying fields on file 2 were not found on file 1.
+ A total number of      0 time-constant fields on file 2 were not found on file 1.
+  diff_test: the two files seem to be IDENTICAL 
+  
+
+ ---------------------------------------------------
+2026-12-07 02:33:34: Comparing hists for case 'ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127' dir1='/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127/run', suffix1='',  dir2='/lcrc/group/e3sm/baselines/chrys/gnu/master/ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG' suffix2=''
+  comparing model 'datm'
+    no hist files found for model datm
+  comparing model 'elm'
+    ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127.elm.h1.0001-01-01-00000.nc matched elm.h1.0001-01-01-00000.nc
+  comparing model 'sice'
+    no hist files found for model sice
+  comparing model 'socn'
+    no hist files found for model socn
+  comparing model 'mali'
+    ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127.mali.hist.0001-01-01_00000.nc matched mali.hist.0001-01-01_00000.nc
+  comparing model 'swav'
+    no hist files found for model swav
+  comparing model 'siac'
+    no hist files found for model siac
+  comparing model 'sesp'
+    no hist files found for model sesp
+  comparing model 'cpl'
+    ERS_Ld3.ne30pg2_r05_IcoswISC30E3r5_gis4to40.IGELM_MLI.chrysalis_gnu.mali-landiceIG.C.JNextLandice_developer20261207_010127.cpl.hi.0001-01-04-00000.nc matched cpl.hi.0001-01-04-00000.nc
+PASS
+  Most recent bless: sha:f2708b1eead2c240f66a9da74de2808dbc3a636e date:2026-12-02_10:14:46
+
+
+============ BASELINE COMPARE SYNOPSIS =============
+master: 
+====================================================
+
+ ---------------------------------------------------
+2026-12-07 02:33:34: Found 1 memory usage samples, need atleast 4
+ ---------------------------------------------------
+2026-12-07 02:33:34: Could not compare throughput to baseline, as baseline had no value.
+ ---------------------------------------------------
+2026-12-07 02:33:34: insufficient data for memleak test
+ ---------------------------------------------------

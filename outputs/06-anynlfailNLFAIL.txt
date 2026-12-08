@@ -1,0 +1,337 @@
+{"testname": "ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958", "site": "chrysalis", "buildName": "e3sm_landice_developer_next_gnu", "status": "Passed", "details": "Completed (NLFAIL)\n", "testDetailsLink": "tests/633094005"}
+
+2026-12-07 01:01:34: CREATE_NEWCASE PASSED for test 'ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958'.
+Command: /lcrc/soft/climate/e3sm-unified/cime_env_1_10_0/improv/pixi/.pixi/envs/default/bin/python3 /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/cime/CIME/scripts/create_newcase.py --case /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958.C.JNextLandice_developer20261207_010127 --res TL319_oQU240wLI_ais8to30 --compset MPAS_FOLISIO_JRA1p5 --test --machine chrysalis --compiler gnu --project e3sm  --output-root /lcrc/group/e3sm2/e3smtest/scratch/chrys  --workflow default --pesfile /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM_test_scripts/../E3SM/cime_config/testmods_dirs/config_pes_tests.xml  --srcroot /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM --driver mct --user-mods-dir /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/components/mpas-ocean/cime_config/testdefs/testmods_dirs/mpaso/jra_1958 --walltime 00:31:40
+Output: Compset longname is 2000_DATM%JRA-1p5_SLND_MPASSI_MPASO%DATMFORCED_DROF%JRA-1p5_MALI_SWAV
+Compset specification file is /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/cime_config/allactive/config_compsets.xml
+Automatically adding SIAC to compset
+Automatically adding SESP to compset
+Compset forcing is 
+Com forcing is present day:
+ATM component is  Data driven ATM interannual JRA55 forcing, v1.5, through 2020
+LND component is Stub land component
+ICE component is MPAS seaice:
+OCN component is mpas ocean default:
+ROF component is Data runoff modelJRA55 interannual forcing, v1.5, through 2020
+GLC component is MPAS-Albany Land Ice default (Albany-FO solver):
+WAV component is Stub wave component
+IAC component is Stub iac component
+ESP component is Stub external system processing (ESP) component
+Machine is chrysalis
+Pes setting: machine match is chrysalis 
+Pes setting: grid          is a%TL319_l%null_oi%oQU240wLI_r%JRA025_g%mpas.ais8to30km_w%null_z%null_m%oQU240wLI 
+Pes setting: compset       is 2000_DATM%JRA-1p5_SLND_MPASSI_MPASO%DATMFORCED_DROF%JRA-1p5_MALI_SWAV_SIAC_SESP 
+Pes setting: tasks       is {'NTASKS_ATM': -4, 'NTASKS_LND': -4, 'NTASKS_ROF': -4, 'NTASKS_ICE': -4, 'NTASKS_OCN': -4, 'NTASKS_GLC': -4, 'NTASKS_WAV': -4, 'NTASKS_CPL': -4} 
+Pes setting: threads     is {'NTHRDS_ATM': 2, 'NTHRDS_LND': 2, 'NTHRDS_ROF': 2, 'NTHRDS_ICE': 2, 'NTHRDS_OCN': 2, 'NTHRDS_GLC': 2, 'NTHRDS_WAV': 2, 'NTHRDS_CPL': 2} 
+Pes setting: rootpe      is {} 
+Pes setting: pstrid      is {} 
+Pes setting: excl_stride is {} 
+Pes other settings: {'MAX_MPITASKS_PER_NODE': '32', 'MAX_TASKS_PER_NODE': '64'}
+Pes other settings append: {}
+Pes comments: tests+chrysalis: default, 4 nodes x 32 mpi x 2 omp @ root 0
+setting additional fields from config_pes: {'MAX_MPITASKS_PER_NODE': '32', 'MAX_TASKS_PER_NODE': '64'}, append {}
+ Compset is: 2000_DATM%JRA-1p5_SLND_MPASSI_MPASO%DATMFORCED_DROF%JRA-1p5_MALI_SWAV_SIAC_SESP 
+ Grid is: a%TL319_l%null_oi%oQU240wLI_r%JRA025_g%mpas.ais8to30km_w%null_z%null_m%oQU240wLI 
+ Components in compset are: ['datm', 'slnd', 'mpassi', 'mpaso', 'drof', 'mali', 'swav', 'siac', 'sesp'] 
+No charge_account info available, using value from PROJECT
+e3sm model version found: 11f0a8b835
+Batch_system_type is slurm
+job is case.build USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.test USER_REQUESTED_WALLTIME 00:31:40 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.post_run_io USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+job is case.st_archive USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+ Creating Case directory /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958.C.JNextLandice_developer20261207_010127
+Adding user mods directory /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/components/mpas-ocean/cime_config/testdefs/testmods_dirs/mpaso/jra_1958
+RUN: /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958.C.JNextLandice_developer20261207_010127/shell_commands
+FROM: /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958.C.JNextLandice_developer20261207_010127
+Deprecated "arg" node detected in /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958.C.JNextLandice_developer20261207_010127/env_batch.xml, check files /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958.C.JNextLandice_developer20261207_010127/env_batch.xml, check files /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958.C.JNextLandice_developer20261207_010127/env_batch.xml, check files /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/cime_config/machines/config_batch.xml
+Deprecated "arg" node detected in /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958.C.JNextLandice_developer20261207_010127/env_batch.xml, check files /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/cime_config/machines/config_batch.xml
+
+ ---------------------------------------------------
+2026-12-07 01:02:15: SETUP PASSED for test 'ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958'.
+Command: ./case.setup
+Output: WARNING: Found difference in test SAVE_TIMING: case: False original value True
+job is case.test USER_REQUESTED_WALLTIME 00:31:40 USER_REQUESTED_QUEUE None WALLTIME_FORMAT %H:%M:%S
+Creating batch scripts
+Writing case.build script from input template /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/cime_config/machines/template.case.build
+Creating file .case.build
+Writing case.test script from input template /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/cime_config/machines/template.case.test
+Creating file .case.test
+Writing case.post_run_io script from input template /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/cime_config/machines/template.post_run_io
+Creating file .case.post_run_io
+Writing case.st_archive script from input template /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/cime_config/machines/template.st_archive
+Creating file case.st_archive
+Creating user_nl_xxx files for components and cpl
+If an old case build already exists, might want to run 'case.build --clean' before building
+Generating component namelists as part of setup
+  2026-12-07 01:02:07 atm 
+Create namelist for component datm
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/components/data_comps/datm/cime_config/buildnml
+  2026-12-07 01:02:08 lnd 
+Create namelist for component slnd
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/components/stub_comps/slnd/cime_config/buildnml
+  2026-12-07 01:02:08 ice 
+Create namelist for component mpassi
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/components/mpas-seaice/cime_config/buildnml
+  2026-12-07 01:02:11 ocn 
+Create namelist for component mpaso
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/components/mpas-ocean/cime_config/buildnml
+  2026-12-07 01:02:12 rof 
+Create namelist for component drof
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/components/data_comps/drof/cime_config/buildnml
+Setting remove_ais_rofi to .true.
+Setting remove_ais_rofl to .true.
+  2026-12-07 01:02:12 glc 
+Create namelist for component mali
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/components/mpas-albany-landice/cime_config/buildnml
+Setting up albany_input.yaml file for use with MALI.
+  2026-12-07 01:02:13 wav 
+Create namelist for component swav
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/components/stub_comps/swav/cime_config/buildnml
+  2026-12-07 01:02:13 iac 
+Create namelist for component siac
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/components/stub_comps/siac/cime_config/buildnml
+  2026-12-07 01:02:13 esp 
+Create namelist for component sesp
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/components/stub_comps/sesp/cime_config/buildnml
+  2026-12-07 01:02:13 cpl 
+Create namelist for component drv
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/driver-mct/cime_config/buildnml
+You can now run './preview_run' to get more info on how your case will be run
+Setting up test for ERS in directory /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958.C.JNextLandice_developer20261207_010127
+WARNING: Should be running with salinity restoring on!
+         But no file available for this grid.
+
+ ---------------------------------------------------
+2026-12-07 01:02:18: NLCOMP
+Comparison failed between '/lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958.C.JNextLandice_developer20261207_010127/CaseDocs/drv_in' with '/lcrc/group/e3sm/baselines/chrys/gnu/master/ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958/CaseDocs/drv_in'
+  missing variable: 'cpl_compute_maps_online'
+
+ ---------------------------------------------------
+2026-12-07 01:06:02: SHAREDLIB_BUILD PASSED for test 'ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958'.
+Command: ./case.build --sharedlib-only
+Output: WARNING: Found difference in test SAVE_TIMING: case: False original value True
+Building case in directory /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958.C.JNextLandice_developer20261207_010127
+sharedlib_only is True
+model_only is False
+Generating component namelists as part of build
+  2026-12-07 01:02:25 atm 
+Create namelist for component datm
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/components/data_comps/datm/cime_config/buildnml
+  2026-12-07 01:02:26 lnd 
+Create namelist for component slnd
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/components/stub_comps/slnd/cime_config/buildnml
+  2026-12-07 01:02:26 ice 
+Create namelist for component mpassi
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/components/mpas-seaice/cime_config/buildnml
+  2026-12-07 01:02:27 ocn 
+Create namelist for component mpaso
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/components/mpas-ocean/cime_config/buildnml
+  2026-12-07 01:02:29 rof 
+Create namelist for component drof
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/components/data_comps/drof/cime_config/buildnml
+Setting remove_ais_rofi to .true.
+Setting remove_ais_rofl to .true.
+  2026-12-07 01:02:29 glc 
+Create namelist for component mali
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/components/mpas-albany-landice/cime_config/buildnml
+Setting up albany_input.yaml file for use with MALI.
+  2026-12-07 01:02:30 wav 
+Create namelist for component swav
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/components/stub_comps/swav/cime_config/buildnml
+  2026-12-07 01:02:30 iac 
+Create namelist for component siac
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/components/stub_comps/siac/cime_config/buildnml
+  2026-12-07 01:02:30 esp 
+Create namelist for component sesp
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/components/stub_comps/sesp/cime_config/buildnml
+  2026-12-07 01:02:30 cpl 
+Create namelist for component drv
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/driver-mct/cime_config/buildnml
+libs from case_support_libraries ['gptl', 'mct', 'spio', 'csm_share']
+Building gptl with output to file /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958.C.JNextLandice_developer20261207_010127/bld/gptl.bldlog.261207-010222
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/share/build/buildlib.gptl
+Component gptl build complete with 2 warnings
+Building mct with output to file /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958.C.JNextLandice_developer20261207_010127/bld/mct.bldlog.261207-010222
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/share/build/buildlib.mct
+Component mct build complete with 42 warnings
+Building spio with output to file /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958.C.JNextLandice_developer20261207_010127/bld/spio.bldlog.261207-010222
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/share/build/buildlib.spio
+Building csm_share with output to file /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958.C.JNextLandice_developer20261207_010127/bld/csm_share.bldlog.261207-010222
+   Calling /gpfs/fs1/home/e3smtest/jenkins/workspace/ACME_chrysalis_landice/E3SM/share/build/buildlib.csm_share
+build_indv complete
+Building test for ERS in directory /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958.C.JNextLandice_developer20261207_010127
+WARNING: Should be running with salinity restoring on!
+         But no file available for this grid.
+
+ ---------------------------------------------------
+2026-12-07 01:17:00: MODEL_BUILD PASSED for test 'ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958'.
+Command: ./case.build --model-only
+Output: WARNING: Found difference in test SAVE_TIMING: case: False original value True
+Building case in directory /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958.C.JNextLandice_developer20261207_010127
+sharedlib_only is False
+model_only is True
+Configuring full e3sm model with output to file /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958.C.JNextLandice_developer20261207_010127/bld/e3sm.bldlog.261207-010604
+   Calling cmake directly, see top of log file for specific call
+Building e3sm model with output to file /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958.C.JNextLandice_developer20261207_010127/bld/e3sm.bldlog.261207-010604
+   Calling make, see top of log file for specific call
+Total build time: 655.864144 seconds
+MODEL BUILD HAS FINISHED SUCCESSFULLY
+build_indv complete
+Building test for ERS in directory /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958.C.JNextLandice_developer20261207_010127
+
+ ---------------------------------------------------
+2026-12-07 01:17:05: SUBMIT PASSED for test 'ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958'.
+Command: ./case.submit --skip-preview-namelist
+Output: Checking that inputdata is available as part of case submission
+Loading input file list: 'Buildconf/cpl.input_data_list'
+Loading input file list: 'Buildconf/datm.input_data_list'
+Loading input file list: 'Buildconf/mpassi.input_data_list'
+Loading input file list: 'Buildconf/drof.input_data_list'
+Loading input file list: 'Buildconf/mpaso.input_data_list'
+Loading input file list: 'Buildconf/mali.input_data_list'
+Check case OK
+Submitting job script sbatch --time 00:31:40 -p debug --account e3sm /lcrc/group/e3sm2/e3smtest/scratch/chrys/J/ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958.C.JNextLandice_developer20261207_010127/.case.test --skip-preview-namelist
+Submitted job id is 1342354
+Submitted job case.test with id 1342354
+submit_jobs case.build
+Submit job case.test
+
+ ---------------------------------------------------
+2026-12-07 02:32:05: Copying hist files to suffix 'base'
+  Copying hist files for model 'cpl'
+    Copying '/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958.C.JNextLandice_developer20261207_010127/run/ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958.C.JNextLandice_developer20261207_010127.cpl.hi.0001-01-06-00000.nc' to '/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958.C.JNextLandice_developer20261207_010127/run/ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958.C.JNextLandice_developer20261207_010127.cpl.hi.0001-01-06-00000.nc.base'
+
+ ---------------------------------------------------
+2026-12-07 02:32:39: Copying hist files to suffix 'rest'
+  Copying hist files for model 'cpl'
+    Copying '/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958.C.JNextLandice_developer20261207_010127/run/ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958.C.JNextLandice_developer20261207_010127.cpl.hi.0001-01-06-00000.nc' to '/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958.C.JNextLandice_developer20261207_010127/run/ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958.C.JNextLandice_developer20261207_010127.cpl.hi.0001-01-06-00000.nc.rest'
+
+ ---------------------------------------------------
+2026-12-07 02:32:46: Comparing hists for case 'ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958.C.JNextLandice_developer20261207_010127' dir1='/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958.C.JNextLandice_developer20261207_010127/run', suffix1='base',  dir2='/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958.C.JNextLandice_developer20261207_010127/run' suffix2='rest'
+  comparing model 'datm'
+    no hist files found for model datm
+  comparing model 'slnd'
+    no hist files found for model slnd
+  comparing model 'drof'
+    no hist files found for model drof
+  comparing model 'mali'
+    no hist files found for model mali
+  comparing model 'swav'
+    no hist files found for model swav
+  comparing model 'siac'
+    no hist files found for model siac
+  comparing model 'sesp'
+    no hist files found for model sesp
+  comparing model 'cpl'
+    ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958.C.JNextLandice_developer20261207_010127.cpl.hi.0001-01-06-00000.nc.base matched ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958.C.JNextLandice_developer20261207_010127.cpl.hi.0001-01-06-00000.nc.rest
+PASS
+ ---------------------------------------------------
+2026-12-07 02:32:46: compared suffixes suffix1 'base' suffix2 'rest'
+
+tail -n20 /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958.C.JNextLandice_developer20261207_010127/run/ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958.C.JNextLandice_developer20261207_010127.cpl.hi.0001-01-06-00000.nc.base.cprnc.out
+
+               98341   0.000000000000000E+00   0.000000000000000E+00
+               98341   0.000000000000000E+00   0.000000000000000E+00
+               98341  (     1,     1,     1) (     1,     1,     1)
+          avg abs field values:    0.000000000000000E+00
+                                   0.000000000000000E+00
+************************************************************************************************************************************
+  
+SUMMARY of cprnc:
+ A total number of    593 fields were compared
+          of which      0 had non-zero differences
+               and      0 had differences in fill patterns
+               and      0 had different dimension sizes
+               and      0 had different data types
+ A total number of      0 fields could not be analyzed
+ A total number of      0 time-varying fields on file 1 were not found on file 2.
+ A total number of      0 time-constant fields on file 1 were not found on file 2.
+ A total number of      0 time-varying fields on file 2 were not found on file 1.
+ A total number of      0 time-constant fields on file 2 were not found on file 1.
+  diff_test: the two files seem to be IDENTICAL 
+  
+
+ ---------------------------------------------------
+2026-12-07 02:32:53: tail -n20 /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958.C.JNextLandice_developer20261207_010127/run/ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958.C.JNextLandice_developer20261207_010127.cpl.hi.0001-01-06-00000.nc.cprnc.out
+
+               98341   0.000000000000000E+00   0.000000000000000E+00
+               98341   0.000000000000000E+00   0.000000000000000E+00
+               98341  (     1,     1,     1) (     1,     1,     1)
+          avg abs field values:    0.000000000000000E+00
+                                   0.000000000000000E+00
+************************************************************************************************************************************
+  
+SUMMARY of cprnc:
+ A total number of    593 fields were compared
+          of which      0 had non-zero differences
+               and      0 had differences in fill patterns
+               and      0 had different dimension sizes
+               and      0 had different data types
+ A total number of      0 fields could not be analyzed
+ A total number of      0 time-varying fields on file 1 were not found on file 2.
+ A total number of      0 time-constant fields on file 1 were not found on file 2.
+ A total number of      0 time-varying fields on file 2 were not found on file 1.
+ A total number of      0 time-constant fields on file 2 were not found on file 1.
+  diff_test: the two files seem to be IDENTICAL 
+  
+
+ ---------------------------------------------------
+2026-12-07 02:32:53: tail -n20 /lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958.C.JNextLandice_developer20261207_010127/run/ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958.C.JNextLandice_developer20261207_010127.mali.hist.am.regionalStats.0001-01-01.nc.cprnc.out
+
+                  16   0.000000000000000E+00   0.000000000000000E+00
+                  16   0.000000000000000E+00   0.000000000000000E+00
+                  16  (     1,     1) (     1,     1)
+          avg abs field values:    0.000000000000000E+00
+                                   0.000000000000000E+00
+************************************************************************************************************************************
+  
+SUMMARY of cprnc:
+ A total number of     81 fields were compared
+          of which      0 had non-zero differences
+               and      0 had differences in fill patterns
+               and      0 had different dimension sizes
+               and      0 had different data types
+ A total number of      3 fields could not be analyzed
+ A total number of      0 time-varying fields on file 1 were not found on file 2.
+ A total number of      0 time-constant fields on file 1 were not found on file 2.
+ A total number of      0 time-varying fields on file 2 were not found on file 1.
+ A total number of      0 time-constant fields on file 2 were not found on file 1.
+  diff_test: the two files seem to be IDENTICAL 
+  
+
+ ---------------------------------------------------
+2026-12-07 02:32:53: Comparing hists for case 'ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958.C.JNextLandice_developer20261207_010127' dir1='/lcrc/group/e3sm2/e3smtest/scratch/chrys/ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958.C.JNextLandice_developer20261207_010127/run', suffix1='',  dir2='/lcrc/group/e3sm/baselines/chrys/gnu/master/ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958' suffix2=''
+  comparing model 'datm'
+    no hist files found for model datm
+  comparing model 'slnd'
+    no hist files found for model slnd
+  comparing model 'drof'
+    no hist files found for model drof
+  comparing model 'mali'
+    ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958.C.JNextLandice_developer20261207_010127.mali.hist.am.regionalStats.0001-01-01.nc matched mali.hist.am.regionalStats.0001-01-01.nc
+  comparing model 'swav'
+    no hist files found for model swav
+  comparing model 'siac'
+    no hist files found for model siac
+  comparing model 'sesp'
+    no hist files found for model sesp
+  comparing model 'cpl'
+    ERS_Ld5.TL319_oQU240wLI_ais8to30.MPAS_FOLISIO_JRA1p5.chrysalis_gnu.mpaso-jra_1958.C.JNextLandice_developer20261207_010127.cpl.hi.0001-01-06-00000.nc matched cpl.hi.0001-01-06-00000.nc
+PASS
+  Most recent bless: sha:b6f26158f8099261b7513a56c89099655f8a6ea9 date:2026-12-03_11:10:52
+
+
+============ BASELINE COMPARE SYNOPSIS =============
+master: 
+====================================================
+
+ ---------------------------------------------------
+2026-12-07 02:32:53: Found 2 memory usage samples, need atleast 4
+ ---------------------------------------------------
+2026-12-07 02:32:53: Could not compare throughput to baseline, as baseline had no value.
+ ---------------------------------------------------
+2026-12-07 02:32:53: insufficient data for memleak test
+ ---------------------------------------------------

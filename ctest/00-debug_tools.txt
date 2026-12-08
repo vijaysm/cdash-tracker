@@ -1,0 +1,103 @@
+{"testname": "debug_tools", "site": "ghci-gnu", "buildName": "scream_unit_tests_full_sp_debug", "status": "Failed", "details": "Completed (Failed)\n", "testDetailsLink": "tests/633378544", "buildSummaryLink": "builds/4732918", "time": 5.14, "procTime": null, "gql": null}
+
+HAS RESOURCE SPECS
+RUN: OMP_PLACES=threads taskset -c 115 ./debug_tools --use-colour no
+FROM: /home/runner/_work/E3SM/E3SM/components/eamxx/ctest-build/ghci-gnu/full_sp_debug/externals/ekat/tests/core
+Calling initialize_kokkos
+ Default Execution Space name: OpenMP
+ #host threads: 1
+ active avx set: 
+ compiler id: GCC
+ current FPE: mask=0, NONE
+
+Starting catch session on rank 0 out of 1
+*) testing default fpes...
+ tests mask: 0
+   has FE_DIVBYZERO: 0
+   has FE_INVALID:   0
+   has FE_OVERFLOW:  0
+inf
+-nan
+inf
+*) testing user-enabled fpes...
+ tests mask: 4
+   has FE_DIVBYZERO: 1
+   has FE_INVALID:   0
+   has FE_OVERFLOW:  0
+  - 1/0 threw.
+6.90647e-310
+-nan
+inf
+*) testing user-disabled fpes...
+ tests mask: 57
+   has FE_DIVBYZERO: 0
+   has FE_INVALID:   1
+   has FE_OVERFLOW:  1
+  - 0/0 threw.
+terminate called after throwing an instance of 'std::runtime_error'
+  what():  FPE Intercepted
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+debug_tools is a Catch v2.13.8 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+fpes
+  user-disabled-fpes
+-------------------------------------------------------------------------------
+/home/runner/_work/E3SM/E3SM/externals/ekat/tests/core/debug_tools_tests.cpp:176
+...............................................................................
+
+/home/runner/_work/E3SM/E3SM/externals/ekat/tests/core/debug_tools_tests.cpp:176: FAILED:
+  {Unknown expression after the reported line}
+due to a fatal error condition:
+  SIGABRT - Abort (abnormal termination) signal
+
+===============================================================================
+test cases:  1 |  0 passed | 1 failed
+assertions: 15 | 14 passed | 1 failed
+
+[d4f7c5a3c407:12660] *** Process received signal ***
+[d4f7c5a3c407:12660] Signal: Aborted (6)
+[d4f7c5a3c407:12660] Signal code:  (-6)
+[d4f7c5a3c407:12660] [ 0] /lib64/libc.so.6(+0x3fb30)[0x7f230d5bab30]
+[d4f7c5a3c407:12660] [ 1] /lib64/libc.so.6(+0x8d34c)[0x7f230d60834c]
+[d4f7c5a3c407:12660] [ 2] /lib64/libc.so.6(raise+0x16)[0x7f230d5baa86]
+[d4f7c5a3c407:12660] [ 3] /lib64/libc.so.6(abort+0xd3)[0x7f230d5a4873]
+[d4f7c5a3c407:12660] [ 4] /lib64/libstdc++.so.6(+0xa1b01)[0x7f230d921b01]
+[d4f7c5a3c407:12660] [ 5] /lib64/libstdc++.so.6(+0xad4fc)[0x7f230d92d4fc]
+[d4f7c5a3c407:12660] [ 6] /lib64/libstdc++.so.6(+0xac4c9)[0x7f230d92c4c9]
+[d4f7c5a3c407:12660] [ 7] /lib64/libstdc++.so.6(__gxx_personality_v0+0x9a)[0x7f230d92cc4a]
+[d4f7c5a3c407:12660] [ 8] /lib64/libgcc_s.so.1(+0x11e24)[0x7f230d797e24]
+[d4f7c5a3c407:12660] [ 9] /lib64/libgcc_s.so.1(_Unwind_RaiseException+0x311)[0x7f230d7984a1]
+[d4f7c5a3c407:12660] [10] /lib64/libstdc++.so.6(__cxa_throw+0x3c)[0x7f230d92d7bc]
+[d4f7c5a3c407:12660] [11] ./debug_tools[0x409147]
+[d4f7c5a3c407:12660] [12] /lib64/libc.so.6(+0x3fb30)[0x7f230d5bab30]
+[d4f7c5a3c407:12660] [13] /lib64/libm.so.6(+0x1218c)[0x7f230d7b518c]
+[d4f7c5a3c407:12660] [14] ./debug_tools[0x409171]
+[d4f7c5a3c407:12660] [15] ./debug_tools[0x409433]
+[d4f7c5a3c407:12660] [16] ./debug_tools[0x40bfd3]
+[d4f7c5a3c407:12660] [17] ./debug_tools[0x40d515]
+[d4f7c5a3c407:12660] [18] ./debug_tools[0x411024]
+[d4f7c5a3c407:12660] [19] ./debug_tools[0x411050]
+[d4f7c5a3c407:12660] [20] ./debug_tools[0x41ba58]
+[d4f7c5a3c407:12660] [21] ./debug_tools[0x423739]
+[d4f7c5a3c407:12660] [22] ./debug_tools[0x42396a]
+[d4f7c5a3c407:12660] [23] ./debug_tools[0x425164]
+[d4f7c5a3c407:12660] [24] ./debug_tools[0x42525e]
+[d4f7c5a3c407:12660] [25] ./debug_tools[0x42901d]
+[d4f7c5a3c407:12660] [26] /lib64/libc.so.6(+0x2a610)[0x7f230d5a5610]
+[d4f7c5a3c407:12660] [27] /lib64/libc.so.6(__libc_start_main+0x80)[0x7f230d5a56c0]
+[d4f7c5a3c407:12660] [28] ./debug_tools[0x408e05]
+[d4f7c5a3c407:12660] *** End of error message ***
+--------------------------------------------------------------------------
+Primary job  terminated normally, but 1 process returned
+a non-zero exit code. Per user-direction, the job has been aborted.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+mpirun detected that one or more processes exited with non-zero status, thus causing
+the job to be terminated. The first process to do so was:
+
+  Process name: [[43022,1],0]
+  Exit code:    1
+--------------------------------------------------------------------------
