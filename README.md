@@ -168,6 +168,8 @@ patterns (also as `patterns.json`).  A pattern is the first real error of a
 digest with paths, addresses, ranks, job ids and times removed, plus the top
 stack frame that is not abort machinery, so one error on several machines,
 compilers or days is one row, with the causes and changes it was attributed to.
+`history.html` is the record of every failure across reports (see "Failure
+history").
 Every page links each test name to its CDash page (opening in a new tab).
 
 Each page also has a **Re-run analysis** button (when the tracker is run with
@@ -239,6 +241,85 @@ today's DIFFs; how DIFFs that are gone went away (blessed, reverted, or
 neither); new DIFFs with no merged change; builds that stopped reporting; tests
 not completed; coverage against the profile's target.  Every failure carries its
 streak of consecutive failing reports and how often it failed in the last seven.
+
+## Which builds count for a day
+
+CDash's "Latest" build groups carry every build's last submission forward, so a
+day's index lists builds that did not run that day (on E3SM, up to a month old).
+The tracker compares each build's start time with the testing day's window
+(from the index): a build that ran today is *fresh*; any other is shown as the
+last known state, marked "build last ran <day>", and never produces a "new" or
+"fixed" verdict or an entry in the history.  A build that reported fewer than
+half its usual number of tests, or whose failed-test list could not be read, is
+*partial*: a test absent from it is unknown, not a pass.  One build is kept per
+site and build name when CDash lists it under two groups.
+
+## Incidents
+
+A cause group answers "why and who"; the *Incidents* tab answers "what is broken
+where": one row per machine and error, however many builds, tests and cause
+groups it touches.  The error is the normalized signature of the log digest.  A
+compiler killed for lack of memory is one incident whichever library it was
+building; one full disk is one incident for every input file that could not be
+fetched; baseline differences that started on one day on one machine are one
+incident.
+
+In a run log, the first error decides the class.  MPI network errors on other
+ranks after an abort, a time limit after a crash, and a launcher killing the
+remaining ranks are noted as what followed, not as the failure.
+
+## Failure history
+
+`reports/ledger.json` (on the `data` branch) keeps one record per failing test
+on one build across all reports: opened, last seen, closed and how (baselines
+blessed, change reverted, passes again, build stopped running), and each earlier
+episode.  `history.html` shows open failures per day, their ages, time to close
+by kind, failures that came back within a week of closing, and intermittent
+tests (three or more episodes in 30 days).  In the daily report a failure older
+than the 8-day window shows its real age, and "came back" and "intermittent"
+chips come from the record.
+
+The ledger is a pure function of the reports, applied in date order.
+Re-running the latest day starts from the state before it; a report for an older
+day does not change it; `--rebuild-ledger` replays every report in `--out`.
+
+For a test that already differs from its baseline, the ledger also keeps how it
+differs (fields differing, largest normalized RMS).  When that changes against
+the same baselines, the report says the answers changed again and lists the
+changes merged since the reference build: a second change hidden behind the
+first.
+
+## Several answer-changing changes at once
+
+Answers that differ after several changes declared answer-changing cannot be
+divided between them from one comparison.  The declared changes in the onset
+range that edit the differing component are therefore named *together*, not
+ranked into one culprit.  A single declared change is named even when
+undeclared changes score as high, at lower confidence.  A baseline difference
+on one build is never argued against by another build's history, because each
+build has its own baselines and bless time.
+
+## Standalone (ctest) suites
+
+Tests run directly by ctest (EAMxx's `scream_unit_tests_*` builds on E3SM) say
+only "Failed" on CDash, and CDash records no revision for those builds.
+`ctest.py` reads the test's output instead:
+
+* a file comparison (cprnc): the fields that differ, and from cprnc's attribute
+  lines the revision that was tested and the revision and date of the baseline
+  file, so the range of changes starts at the baseline commit;
+* a unit-test report (Catch2, GoogleTest): the failing assertion with file and
+  line, the exception message, a missing baseline, and the directory of the
+  code under test (a change that edits it is evidence);
+* a crash: uncaught exception, fatal signal.
+
+Two profile keys under `[project]` cover revisions: `shared_checkout_pattern`
+(builds of a site whose names share its first group are configurations of one
+checkout and ran the same revision) and `ci_build_pattern` (builds that check
+out the branch head when they start; with no revision anywhere, it is read
+from the commit graph at the build's start time, and the failure says so).  A
+test with no baseline yet is its own cause: "generate baselines", with the
+change that added the test.
 
 ## Scoped profiles
 
