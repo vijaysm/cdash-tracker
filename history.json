@@ -1,9 +1,9 @@
 {
  "project": "E3SM",
- "day": "2026-12-07",
+ "day": "2026-12-09",
  "since": "2026-11-26",
  "first_record": "2026-11-26",
- "n_closed": 156,
+ "n_closed": 41,
  "series": [
   {
    "day": "2026-11-26",
@@ -76,24 +76,36 @@
    "open": 385,
    "opened": 27,
    "closed": 33
+  },
+  {
+   "day": "2026-12-08",
+   "open": 677,
+   "opened": 292,
+   "closed": 0
+  },
+  {
+   "day": "2026-12-09",
+   "open": 677,
+   "opened": 0,
+   "closed": 0
   }
  ],
  "ages": [
   {
    "label": "1 day",
-   "n": 27
+   "n": 0
   },
   {
    "label": "2-3 days",
-   "n": 159
+   "n": 319
   },
   {
    "label": "4-7 days",
-   "n": 148
+   "n": 306
   },
   {
    "label": "8-14 days",
-   "n": 51
+   "n": 52
   },
   {
    "label": "15-30 days",
@@ -105,28 +117,28 @@
   }
  ],
  "stats": {
-  "open": 385,
+  "open": 677,
   "median_age": 4,
-  "oldest": 12,
+  "oldest": 14,
   "unknown_start": 39,
-  "closed": 156,
-  "median_fix": 2,
+  "closed": 41,
+  "median_fix": 1,
   "fix_by_kind": {
    "build": {
-    "n": 11,
-    "median": 4
+    "n": 8,
+    "median": 8.0
    },
    "diff": {
-    "n": 104,
-    "median": 2.0
+    "n": 8,
+    "median": 1.0
    },
    "run": {
-    "n": 3,
-    "median": 2
+    "n": 2,
+    "median": 1.5
    },
    "timeout": {
-    "n": 5,
-    "median": 1
+    "n": 3,
+    "median": 2
    },
    "unknown": {
     "n": 6,
@@ -134,12 +146,12 @@
    }
   },
   "how": {
-   "blessed": 42,
-   "passes": 83,
-   "unexplained": 31
+   "blessed": 6,
+   "passes": 34,
+   "unexplained": 1
   }
  },
- "generated": "2026-12-08T07:04:49+00:00",
+ "generated": "2026-12-09T01:14:34+00:00",
  "changes": {
   "#9208": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9208",
@@ -160,11 +172,6 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9271",
    "author": "bartgol",
    "title": "Homme: stop using EKAT's SetCudaFlags macro"
-  },
-  "#9274": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9274",
-   "author": "jgfouca",
-   "title": "Mappy: add metis support"
   },
   "#8799": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/8799",
@@ -211,35 +218,65 @@
    "author": "whannah1",
    "title": "Update F2010xx-BETA compset and add BETA test suite"
   },
-  "#9210": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9210",
-   "author": "mperego",
-   "title": "Update Albany and Trilinos on pm-cpu and chrysalis"
-  },
   "#9100": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9100",
    "author": "bartgol",
    "title": "EAMxx: merge the pressure and height interpolation diagnostics"
   },
-  "#9256": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9256",
+  "#9018": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9018",
+   "author": "whannah1",
+   "title": "Support non-integer physics time step seconds via eamxx subcycling"
+  },
+  "#9307": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9307",
+   "author": "ndkeen",
+   "title": "For pm-cpu, re-enable NTEST_PARALLEL_JOBS and set as 2"
+  },
+  "#8887": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/8887",
+   "author": "xylar",
+   "title": "Couple ice-shelf melt between MPAS-Ocean and MALI"
+  },
+  "#9222": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9222",
+   "author": "grnydawn",
+   "title": "Apply the machine's compiler flags to Omega in coupled builds"
+  },
+  "#9280": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9280",
    "author": "odiazib",
-   "title": "EAMxx: update mam4xx submodule to address issues in computing dz within convproc logic"
+   "title": "EAMxx: update mam4xx"
+  },
+  "#9299": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9299",
+   "author": "mt5555",
+   "title": "Limit HOMME limiter warnings and shorten regression test"
+  },
+  "#9287": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9287",
+   "author": "bartgol",
+   "title": "Error out if Kokkos is compiled as a cmake language"
   },
   "#9177": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9177",
    "author": "tcclevenger",
    "title": "Update EKAT, changes from Legacy to MDSpan view impl in EAMxx"
   },
+  "#9077": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9077",
+   "author": "ndkeen",
+   "title": "Add build option HOMMEXX_ENABLE_CAAR_OPT for HOMMEXX theta-l CAAR kernel optimization"
+  },
   "#9149": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9149",
    "author": "mperego",
    "title": "Update MALI with MALI-Dev/develop through 2026-11-06"
   },
-  "#9077": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9077",
-   "author": "ndkeen",
-   "title": "Add build option HOMMEXX_ENABLE_CAAR_OPT for HOMMEXX theta-l CAAR kernel optimization"
+  "#9017": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9017",
+   "author": "mahf708",
+   "title": "EAMxx: AeroCom cloud-top weights; sample any field at cloud top as a weighted sum"
   }
  },
  "rerun_url": "https://github.com/vijaysm/cdash-tracker/actions/workflows/daily.yml",
