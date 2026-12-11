@@ -1,9 +1,9 @@
 {
  "project": "E3SM",
- "day": "2026-12-10",
+ "day": "2026-12-11",
  "since": "2026-11-26",
  "first_record": "2026-11-26",
- "n_closed": 40,
+ "n_closed": 34,
  "series": [
   {
    "day": "2026-11-26",
@@ -91,9 +91,15 @@
   },
   {
    "day": "2026-12-10",
-   "open": 686,
-   "opened": 0,
+   "open": 883,
+   "opened": 197,
    "closed": 2
+  },
+  {
+   "day": "2026-12-11",
+   "open": 883,
+   "opened": 0,
+   "closed": 0
   }
  ],
  "ages": [
@@ -103,19 +109,19 @@
   },
   {
    "label": "2-3 days",
-   "n": 303
+   "n": 208
   },
   {
    "label": "4-7 days",
-   "n": 305
+   "n": 476
   },
   {
    "label": "8-14 days",
-   "n": 42
+   "n": 151
   },
   {
    "label": "15-30 days",
-   "n": 36
+   "n": 48
   },
   {
    "label": "over 30 days",
@@ -123,46 +129,116 @@
   }
  ],
  "stats": {
-  "open": 686,
-  "median_age": 5.0,
-  "oldest": 15,
+  "open": 883,
+  "median_age": 4,
+  "oldest": 16,
   "unknown_start": 39,
-  "closed": 40,
-  "median_fix": 1.5,
+  "closed": 34,
+  "median_fix": 1,
   "fix_by_kind": {
    "build": {
-    "n": 8,
-    "median": 8.0
+    "n": 7,
+    "median": 8
    },
    "diff": {
-    "n": 8,
+    "n": 6,
     "median": 1.0
    },
    "run": {
-    "n": 2,
-    "median": 1.5
+    "n": 1,
+    "median": 1
    },
    "timeout": {
     "n": 2,
     "median": 2.5
    },
    "unknown": {
-    "n": 6,
-    "median": 1.0
+    "n": 5,
+    "median": 1
    }
   },
   "how": {
    "blessed": 4,
-   "passes": 33,
-   "unexplained": 3
+   "passes": 29,
+   "unexplained": 1
   }
  },
- "generated": "2026-12-10T05:33:00+00:00",
+ "generated": "2026-12-11T03:53:33+00:00",
  "changes": {
-  "#9271": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9271",
+  "#9199": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9199",
+   "author": "mt5555",
+   "title": "Rebuild theta in layers raised by the HOMME dp3d limiter"
+  },
+  "#9275": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9275",
+   "author": "mperego",
+   "title": "Update MALI: FE-grid pruning, calving and restart fixes"
+  },
+  "#9321": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9321",
+   "author": "andrewdnolan",
+   "title": "Fix floating point exception raised by `atan2`"
+  },
+  "#8794": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/8794",
+   "author": "bishtgautam",
+   "title": "Updates ELM to use PhysicalConstantsDictionary and removes hard-coded values"
+  },
+  "#9110": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9110",
    "author": "bartgol",
-   "title": "Homme: stop using EKAT's SetCudaFlags macro"
+   "title": "EAMxx: let a valid mask be a broadcast of a smaller mask, and use it in COSP"
+  },
+  "#9254": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9254",
+   "author": "bartgol",
+   "title": "EAMxx: improve output CF compliance"
+  },
+  "#9307": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9307",
+   "author": "ndkeen",
+   "title": "For pm-cpu, re-enable NTEST_PARALLEL_JOBS and set as 2"
+  },
+  "#8887": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/8887",
+   "author": "xylar",
+   "title": "Couple ice-shelf melt between MPAS-Ocean and MALI"
+  },
+  "#9222": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9222",
+   "author": "grnydawn",
+   "title": "Apply the machine's compiler flags to Omega in coupled builds"
+  },
+  "#9280": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9280",
+   "author": "odiazib",
+   "title": "EAMxx: update mam4xx"
+  },
+  "#9299": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9299",
+   "author": "mt5555",
+   "title": "Limit HOMME limiter warnings and shorten regression test"
+  },
+  "#9269": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9269",
+   "author": "ndkeen",
+   "title": "Fix Homme build and standalone test failures with NVIDIA compilers"
+  },
+  "#9287": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9287",
+   "author": "bartgol",
+   "title": "Error out if Kokkos is compiled as a cmake language"
+  },
+  "#8814": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/8814",
+   "author": "whannah1",
+   "title": "EAMxx: add rayleigh_friction physics process"
+  },
+  "#8047": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/8047",
+   "author": "cbegeman",
+   "title": "Modify land ice melt equations"
   },
   "#9230": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9230",
@@ -173,6 +249,11 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9262",
    "author": "bartgol",
    "title": "Homme: fix cuda crash with internal diagnostics by using rank N-1 MDRangePolicy in hash reductions"
+  },
+  "#9251": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9251",
+   "author": "odiazib",
+   "title": "EAMxx: convective transport options"
   },
   "#9106": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9106",
@@ -194,70 +275,10 @@
    "author": "xylar",
    "title": "v4 Use shared physical constants in MPAS-Ocean"
   },
-  "#8799": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/8799",
-   "author": "odiazib",
-   "title": "EAMxx: Correct overwriting of constituent_fluxes"
-  },
-  "#8814": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/8814",
-   "author": "whannah1",
-   "title": "EAMxx: add rayleigh_friction physics process"
-  },
-  "#9251": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9251",
-   "author": "odiazib",
-   "title": "EAMxx: convective transport options"
-  },
-  "#8047": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/8047",
-   "author": "cbegeman",
-   "title": "Modify land ice melt equations"
-  },
-  "#9110": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9110",
+  "#9271": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9271",
    "author": "bartgol",
-   "title": "EAMxx: let a valid mask be a broadcast of a smaller mask, and use it in COSP"
-  },
-  "#9254": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9254",
-   "author": "bartgol",
-   "title": "EAMxx: improve output CF compliance"
-  },
-  "#9269": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9269",
-   "author": "ndkeen",
-   "title": "Fix Homme build and standalone test failures with NVIDIA compilers"
-  },
-  "#9280": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9280",
-   "author": "odiazib",
-   "title": "EAMxx: update mam4xx"
-  },
-  "#9307": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9307",
-   "author": "ndkeen",
-   "title": "For pm-cpu, re-enable NTEST_PARALLEL_JOBS and set as 2"
-  },
-  "#8887": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/8887",
-   "author": "xylar",
-   "title": "Couple ice-shelf melt between MPAS-Ocean and MALI"
-  },
-  "#9222": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9222",
-   "author": "grnydawn",
-   "title": "Apply the machine's compiler flags to Omega in coupled builds"
-  },
-  "#9299": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9299",
-   "author": "mt5555",
-   "title": "Limit HOMME limiter warnings and shorten regression test"
-  },
-  "#9287": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9287",
-   "author": "bartgol",
-   "title": "Error out if Kokkos is compiled as a cmake language"
+   "title": "Homme: stop using EKAT's SetCudaFlags macro"
   },
   "#9143": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9143",
@@ -273,6 +294,11 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9149",
    "author": "mperego",
    "title": "Update MALI with MALI-Dev/develop through 2026-11-06"
+  },
+  "#8799": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/8799",
+   "author": "odiazib",
+   "title": "EAMxx: Correct overwriting of constituent_fluxes"
   }
  },
  "rerun_url": "https://github.com/vijaysm/cdash-tracker/actions/workflows/daily.yml",
