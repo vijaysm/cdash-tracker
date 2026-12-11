@@ -27,19 +27,19 @@
     "2026-12-08": 81,
     "2026-12-09": 126,
     "2026-12-10": 22,
-    "2026-12-11": 241
+    "2026-12-11": 243
    },
    "days_seen": 9,
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-11",
    "in_latest": true,
    "new": false,
-   "occurrences": 897,
+   "occurrences": 899,
    "n_tests": 389,
    "n_builds": 16,
    "sites": {
-    "chrysalis": 374,
-    "pm-cpu": 250,
+    "chrysalis": 378,
+    "pm-cpu": 248,
     "pm-gpu": 190,
     "mappy": 83
    },
@@ -47,16 +47,58 @@
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_mam4xx_lowres_debug_master_intel",
+     "test": "SMS_D_Ln5.ne30pg2_oECv3.F2010-EAMxx-MAM4xx.chrysalis_intel.eamxx-mam4xx-remap_emiss_ne4_ne30--eamxx-L72",
+     "last": "2026-12-11",
+     "url": "https://my.cdash.org/tests/642579457"
+    },
+    {
+     "site": "chrysalis",
+     "build": "e3sm_eamxx_mam4xx_lowres_debug_master_intel",
      "test": "SMS_D_Ln5.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.chrysalis_intel.eamxx-L72",
      "last": "2026-12-11",
-     "url": "https://my.cdash.org/tests/640112536"
+     "url": "https://my.cdash.org/tests/642579458"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_mam4xx_lowres_debug_master_intel",
      "test": "SMS_D_Ln5.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.chrysalis_intel.eamxx-mam4xx-aci--eamxx-L72",
      "last": "2026-12-11",
-     "url": "https://my.cdash.org/tests/640112537"
+     "url": "https://my.cdash.org/tests/642579459"
+    },
+    {
+     "site": "chrysalis",
+     "build": "e3sm_eamxx_mam4xx_lowres_debug_master_intel",
+     "test": "SMS_D_Ln5.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.chrysalis_intel.eamxx-mam4xx-aero_microphysics--eamxx-L72",
+     "last": "2026-12-11",
+     "url": "https://my.cdash.org/tests/642579460"
+    },
+    {
+     "site": "chrysalis",
+     "build": "e3sm_eamxx_mam4xx_lowres_debug_master_intel",
+     "test": "SMS_D_Ln5.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.chrysalis_intel.eamxx-mam4xx-constituent_fluxes--eamxx-L72",
+     "last": "2026-12-11",
+     "url": "https://my.cdash.org/tests/642579461"
+    },
+    {
+     "site": "chrysalis",
+     "build": "e3sm_eamxx_mam4xx_lowres_debug_master_intel",
+     "test": "SMS_D_Ln5.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.chrysalis_intel.eamxx-mam4xx-drydep--eamxx-L72",
+     "last": "2026-12-11",
+     "url": "https://my.cdash.org/tests/642579462"
+    },
+    {
+     "site": "chrysalis",
+     "build": "e3sm_eamxx_mam4xx_lowres_debug_master_intel",
+     "test": "SMS_D_Ln5.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.chrysalis_intel.eamxx-mam4xx-optics--eamxx-L72",
+     "last": "2026-12-11",
+     "url": "https://my.cdash.org/tests/642579463"
+    },
+    {
+     "site": "chrysalis",
+     "build": "e3sm_eamxx_mam4xx_lowres_debug_master_intel",
+     "test": "SMS_D_Ln5.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.chrysalis_intel.eamxx-mam4xx-wetscav--eamxx-L72",
+     "last": "2026-12-11",
+     "url": "https://my.cdash.org/tests/642579464"
     },
     {
      "site": "chrysalis",
@@ -421,52 +463,10 @@
      "test": "ERS_Ld3.ne4pg2_oQU480.F2010.chrysalis_intel.eam-thetahy_sl_pg2_ftype0",
      "last": "2026-12-11",
      "url": "https://my.cdash.org/tests/640457336"
-    },
-    {
-     "site": "chrysalis",
-     "build": "e3sm_integration_next_intel",
-     "test": "ERS_Ld5.ne4pg2_oQU480.F2010.chrysalis_intel.eam-rrtmgp",
-     "last": "2026-12-11",
-     "url": "https://my.cdash.org/tests/640457347"
-    },
-    {
-     "site": "chrysalis",
-     "build": "e3sm_integration_next_intel",
-     "test": "ERS_Ld5.ne4pg2_oQU480.F2010.chrysalis_intel.eam-rrtmgpxx",
-     "last": "2026-12-11",
-     "url": "https://my.cdash.org/tests/640457349"
-    },
-    {
-     "site": "chrysalis",
-     "build": "e3sm_integration_next_intel",
-     "test": "ERS_Ld5.ne4pg2_oQU480.F2010xx-ZM.chrysalis_intel",
-     "last": "2026-12-11",
-     "url": "https://my.cdash.org/tests/640457352"
-    },
-    {
-     "site": "chrysalis",
-     "build": "e3sm_integration_next_intel",
-     "test": "ERS_Vmct.hcru_hcru.IELM.chrysalis_intel.elm-multi_inst",
-     "last": "2026-12-11",
-     "url": "https://my.cdash.org/tests/640457359"
-    },
-    {
-     "site": "chrysalis",
-     "build": "e3sm_integration_next_intel",
-     "test": "ERS_Vmct.ne30pg2_f09_oEC60to30v3.SSP245_ZATM_BGC.chrysalis_intel",
-     "last": "2026-12-11",
-     "url": "https://my.cdash.org/tests/640457361"
-    },
-    {
-     "site": "chrysalis",
-     "build": "e3sm_integration_next_intel",
-     "test": "ERS_Vmct_Ld3.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-nlmaps",
-     "last": "2026-12-11",
-     "url": "https://my.cdash.org/tests/640457364"
     }
    ],
    "causes": {
-    "expected": 804,
+    "expected": 806,
     "preexisting": 53,
     "suspected": 27,
     "unknown": 5,
@@ -475,7 +475,7 @@
     "noref": 1
    },
    "named": {
-    "#8794": 207,
+    "#8794": 210,
     "#8814": 168,
     "#9208": 158,
     "#9106": 111,
@@ -488,7 +488,7 @@
     "#8814": 27,
     "#9177": 22
    },
-   "labelled": 707,
+   "labelled": 709,
    "example": "failed phase: BASELINE COMPARE; class: baseline-diff\nbaseline mismatch in: cpl",
    "example_of": "2026-12-11 pm-gpu :: REP_Ln5.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.pm-gpu_gnugpu.eamxx-mam4xx-compute_mam4xx_diags--eamxx-L72"
   },
@@ -1795,20 +1795,20 @@
     "2026-12-08": 4,
     "2026-12-09": 3,
     "2026-12-10": 2,
-    "2026-12-11": 7
+    "2026-12-11": 6
    },
    "days_seen": 8,
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-11",
    "in_latest": true,
    "new": false,
-   "occurrences": 26,
-   "n_tests": 9,
-   "n_builds": 9,
+   "occurrences": 25,
+   "n_tests": 8,
+   "n_builds": 8,
    "sites": {
     "pm-gpu": 11,
     "chrysalis": 8,
-    "pm-cpu": 6,
+    "pm-cpu": 5,
     "mappy": 1
    },
    "tests": [
@@ -1824,7 +1824,7 @@
      "build": "e3sm_prod_next_intel",
      "test": "SMS_Lh4.ne30pg2_ne30pg2.F2010-SCREAMv1.chrysalis_intel.eamxx-output-prod",
      "last": "2026-12-11",
-     "url": "https://my.cdash.org/tests/639866713"
+     "url": "https://my.cdash.org/tests/642453274"
     },
     {
      "site": "mappy",
@@ -1846,13 +1846,6 @@
      "test": "ERS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_gnu.eamxx-output-prod",
      "last": "2026-12-11",
      "url": "https://my.cdash.org/tests/640868012"
-    },
-    {
-     "site": "pm-cpu",
-     "build": "e3sm_prod_next_intel",
-     "test": "SMS_Lh4.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-cpu_intel.eamxx-output-prod",
-     "last": "2026-12-11",
-     "url": "https://my.cdash.org/tests/640220858"
     },
     {
      "site": "pm-gpu",
@@ -1877,7 +1870,7 @@
     }
    ],
    "causes": {
-    "expected": 17,
+    "expected": 16,
     "preexisting": 7,
     "noref": 1,
     "suspected": 1
@@ -1887,7 +1880,7 @@
     "#9106": 4,
     "#8870": 4,
     "#8799": 4,
-    "#8794": 4
+    "#9199": 3
    },
    "candidates": {
     "#9106": 3,
@@ -1895,7 +1888,7 @@
     "#8799": 3,
     "#8814": 1
    },
-   "labelled": 14,
+   "labelled": 13,
    "example": "failed phase: BASELINE COMPARE; class: baseline-diff\nbaseline mismatch in: scream, elm, cpl",
    "example_of": "2026-12-11 pm-gpu :: ERS_Lh6.ne512pg2_ne512pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-output-prod"
   },
@@ -2493,19 +2486,19 @@
     "2026-12-08": 0,
     "2026-12-09": 0,
     "2026-12-10": 0,
-    "2026-12-11": 21
+    "2026-12-11": 16
    },
    "days_seen": 5,
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-11",
    "in_latest": true,
    "new": false,
-   "occurrences": 41,
-   "n_tests": 22,
+   "occurrences": 36,
+   "n_tests": 21,
    "n_builds": 6,
    "sites": {
-    "pm-cpu": 22,
-    "chrysalis": 18,
+    "pm-cpu": 19,
+    "chrysalis": 16,
     "mappy": 1
    },
    "tests": [
@@ -2535,56 +2528,42 @@
      "build": "e3sm_prod_next_intel",
      "test": "SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.F20TR.chrysalis_intel.eam-wcprod_F20TR",
      "last": "2026-12-11",
-     "url": "https://my.cdash.org/tests/639866706"
+     "url": "https://my.cdash.org/tests/642453264"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_prod_next_intel",
      "test": "SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.chrysalis_intel.allactive-wcprod_1850_1pctCO2",
      "last": "2026-12-11",
-     "url": "https://my.cdash.org/tests/639866707"
+     "url": "https://my.cdash.org/tests/642453265"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_prod_next_intel",
      "test": "SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-4xCO2.chrysalis_intel.allactive-wcprod_1850_4xCO2",
      "last": "2026-12-11",
-     "url": "https://my.cdash.org/tests/639866708"
+     "url": "https://my.cdash.org/tests/642453267"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_prod_next_intel",
      "test": "SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-wcprod_1850",
      "last": "2026-12-11",
-     "url": "https://my.cdash.org/tests/639866709"
-    },
-    {
-     "site": "chrysalis",
-     "build": "e3sm_prod_next_intel",
-     "test": "SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.chrysalis_intel.allactive-wcprodssp",
-     "last": "2026-12-11",
-     "url": "https://my.cdash.org/tests/639866710"
-    },
-    {
-     "site": "chrysalis",
-     "build": "e3sm_prod_next_intel",
-     "test": "SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP585.chrysalis_intel.allactive-wcprodssp",
-     "last": "2026-12-11",
-     "url": "https://my.cdash.org/tests/639866711"
+     "url": "https://my.cdash.org/tests/642453268"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_prod_next_intel",
      "test": "SMS_Ld1_P512.northamericax4v1pg2_r025_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.allactive-wcprodrrm_1850",
      "last": "2026-12-11",
-     "url": "https://my.cdash.org/tests/639866712"
+     "url": "https://my.cdash.org/tests/642453272"
     },
     {
      "site": "chrysalis",
      "build": "e3sm_prod_next_intel",
      "test": "SMS_Ln5.ne30pg2_r05_IcoswISC30E3r5.F2010.chrysalis_intel.eam-wcprod_F2010",
      "last": "2026-12-11",
-     "url": "https://my.cdash.org/tests/639866714"
+     "url": "https://my.cdash.org/tests/642453276"
     },
     {
      "site": "mappy",
@@ -2605,56 +2584,49 @@
      "build": "e3sm_prod_next_intel",
      "test": "SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.F20TR.pm-cpu_intel.eam-wcprod_F20TR",
      "last": "2026-12-11",
-     "url": "https://my.cdash.org/tests/640220851"
+     "url": "https://my.cdash.org/tests/642546038"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_prod_next_intel",
      "test": "SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-1pctCO2.pm-cpu_intel.allactive-wcprod_1850_1pctCO2",
      "last": "2026-12-11",
-     "url": "https://my.cdash.org/tests/640220852"
+     "url": "https://my.cdash.org/tests/642546039"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_prod_next_intel",
      "test": "SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850-4xCO2.pm-cpu_intel.allactive-wcprod_1850_4xCO2",
      "last": "2026-12-11",
-     "url": "https://my.cdash.org/tests/640220853"
+     "url": "https://my.cdash.org/tests/642546040"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_prod_next_intel",
      "test": "SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.allactive-wcprod_1850",
      "last": "2026-12-11",
-     "url": "https://my.cdash.org/tests/640220854"
-    },
-    {
-     "site": "pm-cpu",
-     "build": "e3sm_prod_next_intel",
-     "test": "SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.pm-cpu_intel.allactive-wcprodssp",
-     "last": "2026-12-11",
-     "url": "https://my.cdash.org/tests/640220855"
-    },
-    {
-     "site": "pm-cpu",
-     "build": "e3sm_prod_next_intel",
-     "test": "SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP585.pm-cpu_intel.allactive-wcprodssp",
-     "last": "2026-12-11",
-     "url": "https://my.cdash.org/tests/640220856"
+     "url": "https://my.cdash.org/tests/642546041"
     },
     {
      "site": "pm-cpu",
      "build": "e3sm_prod_next_intel",
      "test": "SMS_Ld1_P512.northamericax4v1pg2_r025_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.allactive-wcprodrrm_1850",
      "last": "2026-12-11",
-     "url": "https://my.cdash.org/tests/640220857"
+     "url": "https://my.cdash.org/tests/642546044"
     },
     {
-     "site": "pm-cpu",
+     "site": "chrysalis",
      "build": "e3sm_prod_next_intel",
-     "test": "SMS_Ln5.ne30pg2_r05_IcoswISC30E3r5.F2010.pm-cpu_intel.eam-wcprod_F2010",
-     "last": "2026-12-11",
-     "url": "https://my.cdash.org/tests/640220859"
+     "test": "SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.chrysalis_intel.allactive-wcprodssp",
+     "last": "2026-12-03",
+     "url": "https://my.cdash.org/tests/625184073"
+    },
+    {
+     "site": "chrysalis",
+     "build": "e3sm_prod_next_intel",
+     "test": "SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP585.chrysalis_intel.allactive-wcprodssp",
+     "last": "2026-12-03",
+     "url": "https://my.cdash.org/tests/625184074"
     },
     {
      "site": "pm-cpu",
@@ -2662,23 +2634,38 @@
      "test": "SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.allactive-wcprod",
      "last": "2026-12-06",
      "url": "https://my.cdash.org/tests/631638154"
+    },
+    {
+     "site": "pm-cpu",
+     "build": "e3sm_prod_next_intel",
+     "test": "SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.pm-cpu_intel.allactive-wcprodssp",
+     "last": "2026-12-05",
+     "url": "https://my.cdash.org/tests/630368146"
+    },
+    {
+     "site": "pm-cpu",
+     "build": "e3sm_prod_next_intel",
+     "test": "SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP585.pm-cpu_intel.allactive-wcprodssp",
+     "last": "2026-12-05",
+     "url": "https://my.cdash.org/tests/630368147"
     }
    ],
    "causes": {
-    "expected": 41
+    "expected": 36
    },
    "named": {
-    "#8794": 21,
-    "#9199": 13,
-    "#9208": 12
+    "#9199": 15,
+    "#9208": 12,
+    "#8794": 11,
+    "#9039": 1
    },
    "candidates": {
     "#9208": 8,
     "#8047": 8
    },
-   "labelled": 33,
+   "labelled": 28,
    "example": "failed phase: BASELINE COMPARE; class: baseline-diff\nbaseline mismatch in: eam, elm, cpl",
-   "example_of": "2026-12-11 pm-cpu :: SMS_Ln5.ne30pg2_r05_IcoswISC30E3r5.F2010.pm-cpu_intel.eam-wcprod_F2010"
+   "example_of": "2026-12-11 pm-cpu :: SMS_Ld1_P512.northamericax4v1pg2_r025_IcoswISC30E3r5.WCYCL1850.pm-cpu_intel.allactive-wcprodrrm_1850"
   },
   {
    "class": "unknown",
@@ -2692,65 +2679,23 @@
     "2026-12-08": 0,
     "2026-12-09": 241,
     "2026-12-10": 68,
-    "2026-12-11": 50
+    "2026-12-11": 43
    },
    "days_seen": 4,
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-11",
    "in_latest": true,
    "new": false,
-   "occurrences": 360,
+   "occurrences": 353,
    "n_tests": 296,
    "n_builds": 13,
    "sites": {
-    "chrysalis": 144,
+    "chrysalis": 137,
     "pm-cpu": 133,
     "pm-gpu": 43,
     "mappy": 40
    },
    "tests": [
-    {
-     "site": "chrysalis",
-     "build": "e3sm_eamxx_mam4xx_lowres_debug_master_intel",
-     "test": "SMS_D_Ln5.ne30pg2_oECv3.F2010-EAMxx-MAM4xx.chrysalis_intel.eamxx-mam4xx-remap_emiss_ne4_ne30--eamxx-L72",
-     "last": "2026-12-11",
-     "url": "https://my.cdash.org/tests/640112535"
-    },
-    {
-     "site": "chrysalis",
-     "build": "e3sm_eamxx_mam4xx_lowres_debug_master_intel",
-     "test": "SMS_D_Ln5.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.chrysalis_intel.eamxx-mam4xx-aero_microphysics--eamxx-L72",
-     "last": "2026-12-11",
-     "url": "https://my.cdash.org/tests/640112538"
-    },
-    {
-     "site": "chrysalis",
-     "build": "e3sm_eamxx_mam4xx_lowres_debug_master_intel",
-     "test": "SMS_D_Ln5.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.chrysalis_intel.eamxx-mam4xx-constituent_fluxes--eamxx-L72",
-     "last": "2026-12-11",
-     "url": "https://my.cdash.org/tests/640112539"
-    },
-    {
-     "site": "chrysalis",
-     "build": "e3sm_eamxx_mam4xx_lowres_debug_master_intel",
-     "test": "SMS_D_Ln5.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.chrysalis_intel.eamxx-mam4xx-drydep--eamxx-L72",
-     "last": "2026-12-11",
-     "url": "https://my.cdash.org/tests/640112540"
-    },
-    {
-     "site": "chrysalis",
-     "build": "e3sm_eamxx_mam4xx_lowres_debug_master_intel",
-     "test": "SMS_D_Ln5.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.chrysalis_intel.eamxx-mam4xx-optics--eamxx-L72",
-     "last": "2026-12-11",
-     "url": "https://my.cdash.org/tests/640112541"
-    },
-    {
-     "site": "chrysalis",
-     "build": "e3sm_eamxx_mam4xx_lowres_debug_master_intel",
-     "test": "SMS_D_Ln5.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.chrysalis_intel.eamxx-mam4xx-wetscav--eamxx-L72",
-     "last": "2026-12-11",
-     "url": "https://my.cdash.org/tests/640112542"
-    },
     {
      "site": "chrysalis",
      "build": "e3sm_eamxx_v1_master_intel",
@@ -2876,13 +2821,6 @@
      "test": "SMS.ne30pg2_ne30pg2.F2010-SCREAMv1.chrysalis_intel.eamxx-hremap_nudged",
      "last": "2026-12-11",
      "url": "https://my.cdash.org/tests/640102485"
-    },
-    {
-     "site": "chrysalis",
-     "build": "e3sm_prod_bench_next_intel",
-     "test": "PFS.ne30pg2_r05_IcoswISC30E3r5.WCYCL1850.chrysalis_intel.bench-noio",
-     "last": "2026-12-11",
-     "url": "https://my.cdash.org/tests/639787434"
     },
     {
      "site": "pm-cpu",
@@ -3061,6 +2999,48 @@
     },
     {
      "site": "chrysalis",
+     "build": "e3sm_eamxx_mam4xx_lowres_debug_master_intel",
+     "test": "SMS_D_Ln5.ne30pg2_oECv3.F2010-EAMxx-MAM4xx.chrysalis_intel.eamxx-mam4xx-remap_emiss_ne4_ne30--eamxx-L72",
+     "last": "2026-12-10",
+     "url": "https://my.cdash.org/tests/637894683"
+    },
+    {
+     "site": "chrysalis",
+     "build": "e3sm_eamxx_mam4xx_lowres_debug_master_intel",
+     "test": "SMS_D_Ln5.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.chrysalis_intel.eamxx-mam4xx-aero_microphysics--eamxx-L72",
+     "last": "2026-12-10",
+     "url": "https://my.cdash.org/tests/637894686"
+    },
+    {
+     "site": "chrysalis",
+     "build": "e3sm_eamxx_mam4xx_lowres_debug_master_intel",
+     "test": "SMS_D_Ln5.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.chrysalis_intel.eamxx-mam4xx-constituent_fluxes--eamxx-L72",
+     "last": "2026-12-10",
+     "url": "https://my.cdash.org/tests/637894687"
+    },
+    {
+     "site": "chrysalis",
+     "build": "e3sm_eamxx_mam4xx_lowres_debug_master_intel",
+     "test": "SMS_D_Ln5.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.chrysalis_intel.eamxx-mam4xx-drydep--eamxx-L72",
+     "last": "2026-12-10",
+     "url": "https://my.cdash.org/tests/637894688"
+    },
+    {
+     "site": "chrysalis",
+     "build": "e3sm_eamxx_mam4xx_lowres_debug_master_intel",
+     "test": "SMS_D_Ln5.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.chrysalis_intel.eamxx-mam4xx-optics--eamxx-L72",
+     "last": "2026-12-10",
+     "url": "https://my.cdash.org/tests/637894689"
+    },
+    {
+     "site": "chrysalis",
+     "build": "e3sm_eamxx_mam4xx_lowres_debug_master_intel",
+     "test": "SMS_D_Ln5.ne4pg2_oQU480.F2010-EAMxx-MAM4xx.chrysalis_intel.eamxx-mam4xx-wetscav--eamxx-L72",
+     "last": "2026-12-10",
+     "url": "https://my.cdash.org/tests/637894690"
+    },
+    {
+     "site": "chrysalis",
      "build": "e3sm_integration_next_intel",
      "test": "ERIO.ne4pg2_oQU480_rx1.A.chrysalis_intel",
      "last": "2026-12-09",
@@ -3128,10 +3108,17 @@
      "test": "ERS.ne4pg2_oQU480.WCYCL1850NS.chrysalis_intel",
      "last": "2026-12-09",
      "url": "https://my.cdash.org/tests/635960383"
+    },
+    {
+     "site": "chrysalis",
+     "build": "e3sm_integration_next_intel",
+     "test": "ERS.ne4pg2_oQU480_rx1.A.chrysalis_intel",
+     "last": "2026-12-09",
+     "url": "https://my.cdash.org/tests/635960384"
     }
    ],
    "causes": {
-    "expected": 192,
+    "expected": 185,
     "suspected": 138,
     "machine": 15,
     "preexisting": 9,
@@ -3139,8 +3126,8 @@
    },
    "named": {
     "#8887": 103,
-    "#9110": 82,
-    "#9254": 82,
+    "#9110": 76,
+    "#9254": 76,
     "#9222": 8,
     "#8047": 1
    },
@@ -3151,7 +3138,7 @@
     "#9280": 24,
     "#8887": 13
    },
-   "labelled": 191,
+   "labelled": 184,
    "example": "failed phase: unknown; class: unknown",
    "example_of": "2026-12-11 pm-gpu :: SMS.ne30pg2_ne30pg2.F2010-SCREAMv1.pm-gpu_gnugpu.eamxx-hremap_nudged"
   },
@@ -3942,20 +3929,20 @@
     "2026-12-08": 0,
     "2026-12-09": 0,
     "2026-12-10": 0,
-    "2026-12-11": 8
+    "2026-12-11": 9
    },
    "days_seen": 1,
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-11",
    "in_latest": true,
    "new": true,
-   "occurrences": 8,
-   "n_tests": 8,
-   "n_builds": 3,
+   "occurrences": 9,
+   "n_tests": 9,
+   "n_builds": 4,
    "sites": {
     "chrysalis": 5,
     "mappy": 2,
-    "pm-cpu": 1
+    "pm-cpu": 2
    },
    "tests": [
     {
@@ -4013,22 +4000,219 @@
      "test": "SMS_Ln9_P24x1.ne4_ne4.FDPSCREAM-ARM97.pm-cpu_gnu",
      "last": "2026-12-11",
      "url": "https://my.cdash.org/tests/640839388"
+    },
+    {
+     "site": "pm-cpu",
+     "build": "e3sm_prod_next_intel",
+     "test": "SMS_Ln5.ne30pg2_r05_IcoswISC30E3r5.F2010.pm-cpu_intel.eam-wcprod_F2010",
+     "last": "2026-12-11",
+     "url": "https://my.cdash.org/tests/642546046"
     }
    ],
    "causes": {
-    "expected": 8
+    "expected": 9
    },
    "named": {
-    "#9199": 8
+    "#9199": 9
    },
    "candidates": {},
-   "labelled": 8,
+   "labelled": 9,
    "example": "failed phase: BASELINE COMPARE; class: baseline-diff\nbaseline mismatch in: eam, cpl",
-   "example_of": "2026-12-11 pm-cpu :: SMS_Ln9_P24x1.ne4_ne4.FDPSCREAM-ARM97.pm-cpu_gnu"
+   "example_of": "2026-12-11 pm-cpu :: SMS_Ln5.ne30pg2_r05_IcoswISC30E3r5.F2010.pm-cpu_intel.eam-wcprod_F2010"
+  },
+  {
+   "class": "compile-error",
+   "signature": "pio_lists.cpp:440: error: cannot pass object of non-trivial type std::shared_ptr<io_desc_t> through variadic function; call will abort at runtime [-Wn",
+   "per_day": {
+    "2026-12-03": 0,
+    "2026-12-04": 0,
+    "2026-12-05": 0,
+    "2026-12-06": 0,
+    "2026-12-07": 0,
+    "2026-12-08": 0,
+    "2026-12-09": 0,
+    "2026-12-10": 0,
+    "2026-12-11": 6
+   },
+   "days_seen": 1,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "in_latest": true,
+   "new": true,
+   "occurrences": 6,
+   "n_tests": 6,
+   "n_builds": 2,
+   "sites": {
+    "chrysalis": 3,
+    "pm-cpu": 3
+   },
+   "tests": [
+    {
+     "site": "chrysalis",
+     "build": "e3sm_prod_next_intel",
+     "test": "SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-CMIP7.chrysalis_intel",
+     "last": "2026-12-11",
+     "url": "https://my.cdash.org/tests/642453260"
+    },
+    {
+     "site": "chrysalis",
+     "build": "e3sm_prod_next_intel",
+     "test": "SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850.chrysalis_intel",
+     "last": "2026-12-11",
+     "url": "https://my.cdash.org/tests/642453261"
+    },
+    {
+     "site": "chrysalis",
+     "build": "e3sm_prod_next_intel",
+     "test": "SMS_Vmct_D_Ld1.TL319_IcoswISC30E3r5_wQU225Icos30E3r5.GMPAS-JRA1p5-WW3.chrysalis_intel.ww3-jra_1958",
+     "last": "2026-12-11",
+     "url": "https://my.cdash.org/tests/642453277"
+    },
+    {
+     "site": "pm-cpu",
+     "build": "e3sm_prod_next_intel",
+     "test": "SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850-CMIP7.pm-cpu_intel",
+     "last": "2026-12-11",
+     "url": "https://my.cdash.org/tests/642546034"
+    },
+    {
+     "site": "pm-cpu",
+     "build": "e3sm_prod_next_intel",
+     "test": "SMS_D_Ld1.ne30pg2_r05_IcoswISC30E3r5.CRYO1850.pm-cpu_intel",
+     "last": "2026-12-11",
+     "url": "https://my.cdash.org/tests/642546035"
+    },
+    {
+     "site": "pm-cpu",
+     "build": "e3sm_prod_next_intel",
+     "test": "SMS_Vmct_D_Ld1.TL319_IcoswISC30E3r5_wQU225Icos30E3r5.GMPAS-JRA1p5-WW3.pm-cpu_intel.ww3-jra_1958",
+     "last": "2026-12-11",
+     "url": "https://my.cdash.org/tests/642546048"
+    }
+   ],
+   "causes": {
+    "suspected": 5,
+    "code": 1
+   },
+   "named": {
+    "#9039": 1
+   },
+   "candidates": {
+    "#9305": 4,
+    "#8794": 4,
+    "#9199": 2,
+    "#9039": 1,
+    "#9313": 1
+   },
+   "labelled": 1,
+   "example": "failed phase: SHAREDLIB_BUILD; class: compile-error\n[TestStatus.log] ERROR: /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/share/build/buildlib.spio FAILED, cat /pscratch/sd/e/e3smtest/e3sm_scratch/pm-cpu/SMS_Vmct_D_Ld1.TL319_IcoswISC30E3r5_wQU225Icos30E3r5.GMPAS-JRA1p5-WW3.pm-cpu_intel.ww3-jra_1958.C.JNextProd20261210_193630/bld/spio.bldlog.2...\n[spio.bldlog.261210-193645] FAILED [code=1] src/clib/core/util/CMakeFiles/spio_core_util.dir/pio_lists.cpp.o\n    /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/externals/scorpio/src/clib/core/util/pio_lists.cpp:440:48: error: cannot pass object of non-trivial type 'std::shared_ptr<io_desc_t>' through variadic function; call will abort at runtime [-Wnon-pod-varargs]\n    440 | LOG((2, \"pio_add_to_iodesc_list(iodesc=%p)\", iodesc));\n    | ^\n    /pscratch/sd/e/e3smtest/jenkins/workspace/ACME_Perlmutter_Prod/E3SM/externals/scorpio/src/clib/core/util/pio_lists.cpp:451:59: error: cannot pass object of non-trivial type 'std::shared_ptr<io_desc_t>' through variadic function; call will abort at runtime [-Wnon-pod-varargs]\n    451 | LOG((2, \"Added iodesc %p (ioid=%d) to the global list\", iodesc, iodesc->ioid));\n    | ^\n    2 warnings and 2 errors generated.",
+   "example_of": "2026-12-11 pm-cpu :: SMS_Vmct_D_Ld1.TL319_IcoswISC30E3r5_wQU225Icos30E3r5.GMPAS-JRA1p5-WW3.pm-cpu_intel.ww3-jra_1958"
+  },
+  {
+   "class": "segfault",
+   "signature": "ERROR: MPAS framework abort in mpas_dmpar_global (mpas_abort.f90:96)",
+   "per_day": {
+    "2026-12-03": 0,
+    "2026-12-04": 0,
+    "2026-12-05": 0,
+    "2026-12-06": 0,
+    "2026-12-07": 0,
+    "2026-12-08": 0,
+    "2026-12-09": 0,
+    "2026-12-10": 0,
+    "2026-12-11": 2
+   },
+   "days_seen": 1,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "in_latest": true,
+   "new": true,
+   "occurrences": 2,
+   "n_tests": 2,
+   "n_builds": 2,
+   "sites": {
+    "chrysalis": 1,
+    "pm-cpu": 1
+   },
+   "tests": [
+    {
+     "site": "chrysalis",
+     "build": "e3sm_prod_next_intel",
+     "test": "SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.chrysalis_intel.allactive-wcprodssp",
+     "last": "2026-12-11",
+     "url": "https://my.cdash.org/tests/642453269"
+    },
+    {
+     "site": "pm-cpu",
+     "build": "e3sm_prod_next_intel",
+     "test": "SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP585.pm-cpu_intel.allactive-wcprodssp",
+     "last": "2026-12-11",
+     "url": "https://my.cdash.org/tests/642546043"
+    }
+   ],
+   "causes": {
+    "suspected": 2
+   },
+   "named": {},
+   "candidates": {
+    "#9305": 2,
+    "#8794": 2,
+    "#9199": 1
+   },
+   "labelled": 0,
+   "example": "failed phase: RUN; class: segfault\n[TestStatus.log] ERROR: RUN FAIL: command 'srun ...' failed\n[e3sm.log.62993160.261210-203653:538] (x1024) ERROR: MPAS framework abort | ERROR: MPAS framework abort\n[e3sm.log.62993160.261210-203653:1821] (x2048) forrtl: severe (174): SIGSEGV, segmentation fault occurred | Image PC Routine Line Source\n  traceback:\n    Image PC Routine Line Source\n    e3sm.exe 0000000003BAB05C shr_abort_abort 114 shr_abort_mod.F90\n    e3sm.exe 00000000039F9D1A mpas_dmpar_global 96 mpas_abort.f90\n    e3sm.exe 0000000003A8656E log_abort 845 mpas_log.f90\n    e3sm.exe 0000000003A85A44 mpas_log_write 634 mpas_log.f90\n    e3sm.exe 0000000002451700 rescale_mesh 294 mpas_seaice_mesh.f90\n    e3sm.exe 000000000244FA7E seaice_init_mesh 72 mpas_seaice_mesh.f90\n    e3sm.exe 0000000002430167 seaice_init 141 mpas_seaice_initialize.f90\n    e3sm.exe 0000000002899E08 seaice_core_init 258 mpas_seaice_core.f90\n    e3sm.exe 00000000023C5D4F ice_init_mct 662 ice_comp_mct.f90\n    e3sm.exe 0000000000488A65 component_init_cc 267 component_mod.F90\n  (2048 follow-on abort/kill lines from other ranks omitted)\n[ice.log.62993160.261210-203653:1353] CRITICAL ERROR: rescale_mesh: inconsistent radii: sphere_radius: 6371229.00000000, earthRadius: 6371008.77136667\n[ice.log.62993160.261210-203653:1363] ERROR: MPAS framework abort\nstopped while the coupler was initializing: ice",
+   "example_of": "2026-12-11 pm-cpu :: SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP585.pm-cpu_intel.allactive-wcprodssp"
+  },
+  {
+   "class": "segfault",
+   "signature": "ERROR: MPAS framework abort",
+   "per_day": {
+    "2026-12-03": 0,
+    "2026-12-04": 0,
+    "2026-12-05": 0,
+    "2026-12-06": 0,
+    "2026-12-07": 0,
+    "2026-12-08": 0,
+    "2026-12-09": 0,
+    "2026-12-10": 0,
+    "2026-12-11": 1
+   },
+   "days_seen": 1,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "in_latest": true,
+   "new": true,
+   "occurrences": 1,
+   "n_tests": 1,
+   "n_builds": 1,
+   "sites": {
+    "chrysalis": 1
+   },
+   "tests": [
+    {
+     "site": "chrysalis",
+     "build": "e3sm_prod_next_intel",
+     "test": "SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP585.chrysalis_intel.allactive-wcprodssp",
+     "last": "2026-12-11",
+     "url": "https://my.cdash.org/tests/642453271"
+    }
+   ],
+   "causes": {
+    "suspected": 1
+   },
+   "named": {},
+   "candidates": {
+    "#9199": 1,
+    "#9305": 1,
+    "#8794": 1
+   },
+   "labelled": 0,
+   "example": "failed phase: RUN; class: segfault\n[TestStatus.log] ERROR: RUN FAIL: command 'srun ...' failed\n[e3sm.log.1345126.261210-233002:373] (x200) ERROR: MPAS framework abort | ERROR: MPAS framework abort\n[e3sm.log.1345126.261210-233002:568] NOTE: invoking MPI_ABORT causes Open MPI to kill all MPI processes. | You may or may not see output from other processes, depending on\n[e3sm.log.1345126.261210-233002:572] [chr-0497:308356:0:308356] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x4e0) | ==== backtrace (tid: 308356) ====\n  (3 follow-on abort/kill lines from other ranks omitted)\n[ice.log.1345126.261210-233002:1353] CRITICAL ERROR: rescale_mesh: inconsistent radii: sphere_radius: 6371229.00000000, earthRadius: 6371008.77136667\n[ice.log.1345126.261210-233002:1363] ERROR: MPAS framework abort\nstopped while the coupler was initializing: ice",
+   "example_of": "2026-12-11 chrysalis :: SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP585.chrysalis_intel.allactive-wcprodssp"
   },
   {
    "class": "unknown",
-   "signature": "94/179 Test #94: theta-fhs2-ne2-nu3.4e18-ndays1 ....................................................***Failed 9.90 sec",
+   "signature": "94/179 Test #94: theta-fhs2-ne2-nu3.4e18-ndays1 ....................................................***Failed 10.11 sec",
    "per_day": {
     "2026-12-03": 0,
     "2026-12-04": 0,
@@ -4057,7 +4241,7 @@
      "build": "homme_integration_next_intel",
      "test": "HOMMEBFB.f19_g16_rx1.A.chrysalis_intel",
      "last": "2026-12-11",
-     "url": "https://my.cdash.org/tests/639900331"
+     "url": "https://my.cdash.org/tests/642501498"
     }
    ],
    "causes": {
@@ -4066,12 +4250,12 @@
    "named": {},
    "candidates": {},
    "labelled": 0,
-   "example": "failed phase: RUN (no final status: the job was probably killed); class: unknown\n[homme.log.1344376.261210-000201:1486] 94/179 Test #94: theta-fhs2-ne2-nu3.4e18-ndays1 ....................................................***Failed 9.90 sec | Submitting 1 jobs\n[homme.log.1344376.261210-000201:1513] 95/179 Test #95: theta-fhs2-kokkos-ne2-nu3.4e18-ndays1 .............................................***Failed 9.82 sec | Submitting 1 jobs\n[homme.log.1344376.261210-000201:1614] 133/179 Test #133: theta-fhs2-ne6-nu1.25e17-ndays1 ...................................................***Failed 20.96 sec | Submitting 1 jobs\n[homme.log.1344376.261210-000201:1641] 134/179 Test #134: theta-fhs2-kokkos-ne6-nu1.25e17-ndays1 ............................................***Failed 21.58 sec | Submitting 1 jobs\nwhen the log ends: 179 of 179 ctest tests finished",
+   "example": "failed phase: RUN (no final status: the job was probably killed); class: unknown\n[homme.log.1345125.261210-233842:1488] 94/179 Test #94: theta-fhs2-ne2-nu3.4e18-ndays1 ....................................................***Failed 10.11 sec | Submitting 1 jobs\n[homme.log.1345125.261210-233842:1515] 95/179 Test #95: theta-fhs2-kokkos-ne2-nu3.4e18-ndays1 .............................................***Failed 9.97 sec | Submitting 1 jobs\n[homme.log.1345125.261210-233842:1616] 133/179 Test #133: theta-fhs2-ne6-nu1.25e17-ndays1 ...................................................***Failed 21.42 sec | Submitting 1 jobs\n[homme.log.1345125.261210-233842:1643] 134/179 Test #134: theta-fhs2-kokkos-ne6-nu1.25e17-ndays1 ............................................***Failed 21.72 sec | Submitting 1 jobs\nwhen the log ends: 179 of 179 ctest tests finished",
    "example_of": "2026-12-11 chrysalis :: HOMMEBFB.f19_g16_rx1.A.chrysalis_intel"
   },
   {
    "class": "unknown",
-   "signature": "55/80 Test #55: theta-fhs2-kokkos-ne2-nu3.4e18-ndays1 .........................................***Failed 9.83 sec",
+   "signature": "55/80 Test #55: theta-fhs2-kokkos-ne2-nu3.4e18-ndays1 .........................................***Failed 10.11 sec",
    "per_day": {
     "2026-12-03": 0,
     "2026-12-04": 0,
@@ -4100,7 +4284,7 @@
      "build": "homme_integration_next_intel",
      "test": "HOMME_P24.f19_g16_rx1.A.chrysalis_intel",
      "last": "2026-12-11",
-     "url": "https://my.cdash.org/tests/639900332"
+     "url": "https://my.cdash.org/tests/642501499"
     }
    ],
    "causes": {
@@ -4109,7 +4293,7 @@
    "named": {},
    "candidates": {},
    "labelled": 0,
-   "example": "failed phase: RUN (no final status: the job was probably killed); class: unknown\n[homme.log.1344377.261209-233431:973] 55/80 Test #55: theta-fhs2-kokkos-ne2-nu3.4e18-ndays1 .........................................***Failed 9.83 sec | Submitting 1 jobs\n[homme.log.1344377.261209-233431:1024] 68/80 Test #68: theta-fhs2-kokkos-ne6-nu1.25e17-ndays1 ........................................***Failed 10.14 sec | Submitting 1 jobs\nwhen the log ends: 80 of 80 ctest tests finished",
+   "example": "failed phase: RUN (no final status: the job was probably killed); class: unknown\n[homme.log.1345124.261210-231241:975] 55/80 Test #55: theta-fhs2-kokkos-ne2-nu3.4e18-ndays1 .........................................***Failed 10.11 sec | Submitting 1 jobs\n[homme.log.1345124.261210-231241:1026] 68/80 Test #68: theta-fhs2-kokkos-ne6-nu1.25e17-ndays1 ........................................***Failed 10.27 sec | Submitting 1 jobs\nwhen the log ends: 80 of 80 ctest tests finished",
    "example_of": "2026-12-11 chrysalis :: HOMME_P24.f19_g16_rx1.A.chrysalis_intel"
   },
   {
@@ -4156,6 +4340,52 @@
    "labelled": 1,
    "example": "failed phase: TEST SCRIPT; class: python-error\n[TestStatus.log] ModuleNotFoundError: No module named 'syut' (raised in <module> at hostnameShell.py:4)\nbaseline mismatch in: eam, cpl",
    "example_of": "2026-12-11 pm-cpu :: SMS_R_Ld5.ne4_ne4.FSCM-ARM97.pm-cpu_gnu.eam-scm"
+  },
+  {
+   "class": "segfault",
+   "signature": "ERROR: MPAS framework abort in cime_init (cime_comp_mod.F90:1617)",
+   "per_day": {
+    "2026-12-03": 0,
+    "2026-12-04": 0,
+    "2026-12-05": 0,
+    "2026-12-06": 0,
+    "2026-12-07": 0,
+    "2026-12-08": 0,
+    "2026-12-09": 0,
+    "2026-12-10": 0,
+    "2026-12-11": 1
+   },
+   "days_seen": 1,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "in_latest": true,
+   "new": true,
+   "occurrences": 1,
+   "n_tests": 1,
+   "n_builds": 1,
+   "sites": {
+    "pm-cpu": 1
+   },
+   "tests": [
+    {
+     "site": "pm-cpu",
+     "build": "e3sm_prod_next_intel",
+     "test": "SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.pm-cpu_intel.allactive-wcprodssp",
+     "last": "2026-12-11",
+     "url": "https://my.cdash.org/tests/642546042"
+    }
+   ],
+   "causes": {
+    "suspected": 1
+   },
+   "named": {},
+   "candidates": {
+    "#9305": 1,
+    "#8794": 1
+   },
+   "labelled": 0,
+   "example": "failed phase: RUN; class: segfault\n[TestStatus.log] ERROR: RUN FAIL: command 'srun ...' failed\n[e3sm.log.62993654.261210-211803:538] (x1024) ERROR: MPAS framework abort | ERROR: MPAS framework abort\n[e3sm.log.62993654.261210-211803:5489] (x2048) forrtl: severe (174): SIGSEGV, segmentation fault occurred | Image PC Routine Line Source\n  traceback:\n    Image PC Routine Line Source\n    libc.so.6 0000150A20726920 Unknown Unknown Unknown\n    e3sm.exe 00000000050B4477 Unknown Unknown Unknown\n    e3sm.exe 00000000050B6902 Unknown Unknown Unknown\n    e3sm.exe 00000000050B7125 Unknown Unknown Unknown\n    e3sm.exe 00000000014C6787 Unknown Unknown Unknown\n    e3sm.exe 00000000050BC28C Unknown Unknown Unknown\n    e3sm.exe 00000000014A9EA4 Unknown Unknown Unknown\n    e3sm.exe 00000000014A934F Unknown Unknown Unknown\n    e3sm.exe 00000000014A710E Unknown Unknown Unknown\n    libc.so.6 0000150A207291B6 Unknown Unknown Unknown\n    libc.so.6 0000150A207292FC Unknown Unknown Unknown\n    e3sm.exe 0000000000469A2E cime_init 1617 cime_comp_mod.F90\n    e3sm.exe 0000000000487B8C cime_driver 122 cime_driver.F90\n  (2048 follow-on abort/kill lines from other ranks omitted)\n[ice.log.62993654.261210-211803:1353] CRITICAL ERROR: rescale_mesh: inconsistent radii: sphere_radius: 6371229.00000000, earthRadius: 6371008.77136667\n[ice.log.62993654.261210-211803:1363] ERROR: MPAS framework abort\nstopped while the coupler was initializing: ice",
+   "example_of": "2026-12-11 pm-cpu :: SMS_Ld1.ne30pg2_r05_IcoswISC30E3r5.WCYCLSSP370.pm-cpu_intel.allactive-wcprodssp"
   },
   {
    "class": "compiler-killed",
@@ -7845,7 +8075,19 @@
   "#9275": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9275",
    "author": "mperego"
+  },
+  "#9305": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9305",
+   "author": "tcclevenger"
+  },
+  "#9313": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9313",
+   "author": "jgfouca"
+  },
+  "#9039": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9039",
+   "author": "proteanplanet"
   }
  },
- "generated": "2026-12-11T03:53:33+00:00"
+ "generated": "2026-12-11T07:31:29+00:00"
 }

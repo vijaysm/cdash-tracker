@@ -3,7 +3,7 @@
  "day": "2026-12-11",
  "since": "2026-11-26",
  "first_record": "2026-11-26",
- "n_closed": 34,
+ "n_closed": 50,
  "series": [
   {
    "day": "2026-11-26",
@@ -91,15 +91,15 @@
   },
   {
    "day": "2026-12-10",
-   "open": 883,
-   "opened": 197,
+   "open": 882,
+   "opened": 196,
    "closed": 2
   },
   {
    "day": "2026-12-11",
-   "open": 883,
+   "open": 867,
    "opened": 0,
-   "closed": 0
+   "closed": 15
   }
  ],
  "ages": [
@@ -109,15 +109,15 @@
   },
   {
    "label": "2-3 days",
-   "n": 208
+   "n": 207
   },
   {
    "label": "4-7 days",
-   "n": 476
+   "n": 468
   },
   {
    "label": "8-14 days",
-   "n": 151
+   "n": 144
   },
   {
    "label": "15-30 days",
@@ -129,19 +129,19 @@
   }
  ],
  "stats": {
-  "open": 883,
+  "open": 867,
   "median_age": 4,
   "oldest": 16,
   "unknown_start": 39,
-  "closed": 34,
-  "median_fix": 1,
+  "closed": 50,
+  "median_fix": 6,
   "fix_by_kind": {
    "build": {
     "n": 7,
     "median": 8
    },
    "diff": {
-    "n": 6,
+    "n": 8,
     "median": 1.0
    },
    "run": {
@@ -153,17 +153,17 @@
     "median": 2.5
    },
    "unknown": {
-    "n": 5,
-    "median": 1
+    "n": 19,
+    "median": 6
    }
   },
   "how": {
-   "blessed": 4,
-   "passes": 29,
-   "unexplained": 1
+   "blessed": 5,
+   "passes": 43,
+   "unexplained": 2
   }
  },
- "generated": "2026-12-11T03:53:33+00:00",
+ "generated": "2026-12-11T07:31:29+00:00",
  "changes": {
   "#9199": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9199",
@@ -179,6 +179,11 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9321",
    "author": "andrewdnolan",
    "title": "Fix floating point exception raised by `atan2`"
+  },
+  "#9305": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9305",
+   "author": "tcclevenger",
+   "title": "Remove kokkos impl namespace usage in Homme"
   },
   "#8794": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/8794",
@@ -229,6 +234,16 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9287",
    "author": "bartgol",
    "title": "Error out if Kokkos is compiled as a cmake language"
+  },
+  "#9313": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9313",
+   "author": "jgfouca",
+   "title": "pm-cpu: re-enable batch builds"
+  },
+  "#9039": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9039",
+   "author": "proteanplanet",
+   "title": "v4 Addition of PhysicalConstantsDictionary to MPAS-SeaIce"
   },
   "#8814": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/8814",
