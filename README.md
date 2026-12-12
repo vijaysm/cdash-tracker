@@ -144,6 +144,7 @@ Everything project-specific is in a TOML profile:
 | `[merge]` | how merge commits name their pull request; integration branches |
 | `[test_name]` | regex with named groups that splits a test name into fields |
 | `[[test_rules]]` | field + regex -> components the test exercises |
+| `[[component_sets]]` | named groups of components offered together in the report's component filter |
 | `[[path_rules]]` | changed path -> component, shared code, machine file, or ignore |
 | `[[failure_kinds]]` | CDash details text -> failure kind (diff, build, run, ...) |
 | `[[label_rules]]` | labels or tags that raise or lower a score for a failure kind |
@@ -171,6 +172,17 @@ compilers or days is one row, with the causes and changes it was attributed to.
 `history.html` is the record of every failure across reports (see "Failure
 history").
 Every page links each test name to its CDash page (opening in a new tab).
+
+The daily report hides, by default, the failures of builds that did not run on
+the testing day (CDash carries their last submission forward); a tick box shows
+them again, and the headline and the Markdown summary count them apart.  Cause
+groups that started before the history window are folded into one row.  The
+filters (text, machine, build group, failure kind, component, and the tick box)
+apply to every tab and its counts, and are kept in the page address, so a
+filtered view can be shared as a link.  The component menu also offers the
+profile's `[[component_sets]]` (E3SM: `v4` = EAMxx and Omega).  The *By change*
+tab lists every change in today's onset ranges, newest merge first, with the
+failing tests it was named for or is a candidate in.
 
 Each page also has a **Re-run analysis** button (when the tracker is run with
 `--rerun-url`, as both workflows do).  It opens the daily workflow's "Run
