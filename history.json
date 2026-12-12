@@ -1,9 +1,9 @@
 {
  "project": "E3SM",
- "day": "2026-12-11",
+ "day": "2026-12-12",
  "since": "2026-11-26",
  "first_record": "2026-11-26",
- "n_closed": 50,
+ "n_closed": 53,
  "series": [
   {
    "day": "2026-11-26",
@@ -61,45 +61,51 @@
   },
   {
    "day": "2026-12-05",
-   "open": 372,
+   "open": 374,
    "opened": 150,
    "closed": 61
   },
   {
    "day": "2026-12-06",
-   "open": 391,
+   "open": 393,
    "opened": 32,
    "closed": 13
   },
   {
    "day": "2026-12-07",
-   "open": 385,
+   "open": 387,
    "opened": 27,
    "closed": 33
   },
   {
    "day": "2026-12-08",
-   "open": 677,
+   "open": 679,
    "opened": 292,
    "closed": 0
   },
   {
    "day": "2026-12-09",
-   "open": 688,
+   "open": 690,
    "opened": 11,
    "closed": 0
   },
   {
    "day": "2026-12-10",
-   "open": 882,
+   "open": 884,
    "opened": 196,
    "closed": 2
   },
   {
    "day": "2026-12-11",
-   "open": 867,
-   "opened": 0,
+   "open": 991,
+   "opened": 122,
    "closed": 15
+  },
+  {
+   "day": "2026-12-12",
+   "open": 983,
+   "opened": 0,
+   "closed": 8
   }
  ],
  "ages": [
@@ -109,15 +115,15 @@
   },
   {
    "label": "2-3 days",
-   "n": 207
+   "n": 318
   },
   {
    "label": "4-7 days",
-   "n": 468
+   "n": 351
   },
   {
    "label": "8-14 days",
-   "n": 144
+   "n": 266
   },
   {
    "label": "15-30 days",
@@ -129,20 +135,20 @@
   }
  ],
  "stats": {
-  "open": 867,
-  "median_age": 4,
-  "oldest": 16,
-  "unknown_start": 39,
-  "closed": 50,
-  "median_fix": 6,
+  "open": 983,
+  "median_age": 5,
+  "oldest": 17,
+  "unknown_start": 41,
+  "closed": 53,
+  "median_fix": 4.0,
   "fix_by_kind": {
    "build": {
     "n": 7,
     "median": 8
    },
    "diff": {
-    "n": 8,
-    "median": 1.0
+    "n": 15,
+    "median": 4
    },
    "run": {
     "n": 1,
@@ -158,13 +164,23 @@
    }
   },
   "how": {
-   "blessed": 5,
-   "passes": 43,
+   "blessed": 12,
+   "passes": 39,
    "unexplained": 2
   }
  },
- "generated": "2026-12-11T07:31:29+00:00",
+ "generated": "2026-12-12T07:27:41+00:00",
  "changes": {
+  "#8794": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/8794",
+   "author": "bishtgautam",
+   "title": "Updates ELM to use PhysicalConstantsDictionary and removes hard-coded values"
+  },
+  "#9321": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9321",
+   "author": "andrewdnolan",
+   "title": "Fix floating point exception raised by `atan2`"
+  },
   "#9199": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9199",
    "author": "mt5555",
@@ -175,20 +191,25 @@
    "author": "mperego",
    "title": "Update MALI: FE-grid pruning, calving and restart fixes"
   },
-  "#9321": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9321",
-   "author": "andrewdnolan",
-   "title": "Fix floating point exception raised by `atan2`"
-  },
   "#9305": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9305",
    "author": "tcclevenger",
    "title": "Remove kokkos impl namespace usage in Homme"
   },
-  "#8794": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/8794",
-   "author": "bishtgautam",
-   "title": "Updates ELM to use PhysicalConstantsDictionary and removes hard-coded values"
+  "#9313": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9313",
+   "author": "jgfouca",
+   "title": "pm-cpu: re-enable batch builds"
+  },
+  "#9039": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9039",
+   "author": "proteanplanet",
+   "title": "v4 Addition of PhysicalConstantsDictionary to MPAS-SeaIce"
+  },
+  "#8838": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/8838",
+   "author": "susburrows",
+   "title": "Update MAM4xx marine-organic adsorption denominator"
   },
   "#9110": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9110",
@@ -234,16 +255,6 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9287",
    "author": "bartgol",
    "title": "Error out if Kokkos is compiled as a cmake language"
-  },
-  "#9313": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9313",
-   "author": "jgfouca",
-   "title": "pm-cpu: re-enable batch builds"
-  },
-  "#9039": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9039",
-   "author": "proteanplanet",
-   "title": "v4 Addition of PhysicalConstantsDictionary to MPAS-SeaIce"
   },
   "#8814": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/8814",
