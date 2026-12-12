@@ -131,12 +131,25 @@ def _md_namelists(res: dict) -> list[str]:
 def to_markdown(res: dict, max_list: int = 60) -> str:
     m, ch, c = res["meta"], res["changes"], res["meta"]["counts"]
     L = [f"# {m['project']} CDash failures: {m['date']} vs {m['ref']}", ""]
-    L.append(
-        f"**{c['new']} new**, {c['persist']} still failing, {c['fixed']} fixed"
-        + (f", {c['noref']} in builds with no reference build" if c["noref"] else "")
-        + f" across {m['builds']['today']} builds"
-        + (f" ({m['builds']['missing_today']} builds from {m['ref']} did not report)." if m["builds"]["missing_today"] else ".")
-    )
+    fr = m.get("fresh")
+    if fr and fr["carried"]:
+        # Builds that did not run that day only repeat their last submission: count them apart, so the
+        # headline says what changed on the testing day.
+        rt, nb = fr["ran_today"], m["builds"].get("carried", fr["carried_builds"])
+        L.append(
+            f"From the {m['builds']['today'] - nb} builds that ran on {m['date']}: **{rt['new']} new**, "
+            f"{rt['persist']} still failing, {rt['fixed']} fixed"
+            + (f", {rt['noref']} with no reference build" if rt["noref"] else "")
+            + (f" ({m['builds']['missing_today']} builds from {m['ref']} did not report)." if m["builds"]["missing_today"] else ".")
+        )
+        L += ["", f"Last known state of the {nb} builds that did not run that day: {fr['carried']} failures, not counted above."]
+    else:
+        L.append(
+            f"**{c['new']} new**, {c['persist']} still failing, {c['fixed']} fixed"
+            + (f", {c['noref']} in builds with no reference build" if c["noref"] else "")
+            + f" across {m['builds']['today']} builds"
+            + (f" ({m['builds']['missing_today']} builds from {m['ref']} did not report)." if m["builds"]["missing_today"] else ".")
+        )
     for n in m["notes"]:
         L += ["", f"> Note: {n}"]
     if res.get("causes"):
@@ -146,6 +159,11 @@ def to_markdown(res: dict, max_list: int = 60) -> str:
         L += ["", "## Summary", "", f"| Failures | Started | Where | Cause | Responsible | Confidence | Evidence | Next step | {rv_name} review |",
               "|---|---|---|---|---|---|---|---|---|"]
         gs = sorted(res["causes"], key=lambda g: (order.index(g["type"]) if g["type"] in order else 99, -g["n"]))
+        pre = [g for g in gs if g["type"] == "preexisting"]
+        gs = [g for g in gs if g["type"] != "preexisting"]  # folded into one line below the table
+        fl = res["failures"]
+        carried = [g for g in gs if g.get("members") and all(fl[i].get("stale_days") for i in g["members"])]
+        gs = [g for g in gs if g not in carried]  # groups seen only in builds that did not run that day
         for g in gs[:30]:
             ids = g.get("ids") or []
             resp = ((("together: " if g.get("together") else "one of ") if len(ids) > 1 and g["type"] != "input" else "")
@@ -158,6 +176,12 @@ def to_markdown(res: dict, max_list: int = 60) -> str:
                      f"{cell(_md_review(g.get('review')))} |")
         if len(gs) > 30:
             L.append(f"\n{len(gs) - 30} more cause groups are in the HTML and JSON reports.")
+        if carried:
+            L.append(f"\n{len(carried)} more groups ({sum(g['n'] for g in carried)} failures) come only from builds that "
+                     f"did not run on {m['date']}; they are in the HTML and JSON reports.")
+        if pre:
+            L.append(f"\n{len(pre)} more groups ({sum(g['n'] for g in pre)} failures) started before the "
+                     f"{len(m.get('days', []))}-day window; they are in the HTML and JSON reports.")
     L += _md_health(res)
     L += _md_incidents(res)
     L += _md_ledger(res)

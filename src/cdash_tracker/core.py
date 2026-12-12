@@ -934,7 +934,8 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
             "notes": sorted(set(notes)), "api_calls": http.calls, "days": [d.isoformat() for d in days],
             "local_git": bool(lg),
             "counts": {k: counts.get(k, 0) for k in ("new", "persist", "fixed", "noref")},
-            "builds": {"today": len(cur), "ref": len(old),
+            "fresh": fresh_counts(failures),
+            "builds": {"today": len(cur), "ref": len(old), "carried": sum(1 for b in cur.values() if b.get("stale_days")),
                        "missing_today": sum(b["status"] == "missing-today" for b in builds)},
         },
         "builds": builds, "ranges": ranges, "changes": changes, "failures": failures, "rollup": [],
@@ -951,6 +952,10 @@ def run(profile: Profile, opts, http: Http | None = None) -> dict:
         cov = [c for c in cov if re.search(cov_cfg["build"], c["buildname"])]
     res["health"]["coverage"] = {"target": cov_cfg.get("target"), "builds": cov}
     res["meta"]["scope"] = (profile.d.get("scope") or {}).get("title", "")
+    res["meta"]["component_sets"] = [
+        {"name": str(c.get("name", "")), "components": [str(x).lower() for x in c.get("components", [])]}
+        for c in profile.d.get("component_sets", []) if c.get("name") and c.get("components")
+    ]
     analyze_causes(res, profile)
     from .incidents import build_incidents
     res["incidents"] = build_incidents(res)
@@ -983,6 +988,50 @@ CAUSE_LABELS = {
     "noref": "No earlier build to compare with",
     "unknown": "Unexplained",
 }
+
+
+def fresh_counts(failures: list[dict]) -> dict:
+    """Failure counts from builds that ran on the testing day, and how many failures are only carried forward.
+
+    CDash's "Latest" groups list every build's last submission, so most of a day's failures can come from
+    builds that did not run that day (stale_days > 0). Those never yield a new or fixed verdict, but they
+    inflate "still failing"; the headline reports them apart.
+    """
+    fresh = Counter(f["category"] for f in failures if not f.get("stale_days"))
+    stale = [f for f in failures if f.get("stale_days") and f["category"] != "fixed"]
+    return {
+        "ran_today": {k: fresh.get(k, 0) for k in ("new", "persist", "fixed", "noref")},
+        "carried": len(stale),
+        "carried_builds": len({f["build"] for f in stale}),
+    }
+
+
+def suspect_rollup(fails: list[dict]) -> list[dict]:
+    """One row per change: the failures it was named for and those where it is one of the candidates.
+
+    A change counts only where it was named, or is a candidate for a code-caused failure. `named` and
+    `candidate` are indices into the report's failure list, so the page can filter them like any failure.
+    """
+    roll = defaultdict(lambda: {"top": 0, "any": 0, "score": 0.0, "sites": set(), "tests": set(),
+                                "named": [], "candidate": []})
+    for i, f in enumerate(fails):
+        c, att = f.get("cause"), f.get("attribution") or {}
+        if not c or c["type"] not in ("code", "expected", "suspected"):
+            continue
+        for cid in att.get("ids", []):
+            e = roll[cid]
+            e["any"] += 1
+            e["score"] += next((s["score"] for s in f["suspects"] if s["id"] == cid), 0)
+            e["sites"].add(f["site"])
+            e["tests"].add(f["test"])
+            top = att.get("status") in ("named", "set")
+            e["top"] += top
+            e["named" if top else "candidate"].append(i)
+    return sorted(
+        ({"id": k, "top": v["top"], "any": v["any"], "score": round(v["score"], 1), "sites": sorted(v["sites"]),
+          "n_tests": len(v["tests"]), "named": v["named"], "candidate": v["candidate"]} for k, v in roll.items()),
+        key=lambda x: (-x["top"], -x["any"], -x["score"]),
+    )
 
 
 def analyze_causes(res: dict, profile: Profile) -> None:
@@ -1263,24 +1312,7 @@ def analyze_causes(res: dict, profile: Profile) -> None:
         g["against"] = [w for w, _ in Counter(w for m in ms for s in m["suspects"] if s["id"] == lead
                                               for w in s["against"]).most_common(2)]
         g["log_paths"] = sorted({m["log_path"] for m in ms if m.get("log_path")})[:3]
-    # Suspect roll-up: a change counts only where it was named, or is a candidate for a code-caused failure.
-    roll = defaultdict(lambda: {"top": 0, "any": 0, "score": 0.0, "sites": set(), "tests": set()})
-    for f in fails:
-        c, att = f.get("cause"), f.get("attribution") or {}
-        if not c or c["type"] not in ("code", "expected", "suspected"):
-            continue
-        for cid in att.get("ids", []):
-            e = roll[cid]
-            e["any"] += 1
-            e["score"] += next((s["score"] for s in f["suspects"] if s["id"] == cid), 0)
-            e["sites"].add(f["site"])
-            e["tests"].add(f["test"])
-            e["top"] += att["status"] in ("named", "set")
-    res["rollup"] = sorted(
-        ({"id": k, "top": v["top"], "any": v["any"], "score": round(v["score"], 1), "sites": sorted(v["sites"]),
-          "n_tests": len(v["tests"])} for k, v in roll.items()),
-        key=lambda x: (-x["top"], -x["any"], -x["score"]),
-    )
+    res["rollup"] = suspect_rollup(fails)
     order = list(CAUSE_LABELS)
     res["causes"] = sorted(
         ({**g, "sites": sorted(g["sites"]), "n": len(g["members"])} for g in groups.values()),
