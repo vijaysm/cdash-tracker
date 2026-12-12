@@ -3,7 +3,7 @@
  "day": "2026-12-12",
  "since": "2026-11-26",
  "first_record": "2026-11-26",
- "n_closed": 53,
+ "n_closed": 592,
  "series": [
   {
    "day": "2026-11-26",
@@ -61,73 +61,73 @@
   },
   {
    "day": "2026-12-05",
-   "open": 374,
+   "open": 376,
    "opened": 150,
    "closed": 61
   },
   {
    "day": "2026-12-06",
-   "open": 393,
+   "open": 395,
    "opened": 32,
    "closed": 13
   },
   {
    "day": "2026-12-07",
-   "open": 387,
+   "open": 389,
    "opened": 27,
    "closed": 33
   },
   {
    "day": "2026-12-08",
-   "open": 679,
+   "open": 681,
    "opened": 292,
    "closed": 0
   },
   {
    "day": "2026-12-09",
-   "open": 690,
+   "open": 692,
    "opened": 11,
    "closed": 0
   },
   {
    "day": "2026-12-10",
-   "open": 884,
+   "open": 886,
    "opened": 196,
    "closed": 2
   },
   {
    "day": "2026-12-11",
-   "open": 991,
-   "opened": 122,
+   "open": 887,
+   "opened": 16,
    "closed": 15
   },
   {
    "day": "2026-12-12",
-   "open": 983,
-   "opened": 0,
-   "closed": 8
+   "open": 392,
+   "opened": 52,
+   "closed": 547
   }
  ],
  "ages": [
   {
    "label": "1 day",
-   "n": 0
+   "n": 52
   },
   {
    "label": "2-3 days",
-   "n": 318
+   "n": 46
   },
   {
    "label": "4-7 days",
-   "n": 351
+   "n": 132
   },
   {
    "label": "8-14 days",
-   "n": 266
+   "n": 123
   },
   {
    "label": "15-30 days",
-   "n": 48
+   "n": 39
   },
   {
    "label": "over 30 days",
@@ -135,11 +135,11 @@
   }
  ],
  "stats": {
-  "open": 983,
-  "median_age": 5,
+  "open": 392,
+  "median_age": 5.0,
   "oldest": 17,
-  "unknown_start": 41,
-  "closed": 53,
+  "unknown_start": 34,
+  "closed": 592,
   "median_fix": 4.0,
   "fix_by_kind": {
    "build": {
@@ -147,39 +147,44 @@
     "median": 8
    },
    "diff": {
-    "n": 15,
-    "median": 4
+    "n": 426,
+    "median": 4.0
    },
    "run": {
-    "n": 1,
-    "median": 1
+    "n": 24,
+    "median": 7.0
    },
    "timeout": {
-    "n": 2,
-    "median": 2.5
+    "n": 7,
+    "median": 4
    },
    "unknown": {
-    "n": 19,
-    "median": 6
+    "n": 110,
+    "median": 7.0
    }
   },
   "how": {
-   "blessed": 12,
-   "passes": 39,
+   "blessed": 4,
+   "passes": 586,
    "unexplained": 2
   }
  },
- "generated": "2026-12-12T07:27:41+00:00",
+ "generated": "2026-12-12T19:57:14+00:00",
  "changes": {
-  "#8794": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/8794",
-   "author": "bishtgautam",
-   "title": "Updates ELM to use PhysicalConstantsDictionary and removes hard-coded values"
+  "#9313": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9313",
+   "author": "jgfouca",
+   "title": "pm-cpu: re-enable batch builds"
   },
-  "#9321": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9321",
-   "author": "andrewdnolan",
-   "title": "Fix floating point exception raised by `atan2`"
+  "#9039": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9039",
+   "author": "proteanplanet",
+   "title": "v4 Addition of PhysicalConstantsDictionary to MPAS-SeaIce"
+  },
+  "#9236": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9236",
+   "author": "jayeshkrishna",
+   "title": "Adding support for PIO_REARR_CONTIG rearr"
   },
   "#9199": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9199",
@@ -191,25 +196,25 @@
    "author": "mperego",
    "title": "Update MALI: FE-grid pruning, calving and restart fixes"
   },
+  "#9321": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9321",
+   "author": "andrewdnolan",
+   "title": "Fix floating point exception raised by `atan2`"
+  },
+  "#9053": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9053",
+   "author": "whannah1",
+   "title": "ZM Shear Effects on MCSP and Evap"
+  },
   "#9305": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9305",
    "author": "tcclevenger",
    "title": "Remove kokkos impl namespace usage in Homme"
   },
-  "#9313": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9313",
-   "author": "jgfouca",
-   "title": "pm-cpu: re-enable batch builds"
-  },
-  "#9039": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9039",
-   "author": "proteanplanet",
-   "title": "v4 Addition of PhysicalConstantsDictionary to MPAS-SeaIce"
-  },
-  "#8838": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/8838",
-   "author": "susburrows",
-   "title": "Update MAM4xx marine-organic adsorption denominator"
+  "#8794": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/8794",
+   "author": "bishtgautam",
+   "title": "Updates ELM to use PhysicalConstantsDictionary and removes hard-coded values"
   },
   "#9110": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9110",
@@ -220,6 +225,16 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9254",
    "author": "bartgol",
    "title": "EAMxx: improve output CF compliance"
+  },
+  "#9269": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9269",
+   "author": "ndkeen",
+   "title": "Fix Homme build and standalone test failures with NVIDIA compilers"
+  },
+  "#9280": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9280",
+   "author": "odiazib",
+   "title": "EAMxx: update mam4xx"
   },
   "#9307": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9307",
@@ -236,95 +251,20 @@
    "author": "grnydawn",
    "title": "Apply the machine's compiler flags to Omega in coupled builds"
   },
-  "#9280": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9280",
-   "author": "odiazib",
-   "title": "EAMxx: update mam4xx"
-  },
   "#9299": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9299",
    "author": "mt5555",
    "title": "Limit HOMME limiter warnings and shorten regression test"
-  },
-  "#9269": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9269",
-   "author": "ndkeen",
-   "title": "Fix Homme build and standalone test failures with NVIDIA compilers"
   },
   "#9287": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9287",
    "author": "bartgol",
    "title": "Error out if Kokkos is compiled as a cmake language"
   },
-  "#8814": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/8814",
-   "author": "whannah1",
-   "title": "EAMxx: add rayleigh_friction physics process"
-  },
-  "#8047": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/8047",
-   "author": "cbegeman",
-   "title": "Modify land ice melt equations"
-  },
-  "#9230": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9230",
+  "#9301": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9301",
    "author": "bartgol",
-   "title": "EAMxx: support function-call syntax f(..) in diagnostic expressions"
-  },
-  "#9262": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9262",
-   "author": "bartgol",
-   "title": "Homme: fix cuda crash with internal diagnostics by using rank N-1 MDRangePolicy in hash reductions"
-  },
-  "#9251": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9251",
-   "author": "odiazib",
-   "title": "EAMxx: convective transport options"
-  },
-  "#9106": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9106",
-   "author": "brhillman",
-   "title": "EAMxx: Add asymmetric VIS/NIR split of RRTMGP transition band"
-  },
-  "#8870": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/8870",
-   "author": "whannah1",
-   "title": "Update default set_cld_frac_r_to_one for all grids"
-  },
-  "#9270": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9270",
-   "author": "tcclevenger",
-   "title": "EAMxx: Update some CI test options"
-  },
-  "#9208": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9208",
-   "author": "xylar",
-   "title": "v4 Use shared physical constants in MPAS-Ocean"
-  },
-  "#9271": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9271",
-   "author": "bartgol",
-   "title": "Homme: stop using EKAT's SetCudaFlags macro"
-  },
-  "#9143": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9143",
-   "author": "whannah1",
-   "title": "Update F2010xx-BETA compset and add BETA test suite"
-  },
-  "#9077": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9077",
-   "author": "ndkeen",
-   "title": "Add build option HOMMEXX_ENABLE_CAAR_OPT for HOMMEXX theta-l CAAR kernel optimization"
-  },
-  "#9149": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9149",
-   "author": "mperego",
-   "title": "Update MALI with MALI-Dev/develop through 2026-11-06"
-  },
-  "#8799": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/8799",
-   "author": "odiazib",
-   "title": "EAMxx: Correct overwriting of constituent_fluxes"
+   "title": "EAMxx: add Field::set_constant to flag a field as constant"
   }
  },
  "rerun_url": "https://github.com/vijaysm/cdash-tracker/actions/workflows/daily.yml",
