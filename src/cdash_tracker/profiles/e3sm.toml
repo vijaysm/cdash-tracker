@@ -50,6 +50,12 @@ rule = "Changes touching only components/eamxx, share/dexpr or EAMxx GitHub work
 [test_name]
 pattern = '^(?P<type>[^.]+)\.(?P<grid>[^.]+)\.(?P<compset>[^.]+)\.(?P<machine>[^.]+)_(?P<compiler>[^_.]+)(?:\.(?P<mods>.+))?$'
 
+# ---- component sets offered in the report's component filter -----------------
+# v4: tests whose compset swaps in EAMxx (SCREAM) or Omega, as raised at the 2026-12-10 IG meeting.
+[[component_sets]]
+name = "v4"
+components = ["eamxx", "omega"]
+
 # ---- which components a test exercises -------------------------------------
 # Rules run in order.  Rules sharing a "group" are first-match-wins;
 # "unless_matched" skips the rule when an earlier rule already found components.

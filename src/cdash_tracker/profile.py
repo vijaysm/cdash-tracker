@@ -53,6 +53,8 @@ DEFAULTS = {
     },
     "branch_rules": [],
     "test_rules": [],
+    # named sets of components offered as one choice in the report's component filter (e.g. v4)
+    "component_sets": [],
     "path_rules": [],
     "failure_kinds": [],
     "label_rules": [],
