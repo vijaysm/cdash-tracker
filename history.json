@@ -1,9 +1,9 @@
 {
  "project": "E3SM",
- "day": "2026-12-13",
+ "day": "2026-12-14",
  "since": "2026-11-26",
  "first_record": "2026-11-26",
- "n_closed": 600,
+ "n_closed": 707,
  "series": [
   {
    "day": "2026-11-26",
@@ -112,24 +112,30 @@
    "open": 415,
    "opened": 32,
    "closed": 9
+  },
+  {
+   "day": "2026-12-14",
+   "open": 311,
+   "opened": 21,
+   "closed": 125
   }
  ],
  "ages": [
   {
    "label": "1 day",
-   "n": 32
+   "n": 21
   },
   {
    "label": "2-3 days",
-   "n": 67
+   "n": 83
   },
   {
    "label": "4-7 days",
-   "n": 148
+   "n": 63
   },
   {
    "label": "8-14 days",
-   "n": 128
+   "n": 104
   },
   {
    "label": "15-30 days",
@@ -141,19 +147,19 @@
   }
  ],
  "stats": {
-  "open": 415,
-  "median_age": 6,
-  "oldest": 18,
-  "unknown_start": 34,
-  "closed": 600,
+  "open": 311,
+  "median_age": 7,
+  "oldest": 19,
+  "unknown_start": 33,
+  "closed": 707,
   "median_fix": 4.0,
   "fix_by_kind": {
    "build": {
-    "n": 13,
+    "n": 29,
     "median": 6
    },
    "diff": {
-    "n": 427,
+    "n": 515,
     "median": 4
    },
    "run": {
@@ -161,8 +167,8 @@
     "median": 7.0
    },
    "timeout": {
-    "n": 8,
-    "median": 3.5
+    "n": 10,
+    "median": 4.0
    },
    "unknown": {
     "n": 110,
@@ -171,11 +177,11 @@
   },
   "how": {
    "blessed": 4,
-   "passes": 593,
-   "unexplained": 3
+   "passes": 640,
+   "unexplained": 63
   }
  },
- "generated": "2026-12-13T05:52:51+00:00",
+ "generated": "2026-12-14T05:29:17+00:00",
  "changes": {
   "#9305": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9305",
@@ -216,16 +222,6 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9039",
    "author": "proteanplanet",
    "title": "v4 Addition of PhysicalConstantsDictionary to MPAS-SeaIce"
-  },
-  "#9322": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9322",
-   "author": "bartgol",
-   "title": "EAMxx: limit build concurrency on GHCIHIP machine"
-  },
-  "#9309": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9309",
-   "author": "bartgol",
-   "title": "EAMxx: do not hash the atm_step group in the internal_diagnostics_level testmods"
   },
   "#9299": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9299",
@@ -286,11 +282,6 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/8047",
    "author": "cbegeman",
    "title": "Modify land ice melt equations"
-  },
-  "#9251": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9251",
-   "author": "odiazib",
-   "title": "EAMxx: convective transport options"
   },
   "#8814": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/8814",
