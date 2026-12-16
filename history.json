@@ -3,7 +3,7 @@
  "day": "2026-12-16",
  "since": "2026-11-26",
  "first_record": "2026-11-26",
- "n_closed": 684,
+ "n_closed": 679,
  "series": [
   {
    "day": "2026-11-26",
@@ -121,33 +121,33 @@
   },
   {
    "day": "2026-12-15",
-   "open": 336,
-   "opened": 48,
+   "open": 318,
+   "opened": 30,
    "closed": 47
   },
   {
    "day": "2026-12-16",
-   "open": 347,
-   "opened": 15,
-   "closed": 4
+   "open": 352,
+   "opened": 92,
+   "closed": 58
   }
  ],
  "ages": [
   {
    "label": "1 day",
-   "n": 15
+   "n": 92
   },
   {
    "label": "2-3 days",
-   "n": 66
+   "n": 28
   },
   {
    "label": "4-7 days",
-   "n": 101
+   "n": 81
   },
   {
    "label": "8-14 days",
-   "n": 124
+   "n": 110
   },
   {
    "label": "15-30 days",
@@ -159,28 +159,28 @@
   }
  ],
  "stats": {
-  "open": 347,
-  "median_age": 6,
+  "open": 352,
+  "median_age": 5.0,
   "oldest": 21,
   "unknown_start": 35,
-  "closed": 684,
-  "median_fix": 4,
+  "closed": 679,
+  "median_fix": 4.0,
   "fix_by_kind": {
    "build": {
-    "n": 18,
-    "median": 4.0
-   },
-   "diff": {
-    "n": 485,
+    "n": 21,
     "median": 4
    },
+   "diff": {
+    "n": 472,
+    "median": 4.0
+   },
    "run": {
-    "n": 26,
+    "n": 28,
     "median": 7.0
    },
    "timeout": {
-    "n": 10,
-    "median": 4.0
+    "n": 13,
+    "median": 3
    },
    "unknown": {
     "n": 130,
@@ -188,13 +188,18 @@
    }
   },
   "how": {
-   "blessed": 5,
-   "passes": 630,
-   "unexplained": 49
+   "blessed": 23,
+   "passes": 617,
+   "unexplained": 39
   }
  },
- "generated": "2026-12-16T07:20:12+00:00",
+ "generated": "2026-12-16T22:33:32+00:00",
  "changes": {
+  "#9191": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9191",
+   "author": "xylar",
+   "title": "Evaluate the jm equation of state at each layer's actual depth"
+  },
   "#9369": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9369",
    "author": "bartgol",
@@ -204,21 +209,6 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9236",
    "author": "jayeshkrishna",
    "title": "Adding support for PIO_REARR_CONTIG rearr"
-  },
-  "#9039": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9039",
-   "author": "proteanplanet",
-   "title": "v4 Addition of PhysicalConstantsDictionary to MPAS-SeaIce"
-  },
-  "#9313": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9313",
-   "author": "jgfouca",
-   "title": "pm-cpu: re-enable batch builds"
-  },
-  "#9301": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9301",
-   "author": "bartgol",
-   "title": "EAMxx: add Field::set_constant to flag a field as constant"
   },
   "#8794": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/8794",
@@ -245,15 +235,25 @@
    "author": "tcclevenger",
    "title": "Remove kokkos impl namespace usage in Homme"
   },
+  "#9039": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9039",
+   "author": "proteanplanet",
+   "title": "v4 Addition of PhysicalConstantsDictionary to MPAS-SeaIce"
+  },
+  "#9313": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9313",
+   "author": "jgfouca",
+   "title": "pm-cpu: re-enable batch builds"
+  },
+  "#9301": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9301",
+   "author": "bartgol",
+   "title": "EAMxx: add Field::set_constant to flag a field as constant"
+  },
   "#9382": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9382",
    "author": "bartgol",
    "title": "Homme: output the tracers in the cxx_vs_f90 tests, and only compare netcdf files"
-  },
-  "#9191": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9191",
-   "author": "xylar",
-   "title": "Evaluate the jm equation of state at each layer's actual depth"
   }
  },
  "rerun_url": "https://github.com/vijaysm/cdash-tracker/actions/workflows/daily.yml",
