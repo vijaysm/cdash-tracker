@@ -1,9 +1,9 @@
 {
  "project": "E3SM",
- "day": "2026-12-16",
+ "day": "2026-12-17",
  "since": "2026-11-26",
  "first_record": "2026-11-26",
- "n_closed": 679,
+ "n_closed": 714,
  "series": [
   {
    "day": "2026-11-26",
@@ -130,28 +130,34 @@
    "open": 352,
    "opened": 92,
    "closed": 58
+  },
+  {
+   "day": "2026-12-17",
+   "open": 320,
+   "opened": 44,
+   "closed": 76
   }
  ],
  "ages": [
   {
    "label": "1 day",
-   "n": 92
+   "n": 44
   },
   {
    "label": "2-3 days",
-   "n": 28
+   "n": 33
   },
   {
    "label": "4-7 days",
-   "n": 81
+   "n": 94
   },
   {
    "label": "8-14 days",
-   "n": 110
+   "n": 100
   },
   {
    "label": "15-30 days",
-   "n": 41
+   "n": 49
   },
   {
    "label": "over 30 days",
@@ -159,24 +165,24 @@
   }
  ],
  "stats": {
-  "open": 352,
-  "median_age": 5.0,
-  "oldest": 21,
-  "unknown_start": 35,
-  "closed": 679,
+  "open": 320,
+  "median_age": 6.0,
+  "oldest": 22,
+  "unknown_start": 34,
+  "closed": 714,
   "median_fix": 4.0,
   "fix_by_kind": {
    "build": {
-    "n": 21,
+    "n": 19,
     "median": 4
    },
    "diff": {
-    "n": 472,
-    "median": 4.0
+    "n": 505,
+    "median": 3
    },
    "run": {
-    "n": 28,
-    "median": 7.0
+    "n": 31,
+    "median": 7
    },
    "timeout": {
     "n": 13,
@@ -188,13 +194,23 @@
    }
   },
   "how": {
-   "blessed": 23,
-   "passes": 617,
-   "unexplained": 39
+   "blessed": 83,
+   "passes": 602,
+   "unexplained": 29
   }
  },
- "generated": "2026-12-16T22:33:32+00:00",
+ "generated": "2026-12-17T19:33:12+00:00",
  "changes": {
+  "#9345": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9345",
+   "author": "amametjanov",
+   "title": "Update to E3SM_S2D as default project on Aurora"
+  },
+  "#9404": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9404",
+   "author": "whannah1",
+   "title": "Simplify EAMxx BETA F-compsets for tuning"
+  },
   "#9191": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9191",
    "author": "xylar",
@@ -249,6 +265,11 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9301",
    "author": "bartgol",
    "title": "EAMxx: add Field::set_constant to flag a field as constant"
+  },
+  "#9292": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9292",
+   "author": "Claude",
+   "title": "Sync p_int to host and guard empty ranks in MAM4xx exo O3 remapper"
   },
   "#9382": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9382",
