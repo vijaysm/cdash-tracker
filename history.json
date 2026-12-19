@@ -1,9 +1,9 @@
 {
  "project": "E3SM",
- "day": "2026-12-17",
+ "day": "2026-12-19",
  "since": "2026-11-26",
  "first_record": "2026-11-26",
- "n_closed": 714,
+ "n_closed": 675,
  "series": [
   {
    "day": "2026-11-26",
@@ -136,28 +136,40 @@
    "open": 320,
    "opened": 44,
    "closed": 76
+  },
+  {
+   "day": "2026-12-18",
+   "open": 345,
+   "opened": 25,
+   "closed": 0
+  },
+  {
+   "day": "2026-12-19",
+   "open": 614,
+   "opened": 290,
+   "closed": 21
   }
  ],
  "ages": [
   {
    "label": "1 day",
-   "n": 44
+   "n": 290
   },
   {
    "label": "2-3 days",
-   "n": 33
+   "n": 68
   },
   {
    "label": "4-7 days",
-   "n": 94
+   "n": 75
   },
   {
    "label": "8-14 days",
-   "n": 100
+   "n": 52
   },
   {
    "label": "15-30 days",
-   "n": 49
+   "n": 129
   },
   {
    "label": "over 30 days",
@@ -165,42 +177,92 @@
   }
  ],
  "stats": {
-  "open": 320,
-  "median_age": 6.0,
-  "oldest": 22,
-  "unknown_start": 34,
-  "closed": 714,
-  "median_fix": 4.0,
+  "open": 614,
+  "median_age": 2.0,
+  "oldest": 24,
+  "unknown_start": 31,
+  "closed": 675,
+  "median_fix": 4,
   "fix_by_kind": {
    "build": {
-    "n": 19,
-    "median": 4
+    "n": 22,
+    "median": 4.0
    },
    "diff": {
-    "n": 505,
+    "n": 481,
     "median": 3
    },
    "run": {
-    "n": 31,
+    "n": 35,
     "median": 7
    },
    "timeout": {
-    "n": 13,
-    "median": 3
+    "n": 11,
+    "median": 4
    },
    "unknown": {
-    "n": 130,
+    "n": 108,
     "median": 7.0
    }
   },
   "how": {
-   "blessed": 83,
-   "passes": 602,
-   "unexplained": 29
+   "blessed": 73,
+   "passes": 577,
+   "unexplained": 25
   }
  },
- "generated": "2026-12-17T19:33:12+00:00",
+ "generated": "2026-12-19T19:03:30+00:00",
  "changes": {
+  "#9070": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9070",
+   "author": "evasinha-pnnl",
+   "title": "Enable GCAM-USA configuration"
+  },
+  "#8949": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/8949",
+   "author": "bartgol",
+   "title": "EAMxx: Init the pg2 physics grid state from HommeModelInit"
+  },
+  "#9051": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9051",
+   "author": "bartgol",
+   "title": "Use PCD constants in EAMxx and Homme"
+  },
+  "#9223": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9223",
+   "author": "mperego",
+   "title": "Use E3SM\u2019s shared physical constants in MALI"
+  },
+  "#9352": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9352",
+   "author": "xylar",
+   "title": "Fix ocean and sea-ice sphere radius in wcprodssp tests"
+  },
+  "#9426": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9426",
+   "author": "odiazib",
+   "title": "EAMxx: build ZM in single and double precision"
+  },
+  "#9022": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9022",
+   "author": "yunpengshan2014",
+   "title": "Fix the unit inconsistency issue in diagnostic Vaq-Liq rates in E3SMv3"
+  },
+  "#9197": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9197",
+   "author": "mt5555",
+   "title": "Fix Exner-function porting errors in EAMxx TMS and ZM tpert"
+  },
+  "5452978c1": {
+   "url": "https://github.com/E3SM-Project/E3SM/commit/5452978c1766de8e10ed0d3ff75e2933cc2d739e",
+   "author": "Robert Jacob",
+   "title": "Merge branch 'yunpengshan2014/E3SM/VapLiq-Diagnotics_Unitfixing-PRv2'"
+  },
+  "#9191": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9191",
+   "author": "xylar",
+   "title": "Evaluate the jm equation of state at each layer's actual depth"
+  },
   "#9345": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9345",
    "author": "amametjanov",
@@ -211,45 +273,10 @@
    "author": "whannah1",
    "title": "Simplify EAMxx BETA F-compsets for tuning"
   },
-  "#9191": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9191",
-   "author": "xylar",
-   "title": "Evaluate the jm equation of state at each layer's actual depth"
-  },
-  "#9369": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9369",
-   "author": "bartgol",
-   "title": "EAMxx: make P3's T/qv_prev_micro_step internal fields"
-  },
-  "#9236": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9236",
-   "author": "jayeshkrishna",
-   "title": "Adding support for PIO_REARR_CONTIG rearr"
-  },
-  "#8794": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/8794",
-   "author": "bishtgautam",
-   "title": "Updates ELM to use PhysicalConstantsDictionary and removes hard-coded values"
-  },
-  "#9321": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9321",
-   "author": "andrewdnolan",
-   "title": "Fix floating point exception raised by `atan2`"
-  },
-  "#9199": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9199",
-   "author": "mt5555",
-   "title": "Rebuild theta in layers raised by the HOMME dp3d limiter"
-  },
-  "#9275": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9275",
-   "author": "mperego",
-   "title": "Update MALI: FE-grid pruning, calving and restart fixes"
-  },
-  "#9305": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9305",
-   "author": "tcclevenger",
-   "title": "Remove kokkos impl namespace usage in Homme"
+  "#9292": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9292",
+   "author": "Claude",
+   "title": "Sync p_int to host and guard empty ranks in MAM4xx exo O3 remapper"
   },
   "#9039": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9039",
@@ -266,15 +293,35 @@
    "author": "bartgol",
    "title": "EAMxx: add Field::set_constant to flag a field as constant"
   },
-  "#9292": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9292",
-   "author": "Claude",
-   "title": "Sync p_int to host and guard empty ranks in MAM4xx exo O3 remapper"
+  "#8794": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/8794",
+   "author": "bishtgautam",
+   "title": "Updates ELM to use PhysicalConstantsDictionary and removes hard-coded values"
   },
-  "#9382": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9382",
+  "#9321": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9321",
+   "author": "andrewdnolan",
+   "title": "Fix floating point exception raised by `atan2`"
+  },
+  "#9199": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9199",
+   "author": "mt5555",
+   "title": "Rebuild theta in layers raised by the HOMME dp3d limiter"
+  },
+  "#9305": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9305",
+   "author": "tcclevenger",
+   "title": "Remove kokkos impl namespace usage in Homme"
+  },
+  "#9236": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9236",
+   "author": "jayeshkrishna",
+   "title": "Adding support for PIO_REARR_CONTIG rearr"
+  },
+  "#9369": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9369",
    "author": "bartgol",
-   "title": "Homme: output the tracers in the cxx_vs_f90 tests, and only compare netcdf files"
+   "title": "EAMxx: make P3's T/qv_prev_micro_step internal fields"
   }
  },
  "rerun_url": "https://github.com/vijaysm/cdash-tracker/actions/workflows/daily.yml",
