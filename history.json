@@ -1,9 +1,9 @@
 {
  "project": "E3SM",
- "day": "2026-12-19",
+ "day": "2026-12-20",
  "since": "2026-11-26",
  "first_record": "2026-11-26",
- "n_closed": 675,
+ "n_closed": 742,
  "series": [
   {
    "day": "2026-11-26",
@@ -109,67 +109,73 @@
   },
   {
    "day": "2026-12-13",
-   "open": 417,
+   "open": 418,
    "opened": 32,
    "closed": 9
   },
   {
    "day": "2026-12-14",
-   "open": 335,
+   "open": 336,
    "opened": 43,
    "closed": 125
   },
   {
    "day": "2026-12-15",
-   "open": 318,
+   "open": 319,
    "opened": 30,
    "closed": 47
   },
   {
    "day": "2026-12-16",
-   "open": 352,
+   "open": 353,
    "opened": 92,
    "closed": 58
   },
   {
    "day": "2026-12-17",
-   "open": 320,
+   "open": 321,
    "opened": 44,
    "closed": 76
   },
   {
    "day": "2026-12-18",
-   "open": 345,
+   "open": 346,
    "opened": 25,
    "closed": 0
   },
   {
    "day": "2026-12-19",
-   "open": 614,
+   "open": 615,
    "opened": 290,
    "closed": 21
+  },
+  {
+   "day": "2026-12-20",
+   "open": 552,
+   "opened": 29,
+   "closed": 92
   }
  ],
  "ages": [
   {
    "label": "1 day",
-   "n": 290
+   "n": 29
   },
   {
    "label": "2-3 days",
-   "n": 68
+   "n": 298
   },
   {
    "label": "4-7 days",
-   "n": 75
+   "n": 26
   },
   {
    "label": "8-14 days",
-   "n": 52
+   "n": 83
   },
   {
    "label": "15-30 days",
-   "n": 129
+   "n": 116
   },
   {
    "label": "over 30 days",
@@ -177,46 +183,51 @@
   }
  ],
  "stats": {
-  "open": 614,
+  "open": 552,
   "median_age": 2.0,
-  "oldest": 24,
-  "unknown_start": 31,
-  "closed": 675,
-  "median_fix": 4,
+  "oldest": 25,
+  "unknown_start": 20,
+  "closed": 742,
+  "median_fix": 4.0,
   "fix_by_kind": {
    "build": {
-    "n": 22,
-    "median": 4.0
-   },
-   "diff": {
-    "n": 481,
+    "n": 41,
     "median": 3
    },
+   "diff": {
+    "n": 500,
+    "median": 3.0
+   },
    "run": {
-    "n": 35,
+    "n": 39,
     "median": 7
    },
    "timeout": {
-    "n": 11,
-    "median": 4
+    "n": 10,
+    "median": 4.0
    },
    "unknown": {
-    "n": 108,
+    "n": 126,
     "median": 7.0
    }
   },
   "how": {
-   "blessed": 73,
-   "passes": 577,
-   "unexplained": 25
+   "blessed": 77,
+   "passes": 610,
+   "unexplained": 55
   }
  },
- "generated": "2026-12-19T19:03:30+00:00",
+ "generated": "2026-12-20T19:06:19+00:00",
  "changes": {
-  "#9070": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9070",
-   "author": "evasinha-pnnl",
-   "title": "Enable GCAM-USA configuration"
+  "5452978c1": {
+   "url": "https://github.com/E3SM-Project/E3SM/commit/5452978c1766de8e10ed0d3ff75e2933cc2d739e",
+   "author": "Robert Jacob",
+   "title": "Merge branch 'yunpengshan2014/E3SM/VapLiq-Diagnotics_Unitfixing-PRv2'"
+  },
+  "#9343": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9343",
+   "author": "jeff-cohere",
+   "title": "Updating mam4xx submodule."
   },
   "#8949": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/8949",
@@ -243,25 +254,25 @@
    "author": "odiazib",
    "title": "EAMxx: build ZM in single and double precision"
   },
-  "#9022": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9022",
-   "author": "yunpengshan2014",
-   "title": "Fix the unit inconsistency issue in diagnostic Vaq-Liq rates in E3SMv3"
-  },
   "#9197": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9197",
    "author": "mt5555",
    "title": "Fix Exner-function porting errors in EAMxx TMS and ZM tpert"
   },
-  "5452978c1": {
-   "url": "https://github.com/E3SM-Project/E3SM/commit/5452978c1766de8e10ed0d3ff75e2933cc2d739e",
-   "author": "Robert Jacob",
-   "title": "Merge branch 'yunpengshan2014/E3SM/VapLiq-Diagnotics_Unitfixing-PRv2'"
+  "#9070": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9070",
+   "author": "evasinha-pnnl",
+   "title": "Enable GCAM-USA configuration"
   },
-  "#9191": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9191",
-   "author": "xylar",
-   "title": "Evaluate the jm equation of state at each layer's actual depth"
+  "#9022": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9022",
+   "author": "yunpengshan2014",
+   "title": "Fix the unit inconsistency issue in diagnostic Vaq-Liq rates in E3SMv3"
+  },
+  "#9429": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9429",
+   "author": "whannah1",
+   "title": "EAMxx BETA F-compsets for tuning"
   },
   "#9345": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9345",
@@ -277,51 +288,6 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9292",
    "author": "Claude",
    "title": "Sync p_int to host and guard empty ranks in MAM4xx exo O3 remapper"
-  },
-  "#9039": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9039",
-   "author": "proteanplanet",
-   "title": "v4 Addition of PhysicalConstantsDictionary to MPAS-SeaIce"
-  },
-  "#9313": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9313",
-   "author": "jgfouca",
-   "title": "pm-cpu: re-enable batch builds"
-  },
-  "#9301": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9301",
-   "author": "bartgol",
-   "title": "EAMxx: add Field::set_constant to flag a field as constant"
-  },
-  "#8794": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/8794",
-   "author": "bishtgautam",
-   "title": "Updates ELM to use PhysicalConstantsDictionary and removes hard-coded values"
-  },
-  "#9321": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9321",
-   "author": "andrewdnolan",
-   "title": "Fix floating point exception raised by `atan2`"
-  },
-  "#9199": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9199",
-   "author": "mt5555",
-   "title": "Rebuild theta in layers raised by the HOMME dp3d limiter"
-  },
-  "#9305": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9305",
-   "author": "tcclevenger",
-   "title": "Remove kokkos impl namespace usage in Homme"
-  },
-  "#9236": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9236",
-   "author": "jayeshkrishna",
-   "title": "Adding support for PIO_REARR_CONTIG rearr"
-  },
-  "#9369": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9369",
-   "author": "bartgol",
-   "title": "EAMxx: make P3's T/qv_prev_micro_step internal fields"
   }
  },
  "rerun_url": "https://github.com/vijaysm/cdash-tracker/actions/workflows/daily.yml",
