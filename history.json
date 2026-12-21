@@ -1,9 +1,9 @@
 {
  "project": "E3SM",
- "day": "2026-12-20",
+ "day": "2026-12-21",
  "since": "2026-11-26",
  "first_record": "2026-11-26",
- "n_closed": 742,
+ "n_closed": 814,
  "series": [
   {
    "day": "2026-11-26",
@@ -151,31 +151,37 @@
   },
   {
    "day": "2026-12-20",
-   "open": 552,
-   "opened": 29,
+   "open": 566,
+   "opened": 43,
    "closed": 92
+  },
+  {
+   "day": "2026-12-21",
+   "open": 482,
+   "opened": 17,
+   "closed": 101
   }
  ],
  "ages": [
   {
    "label": "1 day",
-   "n": 29
+   "n": 17
   },
   {
    "label": "2-3 days",
-   "n": 298
+   "n": 311
   },
   {
    "label": "4-7 days",
-   "n": 26
+   "n": 13
   },
   {
    "label": "8-14 days",
-   "n": 83
+   "n": 27
   },
   {
    "label": "15-30 days",
-   "n": 116
+   "n": 114
   },
   {
    "label": "over 30 days",
@@ -183,19 +189,19 @@
   }
  ],
  "stats": {
-  "open": 552,
-  "median_age": 2.0,
-  "oldest": 25,
+  "open": 482,
+  "median_age": 3.0,
+  "oldest": 26,
   "unknown_start": 20,
-  "closed": 742,
+  "closed": 814,
   "median_fix": 4.0,
   "fix_by_kind": {
    "build": {
-    "n": 41,
-    "median": 3
+    "n": 117,
+    "median": 8
    },
    "diff": {
-    "n": 500,
+    "n": 510,
     "median": 3.0
    },
    "run": {
@@ -204,7 +210,7 @@
    },
    "timeout": {
     "n": 10,
-    "median": 4.0
+    "median": 3.5
    },
    "unknown": {
     "n": 126,
@@ -212,12 +218,12 @@
    }
   },
   "how": {
-   "blessed": 77,
-   "passes": 610,
-   "unexplained": 55
+   "blessed": 99,
+   "passes": 669,
+   "unexplained": 46
   }
  },
- "generated": "2026-12-20T19:06:19+00:00",
+ "generated": "2026-12-21T22:26:39+00:00",
  "changes": {
   "5452978c1": {
    "url": "https://github.com/E3SM-Project/E3SM/commit/5452978c1766de8e10ed0d3ff75e2933cc2d739e",
@@ -254,25 +260,15 @@
    "author": "odiazib",
    "title": "EAMxx: build ZM in single and double precision"
   },
-  "#9197": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9197",
-   "author": "mt5555",
-   "title": "Fix Exner-function porting errors in EAMxx TMS and ZM tpert"
-  },
   "#9070": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9070",
    "author": "evasinha-pnnl",
    "title": "Enable GCAM-USA configuration"
   },
-  "#9022": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9022",
-   "author": "yunpengshan2014",
-   "title": "Fix the unit inconsistency issue in diagnostic Vaq-Liq rates in E3SMv3"
-  },
-  "#9429": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9429",
-   "author": "whannah1",
-   "title": "EAMxx BETA F-compsets for tuning"
+  "#9197": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9197",
+   "author": "mt5555",
+   "title": "Fix Exner-function porting errors in EAMxx TMS and ZM tpert"
   },
   "#9345": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9345",
@@ -288,6 +284,56 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9292",
    "author": "Claude",
    "title": "Sync p_int to host and guard empty ranks in MAM4xx exo O3 remapper"
+  },
+  "#9022": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9022",
+   "author": "yunpengshan2014",
+   "title": "Fix the unit inconsistency issue in diagnostic Vaq-Liq rates in E3SMv3"
+  },
+  "#9369": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9369",
+   "author": "bartgol",
+   "title": "EAMxx: make P3's T/qv_prev_micro_step internal fields"
+  },
+  "#9236": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9236",
+   "author": "jayeshkrishna",
+   "title": "Adding support for PIO_REARR_CONTIG rearr"
+  },
+  "#9039": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9039",
+   "author": "proteanplanet",
+   "title": "v4 Addition of PhysicalConstantsDictionary to MPAS-SeaIce"
+  },
+  "#9313": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9313",
+   "author": "jgfouca",
+   "title": "pm-cpu: re-enable batch builds"
+  },
+  "#9301": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9301",
+   "author": "bartgol",
+   "title": "EAMxx: add Field::set_constant to flag a field as constant"
+  },
+  "#8794": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/8794",
+   "author": "bishtgautam",
+   "title": "Updates ELM to use PhysicalConstantsDictionary and removes hard-coded values"
+  },
+  "#9321": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9321",
+   "author": "andrewdnolan",
+   "title": "Fix floating point exception raised by `atan2`"
+  },
+  "#9199": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9199",
+   "author": "mt5555",
+   "title": "Rebuild theta in layers raised by the HOMME dp3d limiter"
+  },
+  "#9305": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9305",
+   "author": "tcclevenger",
+   "title": "Remove kokkos impl namespace usage in Homme"
   }
  },
  "rerun_url": "https://github.com/vijaysm/cdash-tracker/actions/workflows/daily.yml",
