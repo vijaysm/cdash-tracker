@@ -1,9 +1,9 @@
 {
  "project": "E3SM",
- "day": "2026-12-21",
+ "day": "2026-12-22",
  "since": "2026-11-26",
  "first_record": "2026-11-26",
- "n_closed": 814,
+ "n_closed": 1082,
  "series": [
   {
    "day": "2026-11-26",
@@ -157,23 +157,29 @@
   },
   {
    "day": "2026-12-21",
-   "open": 482,
-   "opened": 17,
+   "open": 483,
+   "opened": 18,
    "closed": 101
+  },
+  {
+   "day": "2026-12-22",
+   "open": 220,
+   "opened": 8,
+   "closed": 271
   }
  ],
  "ages": [
   {
    "label": "1 day",
-   "n": 17
+   "n": 8
   },
   {
    "label": "2-3 days",
-   "n": 311
+   "n": 37
   },
   {
    "label": "4-7 days",
-   "n": 13
+   "n": 33
   },
   {
    "label": "8-14 days",
@@ -181,7 +187,7 @@
   },
   {
    "label": "15-30 days",
-   "n": 114
+   "n": 115
   },
   {
    "label": "over 30 days",
@@ -189,51 +195,46 @@
   }
  ],
  "stats": {
-  "open": 482,
-  "median_age": 3.0,
-  "oldest": 26,
+  "open": 220,
+  "median_age": 18.0,
+  "oldest": 27,
   "unknown_start": 20,
-  "closed": 814,
-  "median_fix": 4.0,
+  "closed": 1082,
+  "median_fix": 3.0,
   "fix_by_kind": {
    "build": {
-    "n": 117,
-    "median": 8
+    "n": 118,
+    "median": 8.0
    },
    "diff": {
-    "n": 510,
+    "n": 560,
     "median": 3.0
    },
    "run": {
-    "n": 39,
-    "median": 7
+    "n": 233,
+    "median": 3
    },
    "timeout": {
-    "n": 10,
-    "median": 3.5
+    "n": 13,
+    "median": 2
    },
    "unknown": {
-    "n": 126,
+    "n": 146,
     "median": 7.0
    }
   },
   "how": {
-   "blessed": 99,
-   "passes": 669,
-   "unexplained": 46
+   "blessed": 104,
+   "passes": 933,
+   "unexplained": 45
   }
  },
- "generated": "2026-12-21T22:26:39+00:00",
+ "generated": "2026-12-22T20:44:17+00:00",
  "changes": {
   "5452978c1": {
    "url": "https://github.com/E3SM-Project/E3SM/commit/5452978c1766de8e10ed0d3ff75e2933cc2d739e",
    "author": "Robert Jacob",
    "title": "Merge branch 'yunpengshan2014/E3SM/VapLiq-Diagnotics_Unitfixing-PRv2'"
-  },
-  "#9343": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9343",
-   "author": "jeff-cohere",
-   "title": "Updating mam4xx submodule."
   },
   "#8949": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/8949",
@@ -260,25 +261,30 @@
    "author": "odiazib",
    "title": "EAMxx: build ZM in single and double precision"
   },
-  "#9070": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9070",
-   "author": "evasinha-pnnl",
-   "title": "Enable GCAM-USA configuration"
-  },
   "#9197": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9197",
    "author": "mt5555",
    "title": "Fix Exner-function porting errors in EAMxx TMS and ZM tpert"
   },
-  "#9345": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9345",
-   "author": "amametjanov",
-   "title": "Update to E3SM_S2D as default project on Aurora"
+  "#9428": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9428",
+   "author": "mkstratos",
+   "title": "Rollback rocm version on Frontier"
   },
-  "#9404": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9404",
-   "author": "whannah1",
-   "title": "Simplify EAMxx BETA F-compsets for tuning"
+  "#9070": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9070",
+   "author": "evasinha-pnnl",
+   "title": "Enable GCAM-USA configuration"
+  },
+  "#9038": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9038",
+   "author": "xylar",
+   "title": "Fix MPAS CMake rebuilds and add build-mode switch"
+  },
+  "#8905": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/8905",
+   "author": "jonbob",
+   "title": "Remove config_Leith_dx from Registry and bld files, no longer used"
   },
   "#9292": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9292",
@@ -320,20 +326,10 @@
    "author": "bishtgautam",
    "title": "Updates ELM to use PhysicalConstantsDictionary and removes hard-coded values"
   },
-  "#9321": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9321",
-   "author": "andrewdnolan",
-   "title": "Fix floating point exception raised by `atan2`"
-  },
   "#9199": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9199",
    "author": "mt5555",
    "title": "Rebuild theta in layers raised by the HOMME dp3d limiter"
-  },
-  "#9305": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9305",
-   "author": "tcclevenger",
-   "title": "Remove kokkos impl namespace usage in Homme"
   }
  },
  "rerun_url": "https://github.com/vijaysm/cdash-tracker/actions/workflows/daily.yml",
