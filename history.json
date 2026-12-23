@@ -1,9 +1,9 @@
 {
  "project": "E3SM",
- "day": "2026-12-22",
+ "day": "2026-12-23",
  "since": "2026-11-26",
  "first_record": "2026-11-26",
- "n_closed": 1082,
+ "n_closed": 936,
  "series": [
   {
    "day": "2026-11-26",
@@ -166,24 +166,30 @@
    "open": 220,
    "opened": 8,
    "closed": 271
+  },
+  {
+   "day": "2026-12-23",
+   "open": 370,
+   "opened": 151,
+   "closed": 1
   }
  ],
  "ages": [
   {
    "label": "1 day",
-   "n": 8
+   "n": 151
   },
   {
    "label": "2-3 days",
-   "n": 37
+   "n": 16
   },
   {
    "label": "4-7 days",
-   "n": 33
+   "n": 62
   },
   {
    "label": "8-14 days",
-   "n": 27
+   "n": 26
   },
   {
    "label": "15-30 days",
@@ -195,28 +201,28 @@
   }
  ],
  "stats": {
-  "open": 220,
-  "median_age": 18.0,
-  "oldest": 27,
-  "unknown_start": 20,
-  "closed": 1082,
-  "median_fix": 3.0,
+  "open": 370,
+  "median_age": 4.0,
+  "oldest": 28,
+  "unknown_start": 19,
+  "closed": 936,
+  "median_fix": 3,
   "fix_by_kind": {
    "build": {
-    "n": 118,
-    "median": 8.0
+    "n": 117,
+    "median": 8
    },
    "diff": {
-    "n": 560,
-    "median": 3.0
+    "n": 419,
+    "median": 3
    },
    "run": {
-    "n": 233,
+    "n": 229,
     "median": 3
    },
    "timeout": {
-    "n": 13,
-    "median": 2
+    "n": 12,
+    "median": 2.5
    },
    "unknown": {
     "n": 146,
@@ -224,17 +230,47 @@
    }
   },
   "how": {
-   "blessed": 104,
-   "passes": 933,
+   "blessed": 50,
+   "passes": 841,
    "unexplained": 45
   }
  },
- "generated": "2026-12-22T20:44:17+00:00",
+ "generated": "2026-12-23T20:30:40+00:00",
  "changes": {
+  "#9355": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9355",
+   "author": "vijaysm",
+   "title": "Enable OCN-GLC ice-shelf coupling for driver MOAB"
+  },
+  "#9197": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9197",
+   "author": "mt5555",
+   "title": "Fix Exner-function porting errors in EAMxx TMS and ZM tpert"
+  },
+  "#9233": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9233",
+   "author": "vanroekel",
+   "title": "Allow user-specified Omega initial condition files"
+  },
+  "#9303": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9303",
+   "author": "xylar",
+   "title": "Write MPAS real namelist defaults at full precision"
+  },
+  "#9394": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9394",
+   "author": "bartgol",
+   "title": "EAMxx: let FieldPow raise a constant to a field"
+  },
   "5452978c1": {
    "url": "https://github.com/E3SM-Project/E3SM/commit/5452978c1766de8e10ed0d3ff75e2933cc2d739e",
    "author": "Robert Jacob",
    "title": "Merge branch 'yunpengshan2014/E3SM/VapLiq-Diagnotics_Unitfixing-PRv2'"
+  },
+  "#9343": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9343",
+   "author": "jeff-cohere",
+   "title": "Updating mam4xx submodule."
   },
   "#8949": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/8949",
@@ -261,11 +297,6 @@
    "author": "odiazib",
    "title": "EAMxx: build ZM in single and double precision"
   },
-  "#9197": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9197",
-   "author": "mt5555",
-   "title": "Fix Exner-function porting errors in EAMxx TMS and ZM tpert"
-  },
   "#9428": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9428",
    "author": "mkstratos",
@@ -286,6 +317,11 @@
    "author": "jonbob",
    "title": "Remove config_Leith_dx from Registry and bld files, no longer used"
   },
+  "#9435": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9435",
+   "author": "jgfouca",
+   "title": "Update CIME submodule"
+  },
   "#9292": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9292",
    "author": "Claude",
@@ -295,6 +331,11 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9022",
    "author": "yunpengshan2014",
    "title": "Fix the unit inconsistency issue in diagnostic Vaq-Liq rates in E3SMv3"
+  },
+  "#9382": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9382",
+   "author": "bartgol",
+   "title": "Homme: output the tracers in the cxx_vs_f90 tests, and only compare netcdf files"
   },
   "#9369": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9369",
@@ -330,6 +371,11 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9199",
    "author": "mt5555",
    "title": "Rebuild theta in layers raised by the HOMME dp3d limiter"
+  },
+  "#9191": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9191",
+   "author": "xylar",
+   "title": "Evaluate the jm equation of state at each layer's actual depth"
   }
  },
  "rerun_url": "https://github.com/vijaysm/cdash-tracker/actions/workflows/daily.yml",
