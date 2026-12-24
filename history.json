@@ -1,9 +1,9 @@
 {
  "project": "E3SM",
- "day": "2026-12-23",
+ "day": "2026-12-24",
  "since": "2026-11-26",
  "first_record": "2026-11-26",
- "n_closed": 936,
+ "n_closed": 1032,
  "series": [
   {
    "day": "2026-11-26",
@@ -169,31 +169,37 @@
   },
   {
    "day": "2026-12-23",
-   "open": 370,
-   "opened": 151,
+   "open": 429,
+   "opened": 210,
    "closed": 1
+  },
+  {
+   "day": "2026-12-24",
+   "open": 327,
+   "opened": 77,
+   "closed": 179
   }
  ],
  "ages": [
   {
    "label": "1 day",
-   "n": 151
+   "n": 77
   },
   {
    "label": "2-3 days",
-   "n": 16
+   "n": 67
   },
   {
    "label": "4-7 days",
-   "n": 62
+   "n": 43
   },
   {
    "label": "8-14 days",
-   "n": 26
+   "n": 22
   },
   {
    "label": "15-30 days",
-   "n": 115
+   "n": 118
   },
   {
    "label": "over 30 days",
@@ -201,67 +207,42 @@
   }
  ],
  "stats": {
-  "open": 370,
-  "median_age": 4.0,
-  "oldest": 28,
+  "open": 327,
+  "median_age": 5,
+  "oldest": 29,
   "unknown_start": 19,
-  "closed": 936,
+  "closed": 1032,
   "median_fix": 3,
   "fix_by_kind": {
    "build": {
-    "n": 117,
+    "n": 111,
     "median": 8
    },
    "diff": {
-    "n": 419,
-    "median": 3
+    "n": 533,
+    "median": 2
    },
    "run": {
-    "n": 229,
-    "median": 3
+    "n": 216,
+    "median": 3.0
    },
    "timeout": {
     "n": 12,
     "median": 2.5
    },
    "unknown": {
-    "n": 146,
-    "median": 7.0
+    "n": 147,
+    "median": 7
    }
   },
   "how": {
-   "blessed": 50,
-   "passes": 841,
-   "unexplained": 45
+   "blessed": 102,
+   "passes": 913,
+   "unexplained": 17
   }
  },
- "generated": "2026-12-23T20:30:40+00:00",
+ "generated": "2026-12-24T20:30:27+00:00",
  "changes": {
-  "#9355": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9355",
-   "author": "vijaysm",
-   "title": "Enable OCN-GLC ice-shelf coupling for driver MOAB"
-  },
-  "#9197": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9197",
-   "author": "mt5555",
-   "title": "Fix Exner-function porting errors in EAMxx TMS and ZM tpert"
-  },
-  "#9233": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9233",
-   "author": "vanroekel",
-   "title": "Allow user-specified Omega initial condition files"
-  },
-  "#9303": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9303",
-   "author": "xylar",
-   "title": "Write MPAS real namelist defaults at full precision"
-  },
-  "#9394": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9394",
-   "author": "bartgol",
-   "title": "EAMxx: let FieldPow raise a constant to a field"
-  },
   "5452978c1": {
    "url": "https://github.com/E3SM-Project/E3SM/commit/5452978c1766de8e10ed0d3ff75e2933cc2d739e",
    "author": "Robert Jacob",
@@ -297,6 +278,31 @@
    "author": "odiazib",
    "title": "EAMxx: build ZM in single and double precision"
   },
+  "#9197": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9197",
+   "author": "mt5555",
+   "title": "Fix Exner-function porting errors in EAMxx TMS and ZM tpert"
+  },
+  "#9355": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9355",
+   "author": "vijaysm",
+   "title": "Enable OCN-GLC ice-shelf coupling for driver MOAB"
+  },
+  "#9233": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9233",
+   "author": "vanroekel",
+   "title": "Allow user-specified Omega initial condition files"
+  },
+  "#9303": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9303",
+   "author": "xylar",
+   "title": "Write MPAS real namelist defaults at full precision"
+  },
+  "#9394": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9394",
+   "author": "bartgol",
+   "title": "EAMxx: let FieldPow raise a constant to a field"
+  },
   "#9428": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9428",
    "author": "mkstratos",
@@ -306,6 +312,11 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9070",
    "author": "evasinha-pnnl",
    "title": "Enable GCAM-USA configuration"
+  },
+  "#9444": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9444",
+   "author": "rljacob",
+   "title": "Turn off old-test archiving on pm-cpu"
   },
   "#9038": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9038",
@@ -322,15 +333,10 @@
    "author": "jgfouca",
    "title": "Update CIME submodule"
   },
-  "#9292": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9292",
-   "author": "Claude",
-   "title": "Sync p_int to host and guard empty ranks in MAM4xx exo O3 remapper"
-  },
-  "#9022": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9022",
-   "author": "yunpengshan2014",
-   "title": "Fix the unit inconsistency issue in diagnostic Vaq-Liq rates in E3SMv3"
+  "#9191": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9191",
+   "author": "xylar",
+   "title": "Evaluate the jm equation of state at each layer's actual depth"
   },
   "#9382": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9382",
@@ -342,40 +348,10 @@
    "author": "bartgol",
    "title": "EAMxx: make P3's T/qv_prev_micro_step internal fields"
   },
-  "#9236": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9236",
-   "author": "jayeshkrishna",
-   "title": "Adding support for PIO_REARR_CONTIG rearr"
-  },
-  "#9039": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9039",
-   "author": "proteanplanet",
-   "title": "v4 Addition of PhysicalConstantsDictionary to MPAS-SeaIce"
-  },
-  "#9313": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9313",
-   "author": "jgfouca",
-   "title": "pm-cpu: re-enable batch builds"
-  },
   "#9301": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9301",
    "author": "bartgol",
    "title": "EAMxx: add Field::set_constant to flag a field as constant"
-  },
-  "#8794": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/8794",
-   "author": "bishtgautam",
-   "title": "Updates ELM to use PhysicalConstantsDictionary and removes hard-coded values"
-  },
-  "#9199": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9199",
-   "author": "mt5555",
-   "title": "Rebuild theta in layers raised by the HOMME dp3d limiter"
-  },
-  "#9191": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9191",
-   "author": "xylar",
-   "title": "Evaluate the jm equation of state at each layer's actual depth"
   }
  },
  "rerun_url": "https://github.com/vijaysm/cdash-tracker/actions/workflows/daily.yml",
