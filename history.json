@@ -1,9 +1,9 @@
 {
  "project": "E3SM",
- "day": "2026-12-24",
+ "day": "2026-12-25",
  "since": "2026-11-26",
  "first_record": "2026-11-26",
- "n_closed": 1032,
+ "n_closed": 1078,
  "series": [
   {
    "day": "2026-11-26",
@@ -139,67 +139,73 @@
   },
   {
    "day": "2026-12-18",
-   "open": 346,
+   "open": 380,
    "opened": 25,
    "closed": 0
   },
   {
    "day": "2026-12-19",
-   "open": 615,
+   "open": 649,
    "opened": 290,
    "closed": 21
   },
   {
    "day": "2026-12-20",
-   "open": 566,
+   "open": 600,
    "opened": 43,
    "closed": 92
   },
   {
    "day": "2026-12-21",
-   "open": 483,
+   "open": 517,
    "opened": 18,
    "closed": 101
   },
   {
    "day": "2026-12-22",
-   "open": 220,
+   "open": 254,
    "opened": 8,
    "closed": 271
   },
   {
    "day": "2026-12-23",
-   "open": 429,
+   "open": 463,
    "opened": 210,
    "closed": 1
   },
   {
    "day": "2026-12-24",
-   "open": 327,
+   "open": 361,
    "opened": 77,
    "closed": 179
+  },
+  {
+   "day": "2026-12-25",
+   "open": 317,
+   "opened": 4,
+   "closed": 48
   }
  ],
  "ages": [
   {
    "label": "1 day",
-   "n": 77
+   "n": 4
   },
   {
    "label": "2-3 days",
-   "n": 67
+   "n": 92
   },
   {
    "label": "4-7 days",
-   "n": 43
+   "n": 47
   },
   {
    "label": "8-14 days",
-   "n": 22
+   "n": 57
   },
   {
    "label": "15-30 days",
-   "n": 118
+   "n": 117
   },
   {
    "label": "over 30 days",
@@ -207,11 +213,11 @@
   }
  ],
  "stats": {
-  "open": 327,
-  "median_age": 5,
-  "oldest": 29,
-  "unknown_start": 19,
-  "closed": 1032,
+  "open": 317,
+  "median_age": 8,
+  "oldest": 30,
+  "unknown_start": 53,
+  "closed": 1078,
   "median_fix": 3,
   "fix_by_kind": {
    "build": {
@@ -219,29 +225,29 @@
     "median": 8
    },
    "diff": {
-    "n": 533,
+    "n": 577,
     "median": 2
    },
    "run": {
-    "n": 216,
+    "n": 218,
     "median": 3.0
    },
    "timeout": {
-    "n": 12,
-    "median": 2.5
+    "n": 11,
+    "median": 3
    },
    "unknown": {
-    "n": 147,
-    "median": 7
+    "n": 148,
+    "median": 7.0
    }
   },
   "how": {
-   "blessed": 102,
-   "passes": 913,
-   "unexplained": 17
+   "blessed": 101,
+   "passes": 915,
+   "unexplained": 62
   }
  },
- "generated": "2026-12-24T20:30:27+00:00",
+ "generated": "2026-12-25T20:27:25+00:00",
  "changes": {
   "5452978c1": {
    "url": "https://github.com/E3SM-Project/E3SM/commit/5452978c1766de8e10ed0d3ff75e2933cc2d739e",
@@ -283,26 +289,6 @@
    "author": "mt5555",
    "title": "Fix Exner-function porting errors in EAMxx TMS and ZM tpert"
   },
-  "#9355": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9355",
-   "author": "vijaysm",
-   "title": "Enable OCN-GLC ice-shelf coupling for driver MOAB"
-  },
-  "#9233": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9233",
-   "author": "vanroekel",
-   "title": "Allow user-specified Omega initial condition files"
-  },
-  "#9303": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9303",
-   "author": "xylar",
-   "title": "Write MPAS real namelist defaults at full precision"
-  },
-  "#9394": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9394",
-   "author": "bartgol",
-   "title": "EAMxx: let FieldPow raise a constant to a field"
-  },
   "#9428": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9428",
    "author": "mkstratos",
@@ -318,20 +304,25 @@
    "author": "rljacob",
    "title": "Turn off old-test archiving on pm-cpu"
   },
-  "#9038": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9038",
+  "#9233": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9233",
+   "author": "vanroekel",
+   "title": "Allow user-specified Omega initial condition files"
+  },
+  "#9303": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9303",
    "author": "xylar",
-   "title": "Fix MPAS CMake rebuilds and add build-mode switch"
+   "title": "Write MPAS real namelist defaults at full precision"
   },
-  "#8905": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/8905",
-   "author": "jonbob",
-   "title": "Remove config_Leith_dx from Registry and bld files, no longer used"
+  "#9355": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9355",
+   "author": "vijaysm",
+   "title": "Enable OCN-GLC ice-shelf coupling for driver MOAB"
   },
-  "#9435": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9435",
-   "author": "jgfouca",
-   "title": "Update CIME submodule"
+  "#9292": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9292",
+   "author": "Claude",
+   "title": "Sync p_int to host and guard empty ranks in MAM4xx exo O3 remapper"
   },
   "#9191": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9191",
@@ -348,10 +339,25 @@
    "author": "bartgol",
    "title": "EAMxx: make P3's T/qv_prev_micro_step internal fields"
   },
-  "#9301": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9301",
+  "#9394": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9394",
    "author": "bartgol",
-   "title": "EAMxx: add Field::set_constant to flag a field as constant"
+   "title": "EAMxx: let FieldPow raise a constant to a field"
+  },
+  "#8905": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/8905",
+   "author": "jonbob",
+   "title": "Remove config_Leith_dx from Registry and bld files, no longer used"
+  },
+  "#9038": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9038",
+   "author": "xylar",
+   "title": "Fix MPAS CMake rebuilds and add build-mode switch"
+  },
+  "#9435": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9435",
+   "author": "jgfouca",
+   "title": "Update CIME submodule"
   }
  },
  "rerun_url": "https://github.com/vijaysm/cdash-tracker/actions/workflows/daily.yml",
