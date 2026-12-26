@@ -1,16 +1,10 @@
 {
  "project": "E3SM",
- "day": "2026-12-25",
- "since": "2026-11-26",
+ "day": "2026-12-26",
+ "since": "2026-11-27",
  "first_record": "2026-11-26",
- "n_closed": 1078,
+ "n_closed": 1141,
  "series": [
-  {
-   "day": "2026-11-26",
-   "open": 59,
-   "opened": 0,
-   "closed": 0
-  },
   {
    "day": "2026-11-27",
    "open": 76,
@@ -145,91 +139,97 @@
   },
   {
    "day": "2026-12-19",
-   "open": 649,
-   "opened": 290,
+   "open": 805,
+   "opened": 291,
    "closed": 21
   },
   {
    "day": "2026-12-20",
-   "open": 600,
+   "open": 756,
    "opened": 43,
    "closed": 92
   },
   {
    "day": "2026-12-21",
-   "open": 517,
+   "open": 673,
    "opened": 18,
    "closed": 101
   },
   {
    "day": "2026-12-22",
-   "open": 254,
+   "open": 410,
    "opened": 8,
    "closed": 271
   },
   {
    "day": "2026-12-23",
-   "open": 463,
+   "open": 619,
    "opened": 210,
    "closed": 1
   },
   {
    "day": "2026-12-24",
-   "open": 361,
+   "open": 517,
    "opened": 77,
    "closed": 179
   },
   {
    "day": "2026-12-25",
-   "open": 317,
-   "opened": 4,
+   "open": 476,
+   "opened": 7,
    "closed": 48
+  },
+  {
+   "day": "2026-12-26",
+   "open": 520,
+   "opened": 139,
+   "closed": 95
   }
  ],
  "ages": [
   {
    "label": "1 day",
-   "n": 4
+   "n": 139
   },
   {
    "label": "2-3 days",
-   "n": 92
+   "n": 30
   },
   {
    "label": "4-7 days",
-   "n": 47
+   "n": 29
   },
   {
    "label": "8-14 days",
-   "n": 57
+   "n": 215
   },
   {
    "label": "15-30 days",
-   "n": 117
+   "n": 91
   },
   {
    "label": "over 30 days",
-   "n": 0
+   "n": 16
   }
  ],
  "stats": {
-  "open": 317,
-  "median_age": 8,
-  "oldest": 30,
-  "unknown_start": 53,
-  "closed": 1078,
-  "median_fix": 3,
+  "open": 520,
+  "median_age": 8.0,
+  "oldest": 31,
+  "unknown_start": 208,
+  "closed": 1141,
+  "median_fix": 3.0,
   "fix_by_kind": {
    "build": {
-    "n": 111,
-    "median": 8
+    "n": 134,
+    "median": 8.0
    },
    "diff": {
-    "n": 577,
+    "n": 563,
     "median": 2
    },
    "run": {
-    "n": 218,
+    "n": 270,
     "median": 3.0
    },
    "timeout": {
@@ -237,52 +237,22 @@
     "median": 3
    },
    "unknown": {
-    "n": 148,
+    "n": 150,
     "median": 7.0
    }
   },
   "how": {
-   "blessed": 101,
-   "passes": 915,
+   "blessed": 104,
+   "passes": 975,
    "unexplained": 62
   }
  },
- "generated": "2026-12-25T20:27:25+00:00",
+ "generated": "2026-12-26T19:19:30+00:00",
  "changes": {
-  "5452978c1": {
-   "url": "https://github.com/E3SM-Project/E3SM/commit/5452978c1766de8e10ed0d3ff75e2933cc2d739e",
-   "author": "Robert Jacob",
-   "title": "Merge branch 'yunpengshan2014/E3SM/VapLiq-Diagnotics_Unitfixing-PRv2'"
-  },
-  "#9343": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9343",
-   "author": "jeff-cohere",
-   "title": "Updating mam4xx submodule."
-  },
-  "#8949": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/8949",
-   "author": "bartgol",
-   "title": "EAMxx: Init the pg2 physics grid state from HommeModelInit"
-  },
-  "#9051": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9051",
-   "author": "bartgol",
-   "title": "Use PCD constants in EAMxx and Homme"
-  },
-  "#9223": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9223",
-   "author": "mperego",
-   "title": "Use E3SM\u2019s shared physical constants in MALI"
-  },
-  "#9352": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9352",
-   "author": "xylar",
-   "title": "Fix ocean and sea-ice sphere radius in wcprodssp tests"
-  },
-  "#9426": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9426",
-   "author": "odiazib",
-   "title": "EAMxx: build ZM in single and double precision"
+  "#9447": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9447",
+   "author": "mt5555",
+   "title": "Fix array layout in the EAMxx TMS property test"
   },
   "#9197": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9197",
@@ -319,6 +289,36 @@
    "author": "vijaysm",
    "title": "Enable OCN-GLC ice-shelf coupling for driver MOAB"
   },
+  "5452978c1": {
+   "url": "https://github.com/E3SM-Project/E3SM/commit/5452978c1766de8e10ed0d3ff75e2933cc2d739e",
+   "author": "Robert Jacob",
+   "title": "Merge branch 'yunpengshan2014/E3SM/VapLiq-Diagnotics_Unitfixing-PRv2'"
+  },
+  "#8949": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/8949",
+   "author": "bartgol",
+   "title": "EAMxx: Init the pg2 physics grid state from HommeModelInit"
+  },
+  "#9051": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9051",
+   "author": "bartgol",
+   "title": "Use PCD constants in EAMxx and Homme"
+  },
+  "#9223": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9223",
+   "author": "mperego",
+   "title": "Use E3SM\u2019s shared physical constants in MALI"
+  },
+  "#9352": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9352",
+   "author": "xylar",
+   "title": "Fix ocean and sea-ice sphere radius in wcprodssp tests"
+  },
+  "#9426": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9426",
+   "author": "odiazib",
+   "title": "EAMxx: build ZM in single and double precision"
+  },
   "#9292": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9292",
    "author": "Claude",
@@ -334,11 +334,6 @@
    "author": "bartgol",
    "title": "Homme: output the tracers in the cxx_vs_f90 tests, and only compare netcdf files"
   },
-  "#9369": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9369",
-   "author": "bartgol",
-   "title": "EAMxx: make P3's T/qv_prev_micro_step internal fields"
-  },
   "#9394": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9394",
    "author": "bartgol",
@@ -353,11 +348,6 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9038",
    "author": "xylar",
    "title": "Fix MPAS CMake rebuilds and add build-mode switch"
-  },
-  "#9435": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9435",
-   "author": "jgfouca",
-   "title": "Update CIME submodule"
   }
  },
  "rerun_url": "https://github.com/vijaysm/cdash-tracker/actions/workflows/daily.yml",
