@@ -1,16 +1,10 @@
 {
  "project": "E3SM",
- "day": "2026-12-26",
- "since": "2026-11-27",
+ "day": "2026-12-27",
+ "since": "2026-11-28",
  "first_record": "2026-11-26",
- "n_closed": 1141,
+ "n_closed": 1276,
  "series": [
-  {
-   "day": "2026-11-27",
-   "open": 76,
-   "opened": 17,
-   "closed": 0
-  },
   {
    "day": "2026-11-28",
    "open": 76,
@@ -181,55 +175,61 @@
   },
   {
    "day": "2026-12-26",
-   "open": 520,
-   "opened": 139,
+   "open": 521,
+   "opened": 140,
    "closed": 95
+  },
+  {
+   "day": "2026-12-27",
+   "open": 385,
+   "opened": 4,
+   "closed": 140
   }
  ],
  "ages": [
   {
    "label": "1 day",
-   "n": 139
+   "n": 4
   },
   {
    "label": "2-3 days",
-   "n": 30
+   "n": 4
   },
   {
    "label": "4-7 days",
-   "n": 29
+   "n": 36
   },
   {
    "label": "8-14 days",
-   "n": 215
+   "n": 233
   },
   {
    "label": "15-30 days",
-   "n": 91
+   "n": 83
   },
   {
    "label": "over 30 days",
-   "n": 16
+   "n": 25
   }
  ],
  "stats": {
-  "open": 520,
-  "median_age": 8.0,
-  "oldest": 31,
+  "open": 385,
+  "median_age": 9,
+  "oldest": 32,
   "unknown_start": 208,
-  "closed": 1141,
-  "median_fix": 3.0,
+  "closed": 1276,
+  "median_fix": 3,
   "fix_by_kind": {
    "build": {
-    "n": 134,
+    "n": 136,
     "median": 8.0
    },
    "diff": {
-    "n": 563,
-    "median": 2
+    "n": 560,
+    "median": 2.0
    },
    "run": {
-    "n": 270,
+    "n": 294,
     "median": 3.0
    },
    "timeout": {
@@ -237,28 +237,18 @@
     "median": 3
    },
    "unknown": {
-    "n": 150,
-    "median": 7.0
+    "n": 262,
+    "median": 1.0
    }
   },
   "how": {
    "blessed": 104,
-   "passes": 975,
+   "passes": 1110,
    "unexplained": 62
   }
  },
- "generated": "2026-12-26T19:19:30+00:00",
+ "generated": "2026-12-27T19:29:48+00:00",
  "changes": {
-  "#9447": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9447",
-   "author": "mt5555",
-   "title": "Fix array layout in the EAMxx TMS property test"
-  },
-  "#9197": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9197",
-   "author": "mt5555",
-   "title": "Fix Exner-function porting errors in EAMxx TMS and ZM tpert"
-  },
   "#9428": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9428",
    "author": "mkstratos",
@@ -268,6 +258,11 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9070",
    "author": "evasinha-pnnl",
    "title": "Enable GCAM-USA configuration"
+  },
+  "#9392": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9392",
+   "author": "ndkeen",
+   "title": "Add Hommexx GPU launch bounds and optimize boundary exchange and stream syncs"
   },
   "#9444": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9444",
@@ -284,6 +279,11 @@
    "author": "xylar",
    "title": "Write MPAS real namelist defaults at full precision"
   },
+  "#9197": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9197",
+   "author": "mt5555",
+   "title": "Fix Exner-function porting errors in EAMxx TMS and ZM tpert"
+  },
   "#9355": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9355",
    "author": "vijaysm",
@@ -293,11 +293,6 @@
    "url": "https://github.com/E3SM-Project/E3SM/commit/5452978c1766de8e10ed0d3ff75e2933cc2d739e",
    "author": "Robert Jacob",
    "title": "Merge branch 'yunpengshan2014/E3SM/VapLiq-Diagnotics_Unitfixing-PRv2'"
-  },
-  "#8949": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/8949",
-   "author": "bartgol",
-   "title": "EAMxx: Init the pg2 physics grid state from HommeModelInit"
   },
   "#9051": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9051",
@@ -314,11 +309,6 @@
    "author": "xylar",
    "title": "Fix ocean and sea-ice sphere radius in wcprodssp tests"
   },
-  "#9426": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9426",
-   "author": "odiazib",
-   "title": "EAMxx: build ZM in single and double precision"
-  },
   "#9292": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9292",
    "author": "Claude",
@@ -334,20 +324,25 @@
    "author": "bartgol",
    "title": "Homme: output the tracers in the cxx_vs_f90 tests, and only compare netcdf files"
   },
+  "#9447": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9447",
+   "author": "mt5555",
+   "title": "Fix array layout in the EAMxx TMS property test"
+  },
   "#9394": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9394",
    "author": "bartgol",
    "title": "EAMxx: let FieldPow raise a constant to a field"
   },
-  "#8905": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/8905",
-   "author": "jonbob",
-   "title": "Remove config_Leith_dx from Registry and bld files, no longer used"
-  },
   "#9038": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9038",
    "author": "xylar",
    "title": "Fix MPAS CMake rebuilds and add build-mode switch"
+  },
+  "#8905": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/8905",
+   "author": "jonbob",
+   "title": "Remove config_Leith_dx from Registry and bld files, no longer used"
   }
  },
  "rerun_url": "https://github.com/vijaysm/cdash-tracker/actions/workflows/daily.yml",
