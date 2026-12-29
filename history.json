@@ -1,22 +1,10 @@
 {
  "project": "E3SM",
- "day": "2026-12-27",
- "since": "2026-11-28",
+ "day": "2026-12-29",
+ "since": "2026-11-30",
  "first_record": "2026-11-26",
- "n_closed": 1276,
+ "n_closed": 1278,
  "series": [
-  {
-   "day": "2026-11-28",
-   "open": 76,
-   "opened": 0,
-   "closed": 0
-  },
-  {
-   "day": "2026-11-29",
-   "open": 82,
-   "opened": 0,
-   "closed": 0
-  },
   {
    "day": "2026-11-30",
    "open": 83,
@@ -184,12 +172,24 @@
    "open": 385,
    "opened": 4,
    "closed": 140
+  },
+  {
+   "day": "2026-12-28",
+   "open": 385,
+   "opened": 0,
+   "closed": 0
+  },
+  {
+   "day": "2026-12-29",
+   "open": 383,
+   "opened": 0,
+   "closed": 2
   }
  ],
  "ages": [
   {
    "label": "1 day",
-   "n": 4
+   "n": 0
   },
   {
    "label": "2-3 days",
@@ -197,27 +197,27 @@
   },
   {
    "label": "4-7 days",
-   "n": 36
+   "n": 33
   },
   {
    "label": "8-14 days",
-   "n": 233
+   "n": 238
   },
   {
    "label": "15-30 days",
-   "n": 83
+   "n": 85
   },
   {
    "label": "over 30 days",
-   "n": 25
+   "n": 23
   }
  ],
  "stats": {
-  "open": 385,
-  "median_age": 9,
-  "oldest": 32,
-  "unknown_start": 208,
-  "closed": 1276,
+  "open": 383,
+  "median_age": 11,
+  "oldest": 34,
+  "unknown_start": 206,
+  "closed": 1278,
   "median_fix": 3,
   "fix_by_kind": {
    "build": {
@@ -243,108 +243,13 @@
   },
   "how": {
    "blessed": 104,
+   "gone": 2,
    "passes": 1110,
    "unexplained": 62
   }
  },
- "generated": "2026-12-27T19:29:48+00:00",
- "changes": {
-  "#9428": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9428",
-   "author": "mkstratos",
-   "title": "Rollback rocm version on Frontier"
-  },
-  "#9070": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9070",
-   "author": "evasinha-pnnl",
-   "title": "Enable GCAM-USA configuration"
-  },
-  "#9392": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9392",
-   "author": "ndkeen",
-   "title": "Add Hommexx GPU launch bounds and optimize boundary exchange and stream syncs"
-  },
-  "#9444": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9444",
-   "author": "rljacob",
-   "title": "Turn off old-test archiving on pm-cpu"
-  },
-  "#9233": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9233",
-   "author": "vanroekel",
-   "title": "Allow user-specified Omega initial condition files"
-  },
-  "#9303": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9303",
-   "author": "xylar",
-   "title": "Write MPAS real namelist defaults at full precision"
-  },
-  "#9197": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9197",
-   "author": "mt5555",
-   "title": "Fix Exner-function porting errors in EAMxx TMS and ZM tpert"
-  },
-  "#9355": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9355",
-   "author": "vijaysm",
-   "title": "Enable OCN-GLC ice-shelf coupling for driver MOAB"
-  },
-  "5452978c1": {
-   "url": "https://github.com/E3SM-Project/E3SM/commit/5452978c1766de8e10ed0d3ff75e2933cc2d739e",
-   "author": "Robert Jacob",
-   "title": "Merge branch 'yunpengshan2014/E3SM/VapLiq-Diagnotics_Unitfixing-PRv2'"
-  },
-  "#9051": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9051",
-   "author": "bartgol",
-   "title": "Use PCD constants in EAMxx and Homme"
-  },
-  "#9223": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9223",
-   "author": "mperego",
-   "title": "Use E3SM\u2019s shared physical constants in MALI"
-  },
-  "#9352": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9352",
-   "author": "xylar",
-   "title": "Fix ocean and sea-ice sphere radius in wcprodssp tests"
-  },
-  "#9292": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9292",
-   "author": "Claude",
-   "title": "Sync p_int to host and guard empty ranks in MAM4xx exo O3 remapper"
-  },
-  "#9191": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9191",
-   "author": "xylar",
-   "title": "Evaluate the jm equation of state at each layer's actual depth"
-  },
-  "#9382": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9382",
-   "author": "bartgol",
-   "title": "Homme: output the tracers in the cxx_vs_f90 tests, and only compare netcdf files"
-  },
-  "#9447": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9447",
-   "author": "mt5555",
-   "title": "Fix array layout in the EAMxx TMS property test"
-  },
-  "#9394": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9394",
-   "author": "bartgol",
-   "title": "EAMxx: let FieldPow raise a constant to a field"
-  },
-  "#9038": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9038",
-   "author": "xylar",
-   "title": "Fix MPAS CMake rebuilds and add build-mode switch"
-  },
-  "#8905": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/8905",
-   "author": "jonbob",
-   "title": "Remove config_Leith_dx from Registry and bld files, no longer used"
-  }
- },
+ "generated": "2026-12-29T00:06:12+00:00",
+ "changes": {},
  "rerun_url": "https://github.com/vijaysm/cdash-tracker/actions/workflows/daily.yml",
  "gone_after": 14
 }
