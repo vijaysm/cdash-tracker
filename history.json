@@ -3,7 +3,7 @@
  "day": "2026-12-29",
  "since": "2026-11-30",
  "first_record": "2026-11-26",
- "n_closed": 1278,
+ "n_closed": 1261,
  "series": [
   {
    "day": "2026-11-30",
@@ -181,75 +181,170 @@
   },
   {
    "day": "2026-12-29",
-   "open": 383,
-   "opened": 0,
-   "closed": 2
+   "open": 402,
+   "opened": 29,
+   "closed": 12
   }
  ],
  "ages": [
   {
    "label": "1 day",
-   "n": 0
+   "n": 29
   },
   {
    "label": "2-3 days",
-   "n": 4
+   "n": 0
   },
   {
    "label": "4-7 days",
-   "n": 33
+   "n": 27
   },
   {
    "label": "8-14 days",
-   "n": 238
+   "n": 237
   },
   {
    "label": "15-30 days",
-   "n": 85
+   "n": 84
   },
   {
    "label": "over 30 days",
-   "n": 23
+   "n": 25
   }
  ],
  "stats": {
-  "open": 383,
-  "median_age": 11,
+  "open": 402,
+  "median_age": 11.0,
   "oldest": 34,
-  "unknown_start": 206,
-  "closed": 1278,
-  "median_fix": 3,
+  "unknown_start": 208,
+  "closed": 1261,
+  "median_fix": 3.0,
   "fix_by_kind": {
    "build": {
-    "n": 136,
-    "median": 8.0
+    "n": 137,
+    "median": 8
    },
    "diff": {
-    "n": 560,
-    "median": 2.0
+    "n": 549,
+    "median": 2
    },
    "run": {
-    "n": 294,
+    "n": 298,
     "median": 3.0
    },
    "timeout": {
-    "n": 11,
+    "n": 13,
     "median": 3
    },
    "unknown": {
-    "n": 262,
-    "median": 1.0
+    "n": 251,
+    "median": 1
    }
   },
   "how": {
-   "blessed": 104,
-   "gone": 2,
-   "passes": 1110,
-   "unexplained": 62
+   "blessed": 103,
+   "passes": 1100,
+   "unexplained": 58
   }
  },
- "generated": "2026-12-29T00:06:12+00:00",
- "changes": {},
+ "generated": "2026-12-29T21:47:14+00:00",
+ "changes": {
+  "#9448": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9448",
+   "author": "mt5555",
+   "title": "Fix MOAB atm-to-land coupling in doubly periodic mode"
+  },
+  "#9444": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9444",
+   "author": "rljacob",
+   "title": "Turn off old-test archiving on pm-cpu"
+  },
+  "#9233": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9233",
+   "author": "vanroekel",
+   "title": "Allow user-specified Omega initial condition files"
+  },
+  "#9303": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9303",
+   "author": "xylar",
+   "title": "Write MPAS real namelist defaults at full precision"
+  },
+  "#9197": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9197",
+   "author": "mt5555",
+   "title": "Fix Exner-function porting errors in EAMxx TMS and ZM tpert"
+  },
+  "#9355": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9355",
+   "author": "vijaysm",
+   "title": "Enable OCN-GLC ice-shelf coupling for driver MOAB"
+  },
+  "5452978c1": {
+   "url": "https://github.com/E3SM-Project/E3SM/commit/5452978c1766de8e10ed0d3ff75e2933cc2d739e",
+   "author": "Robert Jacob",
+   "title": "Merge branch 'yunpengshan2014/E3SM/VapLiq-Diagnotics_Unitfixing-PRv2'"
+  },
+  "#9051": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9051",
+   "author": "bartgol",
+   "title": "Use PCD constants in EAMxx and Homme"
+  },
+  "#9223": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9223",
+   "author": "mperego",
+   "title": "Use E3SM\u2019s shared physical constants in MALI"
+  },
+  "#9352": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9352",
+   "author": "xylar",
+   "title": "Fix ocean and sea-ice sphere radius in wcprodssp tests"
+  },
+  "#9292": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9292",
+   "author": "Claude",
+   "title": "Sync p_int to host and guard empty ranks in MAM4xx exo O3 remapper"
+  },
+  "#9191": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9191",
+   "author": "xylar",
+   "title": "Evaluate the jm equation of state at each layer's actual depth"
+  },
+  "#9382": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9382",
+   "author": "bartgol",
+   "title": "Homme: output the tracers in the cxx_vs_f90 tests, and only compare netcdf files"
+  },
+  "#9394": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9394",
+   "author": "bartgol",
+   "title": "EAMxx: let FieldPow raise a constant to a field"
+  },
+  "#9300": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9300",
+   "author": "bartgol",
+   "title": "EAMxx: allow a constant as the exponent of pow"
+  },
+  "#9173": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9173",
+   "author": "whannah1",
+   "title": "ZM autoconversion scaling mods"
+  },
+  "#9392": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9392",
+   "author": "ndkeen",
+   "title": "Add Hommexx GPU launch bounds and optimize boundary exchange and stream syncs"
+  },
+  "#9447": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9447",
+   "author": "mt5555",
+   "title": "Fix array layout in the EAMxx TMS property test"
+  },
+  "#9038": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9038",
+   "author": "xylar",
+   "title": "Fix MPAS CMake rebuilds and add build-mode switch"
+  }
+ },
  "rerun_url": "https://github.com/vijaysm/cdash-tracker/actions/workflows/daily.yml",
  "gone_after": 14
 }
