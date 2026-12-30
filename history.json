@@ -1,16 +1,10 @@
 {
  "project": "E3SM",
- "day": "2026-12-29",
- "since": "2026-11-30",
+ "day": "2026-12-30",
+ "since": "2026-12-01",
  "first_record": "2026-11-26",
- "n_closed": 1261,
+ "n_closed": 1277,
  "series": [
-  {
-   "day": "2026-11-30",
-   "open": 83,
-   "opened": 0,
-   "closed": 0
-  },
   {
    "day": "2026-12-01",
    "open": 87,
@@ -184,71 +178,82 @@
    "open": 402,
    "opened": 29,
    "closed": 12
+  },
+  {
+   "day": "2026-12-30",
+   "open": 387,
+   "opened": 11,
+   "closed": 26
   }
  ],
  "ages": [
   {
    "label": "1 day",
-   "n": 29
+   "n": 11
   },
   {
    "label": "2-3 days",
-   "n": 0
+   "n": 3
   },
   {
    "label": "4-7 days",
-   "n": 27
+   "n": 26
   },
   {
    "label": "8-14 days",
-   "n": 237
+   "n": 238
   },
   {
    "label": "15-30 days",
-   "n": 84
+   "n": 83
   },
   {
    "label": "over 30 days",
-   "n": 25
+   "n": 26
   }
  ],
  "stats": {
-  "open": 402,
-  "median_age": 11.0,
-  "oldest": 34,
+  "open": 387,
+  "median_age": 12,
+  "oldest": 35,
   "unknown_start": 208,
-  "closed": 1261,
+  "closed": 1277,
   "median_fix": 3.0,
   "fix_by_kind": {
    "build": {
-    "n": 137,
-    "median": 8
+    "n": 142,
+    "median": 8.0
    },
    "diff": {
-    "n": 549,
+    "n": 541,
     "median": 2
    },
    "run": {
-    "n": 298,
-    "median": 3.0
+    "n": 299,
+    "median": 3
    },
    "timeout": {
     "n": 13,
     "median": 3
    },
    "unknown": {
-    "n": 251,
+    "n": 269,
     "median": 1
    }
   },
   "how": {
    "blessed": 103,
-   "passes": 1100,
-   "unexplained": 58
+   "passes": 1115,
+   "unexplained": 59
   }
  },
- "generated": "2026-12-29T21:47:14+00:00",
+ "generated": "2026-12-30T23:35:49+00:00",
  "changes": {
+  "#9443": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9443",
+   "author": "ndkeen",
+   "title": "Add GNU compiler support for cech"
+  },
   "#9448": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9448",
    "author": "mt5555",
@@ -284,40 +289,20 @@
    "author": "Robert Jacob",
    "title": "Merge branch 'yunpengshan2014/E3SM/VapLiq-Diagnotics_Unitfixing-PRv2'"
   },
-  "#9051": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9051",
-   "author": "bartgol",
-   "title": "Use PCD constants in EAMxx and Homme"
-  },
-  "#9223": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9223",
-   "author": "mperego",
-   "title": "Use E3SM\u2019s shared physical constants in MALI"
-  },
-  "#9352": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9352",
-   "author": "xylar",
-   "title": "Fix ocean and sea-ice sphere radius in wcprodssp tests"
-  },
-  "#9292": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9292",
-   "author": "Claude",
-   "title": "Sync p_int to host and guard empty ranks in MAM4xx exo O3 remapper"
-  },
-  "#9191": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9191",
-   "author": "xylar",
-   "title": "Evaluate the jm equation of state at each layer's actual depth"
-  },
-  "#9382": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9382",
-   "author": "bartgol",
-   "title": "Homme: output the tracers in the cxx_vs_f90 tests, and only compare netcdf files"
-  },
   "#9394": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9394",
    "author": "bartgol",
    "title": "EAMxx: let FieldPow raise a constant to a field"
+  },
+  "#9038": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9038",
+   "author": "xylar",
+   "title": "Fix MPAS CMake rebuilds and add build-mode switch"
+  },
+  "#8905": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/8905",
+   "author": "jonbob",
+   "title": "Remove config_Leith_dx from Registry and bld files, no longer used"
   },
   "#9300": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9300",
@@ -329,6 +314,21 @@
    "author": "whannah1",
    "title": "ZM autoconversion scaling mods"
   },
+  "#9301": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9301",
+   "author": "bartgol",
+   "title": "EAMxx: add Field::set_constant to flag a field as constant"
+  },
+  "#8794": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/8794",
+   "author": "bishtgautam",
+   "title": "Updates ELM to use PhysicalConstantsDictionary and removes hard-coded values"
+  },
+  "#9199": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9199",
+   "author": "mt5555",
+   "title": "Rebuild theta in layers raised by the HOMME dp3d limiter"
+  },
   "#9392": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9392",
    "author": "ndkeen",
@@ -338,11 +338,6 @@
    "url": "https://github.com/E3SM-Project/E3SM/pull/9447",
    "author": "mt5555",
    "title": "Fix array layout in the EAMxx TMS property test"
-  },
-  "#9038": {
-   "url": "https://github.com/E3SM-Project/E3SM/pull/9038",
-   "author": "xylar",
-   "title": "Fix MPAS CMake rebuilds and add build-mode switch"
   }
  },
  "rerun_url": "https://github.com/vijaysm/cdash-tracker/actions/workflows/daily.yml",
