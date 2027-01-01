@@ -1,16 +1,10 @@
 {
  "project": "E3SM",
- "day": "2026-12-31",
- "since": "2026-12-02",
+ "day": "2027-01-01",
+ "since": "2026-12-03",
  "first_record": "2026-11-26",
- "n_closed": 1277,
+ "n_closed": 1217,
  "series": [
-  {
-   "day": "2026-12-02",
-   "open": 96,
-   "opened": 9,
-   "closed": 0
-  },
   {
    "day": "2026-12-03",
    "open": 198,
@@ -184,71 +178,82 @@
    "open": 388,
    "opened": 2,
    "closed": 1
+  },
+  {
+   "day": "2027-01-01",
+   "open": 462,
+   "opened": 148,
+   "closed": 74
   }
  ],
  "ages": [
   {
    "label": "1 day",
-   "n": 2
+   "n": 148
   },
   {
    "label": "2-3 days",
-   "n": 13
+   "n": 4
   },
   {
    "label": "4-7 days",
-   "n": 1
+   "n": 3
   },
   {
    "label": "8-14 days",
-   "n": 263
+   "n": 173
   },
   {
    "label": "15-30 days",
-   "n": 83
+   "n": 107
   },
   {
    "label": "over 30 days",
-   "n": 26
+   "n": 27
   }
  ],
  "stats": {
-  "open": 388,
-  "median_age": 13.0,
-  "oldest": 36,
-  "unknown_start": 208,
-  "closed": 1277,
-  "median_fix": 3.0,
+  "open": 462,
+  "median_age": 14.0,
+  "oldest": 37,
+  "unknown_start": 205,
+  "closed": 1217,
+  "median_fix": 3,
   "fix_by_kind": {
    "build": {
-    "n": 142,
+    "n": 140,
     "median": 8.0
    },
    "diff": {
-    "n": 541,
+    "n": 571,
     "median": 2
    },
    "run": {
-    "n": 300,
+    "n": 314,
     "median": 3.0
    },
    "timeout": {
-    "n": 13,
-    "median": 3
+    "n": 12,
+    "median": 2.5
    },
    "unknown": {
-    "n": 268,
-    "median": 1.0
+    "n": 164,
+    "median": 6.0
    }
   },
   "how": {
-   "blessed": 103,
-   "passes": 1115,
-   "unexplained": 59
+   "blessed": 101,
+   "passes": 1036,
+   "unexplained": 80
   }
  },
- "generated": "2026-12-31T21:15:59+00:00",
+ "generated": "2027-01-01T21:37:50+00:00",
  "changes": {
+  "#9455": {
+   "url": "https://github.com/E3SM-Project/E3SM/pull/9455",
+   "author": "mt5555",
+   "title": "Use realistic layer heights in the EAMxx ZM tests"
+  },
   "#9443": {
    "url": "https://github.com/E3SM-Project/E3SM/pull/9443",
    "author": "ndkeen",
